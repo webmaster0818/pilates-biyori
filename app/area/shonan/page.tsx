@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/shonan/' },
-  title: '湘南のピラティス6社を比較｜無料体験2社・月額最安8,800円〜',
+  title: '湘南のピラティス7社を比較｜無料体験3社・月額最安8,800円〜',
   description: '湘南エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,湘南,辻堂,藤沢,神奈川,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -202,6 +202,31 @@ const studios = [
       facilities: ['更衣室', 'ソックス販売・レンタル', '近隣に無料駐輪所'],
     },
   },
+  {
+    name: 'Pilates Mee 辻堂店',
+    officialUrl: 'https://t.felmat.net/fmcl?ak=F10273P.1.9146255O.U1357808',
+    image: '/images/studios/pilates-mee.webp',
+    price: 'セミパーソナル月4回 19,800円 / パーソナル月4回 39,600円（税込）',
+    priceList: ['体験レッスン無料', 'セミパーソナル：月2回 11,000円／月4回 19,800円／通い放題 37,500円（税込）', 'パーソナル：月2回 22,000円／月4回 39,600円／月8回 70,400円（税込）'],
+    trial: '体験レッスン無料',
+    features: ['女性専用', 'マシンピラティス専門', '最大3名セミパーソナル＋完全パーソナル', '辻堂駅徒歩6分'],
+    description: 'インストラクターも全員女性の女性専用マシンピラティススタジオです。セミパーソナルと完全パーソナルから選べます。当日予約ができ、日程変更・キャンセルはレッスン開始3時間前までスマホから操作できます（3時間前を過ぎるとチケット1枚分を消化）。料金は税込です（公式の辻堂店ページ 2026年11月29日確認）。',
+    access: '「辻堂駅」から徒歩6分（JR辻堂駅の東改札を出て南口側へ）',
+    address: '〒251-0043 神奈川県藤沢市辻堂元町1丁目5-6 102',
+    popularPlan: {
+      name: 'セミパーソナルプラン',
+      description: '1人のインストラクターにつき最大3名のセミパーソナル型マシンピラティスです。月2回・月4回・通い放題から選べます。',
+      price: '月4回 19,800円（税込）',
+    },
+    userProfile: {
+      genderRatio: '女性100%（女性専用）',
+    },
+    basicInfo: {
+      hours: '9:00〜21:15',
+      closed: '不定休',
+      facilities: ['女性専用トイレ', '着替えスペース', '全身鏡', 'WiFi', 'タワーリフォーマー×3'],
+    },
+  },
 ]
 
 const faqs = [
@@ -239,7 +264,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'CLUB PILATESは無料の30分イントロクラスがあります。TSUTAYA Conditioning PILATESは体験0円（お一人様1回まで）です。zen placeはグループ体験1,000円です。VIE PILATESは体験1,650円です。',
+    answer: 'CLUB PILATESは無料の30分イントロクラスがあります。TSUTAYA Conditioning PILATESは体験0円（お一人様1回まで）です。Pilates Mee 辻堂店は体験レッスン無料です。zen placeはグループ体験1,000円です。VIE PILATESは体験1,650円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -262,9 +287,9 @@ export default function ShonanPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年11月28日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年11月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス湘南・辻堂おすすめ6選<br className="hidden md:block" />
+              ピラティス湘南・辻堂おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -291,7 +316,7 @@ export default function ShonanPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、湘南・辻堂エリアでおすすめのピラティススタジオ6選をまとめました。
+              本ページでは、湘南・辻堂エリアでおすすめのピラティススタジオ7選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -331,7 +356,7 @@ export default function ShonanPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              湘南・辻堂のおすすめピラティススタジオ6選
+              湘南・辻堂のおすすめピラティススタジオ7選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -591,7 +616,7 @@ export default function ShonanPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、CLUB PILATES 辻堂店が「体験レッスン 無料（30分イントロクラス）」、Rintosull（リントスル）辻堂店が「体験レッスン あり（キャンペーン時無料）」、VIE PILATES STUDIO 湘南辻堂が「体験レッスン 1,650円」、zen place pilates 藤沢スタジオが「グループ体験 1,000円」、TSUTAYA Conditioning PILATES 湘南T-SITE店が「体験レッスン 0円（お一人様1回まで）」、RINNE 辻堂スタジオが「体験40分 8,800円（体験当日の入会で無料）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、CLUB PILATES 辻堂店が「体験レッスン 無料（30分イントロクラス）」、Rintosull（リントスル）辻堂店が「体験レッスン あり（キャンペーン時無料）」、VIE PILATES STUDIO 湘南辻堂が「体験レッスン 1,650円」、zen place pilates 藤沢スタジオが「グループ体験 1,000円」、TSUTAYA Conditioning PILATES 湘南T-SITE店が「体験レッスン 0円（お一人様1回まで）」、RINNE 辻堂スタジオが「体験40分 8,800円（体験当日の入会で無料）」、Pilates Mee 辻堂店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
