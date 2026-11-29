@@ -8143,6 +8143,16 @@
       "access": "公式サイトでご確認ください",
       "areaSlug": "tsukuba",
       "areaName": "つくば"
+    },
+    {
+      "name": "La pilates 青森店",
+      "price": "サブスク 月1回 12,000円〜（税込）",
+      "trial": "初回トライアル 3,000円（税込・通常14,000円）／90分（マシンピラティス×骨膜整体®）",
+      "officialUrl": "https://la-pilates.jp/studio/aomori/",
+      "address": "青森県青森市安方1丁目5-11 ギャレスビル3F",
+      "access": "「青森駅」東口より徒歩6分",
+      "areaSlug": "aomori",
+      "areaName": "青森"
     }
   ],
   "lava": [

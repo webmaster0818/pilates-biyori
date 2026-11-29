@@ -3,6 +3,10 @@
 type Studio = {
   name: string
   officialUrl?: string
+  /** 相互リンクの取り決めで通常リンク（sponsored なし）にする店舗だけ true（StudioCardClient 参照）。アフィリエイトリンクの店舗には付けない */
+  dofollow?: boolean
+  /** 体験料金の出典（公式の店舗ページ）と確認日。StudioCardClient が体験欄の下に出す */
+  trialSource?: { url: string; checkedAt: string }
   image?: string
   rating?: number
   price: string
@@ -171,6 +175,32 @@ export const areaStudios: Record<string, AreaData> = {
           '現役スキー指導者による完全予約制のパーソナルピラティススタジオです。スポーツ選手から一般の方まで対応しています。',
         access: '駐車場1台あり(車来店推奨)',
         address: '青森県青森市はまなす2丁目(詳細は予約後)',
+      },
+      {
+        // 2026-11-29 追加。11/26 の返信（MediaXAI 承認済み）で ANDARD 柴田様に青森ページへの掲載を約束、先方 11/28「掲載されたら相互リンクする」。
+        // 値はすべて公式 https://la-pilates.jp/studio/aomori/ の 2026-11-29 時点の表記。入会金は店舗ページに記載なし＝書かない。Google の★・口コミは取得データなし＝付けない。
+        name: 'La pilates 青森店',
+        officialUrl: 'https://la-pilates.jp/studio/aomori/',
+        dofollow: true, // 相互リンク予定の店舗（アフィリエイトリンク無し）
+        price: 'サブスク 月1回 12,000円〜（税込）',
+        priceList: [
+          'サブスク月払い：月1回 12,000円／月2回 22,000円／月4回 40,000円／月6回 54,000円（税込）',
+          '一般通常コース：14,000円（税込）',
+          '年払いコースあり（公式の店舗ページ参照）',
+        ],
+        trial: '初回トライアル 3,000円（税込・通常14,000円）／90分（マシンピラティス×骨膜整体®）',
+        trialSource: { url: 'https://la-pilates.jp/studio/aomori/', checkedAt: '2026年11月29日' },
+        features: ['女性専用', '整体×マシンピラティス', 'パーソナル指導', 'マシン5台'],
+        personal: true,
+        description:
+          'La pilates（ラピラティス）青森店は、青森市安方にある女性専用の整体×マシンピラティススタジオです。独自の「骨膜整体×マシンピラティス」プログラムを、一人ひとりの状態に合わせたパーソナル指導で行います。体験はマシンピラティスと骨膜整体を組み合わせた90分で、初回3,000円（税込・通常14,000円）です。体験時のレンタルウェアがあります。公式の店舗ページでは「11/1 PRE OPEN」と表記されています。',
+        access: '「青森駅」東口より徒歩6分',
+        address: '青森県青森市安方1丁目5-11 ギャレスビル3F',
+        basicInfo: {
+          hours: '09:00〜21:00（最終受付20:00）',
+          closed: '年末年始',
+          facilities: ['マシン5台', 'レンタルウェア（体験時）'],
+        },
       },
     ],
   },
