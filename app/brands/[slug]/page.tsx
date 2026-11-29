@@ -219,7 +219,8 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
   const os = brand.officialStores
   const storeCountLabel = os ? `${os.countLabel ? `${os.countLabel}は` : '全国'}${os.count}店舗${os.approx ? '以上' : ''}` : null
   // 店舗数FAQ（公式一次情報が確認できたブランドのみ動的に追加＝FAQSchemaと本文が常に同期）
-  const faqs = os
+  // 2026-11-30: hubFaq＝ブランドページだけの FAQ（店舗受け皿には出さない）を末尾に足す（未設定のブランドは従来どおり）
+  const faqs = [...(os
     ? [
         {
           q: `${brand.name}の${os.countLabel ?? '店舗数'}は？`,
@@ -227,7 +228,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
         },
         ...brand.faq,
       ]
-    : brand.faq
+    : brand.faq), ...(brand.hubFaq ?? [])]
 
   return (
     <>
