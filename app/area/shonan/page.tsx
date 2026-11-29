@@ -177,7 +177,7 @@ const studios = [
     name: 'RINNE 辻堂スタジオ',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5912520&p_id=7756&pc_id=22482&pl_id=96671',
     price: 'パーソナル月4回 34,800円（最初の3ヶ月 29,800円）',
-    trial: '体験40分 8,800円（体験当日の入会で無料）',
+    trial: '体験40分 8,800円（体験当日に入会すると体験料0円）',
     features: ['マンツーマン（最初の3ヶ月）', '4ヶ月目からセミパーソナル可', '完全予約制', '辻堂駅徒歩2分'],
     description: 'パーソナルマシンピラティスのスタジオです。入会から3ヶ月は全員マンツーマン（1対1）で、基本の動きを身につけた人は4ヶ月目から最大3名のセミパーソナル（月4回 19,800円）に切り替えられます。体験はマンツーマン40分で、相談・姿勢確認・説明を含みます。料金は税込です（公式の辻堂スタジオページ 2026年11月28日確認）。',
     access: '「辻堂駅」から徒歩2分（車は近隣のコインパーキングを利用）',
@@ -616,7 +616,7 @@ export default function ShonanPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、CLUB PILATES 辻堂店が「体験レッスン 無料（30分イントロクラス）」、Rintosull（リントスル）辻堂店が「体験レッスン あり（キャンペーン時無料）」、VIE PILATES STUDIO 湘南辻堂が「体験レッスン 1,650円」、zen place pilates 藤沢スタジオが「グループ体験 1,000円」、TSUTAYA Conditioning PILATES 湘南T-SITE店が「体験レッスン 0円（お一人様1回まで）」、RINNE 辻堂スタジオが「体験40分 8,800円（体験当日の入会で無料）」、Pilates Mee 辻堂店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、CLUB PILATES 辻堂店が「体験レッスン 無料（30分イントロクラス）」、Rintosull（リントスル）辻堂店が「体験レッスン あり（キャンペーン時無料）」、VIE PILATES STUDIO 湘南辻堂が「体験レッスン 1,650円」、zen place pilates 藤沢スタジオが「グループ体験 1,000円」、TSUTAYA Conditioning PILATES 湘南T-SITE店が「体験レッスン 0円（お一人様1回まで）」、RINNE 辻堂スタジオが「体験40分 8,800円（体験当日に入会すると体験料0円）」、Pilates Mee 辻堂店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
