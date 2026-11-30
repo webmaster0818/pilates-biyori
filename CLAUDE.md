@@ -1741,3 +1741,5 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - BREST（11/29 09:21 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了/締切表記 0・/news/ 最新 11/29（インストラクター紹介・改定告知なし）→ カードは戻さない
 
 - 2026-11-29 12:00 成長ルーチン: /area/shonan/ に Pilates Mee 辻堂店（公式 /shop/kanagawa/tsujido/ 11/29：藤沢市辻堂元町1-5-6 102・辻堂駅徒歩6分・9:00-21:15・料金6項目はブランド共通と一致・女性専用）＝6→7選・無料体験3社。brands-aggregate の pilates-mee に1件追記（130→131）。⚠️ generate-sitemap.mjs の全再生成は集計 json の更新で106行動く→変更した頁の lastmod だけ手で直す
+
+- 2026-11-30 ①朝ルーチン: 深夜 deploy 5d1600a21c（湘南/海老名 RINNE 新表記・pilates K/Pilates Mee 受け皿）が本番に出ていることを確認。湘南・海老名の RINNE 料金オプション欄に旧表記「体験当日の入会で無料」が1件ずつ残っていた（9d320795 の取り残し）→「体験当日に入会すると体験料0円」に統一（公式 /studio/ebina・/tsujido 11/30 再確認：体験8,800円・当日入会で体験料無料）。src 056bcb7c／deploy f910f64795・next build 直接（sitemap 変更なし）・precheck ✅ 593頁・計測リンク deploy 4,095→out 4,095・functions/api 4本保全・/api/contact 400・本番で旧表記0。/brands/rinne/ には「当日入会で無料」表記が残る（範囲外・未変更）。Indexing は枠切れ（tomomi-2 55/55・PT 11/29）→ sitemap 再送。BREST モニター（banner-1_monitor_500.png・先着20名・税込500円）は7店とも継続＝変更なし。
