@@ -9,7 +9,7 @@ tags:
   - "BASI"
   - "STOTT"
 publishedAt: "2026-05-11"
-updatedAt: "2026-11-01"
+updatedAt: "2026-12-01"
 author: "編集部"
 keywords:
   - "ピラティスインストラクター 資格"
