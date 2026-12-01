@@ -114,7 +114,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5719218&p_id=3095&pc_id=7153&pl_id=40590',
     image: '/images/studios/bdc-pilates.webp',
     price: '月4回 16,280円（税込・別途施設維持費 月770円）',
-    trial: 'グループ体験 1,100円（税込・11/30までのキャンペーン・限定20名／通常4,070円・体験当日の入会で体験料キャッシュバック・公式・2026年11月6日確認）',
+    trial: 'グループ体験 1,100円（税込・12/28までのキャンペーン・限定20名／通常4,070円・体験当日の入会で体験料キャッシュバック・公式・2026年12月1日確認）',
     features: ['日本初マシン専門', '二子玉川駅徒歩2分', '認定講師', 'グループ&プライベート'],
     description: '日本初のマシンピラティス専門スタジオの二子玉川店です。駅から徒歩2分の好立地です。認定指導資格を保有した講師によるグループレッスンとプライベートレッスンです。一人ひとりの身体の状態と目的に沿ってメニューを完全カスタマイズです。',
     access: '東急田園都市線・大井町線「二子玉川駅」徒歩2分',
@@ -336,7 +336,7 @@ export default function FutakotamagawaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,100円（BDC PILATES のキャンペーン価格・11/30まで）</td>
+                    <td className="px-4 py-3">無料〜1,100円（BDC PILATES のキャンペーン価格・12/28まで）</td>
                   </tr>
                 </tbody>
               </table>
@@ -630,7 +630,7 @@ export default function FutakotamagawaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスンは無料〜1,100円です（BDC PILATES のキャンペーン価格・11/30まで）。<br />
+              初回限定の体験レッスンは無料〜1,100円です（BDC PILATES のキャンペーン価格・12/28まで）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

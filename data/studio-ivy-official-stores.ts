@@ -58,7 +58,7 @@ export const STUDIO_IVY_OFFICIAL: OfficialStoreList = {
     { "pref": "東京都", "name": "STUDIO IVY 等々力店", "access": "等々力駅", "address": "東京都世田谷区等々力2-32-14 B-WOOD 306", "url": "https://www.pilates-ivy.jp/studio/todoroki" },
     { "pref": "東京都", "name": "STUDIO IVY 代々木店", "access": "代々木駅", "address": "東京都渋谷区代々木1-24-15 アドバンス代々木201", "url": "https://www.pilates-ivy.jp/studio/yoyogi" },
     { "pref": "東京都", "name": "STUDIO IVY 自由が丘店", "access": "自由が丘駅", "address": "東京都目黒区自由が丘2-6-9 ERZ自由が丘101", "url": "https://www.pilates-ivy.jp/studio/jiyugaoka" },
-    { "pref": "東京都", "name": "STUDIO IVY 清澄白河店", "access": "清澄白河駅", "address": "東京都江東区三好4-8-8 アーバンステージ清澄白河Ⅲ303", "url": "https://www.pilates-ivy.jp/studio/kiyosumishirakawa", "extra": "10/1(木) 〜 11/30(月)・平日10:40~17:20のみトライアル受付中！" },
+    { "pref": "東京都", "name": "STUDIO IVY 清澄白河店", "access": "清澄白河駅", "address": "東京都江東区三好4-8-8 アーバンステージ清澄白河Ⅲ303", "url": "https://www.pilates-ivy.jp/studio/kiyosumishirakawa" },
     { "pref": "東京都", "name": "STUDIO IVY 戸越公園店", "access": "戸越公園駅", "address": "東京都品川区戸越6-20-12 プラスキューブ戸越2F", "url": "https://www.pilates-ivy.jp/studio/togoshikouen" },
     { "pref": "東京都", "name": "STUDIO IVY 池袋ANNEX店", "access": "池袋駅", "address": "東京都豊島区南池袋1-14-2 Refuge I North 303", "url": "https://www.pilates-ivy.jp/studio/ikebukuroannex" },
     { "pref": "東京都", "name": "STUDIO IVY 森下店", "access": "森下駅", "address": "東京都江東区森下2-17-8 MORISHITA RISE 4F", "url": "https://www.pilates-ivy.jp/studio/morishita", "extra": "新規受付停止中" },

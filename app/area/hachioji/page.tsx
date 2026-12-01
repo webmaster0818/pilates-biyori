@@ -91,7 +91,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '月2回 15,000円 / 月4回 28,000円 / 月8回 52,000円',
-    trial: '初回体験 無料（キャンペーン 11/11〜11/30・通常 4,500円・公式の店舗ページ 2026年11月13日確認）',
+    trial: '初回体験 無料（キャンペーン 12/1〜12/31・通常 4,500円・公式の店舗ページ 2026年12月1日確認）',
     features: ['パーソナルマシンピラティス', '八王子駅近', 'オーダーメイド', '完全マンツーマン'],
     description: 'パーソナルマシンピラティス専門スタジオです。「なりたい理想の自分」を叶える場所として洗練された空間を提供しています。インストラクターと1対1で、姿勢改善・ダイエット・骨盤矯正など一人ひとりの悩みに沿ったオーダーメイドプログラムです。',
     access: 'JR中央線「八王子駅」徒歩4分 / 京王線「京王八王子駅」徒歩4分',
@@ -102,7 +102,7 @@ const studios = [
       price: '月4回 28,000円（税込）',
     },
     options: [
-      '初回体験（11/30まで無料・通常4,500円）',
+      '初回体験（12/31まで無料・通常4,500円）',
       '月謝制プラン（月2回 15,000円〜月12回 75,000円・1回あたり6,250円〜）',
     ],
     userProfile: {
@@ -213,7 +213,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'ピラティスK、Rintosullは無料体験があります。STUDIO IVYは11月30日まで初回体験が無料（通常4,500円）です。',
+    answer: 'ピラティスK、Rintosullは無料体験があります。STUDIO IVYは12月31日まで初回体験が無料（通常4,500円）です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -248,7 +248,7 @@ export default function HachiojiPage() {
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 八王子オクトーレ店（旭町9-1 八王子オクトーレ6F）</td><td className="px-4 py-3">北口 徒歩約1分（マルベリーブリッジ直結）</td><td className="px-4 py-3">公式に記載なし</td><td className="px-4 py-3">マシン（リフォーマー）グループ・女性専用</td><td className="px-4 py-3">マンスリー4 13,420円（税込・別途施設維持費 月825円）</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">火水金 10:00-15:00／17:00-21:30・木 17:00-21:30・土祝 10:00-19:00・日 10:00-17:30</td><td className="px-4 py-3">月曜</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 八王子店（旭町7-1 豊栄第一ビル4F）</td><td className="px-4 py-3">北口 徒歩1分</td><td className="px-4 py-3">出入口2 徒歩6分</td><td className="px-4 py-3">マシン（リフォーマー）グループ・女性専用</td><td className="px-4 py-3">4・フルタイム 8,800円（税込・別途運営管理費 月680円）</td><td className="px-4 py-3">無料（約45分・ウェア/ソックス無料レンタル）</td><td className="px-4 py-3">月〜金 8:50-22:20・土祝 7:20-22:00・日 8:30-16:30（公式の表記。日曜は定休とも記載）</td><td className="px-4 py-3">毎週日曜・第4木曜</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">24/7ピラティス 八王子店（東町12-8 長澤ビル3F）</td><td className="px-4 py-3">徒歩3分</td><td className="px-4 py-3">公式に記載なし</td><td className="px-4 py-3">マシン・完全個室パーソナル・女性専用</td><td className="px-4 py-3">月2回 14,500円〜（税込）</td><td className="px-4 py-3">無料（手ぶら可）</td><td className="px-4 py-3">8:00-21:00（日により変動）</td><td className="px-4 py-3">公式に記載なし</td></tr>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 八王子店（明神町3-14-7 廣井貸店舗2F）</td><td className="px-4 py-3">徒歩4分</td><td className="px-4 py-3">徒歩4分</td><td className="px-4 py-3">マシン・パーソナル（男性可）</td><td className="px-4 py-3">月2回 15,000円（税込）</td><td className="px-4 py-3">11/30まで無料（通常 4,500円・キャンペーン 11/11〜11/30）</td><td className="px-4 py-3">8:00-21:00</td><td className="px-4 py-3">公式に記載なし</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 八王子店（明神町3-14-7 廣井貸店舗2F）</td><td className="px-4 py-3">徒歩4分</td><td className="px-4 py-3">徒歩4分</td><td className="px-4 py-3">マシン・パーソナル（男性可）</td><td className="px-4 py-3">月2回 15,000円（税込）</td><td className="px-4 py-3">12/31まで無料（通常 4,500円・キャンペーン 12/1〜12/31）</td><td className="px-4 py-3">8:00-21:00</td><td className="px-4 py-3">公式に記載なし</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Studio TAKT EIGHT（横山町2-7 石川ビル4F・5F）</td><td className="px-4 py-3">公式に徒歩分の記載なし</td><td className="px-4 py-3">公式に徒歩分の記載なし</td><td className="px-4 py-3">少人数グループ（ヨガ・ピラティス・マットはレンタル込み）・パーソナル（男性可）</td><td className="px-4 py-3">月額制なし（10回券 15,000円・1ヶ月有効）</td><td className="px-4 py-3">グループ初回 1,650円</td><td className="px-4 py-3">公式に記載なし（電話受付 月〜金 10:00-18:00）</td><td className="px-4 py-3">公式に記載なし</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates KASANE 八王子店（明神町4-7-1 京王駅前ビル7F）<br /><span className="text-xs text-warm-500">※下のカードには未掲載（10月26日追加）</span></td><td className="px-4 py-3">約5分</td><td className="px-4 py-3">約1分</td><td className="px-4 py-3">マシン（リフォーマー）少人数グループ（店舗ページの設備表示は「パーソナルレッスンなし」・男性更衣室あり）</td><td className="px-4 py-3">月4回 15,400円（税込・ブランドの料金ページ）</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">8:00-21:00</td><td className="px-4 py-3">年中無休</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">La pilates 八王子店（中町4-10 ニュー紅洋ビル3F-A）<br /><span className="text-xs text-warm-500">※下のカードには未掲載（10月26日追加）</span></td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">公式に記載なし</td><td className="px-4 py-3">マシン・パーソナル（女性専用）／月1回12,000円・月2回22,000円・月4回40,000円</td><td className="px-4 py-3">月1回 12,000円（税込・別途年会費 10,000円）</td><td className="px-4 py-3">初回3,000円（通常14,000円）</td><td className="px-4 py-3">9:00-21:00（最終受付20:00）</td><td className="px-4 py-3">年末年始</td></tr>
@@ -575,7 +575,7 @@ export default function HachiojiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、ピラティスK 八王子オクトーレ店が「体験レッスン 無料」、Rintosull（リントスル）八王子店が「体験レッスン 無料」、STUDIO IVY 八王子店が「初回体験 無料（11/30まで・通常4,500円）」、Studio TAKT EIGHT が「グループ初回 1,650円」、24/7ピラティス 八王子店が「体験レッスン 無料（1レッスン50分・手ぶらで参加可能）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、ピラティスK 八王子オクトーレ店が「体験レッスン 無料」、Rintosull（リントスル）八王子店が「体験レッスン 無料」、STUDIO IVY 八王子店が「初回体験 無料（12/31まで・通常4,500円）」、Studio TAKT EIGHT が「グループ初回 1,650円」、24/7ピラティス 八王子店が「体験レッスン 無料（1レッスン50分・手ぶらで参加可能）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

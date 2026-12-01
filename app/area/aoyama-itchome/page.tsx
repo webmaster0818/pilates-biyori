@@ -29,7 +29,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5719218&p_id=3095&pc_id=7153&pl_id=40590',
     image: '/images/studios/bdc-pilates.webp',
     price: '月4回 16,280円（税込）',
-    trial: 'グループ体験 1,100円（税込・11月30日までのキャンペーン・通常4,070円）',
+    trial: 'グループ体験 1,100円（税込・12月28日までのキャンペーン・通常4,070円）',
     features: ['日本初マシン専門', '表参道駅徒歩2分', '認定講師', 'グループ&プライベート'],
     description: '日本初のマシンピラティス専門スタジオです。表参道駅から徒歩2分の好立地です。認定指導資格を保有した講師によるグループレッスンとプライベートレッスンの両方を提供しています。プライベートレッスンでは一人ひとりの身体の状態と目的に沿ってメニューを完全カスタマイズです。ダンサーやアスリートも通う質の高いレッスンが特徴です。',
     access: '表参道駅 徒歩2分（公式表記）',
@@ -312,7 +312,7 @@ const studios = [
       'チケット 4回 48,400円（有効3ヶ月）〜16回 140,800円（有効6ヶ月）',
       'インストラクター指名料 1回550円〜3,300円（指名なしは追加料金なし）',
       '入会時の費用は無料体験のときに案内（公式サイトに金額の記載なし）',
-      '11月30日までのキャンペーン：月1〜4回コースは初月の会費が無料',
+      '12月31日までのキャンペーン：月1〜4回コースは初月の会費が無料（年末特大キャンペーン・公式 2026年12月1日確認）',
     ],
     userProfile: {
       genderRatio: '男女とも利用可（公式に「男性のお客様も多数」と記載）',
@@ -328,7 +328,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。青山一丁目・表参道エリアのピラティススタジオのほとんどが初心者向けのレッスンを用意しています。ピラティスKは体験レッスンが0円、BDC PILATESはグループ体験が1,100円（11月30日までのキャンペーン）なので気軽に始められます。',
+    answer: '問題ありません。青山一丁目・表参道エリアのピラティススタジオのほとんどが初心者向けのレッスンを用意しています。ピラティスKは体験レッスンが0円、BDC PILATESはグループ体験が1,100円（12月28日までのキャンペーン）なので気軽に始められます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -348,7 +348,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。ピラティスKは無料体験、BDC PILATESは1,100円（11月30日までのキャンペーン）、Pilates KASANEは980円で体験できます。レンタルウェアがあるスタジオもあるので、各スタジオの案内を確認してください。',
+    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。ピラティスKは無料体験、BDC PILATESは1,100円（12月28日までのキャンペーン）、Pilates KASANEは980円で体験できます。レンタルウェアがあるスタジオもあるので、各スタジオの案内を確認してください。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -405,9 +405,9 @@ export default function AoyamaItchomePage() {
         </section>
         <AreaQuickAnswer areaName="青山・青山一丁目" rows={[
           { label: '青山一丁目', text: '青山一丁目駅から徒歩3分の2社はどちらもマンツーマンです。Pilates & BodyMake Studio Viel Aoyama（月2回26,000円〜・体験8,800円）と、ピラティススタジオB&B南青山（4番南出口 徒歩3分・回数券で1回10,000円〜・体験9,000円）。' },
-          { label: '表参道側', text: 'グループで通うなら表参道駅の徒歩2分圏です。ピラティスK 表参道店（マシン・月4回13,420円・体験0円）、BDC PILATES 表参道（月4回16,280円・グループ体験1,100円は11月30日まで）、Sky Pilates Tokyo 表参道店（徒歩5分・1回3,200円〜）。' },
+          { label: '表参道側', text: 'グループで通うなら表参道駅の徒歩2分圏です。ピラティスK 表参道店（マシン・月4回13,420円・体験0円）、BDC PILATES 表参道（月4回16,280円・グループ体験1,100円は12月28日まで）、Sky Pilates Tokyo 表参道店（徒歩5分・1回3,200円〜）。' },
           { label: '料金', text: '月額の最安はzen place pilates 六本木のマットグループ月4回10,450円、マシンのグループはピラティスK 月4回13,420円です（税込）。' },
-          { label: '体験', text: '無料はピラティスK 表参道店の1社。1,000円前後ならSky Pilates Tokyo 表参道店のマシングループ1,000円、zen place pilates 六本木のマットグループ1,000円、BDCのグループ1,100円（11月30日まで）、KASANEの980円です。' },
+          { label: '体験', text: '無料はピラティスK 表参道店の1社。1,000円前後ならSky Pilates Tokyo 表参道店のマシングループ1,000円、zen place pilates 六本木のマットグループ1,000円、BDCのグループ1,100円（12月28日まで）、KASANEの980円です。' },
         ]} note="掲載店の駅徒歩・月額・体験の早見表はすぐ下、南青山・北青山の住所別の早見表はその下にあります。値は各公式サイトの表記（2026年11月22日確認）です。" />
         <section className="py-8 bg-white" id="by-station">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -428,7 +428,7 @@ export default function AoyamaItchomePage() {
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates & BodyMake Studio Viel Aoyama</td><td className="px-4 py-3">青山一丁目駅 徒歩3分</td><td className="px-4 py-3">マンツーマン（ピラティス＋筋トレ・男性料金あり）</td><td className="px-4 py-3">月2回 26,000円（女性）</td><td className="px-4 py-3">8,800円（60分・女性）</td></tr>
                   <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオB&B南青山</td><td className="px-4 py-3">青山一丁目駅 4番南出口 徒歩3分</td><td className="px-4 py-3">プライベート専門</td><td className="px-4 py-3">月額制なし（4回券 50,000円＝1回12,500円）</td><td className="px-4 py-3">9,000円（50分）</td></tr>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 表参道店</td><td className="px-4 py-3">表参道駅 B2出口 徒歩2分</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">月4回 13,420円</td><td className="px-4 py-3">0円</td></tr>
-                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">BDC PILATES 表参道スタジオ</td><td className="px-4 py-3">表参道駅 徒歩2分</td><td className="px-4 py-3">マシンのグループ（最大8名）・プライベート（男性可・女性専用は恵比寿店のみ）</td><td className="px-4 py-3">月4回 16,280円</td><td className="px-4 py-3">グループ 1,100円（11月30日まで・限定20名で定員になり次第終了・通常4,070円）</td></tr>
+                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">BDC PILATES 表参道スタジオ</td><td className="px-4 py-3">表参道駅 徒歩2分</td><td className="px-4 py-3">マシンのグループ（最大8名）・プライベート（男性可・女性専用は恵比寿店のみ）</td><td className="px-4 py-3">月4回 16,280円</td><td className="px-4 py-3">グループ 1,100円（12月28日まで・限定20名で定員になり次第終了・通常4,070円）</td></tr>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Sky Pilates Tokyo</td><td className="px-4 py-3">表参道店 表参道駅 徒歩5分／本店 表参道・外苑前駅 徒歩7分</td><td className="px-4 py-3">マシンのグループ・プライベート</td><td className="px-4 py-3">月額制なし（グループ1回 3,200円〜・表参道店は4回券 12,000円）</td><td className="px-4 py-3">表参道店のマシングループ 1,000円</td></tr>
                   <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates KASANE 表参道店</td><td className="px-4 py-3">明治神宮前駅・原宿駅 徒歩5分</td><td className="px-4 py-3">マシンの少人数グループ（4名以下・最大12名のグループもあり・男性可）</td><td className="px-4 py-3">月4回 15,400円</td><td className="px-4 py-3">980円</td></tr>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 六本木</td><td className="px-4 py-3">六本木駅2番出口 徒歩2分</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マット月4回 10,450円</td><td className="px-4 py-3">マット 1,000円・マシン 3,000円</td></tr>
@@ -784,7 +784,7 @@ export default function AoyamaItchomePage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。ピラティスKは無料体験、BDC PILATESは1,100円（11月30日までのキャンペーン）、Pilates KASANEは980円で体験可能です。スタジオの雰囲気は実際に行ってみないとわかりません。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。ピラティスKは無料体験、BDC PILATESは1,100円（12月28日までのキャンペーン）、Pilates KASANEは980円で体験可能です。スタジオの雰囲気は実際に行ってみないとわかりません。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

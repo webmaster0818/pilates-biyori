@@ -287,7 +287,7 @@ export default function HamamatsuchoPage() {
         </section>
 
         <AreaQuickAnswer areaName="浜松町・大門" rows={[
-          { label: '無料体験', text: '掲載6店のうち無料は2店です。the SILK 大門浜松町店（大門駅徒歩1分・初回50分・11月30日までの予約、12月14日までの来店が対象）と CLUB PILATES 田町店（田町駅徒歩6分・30分）です。' },
+          { label: '無料体験', text: '掲載6店のうち無料は2店です。the SILK 大門浜松町店（大門駅徒歩1分・初回50分・期間限定）と CLUB PILATES 田町店（田町駅徒歩6分・30分）です。' },
           { label: '有料体験', text: 'zen place pilates 三田・田町はマット1,000円／マシン3,000円（2026年11月中に体験した方が対象の初回体験キャンペーン）、Pilates Studio B&B 田町店は5,500円（50分）、heso TOKYOはプライベート10,000円です。' },
           { label: '駅から', text: '大門駅に近いのは the SILK（徒歩1分）と heso TOKYO（徒歩2分）です。zen place・B&B・CLUB PILATES は田町駅・三田駅側です（大門駅・浜松町駅から1駅）。' },
           { label: '月4回', text: 'グループは zen place マット10,450円・マシン15,400円（税込・別途設備運営管理費 月550円）、CLUB PILATES 14,190円（税表記なし）、the SILK 15,280円＋施設利用料 月700円（税込）です。マンツーマンは B&B 39,600円、heso TOKYOは4回チケット44,000円です（税込）。' },
@@ -304,7 +304,7 @@ export default function HamamatsuchoPage() {
                 <thead><tr className="bg-warm-800 text-white"><th className="px-3 py-3 text-left">スタジオ</th><th className="px-3 py-3 text-left">駅からの徒歩分</th><th className="px-3 py-3 text-left">体験料金</th><th className="px-3 py-3 text-left">月額の目安</th><th className="px-3 py-3 text-left">別途かかる費用</th><th className="px-3 py-3 text-left">初心者向けの条件（公式の記載）</th></tr></thead>
                 <tbody>
                 <tr className="bg-warm-100"><td colSpan={6} className="px-3 py-2 font-bold text-warm-900">大門駅・浜松町駅側</td></tr>
-                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">the SILK 大門浜松町店</td><td className="px-3 py-3">大門駅 徒歩1分／浜松町駅 徒歩2分</td><td className="px-3 py-3">0円（初回50分・11月30日までの予約、12月14日までの来店）</td><td className="px-3 py-3">Light3（月3回）13,280円／Standard4（月4回）15,280円</td><td className="px-3 py-3">グループは施設利用料 月700円。入会金（通常10,000円）・登録手数料（通常1,000円）は同じ期間0円</td><td className="px-3 py-3">女性専用。体験者の8割がピラティス初心者。手ぶらで体験可</td></tr>
+                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">the SILK 大門浜松町店</td><td className="px-3 py-3">大門駅 徒歩1分／浜松町駅 徒歩2分</td><td className="px-3 py-3">0円（初回50分・期間限定）</td><td className="px-3 py-3">Light3（月3回）13,280円／Standard4（月4回）15,280円</td><td className="px-3 py-3">グループは施設利用料 月700円。入会金（通常10,000円）・登録手数料（通常1,000円）は同じ期間0円</td><td className="px-3 py-3">女性専用。体験者の8割がピラティス初心者。手ぶらで体験可</td></tr>
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">heso TOKYO（STOTT PILATES®）</td><td className="px-3 py-3">大門駅 徒歩2分／浜松町駅 徒歩5分</td><td className="px-3 py-3">プライベート 10,000円（通常12,000円）</td><td className="px-3 py-3">プライベート4回チケット 44,000円（有効2ヶ月）／グループ（最大4名）都度5,000円</td><td className="px-3 py-3">入会金・事務手数料・年会費なし</td><td className="px-3 py-3">マンツーマンか最大4名の少人数</td></tr>
                 <tr className="bg-warm-100"><td colSpan={6} className="px-3 py-2 font-bold text-warm-900">田町駅・三田駅側（大門駅・浜松町駅から1駅）</td></tr>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">zen place pilates 三田スタジオ</td><td className="px-3 py-3">三田駅A3出口 直結／田町駅 徒歩1分</td><td className="px-3 py-3">マット 1,000円・マシン 3,000円（11月中の体験が対象）・プライベート 9,900円〜</td><td className="px-3 py-3">マット月4回 10,450円／マシン月4回 15,400円</td><td className="px-3 py-3">設備運営管理費 月550円。入会金33,000円（体験当日の入会で0円・最低継続期間あり）</td><td className="px-3 py-3">男女共用。マットとマシンを選べる</td></tr>
