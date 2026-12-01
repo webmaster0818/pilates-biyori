@@ -304,7 +304,7 @@ export default function KumamotoPage() {
               <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">定休日／種別</td><td className="px-4 py-3">毎週日曜／女性専用（営業時間は月〜土・祝 8:45〜21:00。日によって異なる場合があり、最新はレッスンスケジュールで確認できます・2026年11月24日確認）</td></tr>
               <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">アクセス</td><td className="px-4 py-3">桜町バスターミナル25番のりば K5-1「光の森産交行き」で「ゆめタウンサンピアン前」下車。車は熊本東バイパス経由（無料駐車場あり）</td></tr>
             </tbody></table></div>
-            <p className="text-warm-600 text-sm leading-relaxed mb-8">2026年11月末までのキャンペーンでは、条件を満たす方は利用開始月を含む3ヶ月間、系列全店通い放題（16,800円/月）が1,980円/月になります。公式の適用条件では、特別価格終了後12ヶ月間の継続が条件です。体験会に参加する前に、公式の適用条件をご確認ください。</p>
+            <p className="text-warm-600 text-sm leading-relaxed mb-8">2026年12月末までのキャンペーンでは、条件を満たす方は利用開始月を含む3ヶ月間、系列全店通い放題（16,800円/月）が2,980円/月になります（公式の店舗ページ 2026年12月1日確認）。公式の適用条件では、特別価格終了後12ヶ月間の継続が条件です。体験会に参加する前に、公式の適用条件をご確認ください。</p>
             <h3 className="text-lg font-bold text-warm-900 mb-3">公式の店舗ページに掲載されている口コミ（原文の一部を引用）</h3>
             <ul className="space-y-3 mb-3">
               <li className="bg-warm-50 border border-warm-200 rounded-lg p-4 text-sm text-warm-700">「週に4日ほど通って、食事制限せずに体重が8キロ減り、ウエストがスッキリした上、ヒップアップしました。」「坐骨神経痛もほとんど出なくなり、体力もつき疲れにくくなりました。」<span className="block text-xs text-warm-500 mt-1">2026年5月25日掲載</span></li>

@@ -219,7 +219,7 @@ export default function FuchuPage() {
 
         <AreaQuickAnswer areaName="府中" rows={[
           { label: '料金', text: 'クラブピラティス（CLUB PILATES）府中店の料金は、月4回 13,090円／月8回 24,090円／通い放題 37,290円です（公式の店舗ページ・税表記なし）。入会金 5,500円（税込）と事務手数料 2,200円（税込）が別途かかります。11月入会限定で、体験当日の入会なら入会金0円・月会費2ヶ月20%OFF（プランで割引内容が異なる・6ヶ月の契約必須期間あり）です。' },
-          { label: '体験', text: 'CLUB PILATES 府中店は30分の体験レッスンが無料です。zen place pilates 府中はマットグループ1,000円・マシングループ3,000円（2026年11月中に体験した方が対象の初回体験キャンペーン）です。' },
+          { label: '体験', text: 'CLUB PILATES 府中店は30分の体験レッスンが無料です。zen place pilates 府中はマットグループ1,000円・マシングループ3,000円（2026年12月1日〜28日に体験した方が対象の初回体験キャンペーン）です。' },
           { label: '場所', text: 'CLUB PILATES 府中店は府中市宮町2-16-7 NSビル1F（京王線府中駅 徒歩4分）、zen place pilates 府中は宮町2-15-13 第15三ツ木ビル 9F（府中駅南口 徒歩4分）です。' },
           { label: '月4回', text: 'zen place 府中（グレード02）のマットグループ月4回は9,625円（税込・別途設備運営管理費 月550円）で、CLUB PILATES の月4回より安い料金です。' },
         ]} note={<>値は各スタジオの公式サイトの表記です（2026年11月14日確認）。出典: <a href="https://clubpilates.co.jp/studio/fuchu/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 府中店（公式）</a>・<a href="https://www.zenplace.co.jp/studios/pilates-fuchu" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 府中（公式）</a>。キャンペーンは期間限定のため、申し込む前に公式サイトでご確認ください。</>} />
@@ -524,7 +524,7 @@ export default function FuchuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 府中スタジオが「マットグループ体験 1,000円・マシングループ体験 3,000円（2026年11月中の体験が対象のキャンペーン）」、CLUB PILATES 府中店が「体験レッスン 無料（30分イントロクラス）」、studio 6sense（スタジオシックスセンス）が「体験レッスン 1,000円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 府中スタジオが「マットグループ体験 1,000円・マシングループ体験 3,000円（2026年12月1日〜28日の体験が対象のキャンペーン）」、CLUB PILATES 府中店が「体験レッスン 無料（30分イントロクラス）」、studio 6sense（スタジオシックスセンス）が「体験レッスン 1,000円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

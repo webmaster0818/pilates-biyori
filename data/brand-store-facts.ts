@@ -258,12 +258,12 @@ const CP_STORES: Record<string, { path: string; eft4: number; eft8: number; unl:
   "club-pilates-nakano-sakaue": { path: "nakanosakaue", eft4: 13090, eft8: 24090, unl: 37290, fee: true },
   "club-pilates-toyosu": {
     path: "toyosu", eft4: 14190, eft8: 26290, unl: 40590,
-    campaign: "2026年11月中に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります）",
+    campaign: "2026年12月開催の無料体験レッスン当日に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります・公式の店舗ページ 2026年12月1日確認）",
   },
   "club-pilates-tamachi": { path: "tamachi", eft4: 14190, eft8: 26290, unl: 40590, annual: true },
   "club-pilates-kagurazaka": {
     path: "kagurazaka", eft4: 14190, eft8: 26290, unl: 40590,
-    campaign: "2026年11月中の無料体験レッスンに参加し、当日に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります）",
+    campaign: "2026年12月中の無料体験レッスンに参加し、当日に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります・公式の店舗ページ 2026年12月1日確認）",
   },
   "club-pilates-tsujido": { path: "tsujido", eft4: 14190, eft8: 26290, unl: 40590 },
   "club-pilates-fukuoka-nishijin": { path: "fukuokanishijin", eft4: 13090, eft8: 24090, unl: 37290 },
