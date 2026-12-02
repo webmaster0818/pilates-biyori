@@ -62,7 +62,7 @@ export const LA_PILATES_OFFICIAL: OfficialStoreList = {
     { pref: "東京都", name: "La pilates 町田店", access: "小田急町田駅", address: "東京都町田市森野1-37-8今村ビル3F", url: "https://la-pilates.jp/studio/machida/" },
     { pref: "東京都", name: "La pilates 吉祥寺店", access: "吉祥寺駅", address: "東京都武蔵野市吉祥寺南町2-4-3 劇団前進座ビル601", url: "https://la-pilates.jp/studio/kichijoji/" },
     { pref: "東京都", name: "La pilates 蒲田店", access: "蒲田駅", address: "東京都大田区西蒲田7-1-3ステラビル西蒲田5F", url: "https://la-pilates.jp/studio/kamata/" },
-    { pref: "東京都", name: "La pilates 石神井公園店（12月1日オープン予定）", access: "石神井公園駅", address: "東京都練馬区石神井町3丁目30-3 岡本ビル1F", url: "https://la-pilates.jp/studio/shakujiikoen/" },
+    { pref: "東京都", name: "La pilates 石神井公園店（12月1日オープン）", access: "石神井公園駅", address: "東京都練馬区石神井町3丁目30-3 岡本ビル1F", url: "https://la-pilates.jp/studio/shakujiikoen/" },
     { pref: "神奈川県", name: "La pilates 横浜アネックス店（11月1日プレオープン）", access: "横浜駅", address: "神奈川県横浜市西区岡野1-13-3 a-gain横浜岡野8F", url: "https://la-pilates.jp/studio/yokohamaannex/" },
     { pref: "神奈川県", name: "La pilates 新百合ヶ丘店", access: "新百合ヶ丘駅", address: "神奈川県川崎市麻生区上麻生1丁目7-13 マプレ専門店街2-2", url: "https://la-pilates.jp/studio/shinyurigaoka/" },
     { pref: "神奈川県", name: "La pilates 平塚店", access: "平塚駅", address: "神奈川県平塚市紅谷町２−７ 越野ビル 202", url: "https://la-pilates.jp/studio/hiratsuka/" },

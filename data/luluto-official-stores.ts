@@ -1,4 +1,4 @@
-// ルルト 公式「体験予約・店舗一覧」（https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/）の国内全店（本八幡店＝2026年11月1日オープン予定を含む）
+// ルルト 公式「体験予約・店舗一覧」（https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/）の国内全店（本八幡店を含む・本八幡店のオープン予定表記は2026-12-02に公式から消えたため外した）
 // 2026-10-29 に公式から取得（100店舗）。都道府県は公式一覧の見出し（または住所）による。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261029.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
@@ -32,7 +32,7 @@ export const LULUTO_OFFICIAL: OfficialStoreList = {
     { pref: "千葉県", name: "ルルト千葉2号店", access: "JR千葉駅 徒歩1分", address: "千葉県千葉市中央区富士見1-2-3 千葉アジア会館ビル 5階A", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_chiba2/" },
     { pref: "千葉県", name: "ルルト浦安店", access: "浦安駅から徒歩2分", address: "千葉県浦安市北栄1-16-5 東カングランドマンション310号室", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_urayasu/" },
     { pref: "千葉県", name: "ルルト市原店", access: "五井駅から車で1分 / 徒歩5分 / 駐車場3台あり", address: "千葉県市原市五井中央東2丁目10-19 パルシャス21 B 102", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_ichihara/" },
-    { pref: "千葉県", name: "ルルト本八幡店（2026年11月1日オープン予定）", access: "JR本八幡駅 都営新宿線本八幡駅 7分 / 京成八幡駅 3分", address: "千葉県市川市八幡3-28-23 イーストビル 5階", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_motoyawata/" },
+    { pref: "千葉県", name: "ルルト本八幡店", access: "JR本八幡駅 都営新宿線本八幡駅 7分 / 京成八幡駅 3分", address: "千葉県市川市八幡3-28-23 イーストビル 5階", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_motoyawata/" },
     { pref: "東京都", name: "ルルト恵比寿店", access: "恵比寿駅 徒歩5分", address: "東京都渋谷区東3-19-10 恵比寿MJビル4F", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_ebisu/" },
     { pref: "東京都", name: "ルルト恵比寿２号店", access: "恵比寿駅 徒歩5分", address: "東京都渋谷区東3-19-10 恵比寿MJビル3F", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_ebisu2/" },
     { pref: "東京都", name: "ルルト新宿店", access: "新宿御苑前駅 徒歩7分 新宿三丁目駅 徒歩8分", address: "東京都新宿区新宿5丁目1-1 ローヤルマンションビル506", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_shinjuku/" },
