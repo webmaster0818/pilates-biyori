@@ -1756,3 +1756,11 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
   - 本番 ?cb= 確認 ✅（push 10:06 → 10:11 反映）: 18頁で 12007 0件・10489 fmcl 46（out と同数）
 
 - 2026-12-02（ASP 提携済み・未設置の棚卸し①・tomomi-2）: biyori-pilates.com 分 10行はすべて **設置なし**（コード変更なし・デプロイなし）。同ブランドに既存の計測リンクがあり、単価ルール（memory asp-same-program-payout-rule＝高単価側・差15%以内は felmat）で既存を維持: DAYS felmat 10458 3,383円 < afb 16011 8,461円（既存）／URBAN afb 16252 5,076円＝felmat 11337 5,076円（既存）／Dr.ピラティス afb 16732 10,153円 < felmat 11979 11,000円（既存）／zen place afb 7323 3,465円 vs felmat 9899 3,300円＝差5%で felmat（既存・10/16 の「afb 切替は判断待ち」はこのルールで felmat 維持）／ELEMENT afb 16310 5,500円＝felmat 11199（既存）。the SILK 12007 は同日朝に撤去済み（12/9 終了・10489 に統一）。もしも 7123・4285（自由テキスト）は棚卸しデータにブランド名が無く未特定＝未設置。6283・2423 は既定どおり触らず。本番 ?cb= で既存5ブランドのリンク（H16011O・Z11337L・Z11979O・T98993・U11199J）がブランド頁に出ることを確認。計測 URL は開いていない。
+
+- 2026-12-02（ASP 申請済み案件のページ提案・tomomi-2）: **/brands/lala-pilates/ 新設＋LaLa Pilates 6スタジオのカード**（渋谷12→13・池袋9→11・学芸大学4→5〔早見表・月額一覧・出口の記述も〕・自由が丘5→6・吉祥寺7→8・調布4→5）、**池袋に Lastyle（ラスタイル）池袋東口本店**。値はすべて公式 12/2（lalaaasha.jp /pilates/・/pilates/price-pilates/・/studio/p_*/・/company/＝TREES株式会社・/info-p/news-p/513/＝調布 7/4 移転／last-style.com/pilates/）。画像＝公式キャプチャ lala-pilates.webp・lastyle.webp（目視OK）
+  - もしも 5708 は管理画面のプロモーション詳細（12/2 work Chrome）で「マシンピラティス【Lala Mellow】体験予約完了」＝渋谷駅A2出口・リフォーマー・女性向け＝LaLa Pilates 渋谷と一致。lalamellow.jp は lalaaasha.jp/pilates/ へ301。公式に名称変更の記載は無い→「転送されている」とだけ書いた
+  - 5708・6106 とも **申請済み＝アフィリエイトリンク未設置（公式への通常リンク・isPartner false）**。承認後は brands.ts ctaUrl・6カード／Lastyle カードの officialUrl を差し替え＋StudioCardClient の moshimo impression 条件（p_id 一覧）に 5708/6106 を追加
+  - ⚠️ lib/brandLink.ts・aggregate の La pilates 判定が「LaLa Pilates／ララピラティス」に当たっていた→否定後読み (?<!La)/(?<!ラ) を追加。brands-aggregate は lala-pilates キーのみ追記
+  - Lastyle: 月4回・月8回コースの画像は公式で HTML コメント内（非表示）→不使用。表示中の「スタンダード16回コース」1回12,000円（税込13,200円）・入会金 通常50,000円(税抜)→25,000円(税抜)・体験 8,800→0円のみ。**公式は新宿・代々木店（代々木1-31-17 麻緒ビル3F）も掲載**＝指定外のため未掲載（判断待ち）
+  - 渋谷スタジオの定休日は公式表記「毎週金曜日・祝日」と土日祝の営業時間が併記で矛盾＝表記どおり＋注記
+  - source afcd8068・0ecc7d3b／deploy a6e7edd948・precheck ✅・計測リンク 4,401→4,401・本番 ?cb= 確認（約1.5分で反映）・Indexing 7/7
