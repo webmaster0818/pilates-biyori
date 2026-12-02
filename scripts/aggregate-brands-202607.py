@@ -32,7 +32,7 @@ BRANDS = [
     ("1to1",          r"1to1"),
     ("repilates",     r"Repilates|(?<!ジュ)リピラティス"),  # 「ジュリピラティス」を拾わない
     # 2026-10-24 追加（afi-b 816076W／A8 1O96）。大文字小文字を区別（Stella Pilates 除外）。LAVA は rintosull より後＝LAVA店内の Rintosull を拾わない
-    ("la-pilates",    r"(?<!Stel)La ?[Pp]ilates|ラ ?ピラティス"),
+    ("la-pilates",    r"(?<!Stel)(?<!La)La ?[Pp]ilates|(?<!ラ)ラ ?ピラティス"),
     ("lava",          r"LAVA"),
     # 2026-11-19 追加（afi-b u15511L・11/18 カード52件に設置）。lib/brandLink.ts と同じ判定
     ("studio-ivy",    r"STUDIO IVY|スタジオアイビー"),
@@ -41,8 +41,9 @@ BRANDS = [
     ("mapila",        r"Mapila|マピラ"),   # もしも 6687
     ("wecle",         r"WECLE|ウィークル"),  # A8 5WXK
     ("rinne",         r"^RINNE\b"),  # もしも 7756
+    ("lala-pilates",  r"LaLa Pilates|ララピラティス"),  # もしも 5708（申請中）
 ]
-CASE_SENSITIVE = ("pilates-k", "la-pilates", "lava", "studio-ivy", "dee-pilates", "wecle", "rinne")
+CASE_SENSITIVE = ("pilates-k", "la-pilates", "lava", "studio-ivy", "dee-pilates", "wecle", "rinne", "lala-pilates")
 
 def brand_of(name):
     # kasaneを先に判定（pilates Kとの誤爆防止）

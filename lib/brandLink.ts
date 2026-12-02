@@ -25,7 +25,8 @@ const RULES: Array<{ slug: string; test: (n: string) => boolean }> = [
   { slug: 'repilates', test: (n) => /Repilates|(?<!ジュ)リピラティス/i.test(n) }, // 「ジュリピラティス」を拾わない
   // 2026-10-24 追加（afi-b 816076W／A8 1O96）。aggregate-brands-202607.py と同じ判定。
   // ⚠️ 大文字小文字を区別する（「Stella Pilates」が La pilates に当たるため）。LAVA は Rintosull（LAVA店内）を上の rintosull で先に拾う
-  { slug: 'la-pilates', test: (n) => /La ?[Pp]ilates|ラ ?ピラティス/.test(n) && !/Stella/.test(n) },
+  // 2026-12-02: (?<!La)/(?<!ラ) は「LaLa Pilates／ララピラティス」を La pilates に数えないため
+  { slug: 'la-pilates', test: (n) => /(?<!La)La ?[Pp]ilates|(?<!ラ)ラ ?ピラティス/.test(n) && !/Stella/.test(n) },
   { slug: 'lava', test: (n) => /LAVA/.test(n) },
   // 2026-11-19 追加（afi-b u15511L）。aggregate-brands-202607.py と同じ判定
   { slug: 'studio-ivy', test: (n) => /STUDIO IVY|スタジオアイビー/.test(n) },
@@ -34,6 +35,8 @@ const RULES: Array<{ slug: string; test: (n: string) => boolean }> = [
   { slug: 'mapila', test: (n) => /Mapila|マピラ/i.test(n) },
   { slug: 'wecle', test: (n) => /WECLE|ウィークル/.test(n) },
   { slug: 'rinne', test: (n) => /^RINNE\b/.test(n) },
+  // 2026-12-02 追加（もしも 5708・申請中）。aggregate-brands-202607.py と同じ判定
+  { slug: 'lala-pilates', test: (n) => /LaLa Pilates|ララピラティス/.test(n) },
 ]
 
 export function brandSlugOf(studioName: string): string | null {

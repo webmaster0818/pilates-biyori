@@ -240,6 +240,75 @@ const studios = [
       facilities: ['ロッカー', 'パウダールーム', 'Wi-Fi'],
     },
   },
+  {
+    // 2026-12-02 追加。値はすべて公式 https://lalaaasha.jp/studio/p_ikebukuro/ と料金ページ https://lalaaasha.jp/pilates/price-pilates/ （2026-12-02 確認）。もしも 5708 は提携申請中＝公式への通常リンク
+    name: 'LaLa Pilates 池袋',
+    officialUrl: 'https://lalaaasha.jp/studio/p_ikebukuro/',
+    trialSource: { url: 'https://lalaaasha.jp/pilates/price-pilates/', checkedAt: '2026-12-02' },
+    image: '/images/studios/lala-pilates.webp',
+    price: 'マンスリー3（月3回）11,275円／マンスリー4（月4回）13,640円（税込・1店舗利用）',
+    priceList: ['初回体験 0円（通常1,000円・初回限定）', 'マンスリー：月3回 11,275円／月4回 13,640円／月6回 18,260円（税込）', 'プライベート1回付き：月3回＋P1 20,075円／月4回＋P1 22,440円／月6回＋P1 27,060円（税込）'],
+    trial: '初回体験 0円（通常1,000円・初回限定／2026-12-02公式確認）',
+    features: ['マシンピラティス', 'リフォーマー', '少人数制グループ', '女性のためのスタジオ（公式表記）', '西武百貨店の向かい'],
+    description: 'リフォーマー（マシン）を使う少人数制のピラティススタジオです。公式サイトでは「女性のためのピラティススタジオ」と案内されています。レッスンはBeginner・Stretch・Basic・Body Control・Style Up・Hip & Legの6種類です。料金はマンスリー会員（1店舗・全営業日）の月3回11,275円・月4回13,640円・月6回18,260円（税込）で、初回体験は0円（通常1,000円）です。旧ドメイン lalamellow.jp（LALA MELLOW）は2026年12月2日時点でLaLa Pilatesの公式ページへ転送されています（公式サイト 2026年12月2日確認）。',
+    access: '明治通りを挟んだ西武百貨店の向かい、1階がドトールのビルの4階（10月31日に移転・駅からの徒歩分は公式サイトに記載なし）',
+    address: '〒171-0022 東京都豊島区南池袋1-21-7 イーパートナーズ池袋駅前ビル4F',
+    popularPlan: {
+      name: 'マンスリー4（月4回）',
+      description: '1店舗の全営業日に月4回受講できるマンスリー会員のプランです。毎月1回分のみ翌月へ自動で繰り越せます（公式の料金ページ）。',
+      price: '月4回 13,640円（税込）',
+    },
+    options: [
+      '入会金 10,000円・事務手数料 5,500円（税込）※体験当日の入会で0円',
+      '1回券 4,125円（税込・非月会費会員）',
+      'プライベートレッスン1回券 11,550円（税込・非月会費会員）',
+      'プライベート1回付きプラン（月20,075円〜・税込）',
+      'レンタル：公式サイトに記載なし（持ち物は動きやすいウェア・タオル・靴下・飲み物）',
+    ],
+    userProfile: {
+      genderRatio: '女性専用（公式表記「女性のためのピラティススタジオ」）',
+      purpose: ['姿勢改善', '体幹強化', '柔軟性向上', 'ボディメイク'],
+    },
+    basicInfo: {
+      hours: '平日 10:00-13:00/18:00-20:30／土日祝 10:00-16:30',
+      closed: '毎週金曜日',
+      facilities: ['リフォーマー'],
+    },
+  },
+  {
+    // 2026-12-02 追加。値はすべて公式 https://www.last-style.com/pilates/ （店舗情報・無料カウンセリング欄・料金画像・返金規定）と https://www.last-style.com/ikebukuro/ （2026-12-02 確認）。
+    // 月4回・月8回のコース画像は公式ページ上で非表示（HTMLコメント内）のため使わず、表示中の「スタンダード16回コース」画像の金額のみ記載。キャッシュバックは減量条件つきのため料金として扱わない。もしも 6106 は提携申請中＝公式への通常リンク
+    name: 'Lastyle（ラスタイル）池袋東口本店',
+    officialUrl: 'https://www.last-style.com/pilates/',
+    trialSource: { url: 'https://www.last-style.com/pilates/', checkedAt: '2026-12-02' },
+    image: '/images/studios/lastyle.webp',
+    price: 'スタンダード16回コース 1回あたり13,200円（税込・1回60分）',
+    priceList: ['無料カウンセリング＋体験レッスン（60分）通常8,800円 → 0円（税込）', 'スタンダード16回コース：1回60分・1回あたり12,000円（税込13,200円）', '入会金：通常50,000円（税抜）→ 入会金半額キャンペーンで25,000円（税抜・税込27,500円）'],
+    trial: '無料カウンセリング＋体験レッスン（60分）0円（通常8,800円・税込／2026-12-02公式確認）',
+    features: ['完全個室', 'マンツーマン', 'ピラティス×フィットネストレーニング', 'シャワールーム', '池袋駅徒歩6分'],
+    description: '完全個室・完全マンツーマンのピラティス＆フィットネススタジオです。公式サイトでは、ピラティスやパーソナルトレーナーの資格を持つインストラクターが専任で担当し、ピラティス・フィットネストレーニングを中心に、必要に応じてボクシングや有酸素運動を組み合わせると案内されています。トレーニングウェア・シューズ・靴下・タオルは無料でレンタルでき、手ぶらで通えます。返金については「全てのコースで全額返金」としつつ、セッション開始日から30日以内に来店して書面で手続きすること等の条件が返金規定に定められています（公式サイト 2026年12月2日確認）。',
+    access: 'JR池袋駅 徒歩6分／東京メトロ有楽町線 池袋駅 徒歩6分・東池袋駅 徒歩6分',
+    address: '東京都豊島区東池袋1-23-13 第一岡村ビル 2階・地下1階',
+    popularPlan: {
+      name: 'スタンダード16回コース',
+      description: '1回60分の完全マンツーマンのコースです。公式サイトでは月4回・月8回のプランも案内されていますが、金額は公式ページ上に表示されていないため掲載していません。',
+      price: '1回あたり 13,200円（税込）',
+    },
+    options: [
+      '入会金 通常50,000円（税抜）→ 25,000円（税抜・キャンペーン。終了時期の記載なし）',
+      '食事指導（有料オプション・LINEで食事内容を送る形式。金額の記載なし）',
+      '無料レンタル：トレーニングウェア・シューズ・靴下・タオル・シャワー後のバスタオル',
+      '支払い方法：銀行振込・クレジットカード',
+    ],
+    userProfile: {
+      purpose: ['ダイエット', '姿勢改善', 'ボディメイク', '体力・柔軟性の向上'],
+    },
+    basicInfo: {
+      hours: '平日 9:00〜22:30（最終受付21:00）／土日祝 10:00〜20:30（最終受付19:00）',
+      closed: '公式サイトに記載なし（研修会や機材メンテナンス等により休館となる場合あり）',
+      facilities: ['完全個室', 'シャワールーム', 'メイクスペース', 'アメニティ（化粧水など）', '有酸素スペース', 'キッズスペース', '飲料水（飲み放題）'],
+    },
+  },
 ]
 
 const faqs = [
@@ -300,9 +369,9 @@ export default function IkebukuroPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス池袋おすすめ9選<br className="hidden md:block" />
+              ピラティス池袋おすすめ11選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -327,7 +396,7 @@ export default function IkebukuroPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、池袋エリアでおすすめのピラティススタジオ9選をまとめました。
+              本ページでは、池袋エリアでおすすめのピラティススタジオ11選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -367,7 +436,7 @@ export default function IkebukuroPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              池袋のおすすめピラティススタジオ9選
+              池袋のおすすめピラティススタジオ11選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (

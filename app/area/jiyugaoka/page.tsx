@@ -14,7 +14,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/jiyugaoka/' },
-  title: '自由が丘のピラティス5社を比較｜無料体験2社・月額最安10,450円〜',
+  title: '自由が丘のピラティス6社を比較｜無料体験2社・月額最安10,450円〜',
   description: '自由が丘エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,自由が丘,東京,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -154,6 +154,41 @@ const studios = [
     access: '自由が丘エリア（詳細は公式サイト参照）',
     address: '東京都（詳細は公式サイト参照）',
   },
+  {
+    // 2026-12-02 追加。値はすべて公式 https://lalaaasha.jp/studio/p_jiyugaoka/ と料金ページ https://lalaaasha.jp/pilates/price-pilates/ （2026-12-02 確認）。もしも 5708 は提携申請中＝公式への通常リンク
+    name: 'LaLa Pilates 自由が丘',
+    officialUrl: 'https://lalaaasha.jp/studio/p_jiyugaoka/',
+    trialSource: { url: 'https://lalaaasha.jp/pilates/price-pilates/', checkedAt: '2026-12-02' },
+    image: '/images/studios/lala-pilates.webp',
+    price: 'マンスリー3（月3回）11,275円／マンスリー4（月4回）13,640円（税込・1店舗利用）',
+    priceList: ['初回体験 0円（通常1,000円・初回限定）', 'マンスリー：月3回 11,275円／月4回 13,640円／月6回 18,260円（税込）', 'プライベート1回付き：月3回＋P1 20,075円／月4回＋P1 22,440円／月6回＋P1 27,060円（税込）'],
+    trial: '初回体験 0円（通常1,000円・初回限定／2026-12-02公式確認）',
+    features: ['マシンピラティス', 'リフォーマー', '少人数制グループ', '女性のためのスタジオ（公式表記）', '自由が丘駅正面口徒歩3分'],
+    description: 'リフォーマー（マシン）を使う少人数制のピラティススタジオです。公式サイトでは「女性のためのピラティススタジオ」と案内されています。レッスンはBeginner・Stretch・Basic・Body Control・Style Up・Hip & Legの6種類です。料金はマンスリー会員（1店舗・全営業日）の月3回11,275円・月4回13,640円・月6回18,260円（税込）で、初回体験は0円（通常1,000円）です。旧ドメイン lalamellow.jp（LALA MELLOW）は2026年12月2日時点でLaLa Pilatesの公式ページへ転送されています（公式サイト 2026年12月2日確認）。',
+    access: '東急東横線「自由が丘」駅正面口から徒歩3分',
+    address: '〒152-0035 東京都目黒区自由が丘2-9-15 ユレカビルB1',
+    popularPlan: {
+      name: 'マンスリー4（月4回）',
+      description: '1店舗の全営業日に月4回受講できるマンスリー会員のプランです。毎月1回分のみ翌月へ自動で繰り越せます（公式の料金ページ）。',
+      price: '月4回 13,640円（税込）',
+    },
+    options: [
+      '入会金 10,000円・事務手数料 5,500円（税込）※体験当日の入会で0円',
+      '1回券 4,125円（税込・非月会費会員）',
+      'プライベートレッスン1回券 11,550円（税込・非月会費会員）',
+      'プライベート1回付きプラン（月20,075円〜・税込）',
+      'レンタル：公式サイトに記載なし（持ち物は動きやすいウェア・タオル・靴下・飲み物）',
+    ],
+    userProfile: {
+      genderRatio: '女性専用（公式表記「女性のためのピラティススタジオ」）',
+      purpose: ['姿勢改善', '体幹強化', '柔軟性向上', 'ボディメイク'],
+    },
+    basicInfo: {
+      hours: '平日 10:00-13:00/18:00-21:00／土日祝 10:00-15:00',
+      closed: '毎週木曜日',
+      facilities: ['リフォーマー'],
+    },
+  },
 ]
 
 const faqs = [
@@ -214,9 +249,9 @@ export default function JiyugaokaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス自由が丘おすすめ5選<br className="hidden md:block" />
+              ピラティス自由が丘おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -241,7 +276,7 @@ export default function JiyugaokaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、自由が丘エリアでおすすめのピラティススタジオ5選をまとめました。
+              本ページでは、自由が丘エリアでおすすめのピラティススタジオ6選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -280,7 +315,7 @@ export default function JiyugaokaPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              自由が丘のおすすめピラティススタジオ5選
+              自由が丘のおすすめピラティススタジオ6選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (

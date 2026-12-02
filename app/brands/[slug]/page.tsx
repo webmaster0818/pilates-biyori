@@ -27,6 +27,7 @@ import { DEE_PILATES_OFFICIAL } from '@/data/dee-pilates-official-stores'
 import { MAPILA_OFFICIAL } from '@/data/mapila-official-stores'
 import { WECLE_OFFICIAL } from '@/data/wecle-official-stores'
 import { RINNE_OFFICIAL } from '@/data/rinne-official-stores'
+import { LALA_PILATES_OFFICIAL } from '@/data/lala-pilates-official-stores'
 
 // 公式の全店舗一覧（都道府県別）を出すブランド。pilates K（10/27）と同じ部品を、単ワード検索で10位手前の3ブランドに横展開（2026-10-28）
 const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: string; button: string; intro: string; note: string }> = {
@@ -111,6 +112,14 @@ const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: s
     button: '公式の全{n}スタジオ（住所・最寄駅）へ移動 ↓',
     intro: 'RINNE公式の「スタジオ一覧」に載っている全{n}スタジオを、店舗名・アクセス・住所と、各スタジオページのレッスン時間で掲載しています（{asOf}確認）。定休日はいずれも不定休です。',
     note: '料金（パーソナル月4回34,800円・セミパーソナル月4回19,800円、体験40分8,800円、税込）は全スタジオ共通の表です。辻堂スタジオの住所は茅ヶ崎市です。',
+  },
+  // 2026-12-02: LaLa Pilates ブランドページ新設（もしも 5708 の受け皿・提携申請中）
+  'lala-pilates': {
+    list: LALA_PILATES_OFFICIAL,
+    heading: '全スタジオ一覧（公式・{n}スタジオの住所・最寄駅・営業時間・定休日）',
+    button: '公式の全{n}スタジオ（住所・最寄駅・営業時間）へ移動 ↓',
+    intro: 'LaLa Pilates公式サイトに載っている全{n}スタジオを、店舗名・アクセス・住所と、各スタジオページの営業時間・定休日で掲載しています（{asOf}確認）。',
+    note: '料金（月3回11,275円・月4回13,640円・月6回18,260円、税込）は公式の料金ページの表記です。渋谷スタジオの定休日は公式の表記どおり「毎週金曜日・祝日」としていますが、同じページに土日祝の営業時間も記載されているため、祝日の営業は公式サイトでご確認ください。'
   },
   dep: {
     list: DEP_OFFICIAL,

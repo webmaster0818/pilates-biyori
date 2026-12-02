@@ -14,7 +14,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/gakugei-daigaku/' },
-  title: '学芸大学のピラティスおすすめ4選｜体験0円〜・駅徒歩3〜4分の月額と定休日を比較',
+  title: '学芸大学のピラティスおすすめ5選｜体験0円〜・駅徒歩2〜4分の月額と定休日を比較',
   description: '学芸大学駅のピラティスを駅徒歩分・体験料金（0円〜5,500円）・月額・定休日で比較。ピラティスミラー（月6回まで12,100円）、zen place（マット月4回10,450円・男女共用）、パーソナルのSTUDIO IVY・Dr.ピラティス・YUZU。2026年11月18日に公式で確認。',
   keywords: 'ピラティス,学芸大学,東京,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -130,6 +130,41 @@ const studios = [
       closed: '公式サイトに記載なし（予約時にご確認ください）',
     },
   },
+  {
+    // 2026-12-02 追加。値はすべて公式 https://lalaaasha.jp/studio/p_gakugeidai/ と料金ページ https://lalaaasha.jp/pilates/price-pilates/ （2026-12-02 確認）。もしも 5708 は提携申請中＝公式への通常リンク
+    name: 'LaLa Pilates 学芸大学',
+    officialUrl: 'https://lalaaasha.jp/studio/p_gakugeidai/',
+    trialSource: { url: 'https://lalaaasha.jp/pilates/price-pilates/', checkedAt: '2026-12-02' },
+    image: '/images/studios/lala-pilates.webp',
+    price: 'マンスリー3（月3回）11,275円／マンスリー4（月4回）13,640円（税込・1店舗利用）',
+    priceList: ['初回体験 0円（通常1,000円・初回限定）', 'マンスリー：月3回 11,275円／月4回 13,640円／月6回 18,260円（税込）', 'プライベート1回付き：月3回＋P1 20,075円／月4回＋P1 22,440円／月6回＋P1 27,060円（税込）'],
+    trial: '初回体験 0円（通常1,000円・初回限定／2026-12-02公式確認）',
+    features: ['マシンピラティス', 'リフォーマー', '少人数制グループ', '女性のためのスタジオ（公式表記）', '学芸大学駅東口徒歩2分'],
+    description: 'リフォーマー（マシン）を使う少人数制のピラティススタジオです。公式サイトでは「女性のためのピラティススタジオ」と案内されています。レッスンはBeginner・Stretch・Basic・Body Control・Style Up・Hip & Legの6種類です。料金はマンスリー会員（1店舗・全営業日）の月3回11,275円・月4回13,640円・月6回18,260円（税込）で、初回体験は0円（通常1,000円）です。旧ドメイン lalamellow.jp（LALA MELLOW）は2026年12月2日時点でLaLa Pilatesの公式ページへ転送されています（公式サイト 2026年12月2日確認）。',
+    access: '東急東横線「学芸大学」駅東口から徒歩2分（三菱UFJ銀行の向かい・1階がマツモトキヨシのビルの5階）',
+    address: '〒152-0004 東京都目黒区鷹番2-20-6 Kh.01 5F',
+    popularPlan: {
+      name: 'マンスリー4（月4回）',
+      description: '1店舗の全営業日に月4回受講できるマンスリー会員のプランです。毎月1回分のみ翌月へ自動で繰り越せます（公式の料金ページ）。',
+      price: '月4回 13,640円（税込）',
+    },
+    options: [
+      '入会金 10,000円・事務手数料 5,500円（税込）※体験当日の入会で0円',
+      '1回券 4,125円（税込・非月会費会員）',
+      'プライベートレッスン1回券 11,550円（税込・非月会費会員）',
+      'プライベート1回付きプラン（月20,075円〜・税込）',
+      'レンタル：公式サイトに記載なし（持ち物は動きやすいウェア・タオル・靴下・飲み物）',
+    ],
+    userProfile: {
+      genderRatio: '女性専用（公式表記「女性のためのピラティススタジオ」）',
+      purpose: ['姿勢改善', '体幹強化', '柔軟性向上', 'ボディメイク'],
+    },
+    basicInfo: {
+      hours: '平日 10:00-13:00/18:00-21:00／土日祝 10:00-15:00',
+      closed: '毎週金曜日',
+      facilities: ['リフォーマー'],
+    },
+  },
 ]
 
 const faqs = [
@@ -163,7 +198,7 @@ const faqs = [
   },
   {
     question: '子連れで通えるスタジオはありますか？',
-    answer: '掲載4店の公式店舗ページには、キッズスペースや子連れでの受講についての記載がありません（2026年10月25日確認）。お子さま連れで通いたい場合は、予約前に各スタジオへ直接ご確認ください。',
+    answer: '掲載5店の公式店舗ページには、キッズスペースや子連れでの受講についての記載がありません（2026年10月25日確認・LaLa Pilates は2026年12月2日確認）。お子さま連れで通いたい場合は、予約前に各スタジオへ直接ご確認ください。',
   },
   {
     question: 'どのくらいで効果が出ますか？',
@@ -190,9 +225,9 @@ export default function GakugeiDaigakuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              学芸大学のピラティスおすすめ4選<br className="hidden md:block" />
+              学芸大学のピラティスおすすめ5選<br className="hidden md:block" />
               駅からの徒歩分・体験料金・定休日で比較
             </h1>
           </div>
@@ -211,7 +246,7 @@ export default function GakugeiDaigakuPage() {
           </div>
         </section>
 
-        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">学芸大学のピラティス早見表｜駅徒歩・月額・体験</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">学芸大学駅から</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間</th><th className="px-4 py-3 text-left">定休日</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">YUZU 学芸大学店（鷹番2-15-18 パル学芸大学406）</td><td className="px-4 py-3">東口 徒歩約3分</td><td className="px-4 py-3">月4回 31,200円／月6回 43,200円（入会金22,000円・体験当日の入会で無料）</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">5,500円</td><td className="px-4 py-3">8:15〜21:45</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Dr.ピラティス 学芸大学店（鷹番2-8-22 プラザ学芸大学EAST）</td><td className="px-4 py-3">徒歩3分</td><td className="px-4 py-3">月4回 45分 29,700円／60分 39,600円（入会金0円）</td><td className="px-4 py-3">マンツーマンのパーソナル</td><td className="px-4 py-3">0円（入会金も0円）</td><td className="px-4 py-3">9:00〜22:00</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 学芸大学店（碑文谷6-1-22 リカーハイム303）</td><td className="px-4 py-3">徒歩3分</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円</td><td className="px-4 py-3">マシンのパーソナル（男性も可）</td><td className="px-4 py-3">4,500円（50分）</td><td className="px-4 py-3">8:00〜21:00</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 学芸大学（鷹番3-14-14 サーカス学芸大学 B1階）<br /><span className="text-xs text-warm-500">※下のカードには未掲載</span></td><td className="px-4 py-3">西口 徒歩3分</td><td className="px-4 py-3">マット月4回 10,450円／マシン（リフォーマー）月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回体験キャンペーン）</td><td className="px-4 py-3">平日 8:00〜21:00・土日祝 7:30〜18:00</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 学芸大学（中央町2-35-10）</td><td className="px-4 py-3">西口 徒歩4分</td><td className="px-4 py-3">月会費 12,100円で月6回まで（入会金11,000円）</td><td className="px-4 py-3">マシンの少人数レッスン（30分・女性専用）</td><td className="px-4 py-3">0円（1人1回まで）</td><td className="px-4 py-3">公式はレッスンスケジュールで案内</td><td className="px-4 py-3">毎週火曜日</td></tr></tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">徒歩分・月額・体験は各スタジオの公式店舗ページの表記です（2026年11月18日確認・税込。zen place の月額は<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">公式の料金ページ</a>のグレード01の値で、学芸大学スタジオはグレード01。確認元: <a href="https://www.zenplace.co.jp/studios/pilates-gakudai" target="_blank" rel="noopener" className="underline">zen place 学芸大学</a>）。YUZU の体験は公式店舗ページの料金表の「体験予約 5,500円」です（同ページのバナーには「初回500円」の表示もあり、条件は公式でご確認ください）。</p></div></section>
+        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">学芸大学のピラティス早見表｜駅徒歩・月額・体験</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">学芸大学駅から</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間</th><th className="px-4 py-3 text-left">定休日</th></tr></thead><tbody><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">LaLa Pilates 学芸大学（鷹番2-20-6 Kh.01 5F）</td><td className="px-4 py-3">東口 徒歩2分</td><td className="px-4 py-3">月3回 11,275円／月4回 13,640円／月6回 18,260円（入会金10,000円・事務手数料5,500円・体験当日の入会で0円）</td><td className="px-4 py-3">リフォーマーの少人数制グループ（女性のためのスタジオ）</td><td className="px-4 py-3">0円（初回・通常1,000円）</td><td className="px-4 py-3">平日 10:00-13:00/18:00-21:00・土日祝 10:00-15:00</td><td className="px-4 py-3">毎週金曜日</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">YUZU 学芸大学店（鷹番2-15-18 パル学芸大学406）</td><td className="px-4 py-3">東口 徒歩約3分</td><td className="px-4 py-3">月4回 31,200円／月6回 43,200円（入会金22,000円・体験当日の入会で無料）</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">5,500円</td><td className="px-4 py-3">8:15〜21:45</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Dr.ピラティス 学芸大学店（鷹番2-8-22 プラザ学芸大学EAST）</td><td className="px-4 py-3">徒歩3分</td><td className="px-4 py-3">月4回 45分 29,700円／60分 39,600円（入会金0円）</td><td className="px-4 py-3">マンツーマンのパーソナル</td><td className="px-4 py-3">0円（入会金も0円）</td><td className="px-4 py-3">9:00〜22:00</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 学芸大学店（碑文谷6-1-22 リカーハイム303）</td><td className="px-4 py-3">徒歩3分</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円</td><td className="px-4 py-3">マシンのパーソナル（男性も可）</td><td className="px-4 py-3">4,500円（50分）</td><td className="px-4 py-3">8:00〜21:00</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 学芸大学（鷹番3-14-14 サーカス学芸大学 B1階）<br /><span className="text-xs text-warm-500">※下のカードには未掲載</span></td><td className="px-4 py-3">西口 徒歩3分</td><td className="px-4 py-3">マット月4回 10,450円／マシン（リフォーマー）月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回体験キャンペーン）</td><td className="px-4 py-3">平日 8:00〜21:00・土日祝 7:30〜18:00</td><td className="px-4 py-3">記載なし</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 学芸大学（中央町2-35-10）</td><td className="px-4 py-3">西口 徒歩4分</td><td className="px-4 py-3">月会費 12,100円で月6回まで（入会金11,000円）</td><td className="px-4 py-3">マシンの少人数レッスン（30分・女性専用）</td><td className="px-4 py-3">0円（1人1回まで）</td><td className="px-4 py-3">公式はレッスンスケジュールで案内</td><td className="px-4 py-3">毎週火曜日</td></tr></tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">徒歩分・月額・体験は各スタジオの公式店舗ページの表記です（2026年11月18日確認・税込。zen place の月額は<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">公式の料金ページ</a>のグレード01の値で、学芸大学スタジオはグレード01。確認元: <a href="https://www.zenplace.co.jp/studios/pilates-gakudai" target="_blank" rel="noopener" className="underline">zen place 学芸大学</a>）。YUZU の体験は公式店舗ページの料金表の「体験予約 5,500円」です（同ページのバナーには「初回500円」の表示もあり、条件は公式でご確認ください）。</p></div></section>
         <TableOfContents areaName="学芸大学" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -221,7 +256,7 @@ export default function GakugeiDaigakuPage() {
               東急東横線「学芸大学駅」は、おしゃれなカフェやパン屋が並ぶ住みたい街として人気のエリアです。そんな学芸大学には、料金を抑えられるスタジオからマンツーマン専門のスタジオまで、個性豊かなピラティススタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、学芸大学でおすすめのピラティススタジオ4選を、駅からの徒歩分・体験料金・営業時間・定休日で比べられるようにまとめました（各値は公式サイトで2026年10月25日に確認）。
+              本ページでは、学芸大学でおすすめのピラティススタジオ5選を、駅からの徒歩分・体験料金・営業時間・定休日で比べられるようにまとめました（各値は公式サイトで2026年10月25日に確認）。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -250,16 +285,17 @@ export default function GakugeiDaigakuPage() {
           </div>
         </section>
 
-        <section className="py-12 bg-white" id="by-station-notes"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">学芸大学駅で選ぶときのポイント</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">上の早見表は、掲載4店を学芸大学駅（東急東横線）から近い順に並べたものです。徒歩分・住所・体験料金・営業時間・定休日は各スタジオの公式店舗ページの表記です（2026年11月7日確認・税込）。4店とも駅から徒歩4分以内で、すべてマシンを使うスタジオです。</p>
+        <section className="py-12 bg-white" id="by-station-notes"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">学芸大学駅で選ぶときのポイント</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">上の早見表は、掲載5店を学芸大学駅（東急東横線）から近い順に並べたものです。徒歩分・住所・体験料金・営業時間・定休日は各スタジオの公式店舗ページの表記です（2026年11月7日確認・税込。LaLa Pilates 学芸大学は2026年12月2日確認）。5店とも駅から徒歩4分以内で、すべてマシンを使うスタジオです。</p>
           <h3 className="text-lg font-bold text-warm-900 mt-8 mb-3">月額と1回あたりの料金（公式表記・2026年11月7日確認・税込）</h3>
           <ul className="space-y-2 text-sm text-warm-700">
             <li>• ピラティスミラー: 月会費12,100円で月6回まで（7回目以降1回1,100円）・入会金11,000円。プライベートは30分4,400円／50分6,600円</li>
             <li>• STUDIO IVY: 月2回15,000円（1回7,500円）／月4回28,000円（1回7,000円）／月8回52,000円（1回6,500円）</li>
             <li>• YUZU: 月4回31,200円（1回7,800円）／月6回43,200円（1回7,200円）・入会金22,000円（体験当日の入会で0円）</li>
+            <li>• LaLa Pilates: 月3回11,275円／月4回13,640円（1回3,410円）／月6回18,260円・入会金10,000円＋事務手数料5,500円（体験当日の入会で0円）。2026年12月2日確認</li>
             <li>• Dr.ピラティス: 月4回 45分29,700円／60分39,600円、月8回 45分57,600円／60分76,800円・入会金0円</li>
           </ul>
           <h3 className="text-lg font-bold text-warm-900 mt-8 mb-3">西口・東口どちらから行くか</h3>
-          <p className="text-warm-600 leading-relaxed text-sm">学芸大学駅は改札の東西で行き先が分かれます。公式ページで出口の指定があるのは、ピラティスミラー（西口）とYUZU（東口）の2店です。Dr.ピラティスは「改札を出て右手の商店街を直進」と案内しています。STUDIO IVYは出口の記載がないため、初回は公式ページの地図で確認してから向かうと安心です。</p>
+          <p className="text-warm-600 leading-relaxed text-sm">学芸大学駅は改札の東西で行き先が分かれます。公式ページで出口の指定があるのは、ピラティスミラー（西口）、YUZU（東口）、LaLa Pilates（東口）の3店です。Dr.ピラティスは「改札を出て右手の商店街を直進」と案内しています。STUDIO IVYは出口の記載がないため、初回は公式ページの地図で確認してから向かうと安心です。</p>
           <p className="text-warm-600 leading-relaxed mt-4 text-sm">月の費用を抑えて回数を通いたいならピラティスミラー（月6回12,100円・女性専用）、マンツーマンで見てもらいたいならSTUDIO IVY・YUZU・Dr.ピラティスが候補です。体験の費用で比べると、Dr.ピラティスが0円、ピラティスミラーが0円です。</p>
           <p className="text-warm-400 mt-4 text-xs">確認した公式ページ（2026年11月7日）: <a href="https://www.konami.com/sportsclub/pilatesmirror/gakugeidaigaku/" className="underline" target="_blank" rel="noopener noreferrer">ピラティスミラー 学芸大学</a> ／ <a href="https://www.pilates-ivy.jp/studio/gakugeidaigaku" className="underline" target="_blank" rel="noopener noreferrer">STUDIO IVY 学芸大学店</a> ／ <a href="https://yuzu-pilates.com/studios/gakugeidagaku/" className="underline" target="_blank" rel="noopener noreferrer">YUZU 学芸大学店</a> ／ <a href="https://drpilates.drtraining.jp/location/gakugeidaigaku/" className="underline" target="_blank" rel="noopener noreferrer">Dr.ピラティス 学芸大学店</a></p>
         </div></section>
@@ -270,7 +306,7 @@ export default function GakugeiDaigakuPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              学芸大学のおすすめピラティススタジオ4選
+              学芸大学のおすすめピラティススタジオ5選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -600,7 +636,7 @@ export default function GakugeiDaigakuPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              掲載4店の体験レッスンは0円〜5,500円です（2026年10月25日確認）。<br />
+              掲載5店の体験レッスンは0円〜5,500円です（2026年10月25日確認）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
