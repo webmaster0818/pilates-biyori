@@ -1750,3 +1750,6 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
   (2) 12/1 宣言「口コミ無しの3店は現状のまま」＝変更なし（記録のみ）。(3) A・CORE 青山一丁目・URBAN CLASSIC 8,580円は判断待ちのため触らず。A・CORE は公式サイトを今日特定できず（検索も第三者サイトのみ）＝営業終了の確定は確認できていない。(4) the SILK felmat 差し替えは別担当。
   - src 154bd8ab・06820205（sitemap 5頁のみ 12-02）／next build 直接（約3分）→ precheck ✅ 593頁・計測リンク out 4,071→deploy 4,071・functions/api 4本保全・表示テキストの変化は5頁のみ → deploy 87aeab0586
   - 本番 ?cb= 確認 ✅（push 09:35 → 反映 09:59・約24分）: 5頁とも新表記あり・旧表記 0・/api/contact 400。Indexing は枠切れ（0/55）→ sitemap 再送（sc-domain・204）
+
+- 2026-12-02（コーディネーター追加）: **the SILK felmat パーソナル案件 12007 を撤去**（felmat 11/30 通知＝12/9 終了・今後は 10489 グループに統一・LP 同じでパーソナルも 10489 で成果）。外したもの: /brands/the-silk/ のパーソナル 300×250＋テキスト＋fmimp、StudioCardClient の「パーソナル料金のある the SILK カード」に付けていた 12007 テキストリンク＋fmimp、/articles/pilates-group-personal/ の `<TheSilkPR type="personal" />`（TheSilkPR は group のみに）。同じ頁の 10489（ブランド頁 336×280・カードの公式リンク E162842X・記事の 250×250）はそのまま。カードの説明文・料金（パーソナルの公式料金）は変更なし。計測 URL は開いていない。
+  - 確認: 12007 は src 0・out 0（撤去前 deploy 18頁＝/brands/the-silk/・/articles/pilates-group-personal/・/area/ 16頁〔/area/tokyo/ は canonical 別〕）。10489 は fmcl 222→222・fmimp 255→255・fmimg 6→6。計測リンク総数 4,071→4,003（−68＝12007 の fmcl 24＋fmimp 38＋fmimg 6）。表示テキストの変化は上記18頁のみ。precheck ✅・functions/api 4本保全。src d35b9ed2／deploy bca22471b1
