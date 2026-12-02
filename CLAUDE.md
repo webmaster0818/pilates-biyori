@@ -1753,3 +1753,4 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 
 - 2026-12-02（コーディネーター追加）: **the SILK felmat パーソナル案件 12007 を撤去**（felmat 11/30 通知＝12/9 終了・今後は 10489 グループに統一・LP 同じでパーソナルも 10489 で成果）。外したもの: /brands/the-silk/ のパーソナル 300×250＋テキスト＋fmimp、StudioCardClient の「パーソナル料金のある the SILK カード」に付けていた 12007 テキストリンク＋fmimp、/articles/pilates-group-personal/ の `<TheSilkPR type="personal" />`（TheSilkPR は group のみに）。同じ頁の 10489（ブランド頁 336×280・カードの公式リンク E162842X・記事の 250×250）はそのまま。カードの説明文・料金（パーソナルの公式料金）は変更なし。計測 URL は開いていない。
   - 確認: 12007 は src 0・out 0（撤去前 deploy 18頁＝/brands/the-silk/・/articles/pilates-group-personal/・/area/ 16頁〔/area/tokyo/ は canonical 別〕）。10489 は fmcl 222→222・fmimp 255→255・fmimg 6→6。計測リンク総数 4,071→4,003（−68＝12007 の fmcl 24＋fmimp 38＋fmimg 6）。表示テキストの変化は上記18頁のみ。precheck ✅・functions/api 4本保全。src d35b9ed2／deploy bca22471b1
+  - 本番 ?cb= 確認 ✅（push 10:06 → 10:11 反映）: 18頁で 12007 0件・10489 fmcl 46（out と同数）
