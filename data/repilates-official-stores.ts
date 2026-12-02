@@ -1,10 +1,10 @@
 // Repilates 公式「STUDIO（店舗を探す）」（https://repilates.jp/studio/）の営業中の全店（オープン予定は含めない）
-// 2026-10-29 に公式から取得（27店舗）。2026-11-02: 公式の店舗ページで「2026年11月1日グランドオープン」と表示された館山・銚子・湘南モールフィルの3店を追加（30店舗。住所・営業時間は公式一覧の表記）。都道府県は公式一覧の見出し（または住所）による。2026-11-12: 公式一覧に営業中として載り、店舗ページに「2026年11月4日グランドオープン」と表示された西武立川店（URL /studio/akishima/・アクロスプラザ昭島店2F）を追加（31店舗。住所・営業時間は公式一覧の表記・ほかの30店は URL 一致を確認）。
+// 2026-10-29 に公式から取得（27店舗）。2026-11-02: 公式の店舗ページで「2026年11月1日グランドオープン」と表示された館山・銚子・湘南モールフィルの3店を追加（30店舗。住所・営業時間は公式一覧の表記）。都道府県は公式一覧の見出し（または住所）による。2026-11-12: 公式一覧に営業中として載り、店舗ページに「2026年11月4日グランドオープン」と表示された西武立川店（URL /studio/akishima/・アクロスプラザ昭島店2F）を追加（31店舗。住所・営業時間は公式一覧の表記・ほかの30店は URL 一致を確認）。2026-12-03: 公式一覧に載り、店舗ページに「2026年11月4日グランドオープン」と表示されたイオン浜松西店（/studio/hamamatsu-nishi/）を追加（32店舗・ほかの31店は URL 一致を確認）。一覧に載った となみ・日生中央サピエ は店舗ページが「2026年12月グランドオープン」（日付なし）のため含めない。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261029.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const REPILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年11月12日',
+  asOf: '2026年12月3日',
   sourceLabel: "Repilates公式 店舗一覧",
   sourceUrl: "https://repilates.jp/studio/",
   extraLabel: undefined,
@@ -30,6 +30,7 @@ export const REPILATES_OFFICIAL: OfficialStoreList = {
     { pref: "岐阜県", name: "Repilates カラフルタウン岐阜店", access: "9:00〜21:30", address: "岐阜県岐阜市柳津町丸野3丁目3-3 カラフルタウン エミノワ館2F", url: "https://repilates.jp/studio/gifu/" },
     { pref: "静岡県", name: "Repilates マークイズ静岡店", access: "10:00〜20:00", address: "静岡県静岡市葵区柚木1026 マークイズ静岡3F", url: "https://repilates.jp/studio/shizuoka/" },
     { pref: "静岡県", name: "Repilates イオンモール富士宮店", access: "10:00〜21:00", address: "静岡県富士宮市浅間町1ｰ8 イオンモール富士宮 2F", url: "https://repilates.jp/studio/fujinomiya/" },
+    { pref: "静岡県", name: "Repilates イオン浜松西店", access: "10:00〜21:00", address: "静岡県浜松市中央区入野町6244-1 イオン浜松西 3F", url: "https://repilates.jp/studio/hamamatsu-nishi/" },
     { pref: "愛知県", name: "Repilates イオン高橋店", access: "10:00〜21:00", address: "愛知県豊田市東山町1丁目5-1 イオン高橋 1F", url: "https://repilates.jp/studio/takahashisc/" },
     { pref: "愛知県", name: "Repilates イオンモール扶桑店", access: "10:00〜21:00", address: "愛知県丹羽郡扶桑町南山名高塚5-1", url: "https://repilates.jp/studio/fuso/" },
     { pref: "愛知県", name: "Repilates イオン豊橋南店", access: "10:00〜21:00", address: "愛知県豊橋市野依町落合1-12 イオン豊橋南ショッピングセンター 2F", url: "https://repilates.jp/studio/toyohashinan/" },
