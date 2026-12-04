@@ -1774,4 +1774,4 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 ### 2026-12-04 CORE METHOD PILATES 二子玉川店を掲載（SIGNALS 村越様・相互リンク・MediaXAI「掲載を先に進めて／相互リンクの掲載は下部」）source 59e7313f / deploy 62a052ce33
 - 先方提供 Word（CORE_METHOD_店舗基本情報.docx・Gmail 1a23f9a511ee6708）＋公式 coremethod.jp /price/・/openingcampaign/・/access/（12/4）で照合＝一致。/area/futakotamagawa/ の studios 末尾に追加（5→6選・title 6社）。dofollow: true（相互リンク店・アフィなし）
 - キャンペーン：秋キャンペーン特別プラン「先着10名」を条件ごと options に併記（期限日なし）。体験 1,000円（通常5,500・当日入会0円）。userProfile は女性専用のみ（年齢層は出典なし）。closedVerified＝先方書面「不定休」
-- 画像 core-method-futakotamagawa.webp（公式トップ 16:10 キャプチャ・目視OK）。precheck ✅。完了メールは MediaXAI「送って」待ち
+- 画像 core-method-futakotamagawa.webp（公式トップ 16:10 キャプチャ・目視OK）。precheck ✅。完了メール 12/4 送信（Gmail 1a24010ac1e75691）・相互リンク設置は先方返信待ち
