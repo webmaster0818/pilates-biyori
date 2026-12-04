@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/futakotamagawa/' },
-  title: '二子玉川のピラティス5社を比較｜無料体験2社・月額最安10,450円〜',
+  title: '二子玉川のピラティス6社を比較｜無料体験2社・月額最安10,450円〜',
   description: '二子玉川エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,二子玉川,世田谷,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -171,6 +171,41 @@ const studios = [
       facilities: ['リフォーマーマシン', 'ミラー設備', 'フィッティングルーム（カーテン仕切り）', '荷物置きBOX（鍵なし）'],
     },
   },
+  {
+    name: 'CORE METHOD PILATES 二子玉川店',
+    officialUrl: 'https://coremethod.jp/',
+    dofollow: true,
+    image: '/images/studios/core-method-futakotamagawa.webp',
+    price: 'マンスリー月2回 21,000円〜（税込・1回50分）',
+    trial: '初回体験 1,000円（税込・通常5,500円・当日入会で0円／AI姿勢診断付きカウンセリング15分＋体験40分）／2026-12-04公式確認',
+    features: ['女性専用', '個室パーソナル', '二子玉川駅徒歩2分', 'マシン・マット・ヨガ'],
+    description: '二子玉川駅から徒歩2分の、女性専用・個室のパーソナルマシンピラティススタジオです。1回50分のパーソナルレッスンで、体の状態や希望に合わせてマシンピラティス・マットピラティス・ヨガからメニューを組み立てます。チェアーやスパインコレクターを使う2名のセミパーソナル、4名のマットグループレッスンも月2回程度開催しています。',
+    access: '東急田園都市線・大井町線「二子玉川駅」徒歩2分',
+    address: '東京都世田谷区玉川2-24-24 セゾン玉川3階',
+    popularPlan: {
+      name: 'マンスリー会員 月4回',
+      description: '1回50分のパーソナルレッスンを月4回受けられるプランです。メニューはピラティス（マシン・マット）・ヨガ・ストレッチから組み立てます。',
+      price: '月4回 38,400円（税込・1回あたり9,600円）',
+    },
+    options: [
+      'マンスリー 月2回 21,000円／月3回 29,700円／月6回 55,800円／月8回 72,000円（税込）',
+      '秋キャンペーン特別プラン（先着10名）：月2回 19,000円／月3回 26,700円／月4回 34,400円／月6回 49,800円／月8回 64,000円（税込）',
+      '通い放題 33,000円（10〜16時・1日1回まで・1レッスン30分）',
+      'チケット 1回 13,000円／2回 25,000円／3回 36,000円／6回 60,000円（税込）',
+      'セミパーソナル（チェアー・スパインコレクター 各2名）3,500円／グループ（マットピラティス 4名）3,000円（税込・各月2回程度開催）',
+      '入会金 22,000円（体験当日の入会で0円）',
+    ],
+    userProfile: {
+      genderRatio: '女性100%（女性専用）',
+      purpose: ['姿勢改善', '肩こり・腰痛の悩み', 'リラックス', '60歳からの美姿勢・足腰強化'],
+    },
+    basicInfo: {
+      hours: '平日 9:30〜21:00 / 土日祝 9:30〜18:00',
+      closed: '不定休',
+      closedVerified: true,
+      facilities: ['個室スタジオ', 'マシン（チェアー・スパインコレクター等）'],
+    },
+  },
 ]
 
 const faqs = [
@@ -233,7 +268,7 @@ export default function FutakotamagawaPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス二子玉川おすすめ5選<br className="hidden md:block" />
+              ピラティス二子玉川おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -260,7 +295,7 @@ export default function FutakotamagawaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、二子玉川エリアでおすすめのピラティススタジオ5選をまとめました。
+              本ページでは、二子玉川エリアでおすすめのピラティススタジオ6選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -300,7 +335,7 @@ export default function FutakotamagawaPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              二子玉川のおすすめピラティススタジオ5選
+              二子玉川のおすすめピラティススタジオ6選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
