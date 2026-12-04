@@ -306,6 +306,7 @@ export const areaStudios: Record<string, AreaData> = {
       },
       {
         name: 'BEAT PILATES 秋田店',
+        officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290', // 2026-12-04 もしも 6411（公式 beat-pilates.com の店舗一覧で同チェーンと確認）
         image: '/images/studios/beat-pilates-akita.webp',
         rating: 4.3,
         price: '公式サイト記載(画像)',
@@ -2081,6 +2082,7 @@ export const areaStudios: Record<string, AreaData> = {
       },
       {
         name: 'BEAT PILATES 滋賀草津店',
+        officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290', // 2026-12-04 もしも 6411（公式 beat-pilates.com の店舗一覧で同チェーンと確認）
         image: '/images/studios/beat-pilates-kusatsu.webp',
         rating: 4.2,
         price: '料金は公式予約サイト参照',
@@ -2820,6 +2822,7 @@ export const areaStudios: Record<string, AreaData> = {
       },
       {
         name: 'BEAT PILATES 広島福山店',
+        officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290', // 2026-12-04 もしも 6411（公式 beat-pilates.com の店舗一覧で同チェーンと確認）
         image: '/images/studios/beat-pilates-fukuyama.webp',
         rating: 4.2,
         price: '料金は公式サイト要問い合わせ',

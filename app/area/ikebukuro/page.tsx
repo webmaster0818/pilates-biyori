@@ -241,9 +241,10 @@ const studios = [
     },
   },
   {
-    // 2026-12-02 追加。値はすべて公式 https://lalaaasha.jp/studio/p_ikebukuro/ と料金ページ https://lalaaasha.jp/pilates/price-pilates/ （2026-12-02 確認）。もしも 5708 は提携申請中＝公式への通常リンク
+    // 2026-12-02 追加。値はすべて公式 https://lalaaasha.jp/studio/p_ikebukuro/ と料金ページ https://lalaaasha.jp/pilates/price-pilates/ （2026-12-02 確認）。もしも 5708 は 12/4 に提携中を確認しアフィリエイトリンクに差し替え
     name: 'LaLa Pilates 池袋',
-    officialUrl: 'https://lalaaasha.jp/studio/p_ikebukuro/',
+    // 2026-12-04 もしも 5708（Lala Mellow＝LaLa Pilates・12/4 提携中を確認）の自由テキスト pl_id=73591 を発行どおり設置。計測URLは開いていない
+    officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5939233&p_id=5708&pc_id=15777&pl_id=73591',
     trialSource: { url: 'https://lalaaasha.jp/pilates/price-pilates/', checkedAt: '2026-12-02' },
     image: '/images/studios/lala-pilates.webp',
     price: 'マンスリー3（月3回）11,275円／マンスリー4（月4回）13,640円（税込・1店舗利用）',

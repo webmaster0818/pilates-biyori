@@ -690,6 +690,13 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                   <img src="https://i.moshimo.com/af/i/impression?a_id=5912520&p_id=7756&pc_id=22482&pl_id=96671" width={1} height={1} alt="" style={{ border: 'none' }} loading="lazy" />
                 </div>
               )}
+              {/* 2026-12-04: LaLa Pilates（もしも 5708・自由テキスト pl_id=73591。6スタジオのカードと同じ組） */}
+              {brand.slug === 'lala-pilates' && brand.ctaUrl?.includes('p_id=5708&pc_id=15777&pl_id=73591') && (
+                <div className="mt-2 flex justify-center">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="https://i.moshimo.com/af/i/impression?a_id=5939233&p_id=5708&pc_id=15777&pl_id=73591" width={1} height={1} alt="" style={{ border: 'none' }} loading="lazy" />
+                </div>
+              )}
               {brand.slug === 'lava' && (
                 <div className="mt-6 flex flex-col items-center gap-4">
                   {/* eslint-disable @next/next/no-img-element */}

@@ -3199,7 +3199,7 @@ export const BRANDS: BrandInfo[] = [
       { q: 'LALA MELLOW（ララメロウ）とは関係がありますか？', a: '旧ドメイン lalamellow.jp は、2026年12月2日時点で LaLa Pilates の公式ページへ転送されています。公式サイトに名称変更についての記載はありません。' },
       { q: 'スタジオはどこにありますか？', a: '東京都内の渋谷・池袋・学芸大学・自由が丘・吉祥寺・調布の6スタジオです。池袋スタジオは10月31日から南池袋1-21-7 イーパートナーズ池袋駅前ビル4Fへ、調布スタジオは2026年7月4日から布田1-25-5 増川ビル2Fへ移転しています。' },
     ],
-    ctaUrl: 'https://lalaaasha.jp/pilates/',
+    ctaUrl: 'https://af.moshimo.com/af/c/click?a_id=5939233&p_id=5708&pc_id=15777&pl_id=73591', // 2026-12-04 もしも 5708 提携中（自由テキスト pl_id=73591・カードと同じ組）
     ctaLabel: '公式サイトで体験を予約する',
     officialRef: { label: 'LaLa Pilates公式サイト', url: 'https://lalaaasha.jp/pilates/' },
     officialStores: {
@@ -3210,7 +3210,7 @@ export const BRANDS: BrandInfo[] = [
       caveat: '公式サイトのスタジオ一覧に載っているスタジオを2026年12月2日に当編集部が数えた数です。',
       byPref: [{ pref: '東京都', count: 6 }],
     },
-    isPartner: false,
+    isPartner: true,
     useHyoban: false,
   },
 ]

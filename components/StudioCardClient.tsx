@@ -491,8 +491,8 @@ export function StudioCardClient({ studio, index }: StudioCardProps) {
               <img src="https://www14.a8.net/0.gif?a8mat=45E3Q1+1E0H4Y+5G1I+5YJRM" width={1} height={1} alt="" className="inline-block" />
             )}
             {/* もしもアフィリエイト（CLUB PILATES）。店舗別の pl_id ごとにインプレッションURLが対になる */}
-            {/* RINNE 7756・マピラ 6687・Leben 6613・Forza 6412 も同じ対（2026-11-27 承認分） */}
-            {(studio.officialUrl?.includes('p_id=4728&pc_id=12432') || /af\.moshimo\.com\/af\/c\/click\?a_id=\d+&p_id=(7756|6687|6613|6412)&/.test(studio.officialUrl || '')) && (
+            {/* RINNE 7756・マピラ 6687・Leben 6613・Forza 6412 も同じ対（2026-11-27 承認分）／LaLa Pilates 5708・Beat Pilates 6411（2026-12-04） */}
+            {(studio.officialUrl?.includes('p_id=4728&pc_id=12432') || /af\.moshimo\.com\/af\/c\/click\?a_id=\d+&p_id=(7756|6687|6613|6412|5708|6411)&/.test(studio.officialUrl || '')) && (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={(studio.officialUrl || '').replace('/af/c/click?', '/af/i/impression?').replace('https://af.moshimo.com', 'https://i.moshimo.com')} width={1} height={1} alt="" style={{ border: 'none' }} loading="lazy" />
             )}

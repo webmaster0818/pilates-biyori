@@ -56,6 +56,8 @@ const studios = [
   },
   {
     name: 'Beat Pilates 日本橋小伝馬町店',
+    // 2026-12-04 もしも 6411（Beat Pilates・全店共通の体験申込）の自由テキストを発行どおり設置。計測URLは開いていない
+    officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290',
     image: '/images/studios/beat-pilates-nihonbashi.webp',
     price: '月3回 9,000円〜',
     trial: '体験レッスン 0円（12月末までのキャンペーン・通常3,300円・45分・公式 2026年12月1日確認）',
