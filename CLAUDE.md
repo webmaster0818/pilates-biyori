@@ -1770,3 +1770,8 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 2026-12-04（ASP 承認済み・未設置の設置・tomomi-2・MediaXAI 12/4 指示）: もしも **6411 Beat Pilates**（体験申込 3,000円・全店共通）を Beat Pilates 4店のカード（/area/nihonbashi/ の officialUrl 新設、area-studios.ts の秋田・滋賀草津・広島福山）に、**5708 Lala Mellow＝LaLa Pilates**（Web 体験申込 3,000円）を /brands/lala-pilates/ の CTA（brands.ts ctaUrl・isPartner true・impression）と6スタジオのカード（渋谷・池袋・学芸大学・自由が丘・吉祥寺・調布）に設置。いずれも自由テキスト原稿の href・impression のまま（StudioCardClient の p_id 一覧に 5708|6411 を追加）。4店が公式 beat-pilates.com の店舗一覧にあることを 12/4 に確認。計測URLは開いていない。
   - 計測リンク（deploy html）4,409→4,443（+34＝クリック22・impression 12）。precheck ✅ 594頁・sitemap 不変・functions/api 4本保全。source 50d6f5f8 ／ deploy 2783e05989。本番 ?cb= で lala-pilates/shibuya に p_id=5708、nihonbashi/akita に p_id=6411 を確認。Indexing 未送信（リンク追加のみ）
   - 未実施（判断待ち）: La pilates はもしも 7123（体験申込 2,000円）が afb 16076（1,691円）より +18%＝単価ルール上は切替対象だが、afb 側は店舗別原稿・記事バナーで約45か所あり afb の成果条件を管理画面で確認できていないため据え置き。明細 workspace/asp-felmat/inv-20261204/place-tomomi-2.tsv
+
+### 2026-12-04 CORE METHOD PILATES 二子玉川店を掲載（SIGNALS 村越様・相互リンク・MediaXAI「掲載を先に進めて／相互リンクの掲載は下部」）source 59e7313f / deploy 62a052ce33
+- 先方提供 Word（CORE_METHOD_店舗基本情報.docx・Gmail 1a23f9a511ee6708）＋公式 coremethod.jp /price/・/openingcampaign/・/access/（12/4）で照合＝一致。/area/futakotamagawa/ の studios 末尾に追加（5→6選・title 6社）。dofollow: true（相互リンク店・アフィなし）
+- キャンペーン：秋キャンペーン特別プラン「先着10名」を条件ごと options に併記（期限日なし）。体験 1,000円（通常5,500・当日入会0円）。userProfile は女性専用のみ（年齢層は出典なし）。closedVerified＝先方書面「不定休」
+- 画像 core-method-futakotamagawa.webp（公式トップ 16:10 キャプチャ・目視OK）。precheck ✅。完了メールは MediaXAI「送って」待ち
