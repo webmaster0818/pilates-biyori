@@ -1775,3 +1775,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 先方提供 Word（CORE_METHOD_店舗基本情報.docx・Gmail 1a23f9a511ee6708）＋公式 coremethod.jp /price/・/openingcampaign/・/access/（12/4）で照合＝一致。/area/futakotamagawa/ の studios 末尾に追加（5→6選・title 6社）。dofollow: true（相互リンク店・アフィなし）
 - キャンペーン：秋キャンペーン特別プラン「先着10名」を条件ごと options に併記（期限日なし）。体験 1,000円（通常5,500・当日入会0円）。userProfile は女性専用のみ（年齢層は出典なし）。closedVerified＝先方書面「不定休」
 - 画像 core-method-futakotamagawa.webp（公式トップ 16:10 キャプチャ・目視OK）。precheck ✅。完了メール 12/4 送信（Gmail 1a24010ac1e75691）・相互リンク設置は先方返信待ち
+
+- 2026-12-05 朝ルーチン（tomomi-2）: src 1ae5ffeb ／ deploy 7ad7856e2d
+  - 🚨ルルト体験受付の表示をエリア頁で公式に合わせた（公式 /tenpo/ 12/5 09:10 取得＝停止24店〔コメントアウト分を除く〕＋掲載店31店舗の店舗ページを 12/5 に取得）。受付再開→体験料金に: /area/himeji/（期間限定1,000円・カード＋早見表）、/area/toyama/（期間限定3,000円）、/area/yokohama/ 横浜店（期間限定5,000円・カード＋本文2か所＋FAQ）、大野城春日原店（期間限定1,000円・area-studios の kasuga/zasshonokuma/shimo-ori）。停止中→停止表示に: /area/kobe/（旧「平日限定3,000円」・カード＋options）、/area/morioka/（area-studios 旧「初回体験レッスンあり」）。富山・横浜店は 0:00 の記録に無かった追加分。その他の掲載店（恵比寿・銀座・飯田橋神楽坂×2・烏丸御池・枚方・高槻・長野・豊橋＝停止表示、八王子・大宮・四日市・湘南台＝土日祝停止の平日限定）は公式と一致
+  - ⚠️範囲外で未修正（料金のずれ）: /area/sangenjaya/ ルルト三軒茶屋「体験レッスン 1,000円」→公式は期間限定5,000円。函館「詳細は公式サイト要問い合わせ」（公式 平日限定3,000円・土日祝5,000円）
+  - A・CORE 青山一丁目を外した: 公式 a-core.net/2026/09/closure/（12/5 確認）「2026年11月30日（月）をもちまして、営業を終了」。/area/aoyama-itchome/ のカード・早見表行・FAQ と本文の言及・おすすめリストを削除、title/h1/本文 10社・10選→9社・9選。A・CORE の詳細URLは当サイトに無い＝301 不要（画像 a-core-pilates.webp は asaka/ebina の別店で使用中のため残す）
+  - sitemap は9頁のみ lastmod 12-05（next build 直接）。precheck ✅・表示テキストの変化は9頁のみ・計測リンク deploy html 4,276→4,276・functions/api 4本保全
+  - trust-audit 12/5: /brands/ C5（title「評判」）＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明で体験の主張ではない＝誤検知
