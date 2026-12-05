@@ -1,0 +1,41 @@
+// BEAT PILATES 公式「店舗一覧」（https://beat-pilates.com/studio/）に載っている全28店舗。住所・最寄駅・時間は一覧の表記どおり（「各店舗ページでご確認ください」の駅は空欄＝表示は「公式の一覧にアクセスの表記なし」）。
+// 2026-12-05 に公式から取得。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
+import type { OfficialStoreList } from './official-store-list-type'
+
+export const BEAT_PILATES_OFFICIAL: OfficialStoreList = {
+  asOf: '2026年12月5日',
+  sourceLabel: 'BEAT PILATES公式 店舗一覧',
+  sourceUrl: 'https://beat-pilates.com/studio/',
+  extraLabel: '時間（公式の店舗一覧の表記）',
+  accessLabel: '駅（公式の店舗一覧の表記）',
+  stores: [
+    { pref: '青森県', name: 'BEAT PILATES 八戸店', access: '', address: '青森県八戸市尻内町張田30-3', url: 'https://beat-pilates.com/hachinohe/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '秋田県', name: 'BEAT PILATES 秋田店', access: '', address: '秋田県秋田市川元山下町2-1 広幡歯科ビル1階', url: 'https://beat-pilates.com/akita/', extra: '平日 9:00-21:00／土曜 9:00-18:00（日曜休）' },
+    { pref: '山形県', name: 'BEAT PILATES 山形本町店', access: 'JR山形駅 東口から徒歩約15分', address: '山形県山形市本町2-4-15 アーチスセンゾクヤ 2F-G号室', url: 'https://beat-pilates.com/yamagata-honcho/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '宮城県', name: 'BEAT PILATES 仙台中野栄店', access: '', address: '宮城県仙台市宮城野区出花2-12-5 サンハイツビル103', url: 'https://beat-pilates.com/sendai-nakanosakae/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '東京都', name: 'BEAT PILATES 浅草蔵前店', access: '都営大江戸線「蔵前駅」A5出口から徒歩1分', address: '東京都台東区駒形1-2-13 駒形一丁目ビル2階', url: 'https://beat-pilates.com/kuramae/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '東京都', name: 'BEAT PILATES 日本橋小伝馬町店', access: '小伝馬町駅・馬喰横山駅から徒歩4分', address: '東京都中央区日本橋大伝馬町11-8 HATビル3階', url: 'https://beat-pilates.com/nihonbashi/', extra: '8:00〜21:30' },
+    { pref: '東京都', name: 'BEAT PILATES 中野坂上店', access: '', address: '東京都中野区本町2-45-2 1階', url: 'https://beat-pilates.com/nakano-sakaue/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '東京都', name: 'BEAT PILATES 麻布十番店', access: '', address: '東京都港区南麻布1-17-2 スペースインMA 3F', url: 'https://beat-pilates.com/minamiazabu/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '東京都', name: 'BEAT PILATES 谷保店', access: 'JR「谷保駅」北口（東側）から徒歩1分', address: '東京都国立市富士見台1-17-25 VIPビル 3F', url: 'https://beat-pilates.com/yaho/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '神奈川県', name: 'BEAT PILATES 日吉店', access: '日吉駅 西口から直進徒歩約3分', address: '神奈川県横浜市港北区日吉本町1-15-4 3F', url: 'https://beat-pilates.com/hiyoshi/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '神奈川県', name: 'BEAT PILATES 小田急相模原店', access: '小田急線「小田急相模原駅」南口から徒歩2分', address: '神奈川県相模原市南区松が枝町24-7 相模原ビューハイツ204', url: 'https://beat-pilates.com/odakyu-sagamihara/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '埼玉県', name: 'BEAT PILATES 朝霞店', access: '東武東上線「朝霞駅」南口から徒歩2分', address: '埼玉県朝霞市本町2-5-35 弘基ビル4F', url: 'https://beat-pilates.com/asaka/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '埼玉県', name: 'BEAT PILATES 草加店', access: '', address: '埼玉県草加市高砂1-5-19 スリーウェルズ1階', url: 'https://beat-pilates.com/soka/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '茨城県', name: 'BEAT PILATES 土浦店', access: '', address: '茨城県土浦市大和町5-15 ヤマグチビル4F', url: 'https://beat-pilates.com/tsuchiura/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '茨城県', name: 'BEAT PILATES 水戸店', access: '', address: '茨城県水戸市見和2丁目251-6 パストラルヒルズ', url: 'https://beat-pilates.com/mito/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '長野県', name: 'BEAT PILATES 上田店', access: '', address: '長野県上田市常入1丁目1-65 栄ビル2階A号室', url: 'https://beat-pilates.com/nagano-ueda/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '新潟県', name: 'BEAT PILATES 燕三条店', access: '', address: '新潟県三条市林町2丁目16-29 アヴニールⅡ C号室', url: 'https://beat-pilates.com/tsubamesanjo/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '愛知県', name: 'BEAT PILATES 名古屋伏見店', access: '伏見駅から徒歩8分／大須観音駅から徒歩10分', address: '愛知県名古屋市中区栄1-18-1 ハイツサンライズ2F号室', url: 'https://beat-pilates.com/nagoya-fushimi/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '愛知県', name: 'BEAT PILATES 蒲郡店', access: '三河鹿島駅から徒歩約6分', address: '愛知県蒲郡市鹿島町浅井新田1番地26 クラスポ蒲郡内', url: 'https://beat-pilates.com/gamagori/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '愛知県', name: 'BEAT PILATES 豊田店', access: '名鉄豊田市駅 西口から南へ徒歩3分', address: '愛知県豊田市西町5-5 VITS豊田タウン2階', url: 'https://beat-pilates.com/toyota/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '滋賀県', name: 'BEAT PILATES 滋賀草津店', access: '', address: '滋賀県草津市大路2-3-1 アトリエ3号館2F', url: 'https://beat-pilates.com/shiga-kusatsu/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '大阪府', name: 'BEAT PILATES 豊中岡町店', access: '', address: '大阪府豊中市中桜塚1-4-33 安藤ビル2F', url: 'https://beat-pilates.com/toyonakaokamachi/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '兵庫県', name: 'BEAT PILATES 三田ウッディタウン店', access: '', address: '兵庫県三田市すずかけ台2-3-7', url: 'https://beat-pilates.com/sanda-woodytown/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '広島県', name: 'BEAT PILATES 広島福山店', access: '', address: '広島県福山市元町15-23 荻野ビル2F', url: 'https://beat-pilates.com/fukuyama/', extra: '予約サイトでご確認ください（開始15分前から入室可）' },
+    { pref: '山口県', name: 'BEAT PILATES 山口宇部店', access: '', address: '山口県宇部市大字妻崎開作860-1 ハローズ宇部モール敷地内', url: 'https://beat-pilates.com/yamaguchi-ube/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '山口県', name: 'BEAT PILATES 山口下関店', access: '', address: '山口県下関市山の田南町1-10 2F', url: 'https://beat-pilates.com/shimonoseki/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '佐賀県', name: 'BEAT PILATES 佐賀本庄店', access: '', address: '佐賀県佐賀市本庄町本庄577-14 ファームリープⅠ', url: 'https://beat-pilates.com/saga-honjou/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+    { pref: '長崎県', name: 'BEAT PILATES 長崎スタジアムシティ店', access: 'JR長崎駅から徒歩約10分', address: '長崎県長崎市幸町7-1 長崎スタジアムシティ SOUTH 5F', url: 'https://beat-pilates.com/nagasakistadiumcity/', extra: '予約サイトでご確認ください（開始10分前から入室可）' },
+  ],
+}

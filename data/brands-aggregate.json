@@ -8908,5 +8908,47 @@
       "areaSlug": "shibuya",
       "areaName": "渋谷"
     }
+  ],
+  "beat-pilates": [
+    {
+      "name": "BEAT PILATES 秋田店",
+      "price": "公式サイト記載(画像)",
+      "trial": "体験セッション予約あり",
+      "rating": 4.3,
+      "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290",
+      "address": "秋田県秋田市川元山下町2-1 広幡歯科ビル1階",
+      "areaSlug": "akita",
+      "areaName": "秋田"
+    },
+    {
+      "name": "BEAT PILATES 滋賀草津店",
+      "price": "料金は公式予約サイト参照",
+      "trial": "体験は予約ページから",
+      "rating": 4.2,
+      "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290",
+      "address": "滋賀県草津市大路2丁目3-1 アトリエ3号館2F",
+      "areaSlug": "kusatsu",
+      "areaName": "草津"
+    },
+    {
+      "name": "BEAT PILATES 広島福山店",
+      "price": "料金は公式サイト要問い合わせ",
+      "trial": "詳細は公式サイト要問い合わせ",
+      "rating": 4.2,
+      "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290",
+      "address": "広島県福山市元町15-23 荻野ビル2F",
+      "areaSlug": "fukuyama",
+      "areaName": "福山"
+    },
+    {
+      "name": "Beat Pilates 日本橋小伝馬町店",
+      "price": "月3回 9,000円〜",
+      "trial": "体験レッスン 0円（12月末までのキャンペーン・通常3,300円・45分・公式 2026年12月1日確認）",
+      "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290",
+      "address": "東京都中央区日本橋大伝馬町11-8 HATビル3F",
+      "access": "日比谷線「小伝馬町駅」徒歩4分 / 都営新宿線「馬喰横山駅」徒歩4分",
+      "areaSlug": "nihonbashi",
+      "areaName": "日本橋"
+    }
   ]
 }

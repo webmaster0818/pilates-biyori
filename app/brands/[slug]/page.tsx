@@ -28,6 +28,7 @@ import { MAPILA_OFFICIAL } from '@/data/mapila-official-stores'
 import { WECLE_OFFICIAL } from '@/data/wecle-official-stores'
 import { RINNE_OFFICIAL } from '@/data/rinne-official-stores'
 import { LALA_PILATES_OFFICIAL } from '@/data/lala-pilates-official-stores'
+import { BEAT_PILATES_OFFICIAL } from '@/data/beat-pilates-official-stores'
 
 // 公式の全店舗一覧（都道府県別）を出すブランド。pilates K（10/27）と同じ部品を、単ワード検索で10位手前の3ブランドに横展開（2026-10-28）
 const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: string; button: string; intro: string; note: string }> = {
@@ -120,6 +121,14 @@ const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: s
     button: '公式の全{n}スタジオ（住所・最寄駅・営業時間）へ移動 ↓',
     intro: 'LaLa Pilates公式サイトに載っている全{n}スタジオを、店舗名・アクセス・住所と、各スタジオページの営業時間・定休日で掲載しています（{asOf}確認）。',
     note: '料金（月3回11,275円・月4回13,640円・月6回18,260円、税込）は公式の料金ページの表記です。渋谷スタジオの定休日は公式の表記どおり「毎週金曜日・祝日」としていますが、同じページに土日祝の営業時間も記載されているため、祝日の営業は公式サイトでご確認ください。'
+  },
+  // 2026-12-05: BEAT PILATES ブランドページ新設（もしも 6411 の受け皿）
+  'beat-pilates': {
+    list: BEAT_PILATES_OFFICIAL,
+    heading: '全店舗一覧（公式・都道府県別{n}店舗の住所・最寄駅）',
+    button: '公式の全{n}店舗（住所・最寄駅）へ移動 ↓',
+    intro: 'BEAT PILATES公式の「店舗一覧」に載っている全{n}店舗を、都道府県ごとに店舗名・最寄駅・住所と、一覧に出ている時間の表記で掲載しています（{asOf}確認）。最寄駅が「各店舗ページでご確認ください」となっている店舗は空欄です。',
+    note: '料金（月3回6,800円〜・月4回9,000円〜・フルタイム通い放題14,400円〜、税込）は公式の料金ページに載っている全国の最安〜最高のレンジで、実際の金額・取り扱うプラン・体験料金・キャンペーンは店舗によって異なります。営業時間・休館日も店舗ごとに異なるため、各店舗ページか予約サイトで確認してください。',
   },
   dep: {
     list: DEP_OFFICIAL,
@@ -695,6 +704,13 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                 <div className="mt-2 flex justify-center">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="https://i.moshimo.com/af/i/impression?a_id=5939233&p_id=5708&pc_id=15777&pl_id=73591" width={1} height={1} alt="" style={{ border: 'none' }} loading="lazy" />
+                </div>
+              )}
+              {/* 2026-12-05: BEAT PILATES（もしも 6411・自由テキスト pl_id=82290。4店のカードと同じ組。StudioCardClient と同じ impression URL） */}
+              {brand.slug === 'beat-pilates' && brand.ctaUrl?.includes('p_id=6411&pc_id=18116&pl_id=82290') && (
+                <div className="mt-2 flex justify-center">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="https://i.moshimo.com/af/i/impression?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290" width={1} height={1} alt="" style={{ border: 'none' }} loading="lazy" />
                 </div>
               )}
               {brand.slug === 'lava' && (

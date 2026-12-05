@@ -42,6 +42,7 @@ BRANDS = [
     ("wecle",         r"WECLE|ウィークル"),  # A8 5WXK
     ("rinne",         r"^RINNE\b"),  # もしも 7756
     ("lala-pilates",  r"LaLa Pilates|ララピラティス"),  # もしも 5708（申請中）
+    ("beat-pilates",  r"Beat Pilates|BEAT PILATES|ビートピラティス"),  # もしも 6411（2026-12-05 ブランド頁新設）
 ]
 CASE_SENSITIVE = ("pilates-k", "la-pilates", "lava", "studio-ivy", "dee-pilates", "wecle", "rinne", "lala-pilates")
 
