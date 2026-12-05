@@ -1782,3 +1782,4 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
   - A・CORE 青山一丁目を外した: 公式 a-core.net/2026/09/closure/（12/5 確認）「2026年11月30日（月）をもちまして、営業を終了」。/area/aoyama-itchome/ のカード・早見表行・FAQ と本文の言及・おすすめリストを削除、title/h1/本文 10社・10選→9社・9選。A・CORE の詳細URLは当サイトに無い＝301 不要（画像 a-core-pilates.webp は asaka/ebina の別店で使用中のため残す）
   - sitemap は9頁のみ lastmod 12-05（next build 直接）。precheck ✅・表示テキストの変化は9頁のみ・計測リンク deploy html 4,276→4,276・functions/api 4本保全
   - trust-audit 12/5: /brands/ C5（title「評判」）＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明で体験の主張ではない＝誤検知
+  - 本番 ?cb= 確認 ✅（deploy push 09:24 → 反映 10:08・約44分）: 9頁とも新表記あり・旧表記 0（aoyama-itchome は title「9社」・A・CORE 0件）・/api/contact 400
