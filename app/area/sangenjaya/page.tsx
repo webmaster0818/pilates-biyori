@@ -367,7 +367,7 @@ const faqs = [
   },
   {
     question: '三軒茶屋のピラティススタジオの料金相場は？',
-    answer: '三軒茶屋エリアのグループレッスン料金相場は、月4回で9,680円〜11,220円程度です。予約不要のURBAN CLASSIC PILATESは月4回9,680円です。パーソナルレッスンはELEMENTが月4回22,000円、lulutoが月3回29,700円〜です。ピラティスミラーのプライベート30分4,400円〜も人気です。体験レッスンは1,000円〜3,300円が一般的です。',
+    answer: '三軒茶屋エリアのグループレッスン料金相場は、月4回で9,680円〜11,220円程度です。予約不要のURBAN CLASSIC PILATESは月4回9,680円です。パーソナルレッスンはELEMENTが月4回22,000円、lulutoが月3回29,700円〜です。ピラティスミラーのプライベート30分4,400円〜も人気です。体験レッスンは無料〜5,000円です（2026年12月5日 各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -521,7 +521,7 @@ export default function SangenjayaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜3,300円</td>
+                    <td className="px-4 py-3">無料〜5,000円（zen place のプライベート体験は9,900円〜・2026年12月5日 各公式で確認）</td>
                   </tr>
                 </tbody>
               </table>
@@ -753,7 +753,7 @@ export default function SangenjayaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。三軒茶屋エリアでは1,000円〜3,300円で体験レッスンを提供しているスタジオが多いので、体験レッスンをご利用ください。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。三軒茶屋エリアの掲載スタジオの体験レッスンは無料〜5,000円（2026年12月5日 各公式で確認）なので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -823,7 +823,7 @@ export default function SangenjayaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン1,000円〜3,300円です。<br />
+              初回の体験レッスンは無料〜5,000円です（2026年12月5日 各公式で確認）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
