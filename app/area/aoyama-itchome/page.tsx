@@ -18,7 +18,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/aoyama-itchome/' },
-  title: '青山（青山一丁目・南青山・北青山）のピラティス10社を比較｜駅徒歩3分のスタジオも',
+  title: '青山（青山一丁目・南青山・北青山）のピラティス9社を比較｜駅徒歩3分のスタジオも',
   description: '青山（青山一丁目・南青山・北青山）と表参道・外苑前のピラティス9社を、料金・体験・マシン対応で比較。南青山・北青山の住所別早見表と、青山一丁目駅から徒歩3分のViel・B&B南青山も掲載しています（2026年10月時点）。',
   keywords: 'ピラティス,青山一丁目,表参道,外苑前,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -85,37 +85,6 @@ const studios = [
       hours: '火・金 10:00-15:00/17:30-22:00、水 10:00-14:00/17:30-22:00、木 17:30-22:00、土・祝 10:00-18:30、日 10:00-17:30',
       closed: '月曜日',
       facilities: ['リフォーマーマシン', 'ロッカー', 'パウダールーム', 'ウォーターサーバー'],
-    },
-  },
-  {
-    name: 'A・CORE（アコア）',
-    image: '/images/studios/a-core-pilates.webp',
-    price: 'プライベート60分 1回 12,000円／4回 44,800円（税込）',
-    trial: '新規の体験受付は2026年9月30日で終了（公式告知）',
-    features: ['2005年創業', '完全パーソナル', '北青山', '本格マシン完備'],
-    description: '公式サイトで2026年11月30日（月）での営業終了が告知されています（2026年11月11日確認）。2005年9月に青山・表参道にオープンした老舗マシンピラティス専門スタジオです。完全パーソナル・カスタムメイドのプライベートレッスンを提供しています。「ロイヤルピラティススタジオ」として、長年の実績と経験に基づく質の高い指導が魅力です。一人ひとりの体の状態を見極め、最適なプログラムを提案します。',
-    access: '表参道駅A3出口 徒歩約4分（公式表記）',
-    address: '東京都港区北青山3-5-4 AOYAMA TAKANO BLDG. 6F',
-    popularPlan: {
-      name: '完全プライベートレッスン',
-      description: 'カスタムメイドのマンツーマンレッスンです。20年の実績に基づく本格指導しています。',
-      price: '1回 12,000円／4回 44,800円／8回 84,800円（税込・有効期限2か月）',
-    },
-    options: [
-      '完全パーソナルレッスン',
-      '入会金 11,000円（税込）',
-      '新規の体験受付は9月30日で終了・11月30日で営業終了予定（公式告知）',
-      'リフォーマー・キャデラック等完備',
-      '長期継続プランあり',
-    ],
-    userProfile: {
-      ageRange: '30代〜50代が中心（全体の70%）',
-      purpose: ['姿勢改善', 'パフォーマンス向上', '体幹強化', 'リハビリ'],
-    },
-    basicInfo: {
-      hours: '月 12:00〜21:00 / 火〜金 9:00〜21:00 / 土 9:00〜19:00 / 日祝 9:00〜17:00',
-      closed: '不定休',
-      facilities: ['リフォーマー', 'キャデラック', 'チェア', 'バレル', '完全プライベート空間'],
     },
   },
   {
@@ -356,7 +325,7 @@ const faqs = [
   },
   {
     question: 'ピラティスで肩こりや腰痛は改善しますか？',
-    answer: '改善が期待できます。ピラティスは姿勢改善に効果的で、正しい姿勢を身につけることで肩こりや腰痛の根本原因を解消できます。Sky Pilates や B&B南青山などのマンツーマンなら、体の状態に合わせて内容を調整してもらえます（A・COREは2026年11月30日で営業終了予定で、新規の体験受付は終了しています）。',
+    answer: '改善が期待できます。ピラティスは姿勢改善に効果的で、正しい姿勢を身につけることで肩こりや腰痛の根本原因を解消できます。Sky Pilates や B&B南青山などのマンツーマンなら、体の状態に合わせて内容を調整してもらえます。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -385,7 +354,7 @@ export default function AoyamaItchomePage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス青山・青山一丁目おすすめ10選<br className="hidden md:block" />
+              ピラティス青山・青山一丁目おすすめ9選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
             </h1>
           </div>
@@ -433,7 +402,6 @@ export default function AoyamaItchomePage() {
                   <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates KASANE 表参道店</td><td className="px-4 py-3">明治神宮前駅・原宿駅 徒歩5分</td><td className="px-4 py-3">マシンの少人数グループ（4名以下・最大12名のグループもあり・男性可）</td><td className="px-4 py-3">月4回 15,400円</td><td className="px-4 py-3">980円</td></tr>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 六本木</td><td className="px-4 py-3">六本木駅2番出口 徒歩2分</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マット月4回 10,450円</td><td className="px-4 py-3">マット 1,000円・マシン 3,000円</td></tr>
                   <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">a.pilates</td><td className="px-4 py-3">表参道駅 徒歩2分</td><td className="px-4 py-3">マンツーマン（女性専用）</td><td className="px-4 py-3">初回受講後に案内</td><td className="px-4 py-3">体験メニューなし（初回50分 22,000円・新規は紹介のみ）</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">A・CORE</td><td className="px-4 py-3">表参道駅A3出口 徒歩約4分</td><td className="px-4 py-3">プライベート</td><td className="px-4 py-3">月額制なし（1回 12,000円）</td><td className="px-4 py-3">体験受付は9月30日で終了（11月30日で営業終了予定）</td></tr>
                 </tbody>
               </table>
             </div>
@@ -451,7 +419,7 @@ export default function AoyamaItchomePage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、青山（青山一丁目・南青山・北青山）と表参道・外苑前エリアでおすすめのピラティススタジオ10選をまとめました。南青山・北青山に所在地があるスタジオは、下の「住所別早見表」で確認できます。
+              本ページでは、青山（青山一丁目・南青山・北青山）と表参道・外苑前エリアでおすすめのピラティススタジオ9選をまとめました。南青山・北青山に所在地があるスタジオは、下の「住所別早見表」で確認できます。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -488,7 +456,7 @@ export default function AoyamaItchomePage() {
         <section className="py-12 bg-warm-50" id="by-address">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">南青山・北青山の住所別早見表</h2>
-            <p className="text-warm-600 leading-relaxed mb-6 text-sm">掲載10社のうち、所在地が港区南青山・北青山のスタジオを丁目順に並べました。所在地・徒歩分数は各スタジオの公式サイトの表記で、確認日を右端に記載しています。2026年11月30日で営業終了予定のA・CORE（北青山3-5-4）、詳しい住所が予約確定後に案内される a.pilates と、青山以外にあるスタジオ（Pilates KASANE 表参道店＝神宮前、zen place pilates 六本木）は載せていません。</p>
+            <p className="text-warm-600 leading-relaxed mb-6 text-sm">掲載9社のうち、所在地が港区南青山・北青山のスタジオを丁目順に並べました。所在地・徒歩分数は各スタジオの公式サイトの表記で、確認日を右端に記載しています。詳しい住所が予約確定後に案内される a.pilates と、青山以外にあるスタジオ（Pilates KASANE 表参道店＝神宮前、zen place pilates 六本木）は載せていません。</p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse bg-white">
                 <thead>
@@ -520,7 +488,7 @@ export default function AoyamaItchomePage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              青山一丁目のおすすめピラティススタジオ10選
+              青山一丁目のおすすめピラティススタジオ9選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -663,7 +631,6 @@ export default function AoyamaItchomePage() {
                   完全マンツーマンで本格的なマシンピラティスを学びたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• A・CORE（2005年創業の老舗）</li>
                   <li className="text-warm-700">• a.pilates（女優・モデル御用達）</li>
                   <li className="text-warm-700">• Sky Pilates（STOTT PILATES公認）</li>
                 </ul>
@@ -744,7 +711,6 @@ export default function AoyamaItchomePage() {
                   完全プライベートレッスンです。上質な空間で本格指導しています。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• A・CORE（完全パーソナル）</li>
                   <li>• a.pilates（女優・モデル御用達）</li>
                   <li>• zen place プライベート（38,280円〜）</li>
                 </ul>

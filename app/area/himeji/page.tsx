@@ -36,7 +36,7 @@ const studios = [
   },
   {
     name: 'luluto（ルルト）姫路店', officialUrl: 'https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808', image: '/images/studios/luluto.webp', rating: 4.8, reviewCount: 22,
-    price: '月3回 29,700円〜', trial: '公式の店舗ページで「定員満了のため新規のお客様の受付を停止」と表示（2026年11月12日確認）', features: ['完全マンツーマン','理学療法士監修','高品質指導','カスタマイズ'],
+    price: '月3回 29,700円〜', trial: '初回体験 期間限定1,000円（45分・公式の店舗ページ 2026年12月5日確認）', features: ['完全マンツーマン','理学療法士監修','高品質指導','カスタマイズ'],
     description: '全国展開の完全マンツーマンマシンピラティススタジオです。理学療法士が監修し実技試験に合格したトレーナーが指導',
     access: 'JR姫路駅から徒歩1分（公式の店舗一覧）',
     address: '兵庫県姫路市豊沢町156番地 アドバンスビル3A',
@@ -111,7 +111,7 @@ export default function HimejiPage() {
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">姫路</span></nav></div></section>
         <section className="py-8 bg-white" id="by-station"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">姫路のピラティス早見表（最寄駅・料金の下限・体験）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">掲載5店の最寄駅・料金・体験料金を、各スタジオの公式サイトの表記で並べました（2026年11月12日確認・税込）。月額制はピラティスK・ルルトの2店で、ほかの3店は1回ごと・回数券の料金です。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">最寄駅・徒歩</th><th className="px-4 py-3 text-left">料金の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK ゆめタウン姫路店（神子岡前3-12-17 ゆめタウン姫路6F）</td><td className="px-4 py-3">バス「北今宿南口（ゆめタウン前）」徒歩1分</td><td className="px-4 py-3">月4回 11,220円（ほかに施設維持費 月825円）</td><td className="px-4 py-3">0円</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">luluto（ルルト）姫路店（豊沢町156 アドバンスビル3A）</td><td className="px-4 py-3">JR姫路駅 徒歩1分</td><td className="px-4 py-3">月3回 29,700円</td><td className="px-4 py-3">新規受付を停止中（定員満了）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">luluto（ルルト）姫路店（豊沢町156 アドバンスビル3A）</td><td className="px-4 py-3">JR姫路駅 徒歩1分</td><td className="px-4 py-3">月3回 29,700円</td><td className="px-4 py-3">期間限定1,000円（45分・12月5日に受付再開を確認）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオ Rinc（南町76 姫路城陽ビル3F）</td><td className="px-4 py-3">山陽姫路駅 徒歩2分・JR姫路駅 徒歩5分</td><td className="px-4 py-3">ペア 1回 7,150円（1人）／プライベート 1回 11,000円</td><td className="px-4 py-3">ペア 7,700円（1人）／プライベート 13,200円</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Mstyle ピラティス（広畑区則直20-11）</td><td className="px-4 py-3">JRはりま勝原駅 徒歩8分</td><td className="px-4 py-3">グループ 1回 3,500円（5回券 15,000円〜）</td><td className="px-4 py-3">グループ 2,500円（45分）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">TONING UP（八代緑ヶ丘町3-6）</td><td className="px-4 py-3">公式に記載なし</td><td className="px-4 py-3">グループ 1回 4,950円（10回券 44,000円）</td><td className="px-4 py-3">グループ 3,300円</td></tr>

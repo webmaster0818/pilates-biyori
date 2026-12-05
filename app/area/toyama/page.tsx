@@ -31,7 +31,7 @@ const studios = [
   },
   {
     name: 'luluto（ルルト）富山店', officialUrl: 'https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808', image: '/images/studios/luluto.webp', rating: 4.8, reviewCount: 18,
-    price: '月3回 29,700円〜', trial: '公式の店舗一覧で体験受付停止中と表示（公式サイトでご確認ください）', features: ['完全マンツーマン','理学療法士監修','高品質指導','カスタマイズ'],
+    price: '月3回 29,700円〜', trial: '初回体験 期間限定3,000円（45分・公式の店舗ページ 2026年12月5日確認）', features: ['完全マンツーマン','理学療法士監修','高品質指導','カスタマイズ'],
     description: '完全マンツーマンのマシンピラティスです。理学療法士監修プログラムでプロフェッショナルなトレーナーが指導',
     access: '駐車場3台あり（公式の店舗一覧）',
     address: '富山県富山市二口町5丁目4-10 テフィスC棟 C号室',
