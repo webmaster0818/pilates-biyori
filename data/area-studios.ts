@@ -2715,7 +2715,7 @@ export const areaStudios: Record<string, AreaData> = {
         image: '/images/studios/luluto-hakodate.webp',
         rating: 4.3,
         price: '料金は公式サイト要問い合わせ',
-        trial: '詳細は公式サイト要問い合わせ',
+        trial: '初回体験 平日限定3,000円・土日祝5,000円（45分・公式の店舗ページ 2026年12月5日確認）',
         features: ['理学療法士監修', 'マシン専門', 'リフォーマー', '17プログラム'],
         description: '理学療法士監修のマシンピラティスです。専用リフォーマー全面導入で部位別17プログラムです。',
         access: '五稜郭駅より車で10分',
