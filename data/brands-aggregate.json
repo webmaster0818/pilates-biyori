@@ -8922,11 +8922,12 @@
     },
     {
       "name": "BEAT PILATES 滋賀草津店",
-      "price": "料金は公式予約サイト参照",
-      "trial": "体験は予約ページから",
+      "price": "月3回 7,800円〜・月4回 10,000円〜（2年縛り・税込）",
+      "trial": "体験45分 0円（通常3,300円・店舗ページに「今だけ」と表示・期限の記載なし）",
       "rating": 4.2,
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290",
       "address": "滋賀県草津市大路2丁目3-1 アトリエ3号館2F",
+      "access": "草津駅から徒歩4分",
       "areaSlug": "kusatsu",
       "areaName": "草津"
     },
