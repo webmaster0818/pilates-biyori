@@ -39,6 +39,8 @@ const RULES: Array<{ slug: string; test: (n: string) => boolean }> = [
   { slug: 'lala-pilates', test: (n) => /LaLa Pilates|ララピラティス/.test(n) },
   // 2026-12-05 追加（もしも 6411）。aggregate-brands-202607.py と同じ判定
   { slug: 'beat-pilates', test: (n) => /Beat Pilates|BEAT PILATES|ビートピラティス/.test(n) },
+  // 2026-12-06 追加（もしも 6412）。「Forzaピラティススタジオ」（運営会社を公式で確認できない別サイト）は含めない
+  { slug: 'forza-fitness', test: (n) => /Forzaフィットネススタジオ/.test(n) },
 ]
 
 export function brandSlugOf(studioName: string): string | null {

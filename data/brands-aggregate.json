@@ -8950,5 +8950,17 @@
       "areaSlug": "nihonbashi",
       "areaName": "日本橋"
     }
+  ],
+  "forza-fitness": [
+    {
+      "name": "Forzaフィットネススタジオ 上福岡店",
+      "price": "月4回 12,300円〜（12ヶ月継続のPREMIUM）・入会金 11,000円",
+      "trial": "1,000円体験（無料見学もあり）",
+      "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5912528&p_id=6412&pc_id=18118&pl_id=82293",
+      "address": "埼玉県ふじみ野市上福岡1-4-3 ユーコート上福岡201号",
+      "access": "上福岡駅 東口 徒歩1分",
+      "areaSlug": "kamifukuoka",
+      "areaName": "上福岡"
+    }
   ]
 }

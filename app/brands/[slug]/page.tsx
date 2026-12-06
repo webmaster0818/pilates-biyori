@@ -29,6 +29,7 @@ import { WECLE_OFFICIAL } from '@/data/wecle-official-stores'
 import { RINNE_OFFICIAL } from '@/data/rinne-official-stores'
 import { LALA_PILATES_OFFICIAL } from '@/data/lala-pilates-official-stores'
 import { BEAT_PILATES_OFFICIAL } from '@/data/beat-pilates-official-stores'
+import { FORZA_FITNESS_OFFICIAL } from '@/data/forza-fitness-official-stores'
 
 // 公式の全店舗一覧（都道府県別）を出すブランド。pilates K（10/27）と同じ部品を、単ワード検索で10位手前の3ブランドに横展開（2026-10-28）
 const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: string; button: string; intro: string; note: string }> = {
@@ -130,6 +131,14 @@ const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: s
     intro: 'BEAT PILATES公式の「店舗一覧」に載っている全{n}店舗を、都道府県ごとに店舗名・最寄駅・住所と、一覧に出ている時間の表記で掲載しています（{asOf}確認）。最寄駅が「各店舗ページでご確認ください」となっている店舗は空欄です。',
     note: '料金（月3回6,800円〜・月4回9,000円〜・フルタイム通い放題14,400円〜、税込）は公式の料金ページに載っている全国の最安〜最高のレンジで、実際の金額・取り扱うプラン・体験料金・キャンペーンは店舗によって異なります。営業時間・休館日も店舗ごとに異なるため、各店舗ページか予約サイトで確認してください。',
   },
+  // 2026-12-06: Forzaフィットネススタジオ ブランドページ新設（もしも 6412 の受け皿）
+  'forza-fitness': {
+    list: FORZA_FITNESS_OFFICIAL,
+    heading: '全店舗一覧（公式・都道府県別{n}店舗の住所・営業時間）',
+    button: '公式の全{n}店舗（住所・営業時間）へ移動 ↓',
+    intro: 'Forzaフィットネススタジオ公式の「店舗一覧」に載っている全{n}店舗を、都道府県ごとに店舗名・アクセス・住所と、各店舗ページの営業時間・休館日で掲載しています（{asOf}確認）。',
+    note: '料金（月4回12,300円〜・入会金11,000円）は秋田店以外の10店舗の店舗ページの料金画像の表記で、秋田店は月4回10,100円〜です。休館日は各店舗ページの表記で、住吉店は店舗ページに記載がないため公式の体験予約ページの「定期休館日」の表記です（北浦和店は店舗ページでは月曜日、体験予約ページでは日曜日と表記が異なります）。同じ合同会社Forzaの「Forza ピラティススタジオ」は、運営会社の表記を公式サイトで確認できないため含めていません。',
+  },
   dep: {
     list: DEP_OFFICIAL,
     heading: '全店舗一覧と料金エリア（公式・都道府県別{n}店舗）',
@@ -213,6 +222,8 @@ function priceSummary(stores: Store[]): { label: string; count: number }[] {
 
 // 「3,300円」が文字列として「0円」を含むため、無料判定は『無料』表記＋金額パース0円のみ
 function isFreeTrial(trial: string): boolean {
+  // 2026-12-06: 「1,000円体験（無料見学もあり）」（Forza 上福岡）のように括弧内の「無料見学」は無料体験に数えない
+  trial = trial.replace(/（無料見学[^）]*）/g, '')
   if (trial.includes('無料')) return true
   const m = trial.replace(/,/g, '').match(/(\d{1,6})円/)
   return m ? parseInt(m[1], 10) === 0 : false
@@ -711,6 +722,13 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                 <div className="mt-2 flex justify-center">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="https://i.moshimo.com/af/i/impression?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290" width={1} height={1} alt="" style={{ border: 'none' }} loading="lazy" />
+                </div>
+              )}
+              {/* 2026-12-06: Forzaフィットネススタジオ（もしも 6412・自由テキスト pl_id=82293。上福岡店カードと同じ組。StudioCardClient と同じ置換で impression URL を作る） */}
+              {brand.slug === 'forza-fitness' && brand.ctaUrl?.includes('p_id=6412&pc_id=18118&pl_id=82293') && (
+                <div className="mt-2 flex justify-center">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={brand.ctaUrl.replace('/af/c/click?', '/af/i/impression?').replace('https://af.moshimo.com', 'https://i.moshimo.com')} width={1} height={1} alt="" style={{ border: 'none' }} loading="lazy" />
                 </div>
               )}
               {brand.slug === 'lava' && (
