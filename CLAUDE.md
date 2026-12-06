@@ -1824,3 +1824,11 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 書かなかった: Googleマップ要約の対象店舗の追加（取得パイプライン外）、他ブランドとの1回単価比較（他ブランドの公式を今日確認していない）、Mapila のレッスン強度・時間、WECLE のマシン監修（公式に記載なし）、体験の写真（取材なし）
 - sitemap は4行のみ 12-07（next build 直接）。precheck ✅ 596頁・表示テキスト変化4頁のみ・計測リンク deploy html 4,478→4,478・functions/api 4本保全・/api/contact 400
 - 本番 ?cb= ✅（deploy push 00:1x → 数分で反映）: 4頁に新しい hubFaq・RINNE「3,300円」0件・Mapila の旧「明記なし」0件
+
+### 2026-12-07 深夜02時 kwexp（拡張ルーチン・競合 pique-pilates.jp の queue 初作成）: /articles/ 5本 source d6c7b0f5 / deploy a8f582768b
+- 作成（既存の記事型＝content/articles/*.md・category benefits/basics/trouble/studios）: pilates-ninoude（二の腕 1040）・pilates-kintore（筋トレ 800）・pilates-kinnikutsu（筋肉痛 800）・pilates-rigaku-ryouhoushi（理学療法士 ピラティス 704）・pilates-kubire（くびれ 384）
+- 出典（12/7 確認）: PubMed＝Kostek 2007（片腕12週・MRIで部分やせ差なし）・Vispute 2011（腹筋6週で腹囲差なし）・Oliveira 2024（高齢者24RCT・筋力は対照/他運動と差なし）・Cheung 2003／McHugh 2003（DOMS・繰り返し効果）・Wang 2021／Bajčetić 2026（ウエスト周囲径は有意差なし）／厚労省 身体活動・運動ガイド2023「筋力トレーニングについて」PDF（週2〜3日・自重含む・漸進性過負荷）／e-Gov 理学療法士及び作業療法士法 第2・3・17条／H25.11.27 医政医発1127第3号（島根県掲載の写し＝画像PDFを目視）。メッツは既存 diet-effect の値（11/9 確認）を流用。自サイト値＝site-survey.ts（211スタジオ：体験無料61%・マシン54%・パーソナル44%・「理学療法士・医療系監修」23=11%）
+- 効果は断定しない（部分やせ・くびれは「確認されていない／有意差なし」と書いた）。trust-audit C3 回避のため「監修」はかぎ括弧内のみ
+- skip: ウォールピラティス（一次情報で定義・効果なし・朝に確認）・バレエ（症例報告のみ・朝に確認）・ビフォーアフター（作り物不可・effect-when と重複）・バストアップ（根拠なし）
+- 内部リンク: yaseru-shikumi・kyakuyase・pokkori-belly・diet-effect・frequency・instructor-qualification・back-pain の末尾に1行。sitemap は手で5行追加＋7行 12-07（generate-sitemap は他行の lastmod を動かすので使わず）・next build 直接
+- precheck ✅ 601頁・trust-audit（check_page を out に適用）新規5頁 指摘0・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400
