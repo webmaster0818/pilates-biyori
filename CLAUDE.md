@@ -1832,3 +1832,11 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - skip: ウォールピラティス（一次情報で定義・効果なし・朝に確認）・バレエ（症例報告のみ・朝に確認）・ビフォーアフター（作り物不可・effect-when と重複）・バストアップ（根拠なし）
 - 内部リンク: yaseru-shikumi・kyakuyase・pokkori-belly・diet-effect・frequency・instructor-qualification・back-pain の末尾に1行。sitemap は手で5行追加＋7行 12-07（generate-sitemap は他行の lastmod を動かすので使わず）・next build 直接
 - precheck ✅ 601頁・trust-audit（check_page を out に適用）新規5頁 指摘0・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400
+
+### 2026-12-07 深夜04時 kwexp（拡張ルーチン・競合 pique-pilates.jp の queue 2回目）: /articles/ 5本 source 313f7aca / deploy 4a096da60c
+- 作成（02時の回と同じ記事型＝content/articles/*.md）: pilates-hip-up（ヒップアップ 384）・pilates-rehabilitation（リハビリ 312）・pilates-kitsui（きつい 256）・pilates-chugakusei（中学生 168）・pilates-fukkin-wareru（腹筋 割れる 88）
+- 出典（12/7 確認）: PubMed＝Dorado 2020（36週・殿筋群の体積 有意差なし）・Dorado 2012（36週・腹直筋 +21%）・Bravo-Aguilar 2026（横断・年齢差で判断不可）・Vispute 2011・Kim 2014／Lim 2023（殿筋の筋電図）・Yamato 2015 Cochrane（腰痛10試験510人）・Byrnes 2018（23試験）・Vitor 2026（6研究・3.7/3.0 METs・RPE 10.6）・de Souza Andrade 2021（リフォーマー>マット）／厚労省ガイド2023 成人版・こども版・筋トレ参考資料／e-Gov 理学療法士法 第2・15条／公式FAQ＝zen place（年齢制限なし・16〜18歳承諾書・Under25割引 中学生〜25歳 マットグループ20%off）・BDC（グループ中学生以上・プライベート制限なし・18歳未満承諾書）・KASANE（制限なし・18歳未満承諾）・Repilates（16歳以上）・STUDIO IVY（制限なし）
+- 効果は断定しない（ヒップアップ・腹筋が割れるは「直接確かめた研究なし」）。リハビリは「診療の補助」との違いと主治医相談を明記
+- skip 14: 用語（新しい型）・ニュートラル・ロールダウン・ジャンプボード・メイク（一次情報なし）・便秘・頭痛（医療の判断）・大学生（学割の公式は zen place のみ）＝朝に確認／ストレートネック（posture-effect）・10回・20回（joseph-pilates）・ジム 違い（kintore）・プランク（leg-pull-front）・メンタル（jiritsu-shinkei）＝重複
+- 内部リンク: shoulder-bridge・hundred・back-pain・rigaku-ryouhoushi・undou-nigate・kinnikutsu・beginner-studio・trial-lesson の末尾に1行。sitemap は手で5行追加＋5行 12-07・next build 直接（EXIT0・約1分）
+- precheck ✅ 606頁・trust-audit（check_page を out に適用）新規5頁 指摘0・計測リンク deploy html 4,029→4,029・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400（push 後 約1分で反映）
