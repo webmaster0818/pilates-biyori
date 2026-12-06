@@ -74,6 +74,9 @@ faq:
 
 <EffectTimeline />
 
+
+部位ごとの研究結果は、[ピラティスで二の腕は細くなる？](/articles/pilates-ninoude/)と[ピラティスでくびれはできる？](/articles/pilates-kubire/)でご説明しています。
+
 ---
 
 ## 体験レッスンのご案内
