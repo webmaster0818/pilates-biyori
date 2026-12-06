@@ -355,6 +355,9 @@ relatedArticles:
 
 理学療法士が指導に関わるスタジオについては、[理学療法士のピラティスとは？](/articles/pilates-rigaku-ryouhoushi/)をご覧ください。
 
+
+腰痛のコクラン・レビューと、医療機関のリハビリとの違いは[ピラティスはリハビリに使える？](/articles/pilates-rehabilitation/)をご覧ください。
+
 ---
 
 **体験レッスンを予約しよう**
