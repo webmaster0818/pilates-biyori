@@ -9,7 +9,7 @@ tags:
   - "骨盤"
   - "初級"
 publishedAt: "2026-08-17"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-08"
 author: "編集部"
 keywords:
   - "ピラティス シングルレッグサークル"
@@ -127,6 +127,8 @@ faq:
 3. **[サイドキック](/articles/pilates-side-kick-method/)**（横向き・脚を振る）
 
 **姿勢が変わると難しさも変わる**ので、3つやると弱点が見つけやすくなります。
+
+股関節に関係する研究と、股関節に痛みがある方の注意点は[ピラティスと股関節](/articles/pilates-kokansetsu/)をご覧ください。
 
 ## まとめ
 

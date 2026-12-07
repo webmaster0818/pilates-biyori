@@ -8,7 +8,7 @@ tags:
   - "柔軟性"
   - "体が硬い"
 publishedAt: "2026-06-06"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-08"
 author: "編集部"
 keywords:
   - "ピラティス 柔軟性"
@@ -63,6 +63,8 @@ faq:
 - まずは[マシンや少人数のスタジオ](/articles/pilates-beginner-studio/)で、補助を受けながら
 - 呼吸を止めず、痛気持ちいい範囲で
 - 「できない自分」を責めず、毎回少しずつ
+
+股関節まわりの筋力・柔軟性を測った研究と、股関節に痛みがある方の注意点は[ピラティスと股関節](/articles/pilates-kokansetsu/)にまとめています。
 
 柔軟性が上がると姿勢・[体幹](/articles/pilates-taikan/)・ケガ予防など他の効果にも好影響が出ます。
 
