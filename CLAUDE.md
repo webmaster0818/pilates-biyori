@@ -1840,3 +1840,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - skip 14: 用語（新しい型）・ニュートラル・ロールダウン・ジャンプボード・メイク（一次情報なし）・便秘・頭痛（医療の判断）・大学生（学割の公式は zen place のみ）＝朝に確認／ストレートネック（posture-effect）・10回・20回（joseph-pilates）・ジム 違い（kintore）・プランク（leg-pull-front）・メンタル（jiritsu-shinkei）＝重複
 - 内部リンク: shoulder-bridge・hundred・back-pain・rigaku-ryouhoushi・undou-nigate・kinnikutsu・beginner-studio・trial-lesson の末尾に1行。sitemap は手で5行追加＋5行 12-07・next build 直接（EXIT0・約1分）
 - precheck ✅ 606頁・trust-audit（check_page を out に適用）新規5頁 指摘0・計測リンク deploy html 4,029→4,029・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400（push 後 約1分で反映）
+
+### 2026-12-07 ①朝ルーチン: ルキナ北小金・北浦和のエリア頁の体験料を公式どおり 1,100円に（source 7d3981b1 / deploy f4a44003cd）
+- BREST（12/7 09:1x 公式直・7店 /studio/{hongo-sanchome,daikanyama,futakotamagawa,chigasaki,sagamiono,awaji,gofukumachi}/）: 7店とも 200・banner-1_monitor_500.png（/uploads/2026/10/・Last-Modified 10/29・100,761 bytes）継続・終了/締切/定員表記 0。/news/ 最新 12/6（代官山の指導紹介）→ カードは戻さない
+- ルキナ: 公式 /studio/kitakogane/price.html・/studio/kitaurawa/price.html の「今月限定お試し体験」画像 taiken_cp.jpg（Last-Modified 2026-06-30）＝「ホットヨガ・マシンピラティス 体験料 ¥1,100（税込）」・「初回体験はお一人様一回限り」。/area/matsudo/（北小金）・/area/urawa/（北浦和）のカード trial「体験レッスンあり（料金・空き状況は公式サイト参照）」→「体験レッスン 1,100円（税込・…・2026年12月7日 公式料金ページで確認）」。松戸の比較表・CTA の「無料（料金を掲載している5社）」→ 6社のうち5社が無料・ルキナ 1,100円、浦和の体験料まとめにルキナを追加。月額（北小金 9,735/14,135・北浦和 10,450/13,750）は公式と一致。sitemap 2行 12-07（next build 直接）
+- precheck ✅ 606頁・計測リンク deploy html 4,356→4,356・functions/api 4本保全・/api/contact 400・本番 ?cb= で新値あり・旧表記 0（push 09:21 → 09:25 反映）。Indexing 枠切れ（55/55）→ sitemap 再送
+- trust-audit 12/7: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
