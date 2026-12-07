@@ -1868,3 +1868,12 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 内部リンク: kintore・frequency・over-40 の本文に1行。sitemap は手で2行追加＋over-40 を 12-07・next build 直接（EXIT0・約1分）
 - precheck ✅ 608頁・trust-audit（check_page を out に適用）新規2頁・リンク追加3頁 指摘0・計測リンク deploy html 455→455ファイル・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400（push 後 約1分で反映）
 - queue（pique-pilates）の空欄0＝作れる語0
+
+### 2026-12-08 深夜02時 kwexp（拡張ルーチン・競合 paddle-gym.com の queue 初作成）: /articles/ 1本 source 351fa78c / deploy cf5fdd2896
+- 作成（既存の記事型＝content/articles/*.md・category benefits）: pilates-kokansetsu（ピラティス 股関節 576）
+- 出典（12/8 確認）: PubMed＝Bertoli 2018（平均62歳女性14人・週3×12週・股関節屈曲/伸展トルク上昇・比較群なし）・Bajčetić 2026（成人女性12研究・長座体前屈 SMD 0.69）・Kwok 2025（慢性腰痛40人・1回の直後変化）・Lim 2023（クラムシェル 股関節角度と中殿筋）・Levine 2009（THA/TKA 38人・後ろ向き予備報告・後方アプローチの制限は執刀医が決める）／日本整形外科学会「変形性股関節症」（水中歩行・水泳 週2,3回・運動療法は慎重に始めて徐々に）。自サイト値＝site-survey（理学療法士・医療系 23/211=11%）
+- 効果は断定しない（可動域・痛みの改善は「言い切れる根拠なし」）。変形性股関節症・人工股関節は主治医相談を明記
+- 内部リンク: juunansei・single-leg-circle-method・rehabilitation の本文に1行。sitemap は手で1行追加＋3行 12-08・next build 直接（EXIT0・約1分）
+- precheck ✅ 609頁・trust-audit（check_page を out に適用・out/ は上書きせず）新規1頁・リンク追加3頁 指摘0・計測リンク deploy html 455→455ファイル・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400（push 02:05 → 約1〜2分で反映）
+- queue（paddle-gym）の空欄0＝作れる語0
+- 気づき（未対応・範囲外）: pilates-for-seniors の「60代から始めた人の声」（出典なしの利用者の声4件）＝ライティング基準 §9.1-3 に当たる可能性
