@@ -1860,3 +1860,11 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 訂正: GRANLAB「月額8,500円〜・エリア最安」→月4回10,450円、Rintosull「見学会参加で特別価格」→無料体験会・「業界最安級」削除・空港通り駅徒歩11分→国道193号線沿い（公式は車アクセス）、La pilates「1回9,000円〜／体験3,000円」→月2回22,000円〜／90分3,000円（通常14,000円）、FAQ相場・無料体験・持ち物、相場表、予算別、注意点「空港通り駅に集中」→駅/車の別
 - カニバリ: 丸の内 早見表の上に「大手町駅基準は /area/otemachi/」の🔀ボックス。BDC 表参道は BdcStore に areaNote（任意・未設定の店では何も出さない＝この1頁のみ）を追加し h1 直下に「表参道の比較は /area/omotesando/」。伊丹⇔阪急伊丹・飯田橋⇔神楽坂は双方向の🔀ボックスが既にあり変更なし。大手町→丸の内・表参道→BDC表参道も本文に導線あり
 - sitemap 3行 12-07（手で・next build 直接）。precheck ✅ 606頁・計測リンク deploy html 4,053→4,053・functions/api 4本保全・/api/contact 400・本番 ?cb= 3頁とも新表記あり・高松の「8,500」0件（push 16:09 → 16:10 反映）
+
+### 2026-12-07 20時 kwexp（拡張ルーチン・競合 pique-pilates.jp の queue 3回目）: /articles/ 2本 source 006bb4b9 / deploy 271844d3cc
+- 作成（02/04時の回と同じ記事型＝content/articles/*.md）: pilates-gym-heiyou（ジム 併用 56）・pilates-30dai（30代 16）
+- 出典（12/7 確認）: 厚労省「令和7年 国民健康・栄養調査結果の概要」図11（運動習慣者 30代 男20.6%・女9.7%＝男女とも最低・n 63/93。値は PDF の bbox で列を対応づけて読んだ）／厚労省ガイド2023 成人版／Vitor 2026（3.0〜3.7 METs→50分=約2.5〜3.1メッツ・時＝当サイト試算と明記）／Dee Pilates 公式（Dee GYM 横断利用・月1回9,900〜月8回52,800）・ELEMENT /pilates/（全日通い放題55,000円〜の契約者限定でパーソナルトレーニング月2回）・1to1 公式（マシンピラティス×ゆるトレ・40分6,600/60分9,900/80分13,200）／site-survey.ts
+- skip: ストレッチ 違い（juunansei と重複）・ブライダル・眠い・太ってる（一次情報なし。リフォーマーの体重上限は Balanced Body 公式に記載なし）。gsc-queue: レッスン 比較・ランキング＝/brands/ 等で答えている
+- 内部リンク: kintore・frequency・over-40 の本文に1行。sitemap は手で2行追加＋over-40 を 12-07・next build 直接（EXIT0・約1分）
+- precheck ✅ 608頁・trust-audit（check_page を out に適用）新規2頁・リンク追加3頁 指摘0・計測リンク deploy html 455→455ファイル・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400（push 後 約1分で反映）
+- queue（pique-pilates）の空欄0＝作れる語0
