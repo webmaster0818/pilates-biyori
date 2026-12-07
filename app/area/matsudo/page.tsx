@@ -209,7 +209,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=Q113418.1.21564097.U1357808',
     image: '/images/studios/lucina.webp',
     price: 'マシンピラティス 月4回 9,735円／月8回 14,135円（税込）',
-    trial: '体験レッスンあり（料金・空き状況は公式サイト参照）',
+    trial: '体験レッスン 1,100円（税込・ホットヨガ／マシンピラティス・初回1回限り・2026年12月7日 公式料金ページで確認）',
     features: ['コラーゲントリートメントランプ', 'マシンピラティス（リフォーマー）', 'ホットヨガ併設', '女性専用'],
     description: 'エステでも使われるコラーゲントリートメントランプを設置した女性専用スタジオです。リフォーマーを使ったマシンピラティスのグループレッスンとホットヨガを提供しています。松戸市内の北小金駅前です。JR常磐線北小金駅南口から徒歩3分です。',
     access: 'JR常磐線北小金駅南口から徒歩3分',
@@ -377,7 +377,7 @@ export default function MatsudoPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料（料金を掲載している5社）</td>
+                    <td className="px-4 py-3">無料が5社・ルキナ 北小金店は1,100円（税込）（料金を掲載している6社）</td>
                   </tr>
                 </tbody>
               </table>
@@ -676,7 +676,7 @@ export default function MatsudoPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスンは無料（料金を掲載している5社）です。<br />
+              初回限定の体験レッスンは、料金を掲載している6社のうち5社が無料、ルキナ 北小金店が1,100円（税込）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

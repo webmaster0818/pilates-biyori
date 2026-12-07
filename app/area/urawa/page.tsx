@@ -202,7 +202,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=Q113418.1.21564097.U1357808',
     image: '/images/studios/lucina.webp',
     price: 'マシンピラティス 月4回 10,450円／月8回 13,750円（税込）',
-    trial: '体験レッスンあり（料金・空き状況は公式サイト参照）',
+    trial: '体験レッスン 1,100円（税込・ホットヨガ／マシンピラティス・初回1回限り・2026年12月7日 公式料金ページで確認）',
     features: ['コラーゲントリートメントランプ', 'マシンピラティス（リフォーマー）', 'ホットヨガ併設', '女性専用'],
     description: 'エステでも使われるコラーゲントリートメントランプを設置した女性専用スタジオです。リフォーマーを使ったマシンピラティスのグループレッスンとホットヨガを提供しています。浦和エリアの北浦和駅前です。JR京浜東北線北浦和駅西口から徒歩1分です。',
     access: 'JR京浜東北線北浦和駅西口から徒歩1分',
@@ -598,7 +598,7 @@ export default function UrawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 浦和スタジオが「グループ体験 1,000円」、ピラティスK 浦和PARCO店が「体験レッスン 0円」、the SILK 浦和店が「体験レッスン 無料」、CLUB PILATES 浦和店が「体験レッスン 無料（30分イントロクラス）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 浦和スタジオが「グループ体験 1,000円」、ピラティスK 浦和PARCO店が「体験レッスン 0円」、the SILK 浦和店が「体験レッスン 無料」、CLUB PILATES 浦和店が「体験レッスン 無料（30分イントロクラス）」、ルキナ 北浦和店が「体験レッスン 1,100円（税込）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
