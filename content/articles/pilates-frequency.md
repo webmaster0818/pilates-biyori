@@ -329,6 +329,9 @@ relatedArticles:
 まずは**週2回から始めてみてください。**
 
 
+ジムと併用する場合の週の組み合わせ方は[ピラティスとジムは併用できる？](/articles/pilates-gym-heiyou/)、30代で始める場合の週の運動量の目安は[30代のピラティス](/articles/pilates-30dai/)をご覧ください。
+
+
 通い始めの筋肉痛との付き合い方は、[ピラティスで筋肉痛になる？](/articles/pilates-kinnikutsu/)でご説明しています。
 
 ---
