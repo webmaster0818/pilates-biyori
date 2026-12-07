@@ -107,6 +107,12 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
             </span>
           </h1>
 
+          {store.areaNote && (
+            <p className="border border-warm-300 bg-warm-50 px-4 py-3 text-sm text-warm-800 leading-relaxed mb-6">
+              🔀 {store.areaNote}<Link href={`/area/${store.areaSlug}/`} className="underline decoration-warm-400 hover:text-warm-900 font-medium">{store.areaLabel}のピラティス比較</Link>をご覧ください。
+            </p>
+          )}
+
           {store.quickAnswer && store.quickAnswer.length > 0 && (
             <section className="bg-white border-l-4 border-warm-700 border-y border-r border-warm-200 p-5 mb-6" aria-label={`${store.storeName}の要点`}>
               <h2 className="text-base font-medium text-warm-900 mb-3">{store.storeName}の要点（結論）</h2>

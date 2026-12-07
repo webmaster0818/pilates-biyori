@@ -25,10 +25,10 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '月4回 8,800円（税込）',
-    trial: '見学会参加で特別価格あり',
-    features: ['LAVA運営', '業界最安級', '通い放題あり', '全国相互利用'],
-    description: 'ホットヨガ大手LAVAが運営するマシンピラティス専門スタジオです。業界最安値レベルの料金設定で、初心者から上級者まで豊富なプログラムを提供しています。ハローズ仏生山店1Fで買い物ついでに通える利便性です。全国のRintosull・LAVA店舗で相互利用可能です。',
-    access: '琴電琴平線「空港通り駅」徒歩11分・国道193号線沿い',
+    trial: '無料体験会（公式の店舗ページ・2026年12月7日確認）',
+    features: ['LAVA運営', '女性専用', '通い放題あり', '無料駐車場'],
+    description: 'ホットヨガ大手LAVAが運営するマシンピラティス専門スタジオです（公式の店舗ページで「女性専用」）。ハローズ仏生山店の敷地内（国道193号線沿い）にあり、無料駐車場があります。プレミアム フリー・フルタイムはRintosull・LAVAなど系列ブランドの全店を利用できます。キャッシュレス専用の店舗です（公式 2026年12月7日確認）。',
+    access: '国道193号線沿い・ハローズ仏生山店の敷地内（無料駐車場あり・公式の店舗ページ）',
     address: '香川県高松市仏生山町甲1319-1 ハローズ仏生山店 1F',
     popularPlan: {
       name: '４・フルタイム（月4回）',
@@ -39,7 +39,7 @@ const studios = [
       '４・フルタイム（月4回 8,800円）',
       'ライト・フルタイム（13,800円）',
       'プレミアム フリー・フルタイム（16,800円）',
-      '見学会当日入会で入会金・登録金0円',
+      '別途 運営管理費 月680円（税込・公式の店舗ページ）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
@@ -47,59 +47,59 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
-      facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'シャワー'],
+      hours: '月〜金 8:40〜22:00・土祝 7:30〜18:30（公式 2026年12月7日確認）',
+      closed: '毎週日曜・第4木曜',
+      facilities: ['リフォーマーマシン', '更衣室', '鍵付きロッカー', 'パウダースペース'],
     },
   },
   {
     name: 'GRANLAB（グランラボ）高松丸の内',
     image: '/images/studios/granlab-takamatsu.webp',
-    price: '月額 8,500円〜',
-    trial: '体験レッスン 0円',
-    features: ['片原町駅徒歩1分', '地域最大級', '体験0円', 'エリア最安'],
-    description: '2025年6月オープンの地域最大級マシンピラティススタジオです。ことでん片原町駅徒歩1分の好立地です。エリア最安値の月8,500円〜で、30分・50分の2パターンのプログラムを用意しています。シャワールーム・水素水サーバー・プロテインサーバー完備です。',
-    access: 'ことでん「片原町駅」徒歩1分・駐車場完備',
-    address: '香川県高松市丸の内（詳細は公式サイトでご確認ください）',
+    price: '月4回 10,450円（税込）',
+    trial: '初回体験 無料（約60分）',
+    features: ['片原町駅徒歩1分', '男性も利用可', '体験無料', '30分・50分'],
+    description: '高松市丸の内12-3のマシンピラティススタジオ「GRANLAB Pilates」です。通常のレッスンは50分（基礎）と30分（集中）の2種類で、初回体験はカウンセリングを含めて約60分・無料です。公式FAQで男性も利用できると案内されています。月4回 10,450円・通い放題フル 14,850円（税込・公式 2026年12月7日確認）です。',
+    access: 'ことでん「片原町駅」徒歩1分（同じ住所のGRANLAB AIフィットネス公式の店舗案内）',
+    address: '香川県高松市丸の内12-3',
     popularPlan: {
-      name: '通い放題プラン',
-      description: 'マシンピラティスが通い放題です。30分・50分のプログラムから選択です。',
-      price: '月額 8,500円〜（税込）',
+      name: '通い放題フルプラン',
+      description: '全営業日のどの時間帯でも1日2レッスンまで通い放題のプランです（公式）。',
+      price: '月額 14,850円（税込）',
     },
     options: [
-      '通い放題プラン（8,500円〜）',
-      '体験レッスン（0円）',
-      'インドアゴルフ・AIフィットネス併設',
-      '駐車場完備',
+      '月4回プラン 10,450円（税込）',
+      '通い放題フルプラン 14,850円（税込）',
+      '初回体験 無料（約60分）',
+      'フィットネス追加 +3,980円（税込）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['ダイエット', '体幹強化', 'ボディメイク', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
-      facilities: ['リフォーマー', 'シャワールーム', '水素水サーバー', 'プロテインサーバー'],
+      hours: '7:00〜22:00（公式FAQ）',
+      closed: '公式に記載なし',
+      facilities: ['リフォーマー', '水素水サーバー'],
     },
   },
   {
     name: 'La pilates（ラピラティス）高松店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp',
-    price: '1回 9,000円〜',
-    trial: '体験レッスン 3,000円',
+    price: '月2回 22,000円〜（税込）',
+    trial: '90分お試し体験 3,000円（税込・通常14,000円・初回限定）',
     features: ['女性専用', '整体×ピラティス', '理学療法士監修', 'ウェア無料'],
     description: '整体とマシンピラティスを融合した女性専用パーソナルスタジオです。理学療法士が監修するオリジナルプログラムで、美脚骨ピラティス・猫背骨ピラティスなど目的別メニューを提供しています。ウェアレンタル無料で手ぶらで通えます。',
-    access: 'サン・フラワー通り沿い・無料駐車場あり',
-    address: '香川県高松市今里町（詳細は公式サイトでご確認ください）',
+    access: '最寄り駅 栗林駅・サンフラワー通り沿い・敷地内に駐車場あり（公式の店舗ページ）',
+    address: '香川県高松市今里町1-8-12',
     popularPlan: {
-      name: 'パーソナルレッスン',
-      description: '整体×マシンピラティスのパーソナルレッスンです。理学療法士監修プログラムです。',
-      price: '1回 9,000円〜（税込）',
+      name: 'サブスク 月4回コース',
+      description: '整体×マシンピラティスのパーソナルレッスンです（1回あたり10,000円）。',
+      price: '月額 40,000円（税込）',
     },
     options: [
-      '体験レッスン（3,000円）',
-      'パーソナルレッスン（9,000円〜/回）',
+      '90分お試し体験 3,000円（通常14,000円）',
+      'サブスク 月1回 12,000円／月2回 22,000円／月4回 40,000円／月6回 54,000円（税込）',
       'ウェアレンタル無料',
       '無料駐車場あり',
     ],
@@ -188,7 +188,7 @@ const faqs = [
   },
   {
     question: '高松のピラティスの料金相場は？',
-    answer: 'グループ月4回で4,600円〜、通い放題で8,500円〜、パーソナルで14,800円〜です。d.branchが月4回4,600円で最もリーズナブルです。',
+    answer: '公式で確認できたマシンピラティスの月4回は、グループが Rintosull 高松店 8,800円・GRANLAB Pilates 10,450円、パーソナルが DEP 高松店 28,800円・La pilates 高松店 40,000円です（税込・2026年12月7日確認）。通い放題は GRANLAB のフルプラン 14,850円・Rintosull のライト・フルタイム 13,800円です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -200,7 +200,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。La pilatesはウェアレンタル無料で手ぶらで参加可能です。GRANLABは体験0円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。Rintosull 高松店の無料体験会は公式で「手ぶらでOK」と案内されています。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -212,7 +212,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'GRANLABは体験0円です。d.branchは体験500円です。DEPは初回体験（90〜120分）が2,980円（税込・LINE予約限定）です。Rintosullは見学会で特別価格があります。',
+    answer: 'GRANLAB Pilates（初回体験 約60分）と Rintosull 高松店（無料体験会）が無料です。DEP 高松店は初回体験（90〜120分）が2,980円（税込・通常9,900円・LINE予約限定）、La pilates 高松店は90分のお試し体験が3,000円（税込・通常14,000円）です（各公式・2026年12月7日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -235,7 +235,7 @@ export default function TakamatsuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月07日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス高松おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -255,6 +255,8 @@ export default function TakamatsuPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-6 bg-white" id="by-price"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">高松のピラティス料金早見表｜月額・体験・アクセス</h2><p className="text-warm-700 leading-relaxed mb-4 text-sm"><strong>高松のマシンピラティスの月4回は Rintosull 高松店 8,800円・GRANLAB Pilates 10,450円</strong>（グループ・税込）。体験が無料なのはこの2店で、マンツーマンのパーソナルは DEP 高松店（スタンダード月4回 28,800円）と La pilates 高松店（月4回 40,000円）です。駅から近いのは片原町駅徒歩1分の GRANLAB、ほかの3店は駐車場があり車で通いやすい立地です。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">GRANLAB Pilates（丸の内12-3）</td><td className="px-4 py-3">ことでん片原町駅 徒歩1分</td><td className="px-4 py-3">月4回 10,450円／通い放題フル 14,850円</td><td className="px-4 py-3">マシン（リフォーマー）・50分/30分・男性も可</td><td className="px-4 py-3">初回体験 無料（約60分）</td><td className="px-4 py-3">7:00〜22:00</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 高松店（仏生山町甲1319-1 ハローズ仏生山店1F）</td><td className="px-4 py-3">車：国道193号線沿い（無料駐車場）</td><td className="px-4 py-3">月4回 8,800円／ライト・フルタイム 13,800円／プレミアム 16,800円（別途 運営管理費 月680円）</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">月〜金 8:40〜22:00・土祝 7:30〜18:30／毎週日曜・第4木曜休み</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオDEP 高松店（松縄町1022-4 ビューティーリゾートアイリス2F）</td><td className="px-4 py-3">車：駐車スペース5台</td><td className="px-4 py-3">ライト月2回 14,800円／スタンダード月4回 28,800円／プレミアム月7回 47,600円（都度 1回 9,900円）</td><td className="px-4 py-3">マシンのパーソナル50分（初回90〜120分）</td><td className="px-4 py-3">初回 2,980円（通常9,900円・LINE予約限定）</td><td className="px-4 py-3">月火金 9:00〜20:00・水木土日 9:00〜19:00／12/29〜1/3休み</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">La pilates 高松店（今里町1-8-12）</td><td className="px-4 py-3">最寄り駅 栗林駅（徒歩分の記載なし）・敷地内に駐車場</td><td className="px-4 py-3">月2回 22,000円／月4回 40,000円／月6回 54,000円（1回あたり 9,000〜11,000円）</td><td className="px-4 py-3">整体×マシンのパーソナル・女性専用</td><td className="px-4 py-3">90分お試し 3,000円（通常14,000円・初回限定）</td><td className="px-4 py-3">9:00〜21:00（最終受付20:00）／年末年始休み</td></tr></tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">料金・体験・営業時間は各スタジオの公式サイトの表記です（2026年12月7日確認・税込）。確認元: <a href="https://granlab.info/" target="_blank" rel="noopener" className="underline">GRANLAB Pilates</a>（片原町駅徒歩1分は<a href="https://granlab.jp/fitness/" target="_blank" rel="noopener" className="underline">同じ住所のGRANLAB AIフィットネスの店舗案内</a>）／<a href="https://rintosull.jp/shop/kagawa/takamatsu/" target="_blank" rel="noopener" className="underline">Rintosull 高松店</a>／<a href="https://dep-pilates.com/shop/shikoku/takamatsu/" target="_blank" rel="noopener" className="underline">DEP 高松店</a>・<a href="https://dep-pilates.com/price/" target="_blank" rel="noopener" className="underline">DEP 料金</a>（高松店は料金エリアA）／<a href="https://la-pilates.jp/studio/takamatsu/" target="_blank" rel="noopener" className="underline">La pilates 高松店</a>。d.branch studio は公式サイトを確認できなかったため、表に入れていません（下のカードの値は以前の掲載情報です）。</p></div></section>
 
         <TableOfContents areaName="高松" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -329,15 +331,15 @@ export default function TakamatsuPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">4,600円〜14,800円</td>
+                    <td className="px-4 py-3">8,800円（Rintosull）〜10,450円（GRANLAB）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 4,600円〜14,800円</td>
+                    <td className="px-4 py-3">月4回 28,800円（DEP）〜40,000円（La pilates）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">500円〜3,000円</td>
+                    <td className="px-4 py-3">0円（GRANLAB・Rintosull）〜3,000円（La pilates）</td>
                   </tr>
                 </tbody>
               </table>
@@ -356,9 +358,9 @@ export default function TakamatsuPage() {
             </h2>
             <div className="space-y-6">
               <div className="bg-white rounded-lg p-6 border border-warm-200">
-                <h3 className="text-lg font-bold text-warm-900 mb-3">琴電琴平線「空港通り駅」からのアクセスを事前確認</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-3">駅から通うか車で通うかを先に決める</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  高松エリアのスタジオは空港通り駅周辺に集中していますが、出口や改札によって徒歩時間が変わります。初回訪問時は余裕を持って10分前に到着できるよう、事前にルートをご確認ください。空港通り駅は複数路線が乗り入れるため、利用路線によって最適な出口が異なります。
+                  駅から歩いて通えるのは、ことでん片原町駅徒歩1分の GRANLAB Pilates です。Rintosull 高松店（ハローズ仏生山店の敷地内・無料駐車場）、DEP 高松店（駐車スペース5台）、La pilates 高松店（敷地内に駐車場）は車で通いやすい立地です（各公式・2026年12月7日確認）。初回は余裕を持って到着できるよう、事前にルートをご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -434,8 +436,8 @@ export default function TakamatsuPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• d.branch studio（ディ・ブランチ スタジオ）（月4回 4,600円）</li>
-                  <li className="text-warm-700">• GRANLAB（グランラボ）高松丸の内（月額 8,500円〜）</li>
                   <li className="text-warm-700">• Rintosull（リントスル）高松店（月4回 8,800円）</li>
+                  <li className="text-warm-700">• GRANLAB Pilates 高松丸の内（月4回 10,450円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -444,6 +446,7 @@ export default function TakamatsuPage() {
                   女性だけの安心空間です。
                 </p>
                 <ul className="space-y-2 text-sm">
+                  <li className="text-warm-700">• Rintosull（リントスル）高松店</li>
                   <li className="text-warm-700">• La pilates（ラピラティス）高松店</li>
                 </ul>
               </div>
@@ -498,8 +501,8 @@ export default function TakamatsuPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• d.branch studio（月4回 4,600円）</li>
-                  <li>• GRANLAB 高松丸の内（月額 8,500円〜）</li>
                   <li>• Rintosull 高松店（月4回 8,800円）</li>
+                  <li>• GRANLAB Pilates 高松丸の内（月4回 10,450円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -549,7 +552,7 @@ export default function TakamatsuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  高松の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は8,800円（Rintosull高松店・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  高松の掲載店のうち、公式サイトで料金を確認できたグループ月4回は Rintosull 高松店 8,800円・GRANLAB Pilates 10,450円です（税込・2026年12月7日確認）。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -558,7 +561,7 @@ export default function TakamatsuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、GRANLAB（グランラボ）高松丸の内が「体験レッスン 0円」、La pilates（ラピラティス）高松店が「体験レッスン 3,000円」、ピラティススタジオDEP 高松店が「初回体験 2,980円（税込・通常9,900円・LINE予約限定）」、d.branch studio（ディ・ブランチ スタジオ）が「体験レッスン 500円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、GRANLAB Pilates 高松丸の内が「初回体験 無料」、Rintosull 高松店が「無料体験会」、La pilates（ラピラティス）高松店が「90分お試し体験 3,000円（通常14,000円）」、ピラティススタジオDEP 高松店が「初回体験 2,980円（税込・通常9,900円・LINE予約限定）」、d.branch studio（ディ・ブランチ スタジオ）が「体験レッスン 500円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
