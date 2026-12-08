@@ -1877,3 +1877,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - precheck ✅ 609頁・trust-audit（check_page を out に適用・out/ は上書きせず）新規1頁・リンク追加3頁 指摘0・計測リンク deploy html 455→455ファイル・functions/api 4本保全・本番 200/h1・sitemap 掲載・/api/contact 400（push 02:05 → 約1〜2分で反映）
 - queue（paddle-gym）の空欄0＝作れる語0
 - 気づき（未対応・範囲外）: pilates-for-seniors の「60代から始めた人の声」（出典なしの利用者の声4件）＝ライティング基準 §9.1-3 に当たる可能性
+
+### 2026-12-08 ①朝ルーチン: 我孫子エリア頁 3店を公式と照合（source d5ef12b5 / deploy 9ef168a700）
+- BREST（12/8 09:1x 公式直・7店 /studio/{hongo-sanchome,daikanyama,futakotamagawa,chigasaki,sagamiono,awaji,gofukumachi}/）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了/締切/定員表記 0。/news/ 最新 12/6 → カードは戻さない
+- 三軒茶屋（今日は変更なし・既定案「外す」は明日実行予定）: pilates K 公式 /studio 108店・URBAN CLASSIC /pilates-studio/ 102店とも三軒茶屋なし（12/8）。**CALDO は公式あり**＝hotyoga-caldo.com/sangenjaya/「ホットヨガスタジオ カルド三軒茶屋店」世田谷区太子堂2-16-5 さいとうビル2F・三軒茶屋駅北口A徒歩1分・女性専用・予約不要・月会費 9,790〜19,800円（マシンピラティスはプレミアム/プラチナ・1日1本）。「公式なし」の前提が違うため、CALDO を外すかは再判断を依頼（カードの「近隣」「料金は店舗にお問い合わせ」も公式と食い違う）
+- 我孫子（sitemap lastmod 10/16＝最古群）: Pilates Mee（m-pilates.com/shop/chiba/abiko/）本町1-3-13 F・Tour302・徒歩3分・体験0円・セミ 11,000/19,800/37,500・パーソナル 22,000/39,600/70,400／pilates K（pilates-k.jp/studio/chiba-ken/abiko・一覧の県 slug は chiba-ken）13,420/16,170・体験0円・施設維持費825円・駐車場あり／REGUTS（reguts-pilates-abiko.com）30分体験2,000円（通常5,500）・30分月4回19,800・50分月4回30,800・我孫子4-1-11 3階＝カードの値は全一致。各カードに trialSource（公式店舗ページ・12/8）、FAQ「いくらから」「体験無料」の2問を一般論→掲載3店の公式値に。sitemap 12-08
+- precheck ✅・表示テキスト変化 1頁のみ・計測リンク deploy html 4,029→4,029・functions/api 4本保全・本番 ?cb= 新表記14・旧表記0（push 09:27 → 09:41 反映）。Indexing 枠切れ（55/55）→ sitemap 再送
+- trust-audit 12/8: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
