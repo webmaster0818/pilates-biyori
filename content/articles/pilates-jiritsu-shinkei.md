@@ -64,6 +64,8 @@ faq:
 
 毎日の小さな変化は[ピラティスを続けた効果](/articles/pilates-daily-effect/)も参考にしてください。
 
+参考：[セロトニンを自然に高める10の方法：サプリメントとライフスタイルのヒント｜Naturecan](https://www.naturecan.jp/blogs/education/10-ways-to-increase-serotonin)
+
 ---
 
 ## 体験レッスンのご案内

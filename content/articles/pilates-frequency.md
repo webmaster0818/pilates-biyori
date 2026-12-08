@@ -334,6 +334,8 @@ relatedArticles:
 
 通い始めの筋肉痛との付き合い方は、[ピラティスで筋肉痛になる？](/articles/pilates-kinnikutsu/)でご説明しています。
 
+参考：[筋トレマスターガイド：ジムは週何回が理想？食事と栄養、そして休養の大切さも徹底解説！｜Naturecan Fitness](https://www.naturecan-fitness.jp/blogs/education/workout-complete-guide)
+
 ---
 
 **体験レッスンを予約しよう**
