@@ -1884,3 +1884,4 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 我孫子（sitemap lastmod 10/16＝最古群）: Pilates Mee（m-pilates.com/shop/chiba/abiko/）本町1-3-13 F・Tour302・徒歩3分・体験0円・セミ 11,000/19,800/37,500・パーソナル 22,000/39,600/70,400／pilates K（pilates-k.jp/studio/chiba-ken/abiko・一覧の県 slug は chiba-ken）13,420/16,170・体験0円・施設維持費825円・駐車場あり／REGUTS（reguts-pilates-abiko.com）30分体験2,000円（通常5,500）・30分月4回19,800・50分月4回30,800・我孫子4-1-11 3階＝カードの値は全一致。各カードに trialSource（公式店舗ページ・12/8）、FAQ「いくらから」「体験無料」の2問を一般論→掲載3店の公式値に。sitemap 12-08
 - precheck ✅・表示テキスト変化 1頁のみ・計測リンク deploy html 4,029→4,029・functions/api 4本保全・本番 ?cb= 新表記14・旧表記0（push 09:27 → 09:41 反映）。Indexing 枠切れ（55/55）→ sitemap 再送
 - trust-audit 12/8: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+- 12/8 Naturecan 相互リンク：pilates-jiritsu-shinkei・pilates-frequency の末尾に「参考：」dofollow リンク（先方は pilates-suimin・pilates-hie-mukumi へリンク予定）。deploy 567cd9a346
