@@ -1885,3 +1885,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - precheck ✅・表示テキスト変化 1頁のみ・計測リンク deploy html 4,029→4,029・functions/api 4本保全・本番 ?cb= 新表記14・旧表記0（push 09:27 → 09:41 反映）。Indexing 枠切れ（55/55）→ sitemap 再送
 - trust-audit 12/8: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
 - 12/8 Naturecan 相互リンク：pilates-jiritsu-shinkei・pilates-frequency の末尾に「参考：」dofollow リンク（先方は pilates-suimin・pilates-hie-mukumi へリンク予定）。deploy 567cd9a346
+
+### 2026-12-09 ①朝ルーチン: 三軒茶屋 近隣カード2件を外す（12→10選）・吉祥寺に YUZU 吉祥寺店（8→9選）・BREST 継続（src 6ae199e7 / deploy ebe5392845）
+- 三軒茶屋（既定案の実行）: 公式一覧 12/9 で pilates-k.jp/studio（東京の店舗に三軒茶屋なし）・urbanclassic.jp/pilates-studio/（102店・三軒茶屋なし）を確認→「ピラティスK 三軒茶屋（近隣）」「URBAN CLASSIC PILATES 三軒茶屋（近隣）」カードを削除。h1/本文/まとめ 12選→10選、FAQ（マシン専門・料金・パーソナル/グループ）、目的別・予算別リスト、選び方本文、まとめの「9,680円〜」「予約不要」を連動。グループ相場は zen place（公式 priceRange 10,450円〜・/studios/pilates-sancha）・CLUB PILATES 三軒茶屋（EFT4 13,090円・12/9）で「10,450円〜13,090円」、予算箱 〜12,000→〜14,000円。CALDO は判断待ちのため触らず
+- 吉祥寺: YUZU 吉祥寺店（yuzu-pilates.com/studios/kichijoji/・12/9）＝武蔵野市吉祥寺本町1-4-11 ライオンズステーションプラザ吉祥寺901・徒歩1分・8:15〜21:45（定休の記載なし）・体験500円（30分＋説明で約60分）・月4 31,200／月6 43,200／月2 16,800（3ヶ月継続後）・入会金22,000（体験当日無料）・レンタル 500/100円。officialUrl＝公式店舗ページ・dofollow（相互リンク了承 12/8 メール）・写真なし。trial に入会金無料を入れない（AreaConclusion 対策）
+- 計測リンク deploy html 4,317→4,311（−6＝外した2カードの afi-b click/lead・felmat click のみ）・表示テキスト変化2頁のみ・precheck ✅ 609頁・functions/api 4本保全。本番 push 09:21 → 09:30 反映。Indexing 429 → sitemap 再送
+- 浜田山・永福町・武蔵小金井（頁は作らない・公式12/9）: 浜田山＝YUZU・zen place 浜田山・ピラティスミラー 浜田山・COCOLANCE 浜田山店（一覧）で4件以上／永福町＝YUZU・ピラティスミラー 永福町・COCOLANCE 永福町店で3件／武蔵小金井＝YUZU・CLUB PILATES 武蔵小金井・WELL PILATES 武蔵小金井店で3件
+- BREST（12/9 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（alt「モニター会員募集」・Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/6 → 変更なし
