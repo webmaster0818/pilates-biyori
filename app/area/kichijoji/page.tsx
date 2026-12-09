@@ -246,6 +246,36 @@ const studios = [
       facilities: ['リフォーマー'],
     },
   },
+  {
+    // 2026-12-09 追加（掲載依頼・相互リンク了承済み 12/8 メール）。値はすべて公式の吉祥寺店ページ https://yuzu-pilates.com/studios/kichijoji/ （2026-12-09 確認）。アフィリエイトリンク無し・写真なし
+    name: 'パーソナルマシンピラティスYUZU 吉祥寺店',
+    officialUrl: 'https://yuzu-pilates.com/studios/kichijoji/',
+    dofollow: true, // 相互リンク（先方了承済み・2026-12-08 メール）
+    trialSource: { url: 'https://yuzu-pilates.com/studios/kichijoji/', checkedAt: '2026-12-09' },
+    price: '月4プラン 31,200円（税込・1回あたり7,800円）',
+    priceList: ['体験予約 500円（税込）', 'サブスクプラン：月4プラン 31,200円（1回あたり7,800円）／月6プラン 43,200円（1回あたり7,200円）（税込）', '月2プラン 16,800円（税込・1回あたり8,400円）※月4・月6プランのいずれかで3ヶ月継続後に利用可能'],
+    trial: '体験レッスン 500円（税込・マシンピラティス30分＋カウンセリング等で約60分）／2026-12-09公式確認',
+    features: ['パーソナル（マンツーマン）', '完全個室', 'マシンピラティス', '吉祥寺駅 徒歩1分'],
+    description: '吉祥寺駅から徒歩1分の、完全個室のパーソナルマシンピラティススタジオです。公式の店舗ページでは、インストラクターがマンツーマンで身体の状態や悩みを確認し、一人ひとりに合わせたレッスンを行うと案内されています。料金はサブスクプランの月4プラン31,200円・月6プラン43,200円（税込）で、体験レッスンは500円（税込）です（公式の店舗ページ 2026年12月9日確認）。',
+    access: '吉祥寺駅 徒歩1分（中央改札から北口方面）',
+    address: '〒180-0004 東京都武蔵野市吉祥寺本町1-4-11 ライオンズステーションプラザ吉祥寺 901',
+    popularPlan: {
+      name: '月4プラン',
+      description: '完全個室のパーソナルマシンピラティスを月4回受けられるサブスクプランです（有効期限は当月初〜当月末）。',
+      price: '月4回 31,200円（税込・1回あたり7,800円）',
+    },
+    options: [
+      '入会金 22,000円（税込）※体験当日の入会に限り無料',
+      'レンタル：ウェア上下・ブラトップ 500円／靴下 100円（税込・1回）',
+      '靴下の販売 550円（税込）',
+      '体験の予約はWebサイトからのみ（公式の店舗ページ）',
+    ],
+    basicInfo: {
+      hours: '8:15〜21:45',
+      closed: '公式の店舗ページに記載なし',
+      facilities: ['完全個室', 'ウォーターサーバー', 'レンタルウェア'],
+    },
+  },
 ]
 
 const faqs = [
@@ -259,7 +289,7 @@ const faqs = [
   },
   {
     question: '吉祥寺のピラティスの料金相場は？',
-    answer: '当サイト掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（zen place pilates 吉祥寺スタジオ（マット）・ピラティスK 吉祥寺店・the SILK 吉祥寺店・2026年10月確認）です。ピラティスミラーは月6回12,100円と割安です。パーソナルはSTUDIO IVYが月2回15,000円〜です。',
+    answer: '当サイト掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（zen place pilates 吉祥寺スタジオ（マット）・ピラティスK 吉祥寺店・the SILK 吉祥寺店・2026年10月確認）です。ピラティスミラーは月6回12,100円と割安です。パーソナルはSTUDIO IVYが月2回15,000円〜、YUZU 吉祥寺店が月4回31,200円（税込・2026年12月9日確認）です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -306,9 +336,9 @@ export default function KichijojiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月09日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス吉祥寺おすすめ8選<br className="hidden md:block" />
+              ピラティス吉祥寺おすすめ9選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -333,7 +363,7 @@ export default function KichijojiPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、吉祥寺エリアでおすすめのピラティススタジオ8選をまとめました。
+              本ページでは、吉祥寺エリアでおすすめのピラティススタジオ9選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -372,7 +402,7 @@ export default function KichijojiPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              吉祥寺のおすすめピラティススタジオ8選
+              吉祥寺のおすすめピラティススタジオ9選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -525,6 +555,7 @@ export default function KichijojiPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• STUDIO IVY（月2回 15,000円〜）</li>
+                  <li className="text-warm-700">• YUZU 吉祥寺店（完全個室・月4回 31,200円）</li>
                 </ul>
               </div>
             </div>
@@ -592,6 +623,7 @@ export default function KichijojiPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• STUDIO IVY（15,000円〜/月2回）</li>
+                  <li>• YUZU 吉祥寺店（31,200円/月4回）</li>
                 </ul>
               </div>
             </div>

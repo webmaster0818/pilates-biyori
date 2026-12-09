@@ -225,37 +225,6 @@ const studios = [
     },
   },
   {
-    name: 'ピラティスK 三軒茶屋（近隣）',
-    officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
-    image: '/images/studios/pilates-k.webp',
-    price: '月4回 11,220円〜',
-    trial: '体験レッスンあり',
-    features: ['女性専用', 'マシンピラティス', '月4回 11,220円〜', '三軒茶屋近隣'],
-    description: '女性専用のマシンピラティススタジオです。リフォーマーを使ったグループレッスンで、月4回11,220円〜とリーズナブルです。ボディメイクに特化したプログラムが充実しており、おしゃれなスタジオ空間でモチベーション高くトレーニングできます。',
-    access: '三軒茶屋駅から近隣エリア',
-    address: '東京都世田谷区（三軒茶屋近隣）',
-    popularPlan: {
-      name: '月4回プラン',
-      description: '女性専用マシンピラティスグループレッスンです。',
-      price: '月4回 11,220円〜（税込）',
-    },
-    options: [
-      '月4回プラン（11,220円〜）',
-      '月8回プラン（料金は店舗にお問い合わせ）',
-      '通い放題プラン（料金は店舗にお問い合わせ）',
-    ],
-    userProfile: {
-      ageRange: '20代〜40代が中心',
-      genderRatio: '女性100%（女性専用）',
-      purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '美容'],
-    },
-    basicInfo: {
-      hours: '店舗にお問い合わせください',
-      closed: '店舗にお問い合わせください',
-      facilities: ['ロッカー', 'リフォーマー完備', 'パウダールーム'],
-    },
-  },
-  {
     name: 'Rintosull 三軒茶屋（近隣）',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
@@ -283,36 +252,6 @@ const studios = [
       hours: '店舗にお問い合わせください',
       closed: '店舗にお問い合わせください',
       facilities: ['ロッカー', 'マシン完備', 'シャワー'],
-    },
-  },
-  {
-    name: 'URBAN CLASSIC PILATES 三軒茶屋（近隣）',
-    officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
-    image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 9,680円',
-    trial: '体験レッスンあり',
-    features: ['予約不要', '30分レッスン', '月4回 9,680円', '三軒茶屋近隣'],
-    description: '予約不要で通えるマシンピラティススタジオです。1回30分のレッスンで、忙しい方でも気軽にピラティスを続けられます。月4回9,680円とリーズナブルです。好きな時間にふらっと立ち寄れる手軽さが魅力です。',
-    access: '三軒茶屋駅から近隣エリア',
-    address: '東京都世田谷区（三軒茶屋近隣）',
-    popularPlan: {
-      name: '月4回プラン',
-      description: '予約不要で30分のマシンピラティスレッスンです。',
-      price: '月4回 9,680円（税込）',
-    },
-    options: [
-      '月4回プラン（9,680円）',
-      '月8回プラン（料金は店舗にお問い合わせ）',
-      '通い放題プラン（料金は店舗にお問い合わせ）',
-    ],
-    userProfile: {
-      ageRange: '20代〜40代が中心',
-      purpose: ['運動不足解消', '体幹強化', '姿勢改善', '気軽にトレーニング'],
-    },
-    basicInfo: {
-      hours: '店舗にお問い合わせください',
-      closed: '店舗にお問い合わせください',
-      facilities: ['ロッカー', 'マシン完備'],
     },
   },
   {
@@ -363,11 +302,11 @@ const faqs = [
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
-    answer: 'マットピラティスは自重を使ったエクササイズで、マシンピラティスは専用マシン（リフォーマーなど）を使ったトレーニングです。マシンは負荷を調整しやすく、初心者におすすめです。マットは場所を選ばず、自宅でも続けやすい点が特徴です。三軒茶屋ではzen place pilatesが両方に対応、CLUB PILATESやピラティスKがマシン専門です。',
+    answer: 'マットピラティスは自重を使ったエクササイズで、マシンピラティスは専用マシン（リフォーマーなど）を使ったトレーニングです。マシンは負荷を調整しやすく、初心者におすすめです。マットは場所を選ばず、自宅でも続けやすい点が特徴です。三軒茶屋ではzen place pilatesが両方に対応、CLUB PILATESがマシン専門です。',
   },
   {
     question: '三軒茶屋のピラティススタジオの料金相場は？',
-    answer: '三軒茶屋エリアのグループレッスン料金相場は、月4回で9,680円〜11,220円程度です。予約不要のURBAN CLASSIC PILATESは月4回9,680円です。パーソナルレッスンはELEMENTが月4回22,000円、lulutoが月3回29,700円〜です。ピラティスミラーのプライベート30分4,400円〜も人気です。体験レッスンは無料〜5,000円です（2026年12月5日 各公式で確認）。',
+    answer: '三軒茶屋エリアのグループレッスン料金は、zen place pilatesが月4回10,450円〜、CLUB PILATESが月4回13,090円です（2026年12月9日 各公式で確認）。パーソナルレッスンはELEMENTが月4回22,000円、lulutoが月3回29,700円〜です。ピラティスミラーのプライベート30分4,400円〜も人気です。体験レッスンは無料〜5,000円です（2026年12月5日 各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -395,7 +334,7 @@ const faqs = [
   },
   {
     question: 'パーソナルとグループ、どちらがおすすめですか？',
-    answer: 'それぞれに利点があります。パーソナルは一人ひとりに合わせた指導で効果が出やすく、短期間で結果を出したい方にはluluto、ELEMENT、STUDIO IVYがおすすめです。グループはzen place pilates、CLUB PILATES、ピラティスKで料金を抑えながら楽しく続けられます。まずは体験レッスンで両方を試すことをおすすめします。',
+    answer: 'それぞれに利点があります。パーソナルは一人ひとりに合わせた指導で効果が出やすく、短期間で結果を出したい方にはluluto、ELEMENT、STUDIO IVYがおすすめです。グループはzen place pilates、CLUB PILATESで料金を抑えながら楽しく続けられます。まずは体験レッスンで両方を試すことをおすすめします。',
   },
 ]
 
@@ -414,9 +353,9 @@ export default function SangenjayaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月09日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス三軒茶屋おすすめ12選<br className="hidden md:block" />
+              ピラティス三軒茶屋おすすめ10選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -441,7 +380,7 @@ export default function SangenjayaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、東急田園都市線・世田谷線「三軒茶屋駅」周辺でおすすめのピラティススタジオ12選をまとめました。三軒茶屋は渋谷まで田園都市線で2駅というアクセスの良さに加え、おしゃれなカフェや雑貨店が多い世田谷区の人気エリアです。駅近のスタジオから近隣エリアの大手スタジオまで幅広くご紹介します。
+              本ページでは、東急田園都市線・世田谷線「三軒茶屋駅」周辺でおすすめのピラティススタジオ10選をまとめました。三軒茶屋は渋谷まで田園都市線で2駅というアクセスの良さに加え、おしゃれなカフェや雑貨店が多い世田谷区の人気エリアです。駅近のスタジオから近隣エリアの大手スタジオまで幅広くご紹介します。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -485,7 +424,7 @@ export default function SangenjayaPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              三軒茶屋のおすすめピラティススタジオ12選
+              三軒茶屋のおすすめピラティススタジオ10選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -618,7 +557,6 @@ export default function SangenjayaPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• URBAN CLASSIC PILATES（月4回 9,680円）</li>
                   <li className="text-warm-700">• CLUB PILATES（月4回 13,090円）</li>
                   <li className="text-warm-700">• NATURAglam（1回 1,071円〜）</li>
                 </ul>
@@ -644,7 +582,6 @@ export default function SangenjayaPage() {
                   <li className="text-warm-700">• ピラティスミラー（プライベート30分 4,400円〜）</li>
                   <li className="text-warm-700">• NATURAglam（ヨガ&ピラティス）</li>
                   <li className="text-warm-700">• AGNIYOGA（ヨガ&ピラティス）</li>
-                  <li className="text-warm-700">• ピラティスK（月4回 11,220円〜）</li>
                 </ul>
               </div>
             </div>
@@ -682,16 +619,14 @@ export default function SangenjayaPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜12,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜14,000円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">グループ</p>
                 <p className="text-sm text-warm-600 mb-4">
                   グループレッスンが中心です。費用を抑えて始めたい方におすすめです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• zen place pilates（月4回 10,450円〜）</li>
-                  <li>• URBAN CLASSIC PILATES（月4回 9,680円）</li>
                   <li>• CLUB PILATES（月4回 13,090円）</li>
-                  <li>• ピラティスK（月4回 11,220円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -744,7 +679,7 @@ export default function SangenjayaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  三軒茶屋エリアの料金相場は、グループレッスン月4回で9,680円〜11,220円程度、パーソナルは月2回15,000円〜月4回38,400円です。無理なく継続できる予算を決めることをおすすめします。料金重視ならzen place pilatesの月4回10,450円〜やURBAN CLASSIC PILATESの月4回9,680円がおすすめです。
+                  三軒茶屋エリアの料金相場は、グループレッスン月4回で10,450円〜13,090円程度、パーソナルは月2回15,000円〜月4回38,400円です。無理なく継続できる予算を決めることをおすすめします。料金重視ならzen place pilatesの月4回10,450円〜がおすすめです。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -762,7 +697,7 @@ export default function SangenjayaPage() {
                   <h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  通いにくい場所にあるスタジオは、継続が難しくなります。三軒茶屋は東急田園都市線と世田谷線が利用でき、渋谷まで田園都市線で2駅という好アクセスです。おしゃれなカフェや雑貨店が並ぶ世田谷区の人気エリアなので、レッスン後のリフレッシュも楽しめます。URBAN CLASSIC PILATESのような予約不要のスタジオなら、さらに気軽に通えます。
+                  通いにくい場所にあるスタジオは、継続が難しくなります。三軒茶屋は東急田園都市線と世田谷線が利用でき、渋谷まで田園都市線で2駅という好アクセスです。おしゃれなカフェや雑貨店が並ぶ世田谷区の人気エリアなので、レッスン後のリフレッシュも楽しめます。
                 </p>
               </div>
             </div>
@@ -802,10 +737,10 @@ export default function SangenjayaPage() {
               まとめ
             </h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              本ページでは、三軒茶屋のおすすめピラティススタジオ12選をご紹介しました。
+              本ページでは、三軒茶屋のおすすめピラティススタジオ10選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              三軒茶屋は渋谷まで田園都市線で2駅という好立地ながら、おしゃれなカフェや雑貨店が並ぶ世田谷区の住みやすいエリアです。月4回9,680円〜のグループレッスンから、理学療法士監修のパーソナル、女性専用スタジオ、予約不要のスタジオまで、多彩な選択肢が揃っています。
+              三軒茶屋は渋谷まで田園都市線で2駅という好立地ながら、おしゃれなカフェや雑貨店が並ぶ世田谷区の住みやすいエリアです。月4回10,450円〜のグループレッスンから、理学療法士監修のパーソナル、女性専用スタジオまで、多彩な選択肢が揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               本ページの情報を、スタジオ選びにお役立てください。
