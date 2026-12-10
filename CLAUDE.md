@@ -1892,3 +1892,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 計測リンク deploy html 4,317→4,311（−6＝外した2カードの afi-b click/lead・felmat click のみ）・表示テキスト変化2頁のみ・precheck ✅ 609頁・functions/api 4本保全。本番 push 09:21 → 09:30 反映。Indexing 429 → sitemap 再送
 - 浜田山・永福町・武蔵小金井（頁は作らない・公式12/9）: 浜田山＝YUZU・zen place 浜田山・ピラティスミラー 浜田山・COCOLANCE 浜田山店（一覧）で4件以上／永福町＝YUZU・ピラティスミラー 永福町・COCOLANCE 永福町店で3件／武蔵小金井＝YUZU・CLUB PILATES 武蔵小金井・WELL PILATES 武蔵小金井店で3件
 - BREST（12/9 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（alt「モニター会員募集」・Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/6 → 変更なし
+
+### 2026-12-10 ①朝ルーチン: 安城エリア頁 3店を公式と照合（source d458d1ae / deploy 3d26e3fc58）・BREST 継続
+- 安城（sitemap lastmod 10/16＝最古群）: Pilates Mee（m-pilates.com/shop/aichi/anjo/）御幸本町1-8 御幸ビル3階301/302・安城駅徒歩1分・9:00〜21:15・不定休・駐車場3台（徒歩6分）・体験0円・セミ 11,000/19,800/37,500・パーソナル 22,000/39,600/70,400／Rintosull（rintosull.jp/shop/aichi/lp_anjyo/）ららぽーと安城3F・JR安城徒歩10分/名鉄北安城徒歩14分・月〜金9:00〜22:20/土祝8:50〜21:30・毎週日曜定休・月4 8,800/ライト 13,800/プレミアムフリー 16,800・無料体験会・駐車場/駐輪場・シャワーなし／excel（pilates-excel.com/studio/anjo/）住吉町3-926-15・新安城徒歩8分・火〜金9:30〜22:30/土日祝8:30〜18:30・月曜定休・マンスリー4 13,200/デイタイム 14,520/フルタイム 15,950・入会金2,200/登録料3,300/施設使用料2,750・施設運営費440/月・トライアル0円約2時間＝カードの値は全一致。Rintosull に ライト、excel に priceList（デイタイム・初期費用・施設運営費）、3店に trialSource・basicInfo（Mee の「不定休」は公式記載のため closedVerified: true を型に追加）。FAQ 料金・駅近・体験の3問を一般論→掲載3店の公式値に（excel は JR 安城駅ではなく名鉄新安城と明記）。sitemap 12-10
+- build は共有ロック取得後 next build 直接・precheck ✅・表示テキスト変化 1頁のみ・計測リンク deploy html 4,047→4,047・functions/api 4本保全・/api/contact 400。本番 push 09:31 → 09:36 反映・?cb= 旧表記（1,000〜3,300円程度／8,000円〜15,000円程度）0。Indexing 枠 0/55 → sitemap 再送
+- BREST（12/10 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/6 → 変更なし
+- trust-audit 12/10: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
