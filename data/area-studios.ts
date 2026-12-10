@@ -33,6 +33,8 @@ type Studio = {
   basicInfo?: {
     hours: string
     closed: string
+    /** 公式で定休日「不定休」を確認した店舗だけ true（lib/studioDisplay.ts closedLabel） */
+    closedVerified?: boolean
     facilities: string[]
   }
 }
@@ -5742,27 +5744,47 @@ export const areaStudios: Record<string, AreaData> = {
         description: '女性専用のマシンピラティス専門スタジオです。1セッション最大3名のセミパーソナル形式で、グループより手厚くパーソナルより通いやすい価格帯です。安城駅から徒歩1分です。',
         access: '安城駅から徒歩1分',
         address: '愛知県安城市御幸本町1-8 御幸ビル3階301/302号室',
+        trialSource: { url: 'https://m-pilates.com/shop/aichi/anjo/', checkedAt: '2026年12月10日' },
+        basicInfo: {
+          hours: '9:00〜21:15',
+          closed: '不定休',
+          closedVerified: true, // 公式店舗ページ（m-pilates.com/shop/aichi/anjo/）の定休日欄 12/10
+          facilities: ['駐車場3台（店舗から徒歩6分）'],
+        },
       },
       {
         name: 'マシンピラティス Rintosull ららぽーと安城店',
         officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
         image: '/images/studios/rintosull.webp',
-        price: '月4回 8,800円／プレミアムフリー 16,800円（税込月額）',
+        price: '月4回 8,800円／ライト（通い放題）13,800円／プレミアムフリー 16,800円（税込月額）',
         trial: '無料体験会あり',
         features: ['マシン（リフォーマー）', '女性専用', 'グループ', '駐車場あり'],
         description: 'LAVA系列のマシンピラティス専門・女性専用スタジオです。ららぽーと安城3F、駐車場があります。JR安城駅徒歩10分です。',
-        access: 'JR安城駅 徒歩10分（ららぽーと安城3F）',
+        access: 'JR安城駅 徒歩10分・名鉄西尾線 北安城駅 徒歩14分（ららぽーと安城3F）',
         address: '愛知県安城市大東町9-30 ららぽーと安城3F',
+        trialSource: { url: 'https://rintosull.jp/shop/aichi/lp_anjyo/', checkedAt: '2026年12月10日' },
+        basicInfo: {
+          hours: '月〜金 9:00〜22:20／土・祝 8:50〜21:30',
+          closed: '毎週日曜',
+          facilities: ['駐車場・駐輪場あり', 'ドライヤー付きパウダースペース', '更衣室', '鍵付きロッカー', 'シャワーなし'],
+        },
       },
       {
         name: 'Pilates Studio excel 安城店',
         officialUrl: 'https://pilates-excel.com/studio/anjo/',
-        price: 'マンスリー4 13,200円／フルタイム 15,950円（税込・初期費用別）',
+        price: 'マンスリー4 13,200円／デイタイム 14,520円／フルタイム 15,950円（税込・初期費用別）',
+        priceList: ['トライアルレッスン 0円（約2時間）', 'マンスリー4（月4回）13,200円／デイタイム（平日17時まで）14,520円／フルタイム（通い放題）15,950円（税込月額）', '初期費用：入会金2,200円・登録料3,300円・施設使用料2,750円（税込）', '施設運営費 440円/月（税込）'],
         trial: '無料体験（約2時間・手ぶらで参加可能）',
         features: ['マシンピラティス', '女性専用', 'グループ'],
         description: '女性専用のマシンピラティススタジオです。名鉄新安城駅徒歩8分です（JR安城駅からは離れた住吉町エリア）。',
         access: '名鉄新安城駅 徒歩8分',
         address: '愛知県安城市住吉町3-926-15',
+        trialSource: { url: 'https://pilates-excel.com/studio/anjo/', checkedAt: '2026年12月10日' },
+        basicInfo: {
+          hours: '火〜金 9:30〜22:30／土日祝 8:30〜18:30',
+          closed: '月曜日',
+          facilities: ['レンタル（ウェア上下 各280円・滑り止め付き靴下 220円）'],
+        },
       },
     ],
   },
