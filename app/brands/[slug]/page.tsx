@@ -37,7 +37,7 @@ const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: s
     list: ZEN_PLACE_OFFICIAL,
     heading: '全店舗一覧（公式・都道府県別{n}スタジオとグレード・最寄駅）',
     button: '公式の全{n}スタジオ（グレード・最寄駅つき）へ移動 ↓',
-    intro: '公式の「スタジオ一覧」に載っているピラティススタジオ全{n}店（ヨガ専用店・オンラインを除く。11月8日にオープンした新横浜を含む）を、都道府県ごとにスタジオ名・グレード・最寄駅・住所で掲載しています。グレードで入会金・マットグループとプライベートの月会費・体験料金が変わります（マット＆マシン・リフォーマーグループはグレード共通。料金は上の「料金プラン」）。最寄駅は公式のスタジオ一覧の表記です（{asOf}確認）。',
+    intro: '公式の「スタジオ一覧」に載っているピラティススタジオ全{n}店（ヨガ専用店・オンラインを除く。12月17日にプレオープン予定の向ヶ丘遊園を含む）を、都道府県ごとにスタジオ名・グレード・最寄駅・住所で掲載しています。グレードで入会金・マットグループとプライベートの月会費・体験料金が変わります（マット＆マシン・リフォーマーグループはグレード共通。料金は上の「料金プラン」）。最寄駅は公式のスタジオ一覧の表記です（{asOf}確認）。',
     note: '同じグレードのスタジオは他店利用料がかかりません。グレード02の会員がグレード01のスタジオを利用する場合は1回500円（チケットを使ったプライベートは1,500円・税込）です（公式の料金ページ）。',
   },
   'club-pilates': {
@@ -299,7 +299,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
             <span className="block text-base text-warm-500 mt-2 font-light">{brand.tagline}</span>
           </h1>
           {brand.checkedAt && (
-            <p className="text-xs text-warm-500 mb-6">{brand.updatedAt && <>最終更新日: <time dateTime={brand.updatedAt}>{brand.updatedAt.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${y}年${Number(m)}月${Number(d)}日`)}</time>／</>}料金・店舗数・規約の公式確認日: {brand.checkedAt}／口コミはGoogleマップの店舗ごとの要約（出典リンク付き）</p>
+            <p className="text-xs text-warm-500 mb-6">{brand.updatedAt && <>最終更新日: <time dateTime={brand.updatedAt}>{brand.updatedAt.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${y}年${Number(m)}月${Number(d)}日`)}</time>／</>}料金・店舗数・規約の公式確認日: {brand.checkedAt}{`／${brand.headerReviewNote ?? '口コミはGoogleマップの店舗ごとの要約（出典リンク付き）'}`}</p>
           )}
 
           {brand.quickPriceTable && (
@@ -524,6 +524,49 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
               ※料金は当サイト掲載時点の情報の集計であり、金額を保証するものではありません。{brand.noCampaignWording ? '最新の料金は公式サイトでご確認ください。' : '最新の料金・キャンペーンは公式サイトでご確認ください。'}
             </p>
           </section>
+
+          {/* 他ブランドとの料金比較（2026-12-12・各ブランドの公式で同じ日に確かめた値だけ） */}
+          {brand.priceCompare && (
+            <section className="mb-10 scroll-mt-24" id="price-compare">
+              <h2 className="text-xl font-light text-warm-900 border-b border-warm-200 pb-2 mb-4">{brand.priceCompare.heading}</h2>
+              {brand.priceCompare.lead && <p className="text-sm text-warm-700 leading-relaxed mb-4 font-light">{brand.priceCompare.lead}</p>}
+              <div className="bg-white border border-warm-200 overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead>
+                    <tr className="border-b border-warm-200 text-left bg-warm-50">
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">ブランド</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500">プラン</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">月額（税込）</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">1回あたり</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500">形式・時間</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {brand.priceCompare.rows.map((r) => (
+                      <tr key={r.brand + r.plan} className={`border-b border-warm-100 last:border-0 ${r.self ? 'bg-warm-50' : ''}`}>
+                        <th scope="row" className="px-4 py-2 text-left font-medium text-warm-800 align-top whitespace-nowrap">
+                          {r.href ? <Link href={r.href} className="underline decoration-warm-300 hover:text-warm-900">{r.brand}</Link> : r.brand}
+                        </th>
+                        <td className="px-4 py-2 text-warm-700 align-top">{r.plan}</td>
+                        <td className="px-4 py-2 text-warm-800 align-top whitespace-nowrap">{r.price}</td>
+                        <td className="px-4 py-2 text-warm-700 align-top whitespace-nowrap">{r.perLesson}</td>
+                        <td className="px-4 py-2 text-warm-600 align-top text-xs">{r.format}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-[11px] text-warm-500 mt-3 leading-relaxed">
+                {brand.priceCompare.note} 出典（{brand.priceCompare.checkedAt}確認）：
+                {brand.priceCompare.sources.map((src, i) => (
+                  <span key={src.url}>
+                    {i > 0 && '／'}
+                    <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-800">{src.label}</a>
+                  </span>
+                ))}
+              </p>
+            </section>
+          )}
 
           {/* 体験 */}
           <section className="mb-10">
@@ -987,6 +1030,50 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
 
           {/* 口コミに多いテーマと注意点（2026-10-08・店舗要約を横断して整理。stores は STUDIO_REVIEWS のキー） */}
           {brand.reviewThemes && <BrandReviewThemes brandName={brand.name} themes={brand.reviewThemes} />}
+
+          {/* 第三者サイトの口コミまとめから整理した傾向（2026-12-12・店舗要約が無いブランド用。本文の転載・★は出さない） */}
+          {brand.externalReviewSummary && (
+            <section className="mb-10 scroll-mt-24" id="reviews">
+              <h2 className="text-xl font-light text-warm-900 border-b border-warm-200 pb-2 mb-4">{brand.externalReviewSummary.heading}</h2>
+              <p className="text-sm text-warm-600 font-light leading-relaxed mb-5">{brand.externalReviewSummary.basis}</p>
+              {brand.externalReviewSummary.caution.length > 0 && (
+                <>
+                  <h3 className="text-sm font-medium text-warm-800 mb-3">入会前にご確認いただきたい点（気になる点として挙げられている内容）</h3>
+                  <div className="space-y-3 mb-6">
+                    {brand.externalReviewSummary.caution.map((t) => (
+                      <div key={t.title} className="bg-white border border-warm-300 p-5">
+                        <p className="text-sm font-medium text-warm-900 mb-2">{t.title}</p>
+                        <p className="text-sm text-warm-700 font-light leading-relaxed">{t.text}</p>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+              {brand.externalReviewSummary.good.length > 0 && (
+                <>
+                  <h3 className="text-sm font-medium text-warm-800 mb-3">評価されている点</h3>
+                  <div className="space-y-3">
+                    {brand.externalReviewSummary.good.map((t) => (
+                      <div key={t.title} className="bg-white border border-warm-200 p-5">
+                        <p className="text-sm font-medium text-warm-900 mb-2">{t.title}</p>
+                        <p className="text-sm text-warm-700 font-light leading-relaxed">{t.text}</p>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+              <p className="text-[11px] text-warm-400 mt-4 leading-relaxed">
+                出典（いずれも第三者サイトの口コミまとめ・かっこ内は各記事の日付）：
+                {brand.externalReviewSummary.sources.map((src, i) => (
+                  <span key={src.url}>
+                    {i > 0 && '／'}
+                    <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-600">{src.label}</a>（{src.date}）
+                  </span>
+                ))}
+                。口コミ本文の転載ではなく、件数が少ないため傾向は参考程度です。感じ方には個人差があります。
+              </p>
+            </section>
+          )}
 
           {/* 利用者の声（出典付き） */}
           {(brandVoices as Voice[]).filter((v) => v.brand === brand.slug).length > 0 && (

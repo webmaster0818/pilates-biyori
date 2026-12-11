@@ -1,11 +1,12 @@
 // zen place 公式「スタジオ一覧」（https://www.zenplace.co.jp/studios）のピラティススタジオ全店（ヨガ専用店・オンラインを除く）
 // 2026-10-28 に公式から取得（137店舗）。都道府県は公式一覧の見出し（または住所）による。
 // 2026-11-22: 公式一覧を取り直して照合（ピラティス137店舗・名前一致。グレード01 98／02 39）。差は新横浜が 11/8 にオープン済み（店舗ページ「11/8（日）zen place pilates新横浜がオープン！」）になったことだけ→その名前のみ更新、asOf を11/22に。
+// 2026-12-12: 公式一覧（埋め込みの店舗データ）を取り直して照合＝ピラティス138店舗（グレード01 100／02 38）。差は ①向ヶ丘遊園（pilates-mukogaokayuen・お知らせ 11/27「12.17（木）プレオープン」）の追加 ②江坂の表示グレードが 02→01 の2点だけ→その2行のみ更新、asOf を12/12に。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261028.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const ZEN_PLACE_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年11月22日',
+  asOf: '2026年12月12日',
   sourceLabel: "zen place公式 スタジオ一覧",
   sourceUrl: "https://www.zenplace.co.jp/studios",
   extraLabel: "グレード",
@@ -120,6 +121,7 @@ export const ZEN_PLACE_OFFICIAL: OfficialStoreList = {
     { pref: "神奈川県", name: "zen place pilates 藤沢", access: "JR東海道線・小田急江ノ島線「藤沢駅」南口徒歩2分", address: "神奈川県藤沢市南藤沢2-8 2002K&Sビルディング 4階", url: "https://www.zenplace.co.jp/studios/pilates-fujisawa", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 鎌倉", access: "JR横須賀線、湘南新宿ライン・江ノ島電鉄「鎌倉駅」西口徒歩4分", address: "神奈川県鎌倉市御成町7-8 御成エバービル 2階", url: "https://www.zenplace.co.jp/studios/pilates-kamakura", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 青葉台", access: "田園都市線「青葉台駅」北口徒歩2分", address: "神奈川県横浜市青葉区青葉台2丁目6-1ケンシュウ第6ビル 3階", url: "https://www.zenplace.co.jp/studios/pilates-aobadai", extra: "グレード01" },
+    { pref: "神奈川県", name: "zen place pilates 向ヶ丘遊園（2026年12月17日プレオープン予定）", access: "小田急線 向ヶ丘遊園駅 北口徒歩約2分", address: "神奈川県川崎市多摩区登戸2155-1 飯島ビル3F", url: "https://www.zenplace.co.jp/studios/pilates-mukogaokayuen", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 稲田堤", access: "JR南武線「稲田堤駅」南口 徒歩2分", address: "神奈川県川崎市多摩区菅北浦３丁目１−１ メゾン・ノーブル1F・B1F", url: "https://www.zenplace.co.jp/studios/pilates-inadazutsumi", extra: "グレード02" },
     { pref: "神奈川県", name: "zen place pilates 新横浜（2026年11月8日オープン）", access: "地下鉄ブルーライン/東急新横浜線/相鉄新横浜線「新横浜駅」10番出口徒歩1分", address: "神奈川県横浜市港北区新横浜2丁目5-10 楓第2ビル 7F", url: "https://www.zenplace.co.jp/studios/pilates-shinyokohama", extra: "グレード01" },
     { pref: "新潟県", name: "zen place pilates 新潟", access: "新潟駅徒歩5分", address: "新潟県新潟市中央区東大通2丁目3-28パーク新潟東大通ビル 4階", url: "https://www.zenplace.co.jp/studios/pilates-niigata", extra: "グレード02" },
@@ -132,7 +134,7 @@ export const ZEN_PLACE_OFFICIAL: OfficialStoreList = {
     { pref: "京都府", name: "zen place pilates 京都", access: "阪急「烏丸駅」、京都市営地下鉄「四条駅」12番出口徒歩1分", address: "京都府京都市下京区四条通富小路西入立売東町14イシズミ本社ビル 9階", url: "https://www.zenplace.co.jp/studios/pilates-kyoto", extra: "グレード01" },
     { pref: "京都府", name: "zen place pilates 京都西院", access: "阪急京都線 西院駅 西改札口から徒歩1分", address: "京都府京都市右京区西院東淳和院町1-1アフレ西院５F", url: "https://www.zenplace.co.jp/studios/pilates-kyotosaiin", extra: "グレード01" },
     { pref: "大阪府", name: "zen place pilates 千里中央", access: "北大阪急行電鉄「千里中央駅」北口徒歩３分", address: "大阪府豊中市新千里東町1丁目4-2千里ライフサイエンスセンタービル 2階", url: "https://www.zenplace.co.jp/studios/pilates-senrichuo", extra: "グレード01" },
-    { pref: "大阪府", name: "zen place pilates 江坂", access: "御堂筋線4番出口「江坂駅」徒歩1分", address: "大阪府吹田市豊津町9-44ハートランド江坂 5階", url: "https://www.zenplace.co.jp/studios/pilates-esaka", extra: "グレード02" },
+    { pref: "大阪府", name: "zen place pilates 江坂", access: "御堂筋線4番出口「江坂駅」徒歩1分", address: "大阪府吹田市豊津町9-44ハートランド江坂 5階", url: "https://www.zenplace.co.jp/studios/pilates-esaka", extra: "グレード01" },
     { pref: "大阪府", name: "zen place pilates 豊中", access: "阪急宝塚線「豊中駅」東口徒歩5分", address: "大阪府豊中市本町3丁目1-57 ルミエール豊中 5階", url: "https://www.zenplace.co.jp/studios/pilates-toyonaka", extra: "グレード02" },
     { pref: "大阪府", name: "zen place pilates 高槻", access: "JR京都線（東海道本線）「高槻駅」南口徒歩2分", address: "大阪府高槻市紺屋町6-5イマホリビル 3階", url: "https://www.zenplace.co.jp/studios/pilates-takatsuki", extra: "グレード02" },
     { pref: "大阪府", name: "zen place pilates 南森町", access: "谷町線・堺筋線、JR東西線「南森町駅」4B出口徒歩1分", address: "大阪府大阪市北区天神橋2丁目3-16AXIS南森町II 4階", url: "https://www.zenplace.co.jp/studios/pilates-minamimorimachi", extra: "グレード02" },
