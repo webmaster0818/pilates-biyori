@@ -4,7 +4,7 @@
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const REPILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月3日',
+  asOf: '2026年12月13日',
   sourceLabel: "Repilates公式 店舗一覧",
   sourceUrl: "https://repilates.jp/studio/",
   extraLabel: undefined,
