@@ -1904,3 +1904,12 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,350→4,350・functions/api 4本保全・/api/contact 400。本番 push 10:19 → 10:24 反映・?cb= 新値あり・旧表記（8,000円〜15,000円程度／1,000〜3,300円程度／要問い合わせ／駅近2分）0。Indexing 200
 - BREST（12/11 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/6 → 変更なし
 - trust-audit 12/11: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+
+### 2026-12-13 ①朝ルーチン: 浜田山エリア頁を新設（既定案実行・12/12 宣言 1581102790120439951 回答なし）・BREST 継続（source 3c6624df・f92abb38 / deploy a4c43f8d8d）
+- 条件「公式の店舗ページで浜田山駅に店があると今日確認できた店が3店以上」→ 4店確認（12/13 生HTML）: zen place pilates 浜田山（/studios/pilates-hamadayama・浜田山2丁目20-16 2階・徒歩3分・マット/マシン/プライベート・男性OK・体験 マット1,000/マシン3,000〔初回キャンペーン〕/プライベート8,250〜・JSON-LD priceRange 9,625〜33,880円・平日8:10〜21:05/土日7:00〜20:35）／ピラティスミラー 浜田山（konami /pilatesmirror/hamadayama/・浜田山3-33-18・徒歩1分・18歳以上女性・月会費12,100〔月6回〕・入会金11,000・1回2,750・プライベート30分4,400/50分6,600・体験0円・最大6名・休館 毎週金曜）／COCOLANCE 浜田山店（cocolance.jp/location/hamadayama/・浜田山3-23-6 タキカワビル302・徒歩2分・9:00〜21:45・年末年始定休・月4回35,200/8回68,640/12回100,320〔税込〕・体験無料・当日入会で入会金16,500〔税込〕・10/10 開業。⚠️公式内で体験通常価格 7,700/7,000、入会金 33,000/30,000〔税抜〕の表記ゆれ→通常価格は載せない）／LAVA 浜田山店（yoga-lava.com/shop/tokyo/hamadayama/・浜田山3-35-38 ハイタウン浜田山1号館2F・改札徒歩3分・男女共用・マシンピラティスあり・4 8,800/ライト・デイタイム11,800/ライト13,800/プレミアムフリー16,800＋運営管理費680・0円体験。⚠️公式は営業時間「月〜金 8:30〜22:55」と定休「毎週金曜」が併記→両方そのまま「公式店舗ページの表記」）。
+- **YUZU 浜田山は載せていない**（YUZU 池谷様の3エリア新設の可否が判断待ち＝触らない）。判断が出たら追加する。
+- 追加: data/area-studios.ts 'hamadayama'（4店・trialSource 12/13・rating なし）、app/area/hamadayama/page.tsx（asahikawa の型。業界一般の相場表・一般論のアクセス節は入れず、選び方3点と FAQ を掲載4店の公式値で）、prefectureAreas 東京（久我山の次）、area-coords（GSI 浜田山3-33-18）。officialUrl は既存カードの慣例どおり zen place=felmat T98993・LAVA=A8・ミラー/COCOLANCE=公式店舗ページ（計測リンクは開いていない）。
+- sitemap: prebuild（generate-sitemap）は brands 等 78 行を今日の日付にするため戻し、/area/hamadayama/ 追加と /area/ lastmod 12-13 のみ。build は共有ロック取得後 next build 直接。
+- 検証: precheck ✅・表示テキスト変化＝新設1頁＋東京の138頁に関連エリア「浜田山」（/area/ は 138→139）のみ・計測リンク deploy html 4,023→4,029（+6＝新設頁のみ）・functions/api 4本保全・/api/contact 400・robots 200。本番 push 09:31 → 約25分で反映（/area/hamadayama/ 200・YUZU 0件・sitemap lastmod 12-13・久我山から内部リンクあり）。Indexing 枠切れ（0/55）→ sitemap 再送。
+- BREST（12/13 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13（代官山の紹介記事・募集終了ではない）→ 変更なし
+- trust-audit 12/13: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
