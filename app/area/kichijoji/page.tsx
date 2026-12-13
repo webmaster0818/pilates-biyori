@@ -247,9 +247,10 @@ const studios = [
     },
   },
   {
-    // 2026-12-09 追加（掲載依頼・相互リンク了承済み 12/8 メール）。値はすべて公式の吉祥寺店ページ https://yuzu-pilates.com/studios/kichijoji/ （2026-12-09 確認）。アフィリエイトリンク無し・写真なし
+    // 2026-12-09 追加（掲載依頼・相互リンク了承済み 12/8 メール）。値はすべて公式の吉祥寺店ページ https://yuzu-pilates.com/studios/kichijoji/ （2026-12-09 確認）。アフィリエイトリンク無し・写真は 2026-12-13 に YUZU 提供分を追加
     name: 'パーソナルマシンピラティスYUZU 吉祥寺店',
     officialUrl: 'https://yuzu-pilates.com/studios/kichijoji/',
+    image: '/images/studios/yuzu-pilates-kichijoji.webp', // 2026-12-13 YUZU 提供の写真（吉祥寺店）
     dofollow: true, // 相互リンク（先方了承済み・2026-12-08 メール）
     trialSource: { url: 'https://yuzu-pilates.com/studios/kichijoji/', checkedAt: '2026-12-09' },
     price: '月4プラン 31,200円（税込・1回あたり7,800円）',
