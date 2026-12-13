@@ -180,6 +180,7 @@ export const prefectureAreas = [
       { slug: 'komazawa-daigaku', name: '駒沢大学' },
       { slug: 'komazawa', name: '駒沢' },
       { slug: 'kugayama', name: '久我山' },
+      { slug: 'hamadayama', name: '浜田山' },
       { slug: 'kunitachi', name: '国立' },
       { slug: 'kyodo', name: '経堂' },
       { slug: 'meidaimae', name: '明大前' },
