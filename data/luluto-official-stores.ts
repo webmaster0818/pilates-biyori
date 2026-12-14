@@ -4,7 +4,7 @@
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const LULUTO_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月5日', // 2026-12-05 公式一覧を再照合（100店・店舗名の増減0）
+  asOf: '2026年12月15日', // 2026-12-15 公式一覧を再照合（100店・店舗名の増減0。富士店は公式HTML内でコメントアウトされたまま＝非表示）／2026-12-05 も増減0
   sourceLabel: "ルルト公式 体験予約・店舗一覧",
   sourceUrl: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/",
   extraLabel: undefined,

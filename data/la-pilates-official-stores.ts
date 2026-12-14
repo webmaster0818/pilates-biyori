@@ -3,7 +3,7 @@
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const LA_PILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月5日',
+  asOf: '2026年12月15日', // 2026-12-15 公式スタジオ一覧を再照合（136店・増減0）
   sourceLabel: 'La pilates公式 スタジオ一覧',
   sourceUrl: 'https://la-pilates.jp/studio/',
   extraLabel: undefined,
