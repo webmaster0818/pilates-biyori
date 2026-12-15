@@ -1898,6 +1898,7 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - build は共有ロック取得後 next build 直接・precheck ✅・表示テキスト変化 1頁のみ・計測リンク deploy html 4,047→4,047・functions/api 4本保全・/api/contact 400。本番 push 09:31 → 09:36 反映・?cb= 旧表記（1,000〜3,300円程度／8,000円〜15,000円程度）0。Indexing 枠 0/55 → sitemap 再送
 - BREST（12/10 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/6 → 変更なし
 - trust-audit 12/10: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+- 2026-12-10 MediaXAI felmat 依頼（the SILK 12007 パーソナル終了 12/9→10489 へ差し替え）: 12/2 に撤去済みを再確認。src・deploy とも S12007S 0件、本番6頁 ?cb= で 0件・10489 あり。変更なし。
 
 ### 2026-12-11 ①朝ルーチン: 旭川エリア頁 3店を公式と照合（source 9c47f83c / deploy 8f7289131e）・BREST 継続
 - 旭川（sitemap lastmod 10/16＝最古群）: ānuenue（pilatesanuenue.com/classes）体験パーソナル60分6,500円〔1回限り〕・マシン パーソナル60分7,500円〔リフォーマー・チェア・マット〕・グループ50分2,500円〔火11:15/木13:00〕・東光1条8丁目・子連れ不可＝値は一致→priceList・出典・説明に子連れ不可／Rintosull（rintosull.jp/shop/hokkaido/asahikawa/）8,800/ライト13,800/プレミアムフリー16,800 一致・運営管理費680円/月・月〜金8:40〜21:30/土祝8:50〜21:10・毎週日曜・第4木曜定休・駐車場/駐輪場無料→features「駅近2分」（実際はバス停2分）を「駐車場無料」に／ロイブ（hotyoga-loive.com/studio/asahikawa/・price_asahikawa）「料金は公式サイト要問い合わせ」→月4回8,910/デイタイム8,888/フルタイム10,923/フルタイムプラス17,600・施設維持費825・入会金1,100/施設利用料2,530/事務手数料5,170・JR旭川駅直結（イオンモール旭川駅前3F）・月曜定休・営業時間・シャワー/パウダー/駐車場。FAQ 料金・駅近・体験の3問を一般論→掲載3店の公式値に。sitemap 12-11
@@ -1919,3 +1920,11 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,031→4,031・functions/api 4本保全・/api/contact 400。本番 push 09:32 → 30分動かず空コミット 10:00 → 10:13 反映・?cb= 旧表記0。Indexing 200
 - BREST（12/15 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13 → 変更なし
 - trust-audit 12/15: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+
+### 2026-12-15 店舗ページ改善パイロット（the SILK 5店・オーナー承認「進めて」）
+- 対象のみ: /brands/the-silk-{shinjuku,ginza,umeda,yokohama,shibuya}/。データ＝`data/store-pilot-202612.ts`（STORE_PILOT にある店だけ BrandAreaReceiver の表示が変わる＝他店は不変。out 全HTMLで差分8頁＝5店＋エリア修正3店を確認）
+- title/h1＝正式店名＋口コミ・評判、【YYYY年M月】除去、更新日表示、Googleマップの評価（Places API (New) 12/15 取得・googleMapsUri リンク）、要約は「Googleマップに表示された口コミ5件の要約（取得日 2026年8月17日）」、ブランド共通節（料金規定・体験の流れ・設備・ブランド紹介・共通FAQ）は要約＋ブランドガイドへのリンク、駅からのアクセス（公式の最寄駅欄のみ）、周辺スタジオ比較（エリアページ掲載値の転記・計測リンクなし）
+- JSON-LD: HealthClub に @id/geo/telephone/openingHours（公式営業時間）/sameAs（公式店舗URL）/image、WebPage に dateModified。AggregateRating/Review は入れない
+- 共通文の重なり（15字シングル・main 可視テキスト）: 上野/池袋西口/川崎 比 約80%→15〜19%、パイロット5店同士 52〜58%
+- エリア修正: shinjuku 新大久保→新宿（nearby 重複除去）・nakameguro 代官山→中目黒・tamachi 品川→田町・ginza-itchome 東京駅→銀座。残置: yaesu（日本橋）・rintosull-tennoji（阿倍野）
+- ログ: ~/.openclaw/workspace/growth/pilates-studio-serp-20261215/pilot-log.md
