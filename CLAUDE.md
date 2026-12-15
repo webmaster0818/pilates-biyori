@@ -1913,3 +1913,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 検証: precheck ✅・表示テキスト変化＝新設1頁＋東京の138頁に関連エリア「浜田山」（/area/ は 138→139）のみ・計測リンク deploy html 4,023→4,029（+6＝新設頁のみ）・functions/api 4本保全・/api/contact 400・robots 200。本番 push 09:31 → 約25分で反映（/area/hamadayama/ 200・YUZU 0件・sitemap lastmod 12-13・久我山から内部リンクあり）。Indexing 枠切れ（0/55）→ sitemap 再送。
 - BREST（12/13 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13（代官山の紹介記事・募集終了ではない）→ 変更なし
 - trust-audit 12/13: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+
+### 2026-12-15 ①朝ルーチン: センター北エリア頁 4店を公式と照合（source d0603e6a / deploy 3125317fc5＋空コミット 922252fb45）・BREST 継続
+- センター北（sitemap lastmod 10/16＝最古群）: Pilates Mee（m-pilates.com/shop/kanagawa/centerkita/）値は一致・9:00〜21:15・不定休・設備→trialSource/basicInfo／pilates K（pilates-k.jp/studio/kanagawa/center-kita）マンスリー4 13,420/8 16,170/プレミアム 18,920・初期費用13,530・施設維持費825・月曜定休・曜日別営業時間・駐車場なし。根拠のない「部位別17種」→公式の説明／CLUB PILATES（clubpilates.co.jp/studio/center-kita/）EFT4 11,990/EFT8 21,890/UNLIMITED 36,190 一致・入会金5,500・事務手数料2,200・月〜金7〜21時/土日7〜18時。根拠のない「15種のマシンと4段階レベル制」→公式の説明（2007年サンディエゴ・1000店舗以上・最大12名）／Nピラティス（npilates.jp/yokohama/・/cource/）「料金は公式サイト参照」→月2回21,000/3回30,900/4回39,900・回数券・初回体験3,000円（1日3組）・入会金/事務手数料無料・月〜土9〜20時/日9〜18時・不定休、「解剖学ベース」→公式「理学療法士監修」。FAQ 料金・駅近・体験の3問を一般論→掲載4店の公式値に。sitemap 12-15
+- build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,031→4,031・functions/api 4本保全・/api/contact 400。本番 push 09:32 → 30分動かず空コミット 10:00 → 10:13 反映・?cb= 旧表記0。Indexing 200
+- BREST（12/15 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13 → 変更なし
+- trust-audit 12/15: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
