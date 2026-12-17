@@ -59,6 +59,8 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
      STORE_PILOT に無い店舗の表示は従来どおり。 */
   const pilot = STORE_PILOT[store.urlSlug];
   const pageUrl = `https://biyori-pilates.com/brands/${store.urlSlug}/`;
+  /* 評価が取れない店（Google の照合先が無い）は rating 無し。地図リンクは住所の検索にする */
+  const pilotMapsUri = pilot ? (pilot.rating?.mapsUri ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(store.address)}`) : "";
 
   const faqs = pilot
     ? [
@@ -100,7 +102,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
     /* ⚠️ AggregateRating / Review は入れない（第三者サイトの評価を自サイトの構造化データにしない） */
     ...(pilot
       ? {
-          geo: { "@type": "GeoCoordinates", latitude: pilot.geo.latitude, longitude: pilot.geo.longitude },
+          ...(pilot.geo ? { geo: { "@type": "GeoCoordinates", latitude: pilot.geo.latitude, longitude: pilot.geo.longitude } } : {}),
           telephone: pilot.telephone,
           openingHours: pilot.openingHoursLd,
           ...(store.officialStoreUrl ? { sameAs: [store.officialStoreUrl] } : {}),
@@ -151,14 +153,16 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
               </h1>
               <p className="text-sm text-warm-600 mb-2">
                 更新日：<time dateTime={pilot.updatedAt}>{pilot.updatedAtLabel}</time>
-                <span className="text-xs text-warm-500">（公式の店舗ページとGoogleマップの評価を確認した日）</span>
+                <span className="text-xs text-warm-500">{pilot.rating ? "（公式の店舗ページとGoogleマップの評価を確認した日）" : "（公式の店舗ページを確認した日）"}</span>
               </p>
+              {pilot.rating ? (
               <p className="text-sm text-warm-800 mb-6">
                 Googleマップの評価：★{pilot.rating.value.toFixed(1)}（{pilot.rating.count.toLocaleString()}件・{pilot.rating.fetchedAt}取得）{" "}
                 <a href={pilot.rating.mapsUri} target="_blank" rel="noopener noreferrer" className="text-xs underline decoration-warm-300 hover:text-warm-900">
                   Googleマップで見る
                 </a>
               </p>
+              ) : <div className="mb-6" />}
             </>
           ) : (
           <h1 className="text-2xl md:text-3xl font-light text-warm-900 tracking-tight mb-3">
@@ -245,10 +249,10 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
               </div>
               <div>
                 <p className="text-lg font-light text-warm-900">
-                  {pilot ? `★${pilot.rating.value.toFixed(1)}` : rev ? `★${rev.rating}` : store.rating ? `★${store.rating.toFixed(1)}` : "—"}
+                  {pilot?.rating ? `★${pilot.rating.value.toFixed(1)}` : pilot ? "—" : rev ? `★${rev.rating}` : store.rating ? `★${store.rating.toFixed(1)}` : "—"}
                 </p>
                 <p className="text-xs text-warm-500 mt-1">
-                  {pilot ? `Googleマップの評価（${pilot.rating.count.toLocaleString()}件・${pilot.rating.fetchedAt}取得）` : rev ? `Googleの評価（${rev.userRatings}件）` : store.rating ? "掲載時点の評価" : "評価情報なし"}
+                  {pilot?.rating ? `Googleマップの評価（${pilot.rating.count.toLocaleString()}件・${pilot.rating.fetchedAt}取得）` : pilot ? "評価情報なし" : rev ? `Googleの評価（${rev.userRatings}件）` : store.rating ? "掲載時点の評価" : "評価情報なし"}
                 </p>
               </div>
               <div>
@@ -265,7 +269,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                 {store.storeName}の口コミ・評判
               </h2>
               <div className="bg-warm-50 border border-warm-200 rounded-lg p-5">
-                {pilot ? (
+                {pilot?.rating ? (
                   <>
                     <p className="text-sm text-warm-800">
                       Googleマップの評価：<span className="font-bold text-warm-900">★{pilot.rating.value.toFixed(1)}</span>（{pilot.rating.count.toLocaleString()}件・{pilot.rating.fetchedAt}取得）{" "}
@@ -302,7 +306,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                 )}
                 <p className="text-[11px] text-warm-500 mt-3">
                   {reviewSplit && <>{reviewSplit.basis}{" "}</>}
-                  {pilot ? (
+                  {pilot?.rating ? (
                     <>評価と件数は{pilot.rating.fetchedAt}にGoogleマップから取得した値です。要約は、Googleマップに表示された口コミをもとに編集部が作成したものです。</>
                   ) : (
                     <>Googleマップに投稿された口コミをもとに、編集部が要約したものです（{rev.fetchedAt}時点）。</>
@@ -468,6 +472,16 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
               <section className="mb-10" id="brand-common">
                 <h2 className="text-xl font-light text-warm-900 border-b border-warm-200 pb-2 mb-4">{brandName}の全店舗に共通する内容</h2>
                 <p className="text-sm text-warm-700 leading-relaxed font-light">
+                  {pilot.personalOnly ? (
+                    <>
+                      {store.storeName}はパーソナルレッスン（マンツーマン）の店舗で、料金と体験は上の基本情報のとおりです。入会や予約・キャンセル・退会・休会の規定は、当サイトでは{" "}
+                      <Link href={brandHref} className="underline decoration-warm-300 hover:text-warm-900">{brandName}のブランドガイド</Link>
+                      にまとめています。規定の原文は{" "}
+                      <a href="https://the-silk.co.jp/rule/" target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-900">公式の会員規約</a>
+                      でご確認ください。
+                    </>
+                  ) : (
+                    <>
                   {store.storeName}の月会費は上の基本情報のとおりです。入会時の費用、予約・キャンセル・退会・休会の規定、体験レッスンの流れは全店舗で共通のため、当サイトでは{" "}
                   <Link href={brandHref} className="underline decoration-warm-300 hover:text-warm-900">{brandName}のブランドガイド</Link>
                   にまとめています。規定の原文は{" "}
@@ -475,6 +489,8 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                   、体験の内容は{" "}
                   <a href="https://the-silk.co.jp/trial/" target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-900">公式の体験レッスンページ</a>
                   でご確認ください。
+                    </>
+                  )}
                 </p>
               </section>
 
@@ -504,7 +520,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                 </ul>
                 <p className="text-xs text-warm-600 mt-3 leading-relaxed">
                   駅からの道順は公式の店舗ページに記載が無いため、当サイトでは掲載していません。地図は{" "}
-                  <a href={pilot.rating.mapsUri} target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-900">Googleマップ</a>
+                  <a href={pilotMapsUri} target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-900">Googleマップ</a>
                   でご確認ください。駐車場の記載も公式の店舗ページにありません。
                 </p>
                 <p className="text-[11px] text-warm-500 mt-2">
@@ -524,7 +540,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
               <section className="mb-10" id="nearby-compare">
                 <h2 className="text-xl font-light text-warm-900 border-b border-warm-200 pb-2 mb-4">{store.storeName}と周辺スタジオの比較</h2>
                 <p className="text-sm text-warm-700 leading-relaxed mb-4 font-light">
-                  {pilot.compareAreaLabel}エリアで当サイトが掲載しているスタジオのうち3件と、料金・体験・アクセスを並べています。レッスン形式（グループ／マンツーマン）が異なるため、料金は単純に比べられません。
+                  {`${pilot.compareAreaLabel}エリアで当サイトが掲載しているスタジオのうち${pilot.compare.length}件と、料金・体験・アクセスを並べています。`}レッスン形式（グループ／マンツーマン）が異なるため、料金は単純に比べられません。
                 </p>
                 <div className="bg-white border border-warm-200 overflow-x-auto">
                   <table className="w-full text-sm min-w-[640px]">
@@ -540,7 +556,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                     <tbody>
                       <tr className="border-b border-warm-100 bg-warm-50/50">
                         <td className="px-3 py-2 text-warm-900 font-medium">{store.storeName}（このページ）</td>
-                        <td className="px-3 py-2 text-warm-800">女性限定・マシンのグループレッスン</td>
+                        <td className="px-3 py-2 text-warm-800">{pilot.ownKind ?? "女性限定・マシンのグループレッスン"}</td>
                         <td className="px-3 py-2 text-warm-800">{store.price}</td>
                         <td className="px-3 py-2 text-warm-800">{store.trial}</td>
                         <td className="px-3 py-2 text-warm-800">{store.access}<span className="block text-[11px] text-warm-500">公式 {pilot.officialCheckedAt}確認</span></td>
@@ -566,7 +582,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                   </table>
                 </div>
                 <p className="text-[11px] text-warm-500 mt-3 leading-relaxed">
-                  出典：{store.storeName}は公式の店舗ページ（{pilot.officialCheckedAt}確認）。ほかの3件は当サイトの
+                  出典：{store.storeName}は公式の店舗ページ（{pilot.officialCheckedAt}確認）。ほかの{pilot.compare.length}件は当サイトの
                   <Link href={`/area/${pilot.compareAreaSlug}/`} className="underline decoration-warm-300 hover:text-warm-800">{pilot.compareAreaLabel}のピラティス比較</Link>
                   ページに掲載している各スタジオの公式サイトの表記で、確認日はデータに記録がある項目だけを表示しています。最新の料金・体験の条件は各スタジオの公式サイトでご確認ください。
                 </p>

@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import { BrandAreaReceiver } from "@/components/BrandAreaReceiver";
 import { getTheSilkStore } from "@/data/the-silk-stores";
+import { STORE_PILOT } from "@/data/store-pilot-202612";
 
 const SLUG = "the-silk-kichijoji";
 const store = getTheSilkStore(SLUG)!;
+const pilot = STORE_PILOT[SLUG];
 
 export const metadata: Metadata = {
-  title: `the SILK（シルク）ピラティス 吉祥寺店｜料金・体験・営業時間と口コミ`,
-  description: `シルク（the SILK）のピラティス吉祥寺店はJR吉祥寺駅徒歩5分の女性限定グループ専門スタジオ。月3回13,280円〜（税込）、体験50分0円、営業7:30〜21:00。2026年11月13日に公式の店舗ページで確認した値とGoogle口コミの要約を掲載しています。`,
+  // 2026-12-17 パイロット横展開: 正式店名＋口コミ・評判を先頭に。評価・件数は当日 Google Places API で取得した実値（data/store-pilot-202612.ts）
+  title: `${pilot.titleName}の口コミ・評判｜料金・体験・アクセス【Googleの評価★${pilot.rating!.value.toFixed(1)}・${pilot.rating!.count}件】`,
+  description: `the SILK 吉祥寺店の口コミ・評判と料金・体験・アクセスを掲載しています。Googleマップの評価★4.8（543件・2026年12月17日取得）、Standard4 月15,280円（税込）、体験50分0円（期間限定）、JR吉祥寺駅徒歩5分、営業7:30〜21:00（公式で確認）。`,
   alternates: { canonical: `https://biyori-pilates.com/brands/${SLUG}/` },
 };
 
