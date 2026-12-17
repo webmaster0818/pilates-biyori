@@ -1928,3 +1928,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 共通文の重なり（15字シングル・main 可視テキスト）: 上野/池袋西口/川崎 比 約80%→15〜19%、パイロット5店同士 52〜58%
 - エリア修正: shinjuku 新大久保→新宿（nearby 重複除去）・nakameguro 代官山→中目黒・tamachi 品川→田町・ginza-itchome 東京駅→銀座。残置: yaesu（日本橋）・rintosull-tennoji（阿倍野）
 - ログ: ~/.openclaw/workspace/growth/pilates-studio-serp-20261215/pilot-log.md
+
+### 2026-12-17 ①朝ルーチン: 千葉中央エリア頁 5店を公式と照合（source 8cecefa1 / deploy 5b76e8eae3）・BREST 継続
+- 千葉中央（sitemap lastmod 10/16＝最古群）: Pilates Mee（m-pilates.com/shop/chiba/chibachuo/）値は一致・9:00〜21:15・不定休・タワーリフォーマー3台→trialSource/basicInfo／La pilates（la-pilates.jp/studio/chiba/・/menu/）月1/2/4回 12,000/22,000/40,000 一致・月6回54,000・一般1回14,000・入会金10,000（当日入会で無料）・体験「3,000円」→90分お試し3,000円（通常14,000円）・9〜21時（最終20時）・年末年始休・マシン5台・駐車場なし／the SILK（the-silk.co.jp/studios/chiba/chiba/）4プラン一致（Full 19,980・Full Day 17,780・Standard 4 14,370・Light 3 12,280）・「PMA認定インストラクター」→公式「PMA加盟団体」・「明るい窓と化粧室」→公式（壁一面の窓・更衣室のライト付き鏡/ヘアアイロン）・JR千葉駅/京成千葉駅 徒歩3分（公式アクセス欄。紹介文は徒歩1分/2分＝公式内で食い違い）・7:30〜21:00・年末年始（12/29〜1/3）休／pilates K（pilates-k.jp/studio/chiba-ken/chiba）料金一致・「17種」は公式見出しにあり・初期費用13,530・施設維持費825・チケット3,850・曜日別営業時間・月曜定休・駐車場なし／CLUB PILATES（clubpilates.co.jp/studio/chiba/）EFT4 11,990/EFT8 15,290/UNLIMITED 18,590 一致・入会金5,500・月〜金7〜21時/土日7〜18時・公式の説明（2007年サンディエゴ・1000店舗以上・最大12名）。FAQ 料金・駅近・体験の3問を一般論→掲載5店の公式値に。sitemap 12-17
+- build は共有ロック取得後 next build 直接・precheck ✅・表示テキスト差分は /area/chiba-chuo/ の1頁のみ・計測リンク deploy html 4,031→4,031（chiba-chuo 18→18）・functions/api 4本保全・/api/contact 400。本番 push 09:32 → 09:57 反映・?cb= で新値あり・旧表記（PMA認定／明るい窓と化粧室／一般論の相場・体験 FAQ）0・sitemap 12-17。Indexing 200
+- BREST（12/17 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13 → 変更なし
+- trust-audit 12/17: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
