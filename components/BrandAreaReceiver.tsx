@@ -21,6 +21,7 @@ import { storePageOf } from "@/lib/storePages";
 // 月表記は自動更新（手動更新は陳腐化するため）
 const _now = new Date()
 const MONTH_TAG = `【${_now.getFullYear()}年${_now.getMonth() + 1}月】`
+const LABEL_GEO = "2026年12月15日・17日"
 
 export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStore; brandSlug?: string }) {
   /* 店舗名で口コミ要約を引く。無い店舗では何も出さない（別の店の要約を出さないため）。
@@ -307,11 +308,11 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                 <p className="text-[11px] text-warm-500 mt-3">
                   {reviewSplit && <>{reviewSplit.basis}{" "}</>}
                   {pilot?.rating ? (
-                    <>評価と件数は{pilot.rating.fetchedAt}にGoogleマップから取得した値です。要約は、Googleマップに表示された口コミをもとに編集部が作成したものです。</>
+                    <>評価と件数は{pilot.rating.fetchedAt}の取得値です。要約は編集部が作成したもので、口コミ本文は転載していません。</>
                   ) : (
                     <>Googleマップに投稿された口コミをもとに、編集部が要約したものです（{rev.fetchedAt}時点）。</>
                   )}{" "}
-                  口コミ本文は転載していません。{" "}
+                  {!pilot?.rating && <>口コミ本文は転載していません。{" "}</>}
                   <a href={rev.mapsUri} target="_blank" rel="noopener noreferrer" className="underline hover:text-warm-700">
                     出典：Googleマップの口コミを見る
                   </a>
@@ -584,7 +585,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                 <p className="text-[11px] text-warm-500 mt-3 leading-relaxed">
                   出典：{store.storeName}は公式の店舗ページ（{pilot.officialCheckedAt}確認）。ほかの{pilot.compare.length}件は当サイトの
                   <Link href={`/area/${pilot.compareAreaSlug}/`} className="underline decoration-warm-300 hover:text-warm-800">{pilot.compareAreaLabel}のピラティス比較</Link>
-                  ページに掲載している各スタジオの公式サイトの表記で、確認日はデータに記録がある項目だけを表示しています。最新の料金・体験の条件は各スタジオの公式サイトでご確認ください。
+                  ページの掲載値です（最新の条件は各スタジオの公式サイトでご確認ください）。
                 </p>
                 <div className="flex flex-wrap gap-2 mt-4">
                   <Link href={`/area/${store.areaSlug}/`} className="text-xs text-warm-800 border border-warm-300 bg-white px-3 py-1.5 hover:border-warm-500 transition-colors">
@@ -648,8 +649,52 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
           {/* 同ブランドの他店舗ページ。
               ⚠️ 店舗ページ同士が繋がっておらず、それぞれ被リンク1本で孤立していた（2026-09-15） */}
           {(() => {
-            const siblings = siblingStorePages(store.urlSlug, `${brandSlug}-`)
+            /* パイロット店で座標がある場合は、座標のある同ブランド店を直線距離の近い順に（Google Places の座標・2026-12-17） */
+            const here = pilot?.geo
+            const km = (g: { latitude: number; longitude: number }) => {
+              if (!here) return 0
+              const r = Math.PI / 180, dLat = (g.latitude - here.latitude) * r, dLon = (g.longitude - here.longitude) * r
+              const x = Math.sin(dLat / 2) ** 2 + Math.cos(here.latitude * r) * Math.cos(g.latitude * r) * Math.sin(dLon / 2) ** 2
+              return 6371 * 2 * Math.asin(Math.sqrt(x))
+            }
+            const near = here
+              ? siblingStorePages(store.urlSlug, `${brandSlug}-`, 200)
+                  .filter((sp) => STORE_PILOT[sp.urlSlug]?.geo)
+                  .map((sp) => ({ sp, d: km(STORE_PILOT[sp.urlSlug].geo!) }))
+                  .sort((x, y) => x.d - y.d)
+                  .slice(0, 6)
+              : null
+            const siblings = near ? near.map((x) => x.sp) : siblingStorePages(store.urlSlug, `${brandSlug}-`)
             if (!siblings.length) return null
+            if (near) {
+              return (
+                <section className="mb-10">
+                  <h2 className="text-xl font-light text-warm-900 border-b border-warm-200 pb-2 mb-4">
+                    {store.storeName}から近い{brandName}の店舗
+                  </h2>
+                  <p className="text-sm text-warm-700 leading-relaxed mb-4 font-light">
+                    Googleマップの位置情報（{LABEL_GEO}取得）から計算した直線距離の近い順です（実際の移動距離とは異なります）。
+                  </p>
+                  <ul className="flex flex-wrap gap-2">
+                    {near.map(({ sp, d }) => (
+                      <li key={sp.urlSlug}>
+                        <Link
+                          href={`/brands/${sp.urlSlug}/`}
+                          className="inline-block text-xs text-warm-700 border border-warm-200 bg-white px-3 py-1.5 hover:border-warm-400 transition-colors"
+                        >
+                          {sp.storeName}（約{d < 10 ? d.toFixed(1) : Math.round(d)}km）
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="text-[11px] text-warm-400 mt-3">
+                    <Link href={`/brands/${brandSlug}/`} className="underline decoration-warm-300">
+                      このブランドの全店舗一覧を見る
+                    </Link>
+                  </p>
+                </section>
+              )
+            }
             return (
               <section className="mb-10">
                 <h2 className="text-xl font-light text-warm-900 border-b border-warm-200 pb-2 mb-4">
@@ -689,13 +734,6 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                 </div>
               ))}
             </div>
-            {pilot && (
-              <p className="text-xs text-warm-600 mt-3 leading-relaxed">
-                料金プラン・入会・退会など{brandName}の全店舗に共通する質問は、
-                <Link href={brandHref} className="underline decoration-warm-300 hover:text-warm-900">{brandName}のブランドガイド</Link>
-                に掲載しています。
-              </p>
-            )}
           </section>
 
           {/* 関連リンク */}
