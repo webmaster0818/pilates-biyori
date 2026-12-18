@@ -1934,3 +1934,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - build は共有ロック取得後 next build 直接・precheck ✅・表示テキスト差分は /area/chiba-chuo/ の1頁のみ・計測リンク deploy html 4,031→4,031（chiba-chuo 18→18）・functions/api 4本保全・/api/contact 400。本番 push 09:32 → 09:57 反映・?cb= で新値あり・旧表記（PMA認定／明るい窓と化粧室／一般論の相場・体験 FAQ）0・sitemap 12-17。Indexing 200
 - BREST（12/17 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13 → 変更なし
 - trust-audit 12/17: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+
+### 2026-12-18 ①朝ルーチン: 茶山エリア頁 2店を公式と照合（source 4952588f / deploy c13557089c＋空コミット 2afeca071e）・BREST 継続
+- 茶山（sitemap lastmod 10/16＝最古群）: Pilates Mee 別府店（m-pilates.com/shop/fukuoka/befu/）別府7丁目4-26 サンスカイ葉山1階・茶山駅徒歩5分・09:00〜21:15・不定休・体験0円（入店〜退店60分）・セミ 11,000/19,800/37,500・パーソナル 22,000/39,600/70,400（税込）＝値は一致→trialSource/basicInfo（タワーリフォーマー×3・Wi-Fi・女性専用トイレ・着替え・全身鏡）／スタジオナナ（studio7.jp/price.html・access.html・resson.html）「料金は公式サイト参照」→公式料金表（グループ1回2,500〔マットレッスン〕・回数券5枚12,000/10枚24,000〔初回から2ヶ月有効〕・プライベート30分4,000/60分8,000〔マット＆マッサージ＆グラビティマシン〕・体験 グループ2,000/プライベート5,000・入会登録料4,000〔体験後の入会時〕・税表記なし）・レッスン内容（マタニティ/産後ケア/親子・ベビーマッサージ）。公式に徒歩分数・営業時間の記載なし＝載せない。
+- FAQ「いくらから」「駅近」「体験無料」の一般論（相場・徒歩圏内）→掲載2店の公式値、「マシン」→Mee のタワーリフォーマー3台・ナナはマット/グラビティ。sitemap lastmod 12-18。
+- build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,367→4,367（chayama 4→4）・functions/api 4本保全・/api/contact 400。本番 push 09:38 → 30分動かず空コミット 10:09 → 10:2x 反映（CF の check-run は in_progress のまま）・?cb= で新値あり・旧表記（料金は公式サイト参照／1,000〜3,300円程度／8,000円〜15,000円程度／徒歩圏内のものを中心）0・sitemap 12-18。Indexing 枠切れ（55/55）→ sitemap 再送（成功）
+- BREST（12/18 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13 → 変更なし
+- trust-audit 12/18: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
