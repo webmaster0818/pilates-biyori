@@ -1941,3 +1941,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,367→4,367（chayama 4→4）・functions/api 4本保全・/api/contact 400。本番 push 09:38 → 30分動かず空コミット 10:09 → 10:2x 反映（CF の check-run は in_progress のまま）・?cb= で新値あり・旧表記（料金は公式サイト参照／1,000〜3,300円程度／8,000円〜15,000円程度／徒歩圏内のものを中心）0・sitemap 12-18。Indexing 枠切れ（55/55）→ sitemap 再送（成功）
 - BREST（12/18 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/13 → 変更なし
 - trust-audit 12/18: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+
+### 2026-12-19 ①朝ルーチン: 富士見台エリア頁 3店を公式と照合（source f878d773 / deploy 7f3edeadb0）・BREST 継続
+- 富士見台（sitemap lastmod 10/16＝最古群。demachiyanagi は移転済み1店のみの頁のため飛ばした）: Pilates Mee 富士見台店（m-pilates.com/shop/tokyo/fujimidai/）値は一致・9:00〜21:15・不定休・タワーリフォーマー×3→trialSource/basicInfo／Reistyle（reistyle-inc.com /lesson/ の料金表画像・/access/・/scta/〔税込表示〕）「回数券・月額3,000円〜」「初回3,500円」は公式で確認できず→グループ 都度4,500・月3/4/6/8会員 11,400/14,400/19,800/24,000・10回40,000、プライベート 都度11,000・月1 10,000・月2 19,000、セミプライベート 8,800/8,000/15,000、入会金22,000（当日入会で最大0円）。体験料金は予約サイト（hacomono・JS）でしか出ず未掲載。住所 2階・中村橋駅徒歩2分／Forza 中村橋店（forza-ps.com/nakamurabashi/ の料金画像）「1回1,950円〜」→月3〜8回×プレミアム/スタンダード/ライト（月4 12,300/13,300/14,300 等・税表記なし）・体験1,000円（通常3,300円税込）・月火木金10〜21/水土祝10〜18・日曜休館・女性専用・最大4名（about/reason 画像）。根拠なし「コンディショニング併用可」削除。FAQ 料金・駅近・マシン・体験→掲載3店の公式値。sitemap 12-19
+- build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,039→4,039（fujimidai 4→4）・functions/api 4本保全
+- BREST（12/19 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/18（URBAN 取手の開店告知）→ 変更なし
+- trust-audit 12/19: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
