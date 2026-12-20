@@ -6053,6 +6053,13 @@ export const areaStudios: Record<string, AreaData> = {
         description: '女性専用のマシンピラティス専門スタジオです。1セッション最大3名のセミパーソナル形式で、グループより手厚くパーソナルより通いやすい価格帯です。深江橋駅から徒歩4分です。',
         access: '深江橋駅から徒歩4分',
         address: '大阪府大阪市城東区諏訪4丁目17-18 3階一号室',
+        trialSource: { url: 'https://m-pilates.com/shop/osaka/fukaebashi/', checkedAt: '2026年12月20日' },
+        basicInfo: {
+          hours: '9:00〜21:15',
+          closed: '不定休',
+          closedVerified: true, // 公式店舗ページ（m-pilates.com/shop/osaka/fukaebashi/）の定休日欄 12/20
+          facilities: ['タワーリフォーマー3台', '着替えスペース', '女性専用トイレ', '全身鏡', 'Wi-Fi'],
+        },
       },
       {
         name: '姿勢専門 ブティックスタジオ クラウン（Crown-studio）',
