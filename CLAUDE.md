@@ -1947,3 +1947,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,039→4,039（fujimidai 4→4）・functions/api 4本保全
 - BREST（12/19 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/18（URBAN 取手の開店告知）→ 変更なし
 - trust-audit 12/19: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
+
+### 2026-12-20 ①朝ルーチン: 深江橋エリア頁 2店を公式と照合（source 1d3bf60e / deploy 9f10993c04）・BREST 継続
+- 深江橋（sitemap lastmod 10/16＝最古群）: Pilates Mee 深江橋店（m-pilates.com/shop/osaka/fukaebashi/）諏訪4丁目17-18 3階一号室・深江橋駅徒歩4分・09:00〜21:15・不定休・体験0円（60分）・セミ 11,000/19,800/37,500・パーソナル 22,000/39,600/70,400（税込）＝値は一致→trialSource/basicInfo（タワーリフォーマー×3・Wi-Fi・女性専用トイレ・着替え・全身鏡）。🚨姿勢専門 ブティックスタジオ クラウン（www.crown-studio.net）は DNS 未解決（NS なし・ドメインは 2027/6 まで登録）＝公式を確認できず。Yahoo! では HOT PEPPER Beauty の掲載が残る（第三者のため根拠にしない）→カードは据え置き・削除は判断待ち。
+- FAQ「いくらから」「駅近」「マシン」「体験無料」の一般論（相場・徒歩圏内・1,000〜3,300円程度）→ Mee の公式値＋クラウンは料金未確認のため掲載しない旨。sitemap lastmod 12-20。
+- build は共有ロック取得後 next build 直接・precheck ✅・計測リンク deploy html 4,522→4,522・functions/api 4本保全。
+- BREST（12/20 公式直・7店）: 7店とも 200・banner-1_monitor_500.png（Last-Modified 10/29・100,761 bytes）継続・終了表記0・/news/ 最新 12/20（URBAN 鶴見のアワード）→ 変更なし
+- trust-audit 12/20: /brands/ C5＝判断待ちのため変更なし／/editors/ C3「通っている方」＝読者層の説明＝誤検知
