@@ -2,11 +2,12 @@
 // 2026-10-28 に公式から取得（137店舗）。都道府県は公式一覧の見出し（または住所）による。
 // 2026-11-22: 公式一覧を取り直して照合（ピラティス137店舗・名前一致。グレード01 98／02 39）。差は新横浜が 11/8 にオープン済み（店舗ページ「11/8（日）zen place pilates新横浜がオープン！」）になったことだけ→その名前のみ更新、asOf を11/22に。
 // 2026-12-12: 公式一覧（埋め込みの店舗データ）を取り直して照合＝ピラティス138店舗（グレード01 100／02 38）。差は ①向ヶ丘遊園（pilates-mukogaokayuen・お知らせ 11/27「12.17（木）プレオープン」）の追加 ②江坂の表示グレードが 02→01 の2点だけ→その2行のみ更新、asOf を12/12に。
+// 2026-12-22: 公式一覧を取り直して照合＝ピラティス138店舗・名前とグレードの差なし（グレード01 100／02 38）。向ヶ丘遊園（お知らせ 11/27「12.17（木）プレオープン」）の「予定」を外し、武蔵新城（お知らせ 12/9「12月16日(水)OPEN」）にオープン日を添えただけ。asOf を12/22に。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261028.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const ZEN_PLACE_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月12日',
+  asOf: '2026年12月22日',
   sourceLabel: "zen place公式 スタジオ一覧",
   sourceUrl: "https://www.zenplace.co.jp/studios",
   extraLabel: "グレード",
@@ -104,7 +105,7 @@ export const ZEN_PLACE_OFFICIAL: OfficialStoreList = {
     { pref: "神奈川県", name: "zen place pilates 元住吉", access: "東急東横線「元住吉駅」東口徒歩1分", address: "神奈川県川崎市中原区木月2丁目3-35住吉名店センター 301号室", url: "https://www.zenplace.co.jp/studios/pilates-motosumiyoshi", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 日吉", access: "東急東横線「日吉駅」西口徒歩1分", address: "神奈川県横浜市港北区日吉2丁目2-14セイワビルⅡ 202", url: "https://www.zenplace.co.jp/studios/pilates-hiyoshi", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 武蔵小杉", access: "JR各線「武蔵小杉駅」北口徒歩1分", address: "神奈川県川崎市中原区小杉町1丁目403-9武蔵小杉STMビル 7階", url: "https://www.zenplace.co.jp/studios/pilates-musashikosugi", extra: "グレード01" },
-    { pref: "神奈川県", name: "zen place pilates 武蔵新城", access: "", address: "神奈川県川崎市中原区新城5丁目4-2NOMAビル２F", url: "https://www.zenplace.co.jp/studios/pilates-musashishinjo", extra: "グレード01" },
+    { pref: "神奈川県", name: "zen place pilates 武蔵新城（2026年12月16日オープン）", access: "", address: "神奈川県川崎市中原区新城5丁目4-2NOMAビル２F", url: "https://www.zenplace.co.jp/studios/pilates-musashishinjo", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 綱島", access: "東急東横線「綱島駅」北口徒歩2分", address: "神奈川県横浜市港北区綱島西1-5-18The Light Building5F", url: "https://www.zenplace.co.jp/studios/pilates-tsunashima", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates センター南", access: "市営地下鉄ブルーライン・グリーンライン「センター南駅」1番出口から徒歩3分", address: "神奈川県横浜市都筑区茅ケ崎中央8-33サウス・コア3階", url: "https://www.zenplace.co.jp/studios/pilates-center-minami", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates たまプラーザ", access: "東急田園都市線「たまプラーザ駅」北口 徒歩6分", address: "神奈川県横浜市青葉区美しが丘1丁目11-10 ポリニアビル２F", url: "https://www.zenplace.co.jp/studios/pilates-tamaplaza", extra: "グレード01" },
@@ -121,7 +122,7 @@ export const ZEN_PLACE_OFFICIAL: OfficialStoreList = {
     { pref: "神奈川県", name: "zen place pilates 藤沢", access: "JR東海道線・小田急江ノ島線「藤沢駅」南口徒歩2分", address: "神奈川県藤沢市南藤沢2-8 2002K&Sビルディング 4階", url: "https://www.zenplace.co.jp/studios/pilates-fujisawa", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 鎌倉", access: "JR横須賀線、湘南新宿ライン・江ノ島電鉄「鎌倉駅」西口徒歩4分", address: "神奈川県鎌倉市御成町7-8 御成エバービル 2階", url: "https://www.zenplace.co.jp/studios/pilates-kamakura", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 青葉台", access: "田園都市線「青葉台駅」北口徒歩2分", address: "神奈川県横浜市青葉区青葉台2丁目6-1ケンシュウ第6ビル 3階", url: "https://www.zenplace.co.jp/studios/pilates-aobadai", extra: "グレード01" },
-    { pref: "神奈川県", name: "zen place pilates 向ヶ丘遊園（2026年12月17日プレオープン予定）", access: "小田急線 向ヶ丘遊園駅 北口徒歩約2分", address: "神奈川県川崎市多摩区登戸2155-1 飯島ビル3F", url: "https://www.zenplace.co.jp/studios/pilates-mukogaokayuen", extra: "グレード01" },
+    { pref: "神奈川県", name: "zen place pilates 向ヶ丘遊園（2026年12月17日プレオープン）", access: "小田急線 向ヶ丘遊園駅 北口徒歩約2分", address: "神奈川県川崎市多摩区登戸2155-1 飯島ビル3F", url: "https://www.zenplace.co.jp/studios/pilates-mukogaokayuen", extra: "グレード01" },
     { pref: "神奈川県", name: "zen place pilates 稲田堤", access: "JR南武線「稲田堤駅」南口 徒歩2分", address: "神奈川県川崎市多摩区菅北浦３丁目１−１ メゾン・ノーブル1F・B1F", url: "https://www.zenplace.co.jp/studios/pilates-inadazutsumi", extra: "グレード02" },
     { pref: "神奈川県", name: "zen place pilates 新横浜（2026年11月8日オープン）", access: "地下鉄ブルーライン/東急新横浜線/相鉄新横浜線「新横浜駅」10番出口徒歩1分", address: "神奈川県横浜市港北区新横浜2丁目5-10 楓第2ビル 7F", url: "https://www.zenplace.co.jp/studios/pilates-shinyokohama", extra: "グレード01" },
     { pref: "新潟県", name: "zen place pilates 新潟", access: "新潟駅徒歩5分", address: "新潟県新潟市中央区東大通2丁目3-28パーク新潟東大通ビル 4階", url: "https://www.zenplace.co.jp/studios/pilates-niigata", extra: "グレード02" },
