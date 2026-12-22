@@ -55,7 +55,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
-    trial: '体験レッスン 2,000円',
+    trial: '体験レッスン 0円（公式・2026年12月22日確認）',
     features: ['女性専用', '表参道駅徒歩2分', '部位別プログラム', 'マシン専門'],
     description: '女性専用マシンピラティス専門スタジオです。表参道駅から徒歩2分です。音楽に合わせた楽しいレッスンと部位別ボディメイクプログラムが充実しています。お腹・脚・お尻など強度や目的に合わせて選べるクラスが豊富です。手ぶら体験も可能です。',
     access: '東京メトロ銀座線・半蔵門線・千代田線「表参道駅」徒歩2分 / JR「原宿駅」徒歩10分',
@@ -67,7 +67,6 @@ const studios = [
     },
     options: [
       'マンスリー8メンバー（月8回 16,170円）',
-      'マンスリーデイメンバー（14,520円）',
       '追加受講（1回 2,200円）',
       '入会金 5,500円',
     ],
@@ -269,7 +268,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'PILATES STUDIO noaは体験レッスン無料です。KASANEは体験980円です。ピラティスKは体験2,000円です。BDC PILATESはグループ体験1,100円です（12/28までのキャンペーン・通常4,070円）。',
+    answer: 'PILATES STUDIO noaは体験レッスン無料です。KASANEは体験980円です。ピラティスKは体験0円です（公式・2026年12月22日確認）。BDC PILATESはグループ体験1,100円です（12/28までのキャンペーン・通常4,070円）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -621,7 +620,7 @@ export default function HarajukuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  PILATES STUDIO noaは体験無料です。KASANEは980円、ピラティスKは2,000円で体験可能です。まずは気になるスタジオを2〜3か所体験してみることをおすすめします。
+                  PILATES STUDIO noaは体験無料です。KASANEは980円、ピラティスKは0円で体験可能です。まずは気になるスタジオを2〜3か所体験してみることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

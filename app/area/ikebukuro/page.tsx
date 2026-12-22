@@ -73,7 +73,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
-    trial: '体験レッスン 2,000円',
+    trial: '体験レッスン 0円（公式・2026年12月22日確認）',
     features: ['女性専用', '池袋駅徒歩1分', '部位別プログラム', 'マシン専門'],
     description: '女性専用マシンピラティス専門スタジオです。池袋駅東口33番・34番出口から徒歩1分です。音楽に合わせた楽しいレッスンと部位別ボディメイクプログラムが充実しています。強度や目的に合わせて選べるクラスが豊富です。',
     access: 'JR「池袋駅」東口 33番・34番出口 徒歩1分',
@@ -85,7 +85,6 @@ const studios = [
     },
     options: [
       'マンスリー8メンバー（月8回 16,170円）',
-      'マンスリーデイメンバー（14,520円）',
       '追加受講（1回 2,200円）',
       '入会金 5,500円',
     ],
@@ -347,7 +346,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILK・CLUB PILATES・Dr.ピラティスは無料体験があります。zen placeはグループ体験1,000円です。ピラティスKは体験2,000円です。',
+    answer: 'the SILK・CLUB PILATES・Dr.ピラティスは無料体験があります。zen placeはグループ体験1,000円です。ピラティスKは体験0円です（公式・2026年12月22日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -591,7 +590,7 @@ export default function IkebukuroPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 池袋スタジオが「グループ体験 1,000円」、ピラティスK 池袋店が「体験レッスン 2,000円」、the SILK 池袋東口店が「体験レッスン 無料」、CLUB PILATES 目白店が「体験レッスン 無料（30分イントロクラス）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 池袋スタジオが「グループ体験 1,000円」、ピラティスK 池袋店が「体験レッスン 0円」、the SILK 池袋東口店が「体験レッスン 無料」、CLUB PILATES 目白店が「体験レッスン 無料（30分イントロクラス）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

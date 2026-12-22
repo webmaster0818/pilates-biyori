@@ -56,7 +56,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
-    trial: '体験レッスン 2,000円',
+    trial: '体験レッスン 0円（公式・2026年12月22日確認）',
     features: ['女性専用', '5パート別プログラム', 'マシン専門', '吉祥寺駅近'],
     description: '女性専用マシンピラティス専門スタジオです。吉祥寺駅の近くです。脚・お尻・お腹・二の腕・背中の5パートに分けた全身バランスの良いプログラムが充実しています。音楽に合わせた楽しいレッスンです。',
     access: 'JR中央線・京王井の頭線「吉祥寺駅」周辺',
@@ -68,7 +68,6 @@ const studios = [
     },
     options: [
       'マンスリー8メンバー（月8回 16,170円）',
-      'マンスリーデイメンバー（14,520円）',
       '追加受講（1回 2,200円）',
       '入会金 5,500円',
     ],
@@ -662,7 +661,7 @@ export default function KichijojiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKとDr.ピラティスは無料体験を実施しています。zen placeは1,000円、ピラティスKは2,000円、ピラティスミラーは0円で体験可能です。
+                  the SILKとDr.ピラティスは無料体験を実施しています。zen placeは1,000円、ピラティスKは0円、ピラティスミラーは0円で体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

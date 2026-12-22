@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円〜',
-    trial: '体験レッスン 2,000円',
+    trial: '体験レッスン 0円（公式・2026年12月22日確認）',
     features: ['女性専用', '天王寺駅徒歩1分', '部位別プログラム', 'マシン専門'],
     description: '女性専用マシンピラティス専門スタジオです。大阪メトロ天王寺駅14号出口から徒歩1分、きんえいアポロビル6Fです。脚・お尻・お腹・二の腕・背中の5パートに分けた全身プログラムで効率的にボディメイクを目指せます。',
     access: '大阪メトロ「天王寺駅」14号出口 徒歩1分 / JR「天王寺駅」徒歩5分 / 近鉄「阿倍野橋駅」徒歩4分',
@@ -37,7 +37,6 @@ const studios = [
     },
     options: [
       'マンスリー8メンバー（月8回 16,170円）',
-      'マンスリーデイメンバー（平日10〜15時 14,520円）',
       '追加受講（1回 2,200円）',
       '入会金 5,500円',
     ],
@@ -212,7 +211,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'スタジオバランスは無料体験があります。Rintosullはキャンペーン時無料です。zen placeはグループ体験1,000円です。ピラティスKは体験2,000円です。',
+    answer: 'スタジオバランスは無料体験があります。Rintosullはキャンペーン時無料です。zen placeはグループ体験1,000円です。ピラティスKは体験0円です（公式・2026年12月22日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -559,7 +558,7 @@ export default function AbenoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、pilates K 天王寺店が「体験レッスン 2,000円」、zen place pilates 天王寺スタジオが「グループ体験 1,000円」、スタジオバランス あべの店が「無料体験あり」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、pilates K 天王寺店が「体験レッスン 0円」、zen place pilates 天王寺スタジオが「グループ体験 1,000円」、スタジオバランス あべの店が「無料体験あり」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

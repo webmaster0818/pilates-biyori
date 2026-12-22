@@ -90,7 +90,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
-    trial: '体験レッスン 2,000円',
+    trial: '体験レッスン 0円（公式・2026年12月22日確認）',
     features: ['女性専用', 'マシンピラティス', '池袋駅（大塚から1駅）', '音楽×マシン'],
     description: '大塚から山手線で1駅の池袋にある女性専用マシンピラティススタジオです。音楽に合わせた独自のグループマシンピラティスレッスンが人気です。月4回13,420円からとリーズナブルな料金設定で、体験レッスンは2,000円で受けられます。',
     access: '池袋駅（大塚からJR山手線で1駅・約2分）',
@@ -532,7 +532,7 @@ export default function OtsukaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。ピラティスKは2,000円、zen placeは1,000円〜で体験できます。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。ピラティスKは0円、zen placeは1,000円〜で体験できます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
