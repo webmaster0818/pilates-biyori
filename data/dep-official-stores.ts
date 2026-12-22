@@ -1,10 +1,11 @@
 // ピラティススタジオDEP 公式「店舗一覧・ご予約」（https://dep-pilates.com/shop/）の全店と、各店舗ページの「アクセス」・月額（料金エリア）
 // 2026-10-29 に公式から取得（57店舗）。2026-11-13 公式の「月額プラン エリア案内」と全58店舗ページの月額で料金エリアを取り直し（28店のエリアが変更）、恵比寿西口店を追加。2026-11-23 公式一覧に町田店（エリアS）が増えたため1行追加（他58店は URL・エリアとも 11/13 と一致を確認）。都道府県は公式一覧の見出し（または住所）による。
+// 2026-12-23: 公式一覧（58店）と「月額プラン エリア案内」（A16・B28・S14）を取り直して照合。鳥栖店が一覧から消え店舗ページも404→行を削除。福井店・高松店はエリア案内と店舗ページの月額（月2回17,000円）でエリアB→2行のみ更新。他56店は店舗名・エリアとも 11/23 と一致。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261029.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const DEP_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年11月23日',
+  asOf: '2026年12月23日',
   sourceLabel: "DEP公式 店舗一覧と各店舗ページ",
   sourceUrl: "https://dep-pilates.com/shop/",
   extraLabel: "料金エリア（店舗ページの月額）",
@@ -31,7 +32,7 @@ export const DEP_OFFICIAL: OfficialStoreList = {
     { pref: "新潟県", name: "ピラティススタジオDEP 新潟店", access: "新潟駅南口から 1.3km、徒歩17分、車で5分", address: "新潟県新潟市中央区紫竹山1丁目2-11 丸山興産ビル 102", url: "https://dep-pilates.com/shop/chubu/niigata/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "石川県", name: "ピラティススタジオDEP 金沢店 鳴和スタジオ", access: "金沢駅東口から 2.6㎞、車で7分、徒歩30分（最寄りバス停は春日町）", address: "石川県金沢市小金町152番地小金町ビル２F", url: "https://dep-pilates.com/shop/chubu/kanazawa-naruwa/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "石川県", name: "ピラティススタジオDEP 金沢店 近岡スタジオ", access: "金沢駅西口から 4.2㎞、車で15分", address: "石川県金沢市近岡町428番地1 SOOL BUILDING3階", url: "https://dep-pilates.com/shop/chubu/kanazawa-chikaoka/", extra: "エリアB（月2回 17,000円〜）" },
-    { pref: "福井県", name: "ピラティススタジオDEP 福井店", access: "福井駅西口から 2.7km、車で9分", address: "福井県福井市文京2丁目12-23 福島ビル3F", url: "https://dep-pilates.com/shop/chubu/fukui/", extra: "エリアA（月2回 14,800円〜）" },
+    { pref: "福井県", name: "ピラティススタジオDEP 福井店", access: "福井駅西口から 2.7km、車で9分", address: "福井県福井市文京2丁目12-23 福島ビル3F", url: "https://dep-pilates.com/shop/chubu/fukui/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "山梨県", name: "ピラティススタジオDEP 山梨昭和町店 Act.", access: "国母駅から 2.3km、車で6分、徒歩24分", address: "山梨県中巨摩郡昭和町西条1961", url: "https://dep-pilates.com/shop/chubu/yamanashi-showacho-act./", extra: "エリアA（月2回 14,800円〜）" },
     { pref: "長野県", name: "ピラティススタジオDEP 長野松本店Noah", access: "松本駅お城口（東口）から 1.2km、徒歩16分、車で5分", address: "長野県松本市本庄2-3-18 2階 7号室", url: "https://dep-pilates.com/shop/chubu/naganomatsumoto-noah/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "愛知県", name: "ピラティススタジオDEP Relively 星ヶ丘店", access: "地下鉄星ヶ丘駅 三越連絡路の出口から 30m、徒歩1分", address: "愛知県名古屋市千種区星が丘元町14-4 星ヶ丘プラザビル6階北", url: "https://dep-pilates.com/shop/chubu/relively-hoshigaoka/", extra: "エリアS（月2回 19,200円〜）" },
@@ -58,7 +59,7 @@ export const DEP_OFFICIAL: OfficialStoreList = {
     { pref: "広島県", name: "ピラティススタジオDEP 福山店", access: "JR線福山駅から 徒歩5分", address: "広島県福山市三之丸町2-6 2階", url: "https://dep-pilates.com/shop/chugoku/fukuyama/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "山口県", name: "ピラティススタジオDEP 山口店", access: "徳山駅から 1.2km、車で4分", address: "山口県周南市二番町2丁目9-1", url: "https://dep-pilates.com/shop/chugoku/yamaguchi/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "徳島県", name: "ピラティススタジオDEP 徳島店 Dynamis", access: "徳島駅から 4.5km、車で13分", address: "徳島県徳島市三軒屋町下分57-5", url: "https://dep-pilates.com/shop/shikoku/tokushimadynamis/", extra: "エリアA（月2回 14,800円〜）" },
-    { pref: "香川県", name: "ピラティススタジオDEP 高松店", access: "ことでん伏石駅から 2.6km、車で6分（最寄りのバス停はことでんバス労住協不動産センタービルから徒歩1分）", address: "香川県高松市松縄町1022-4 ビューティーリゾートアイリス2F", url: "https://dep-pilates.com/shop/shikoku/takamatsu/", extra: "エリアA（月2回 14,800円〜）" },
+    { pref: "香川県", name: "ピラティススタジオDEP 高松店", access: "ことでん伏石駅から 2.6km、車で6分（最寄りのバス停はことでんバス労住協不動産センタービルから徒歩1分）", address: "香川県高松市松縄町1022-4 ビューティーリゾートアイリス2F", url: "https://dep-pilates.com/shop/shikoku/takamatsu/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "愛媛県", name: "ピラティススタジオDEP 松山店 山越スタジオ", access: "伊予鉄道 松山市駅から 3.4km、車で12分(最寄りのバス停は北山越)", address: "愛媛県松山市山越4丁目4-35エクセル丸榮2階202号室", url: "https://dep-pilates.com/shop/shikoku/matsuyama-yamagoe/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "愛媛県", name: "ピラティススタジオDEP 松山店 鷹子スタジオ", access: "", address: "愛媛県松山市鷹子町520-1 Falco bambino 101号室", url: "https://dep-pilates.com/shop/shikoku/matsuyama-takanoko/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "愛媛県", name: "ピラティススタジオDEP 松山店 市駅南スタジオ", access: "伊予鉄道松山市駅から 1km 徒歩9分", address: "愛媛県松山市北藤原町1-18 シェレナ北藤原 201号室", url: "https://dep-pilates.com/shop/shikoku/matsuyama-shiekinan/", extra: "エリアB（月2回 17,000円〜）" },
@@ -66,7 +67,6 @@ export const DEP_OFFICIAL: OfficialStoreList = {
     { pref: "福岡県", name: "ピラティススタジオDEP 小倉店 城野スタジオ", access: "城野駅北・西口から 徒歩12分、車で4分", address: "福岡県北九州市小倉北区高坊2丁目12-6 オアシス霧ヶ丘Ⅲ 203（島名第六ビル）", url: "https://dep-pilates.com/shop/kyusyu/kokura-jono/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "福岡県", name: "ピラティススタジオDEP 福岡店 Gardenia 大名スタジオ", access: "地下鉄空港線 赤坂駅2番出口から 約500m、徒歩5分", address: "福岡県福岡市中央区大名1丁目3-26 SKビル 301号室", url: "https://dep-pilates.com/shop/kyusyu/fukuokagardeniadaimyo/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "福岡県", name: "ピラティススタジオDEP 福岡店 Gardenia 舞鶴スタジオ", access: "地下鉄空港線 天神駅中央改札口を出て7番出口から 約600m、徒歩6分", address: "福岡県福岡市中央区舞鶴1丁目8-35 ヴォーグ舞鶴 Ⅱ 701号", url: "https://dep-pilates.com/shop/kyusyu/fukuokagardeniamaiduru/", extra: "エリアB（月2回 17,000円〜）" },
-    { pref: "佐賀県", name: "ピラティススタジオDEP 鳥栖店", access: "鳥栖駅から 3.2km、車で10分", address: "佐賀県鳥栖市牛原町528-2 山水ビル10号室", url: "https://dep-pilates.com/shop/kyusyu/tosu/", extra: "エリアA（月2回 14,800円〜）" },
     { pref: "宮崎県", name: "ピラティススタジオDEP 宮崎店", access: "宮崎駅東口から 約1.5km、車で約5分、徒歩で約12分", address: "宮崎県宮崎市吉村町平塚甲1831 エレガンス青葉202号", url: "https://dep-pilates.com/shop/kyusyu/miyazaki/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "沖縄県", name: "ピラティススタジオDEP 那覇店", access: "モノレール安里駅出入口①から 約500m、徒歩7分", address: "沖縄県那覇市安里3丁目4-9 丸隆ビル101号室", url: "https://dep-pilates.com/shop/kyusyu/naha/", extra: "エリアA（月2回 14,800円〜）" },
   ],

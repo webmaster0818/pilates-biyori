@@ -2,11 +2,12 @@
 // 2026-10-28 に公式から取得（88店舗）。都道府県は公式一覧の見出し（または住所）による。
 // 2026-11-22: 公式一覧（88店・URL 完全一致）と全88店舗ページを取り直して照合。差はみなとみらい店に料金が載ったことだけ（月4回14,190円／月8回26,290円／通い放題40,590円）→その1行のみ更新、asOf を11/22に。
 // 2026-12-03: 公式一覧（88店・URL 完全一致）と全88店舗ページを取り直して照合。差はおおたかの森店の月8回（24,090円→19,910円）だけ→その1行のみ更新、asOf を12/3に。
+// 2026-12-23: 公式一覧（88店・URL 完全一致）と全88店舗ページを取り直して照合。月会費・入会金とも差なし→asOf のみ12/23に。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261028.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const CLUB_PILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月3日',
+  asOf: '2026年12月23日',
   sourceLabel: "CLUB PILATES公式 スタジオ一覧と各店舗ページ",
   sourceUrl: "https://clubpilates.co.jp/studio/",
   extraLabel: "月会費（公式の店舗ページ）",
