@@ -1,10 +1,10 @@
 // LAVA 公式「マシンピラティス」ページの「マシンピラティス開催店舗」（https://yoga-lava.com/service/special/machinepilates.html）と各店舗ページの住所・アクセス・スタジオ種別
-// 2026-10-28 に公式から取得（81店舗）。2026-11-10 に公式一覧で増えた4店舗（与野・札幌琴似・木曽川・浜松葵）を各店舗ページから追記＝85店舗。都道府県は公式一覧の見出し（または住所）による。
+// 2026-10-28 に公式から取得（81店舗）。2026-11-10 に公式一覧で増えた4店舗（与野・札幌琴似・木曽川・浜松葵）を各店舗ページから追記＝85店舗。2026-12-24 に公式一覧と全店舗ページを再照合し、増えたイオンモール伊達店を追記＝86店舗（種別は全店一致）。都道府県は公式一覧の見出し（または住所）による。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261028.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const LAVA_MACHINE_PILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年11月10日',
+  asOf: '2026年12月24日',
   sourceLabel: "LAVA公式 マシンピラティス開催店舗と各店舗ページ",
   sourceUrl: "https://yoga-lava.com/service/special/machinepilates.html",
   extraLabel: "スタジオ種別",
@@ -60,6 +60,7 @@ export const LAVA_MACHINE_PILATES_OFFICIAL: OfficialStoreList = {
     { pref: "秋田県", name: "LAVA イオンモール秋田店", access: "秋田駅から約15分", address: "秋田県秋田市御所野地蔵田1-1-3 イオンモール秋田 バスロータリー横外部棟", url: "https://yoga-lava.com/shop/akita/aeon_akita/", extra: "女性専用" },
     { pref: "福島県", name: "LAVA 福島黒岩店", access: "南福島駅より徒歩10分", address: "福島県福島市黒岩字中沖42-2", url: "https://yoga-lava.com/shop/fukushima/fukushimakuroiwa/", extra: "女性専用" },
     { pref: "福島県", name: "LAVA イオンタウン郡山店", access: "JR東北本線・磐越西線・磐越東線 郡山駅東口より徒歩7分", address: "福島県郡山市松木町2-88 イオンタウン郡山1F", url: "https://yoga-lava.com/shop/fukushima/aeon_koriyama/", extra: "女性専用" },
+    { pref: "福島県", name: "LAVA イオンモール伊達店", access: "東北中央自動車道 伊達桑折ICよりすぐ（2026年12月18日オープン）", address: "福島県伊達市堂ノ内地区土地区画整理事業地内 イオンモール伊達1F", url: "https://yoga-lava.com/shop/fukushima/aeon_date/", extra: "男女共用" },
     { pref: "愛知県", name: "LAVA 栄店", access: "名古屋市営地下鉄東山線・名城線「栄駅」８番出口直結", address: "愛知県名古屋市中区錦3-24-4 サンシャインサカエ4F", url: "https://yoga-lava.com/shop/aichi/sakae/", extra: "男女共用" },
     { pref: "愛知県", name: "LAVA イオンモール名古屋茶屋店", access: "国道302号線の「両茶橋東」交差点を東に進んだ先にあるイオンモール名古屋茶屋の1階です。", address: "愛知県名古屋市港区西茶屋2-11 イオンモール名古屋茶屋1F", url: "https://yoga-lava.com/shop/aichi/aeon_nagoyachaya/", extra: "女性専用" },
     { pref: "愛知県", name: "LAVA イオンモール木曽川店", access: "名鉄名古屋本線「黒田駅」徒歩3分／JR「木曽川駅」徒歩10分", address: "愛知県一宮市木曽川町黒田南八ツケ池25-1 イオンモール木曽川 1F", url: "https://yoga-lava.com/shop/aichi/aeon_kisogawa/", extra: "女性専用" },
