@@ -1967,3 +1967,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 🚨変更: エリア頁9（abeno・harajuku・ikebukuro・kameido・kichijoji・otsuka・shinjuku・takadanobaba・yotsuya）の K カード「体験レッスン 2,000円」→0円（公式・12/22）と、同じ頁の K の体験2,000円を述べた FAQ・本文。brands.ts の「※一部店舗は除く」2か所、料金一覧のマンスリーデイメンバー→新規受付停止・料金ページに掲載なしの注記。エリア頁44の K カード options のマンスリーデイ行を削除（options は画面に出ないため表示差分なし→sitemap lastmod は表示が変わった10頁だけ 12-22）。
 - ⚠️残: 上記9頁の相場表・FAQ の体験料金の幅「無料〜2,000円」「1,000円〜2,000円」は他店の値も含む集計のため未変更（要再計算）。
 - 検証: next build 直接・precheck ✅ 612頁・表示テキスト差分10頁のみ・計測リンク deploy html 4,367→4,367・functions/api 4本保全。点検 12/22：/brands/ C5・/brands/the-silk-shin-urayasu/ C5（本文に口コミなし・ブランドガイドへのリンクのみ）は判断待ちで title 不変、/editors/ C3 誤検知。
+
+### 2026-12-23 ①朝ルーチン: 福島エリア頁 4店を公式と照合（source f52b5279 / deploy 29f33d55ca）
+- 公式（12/23 生HTML・PEONIA の料金は公式ページの料金表画像）: Amigo amigo-pilates.com（月4 8,800・デイタイム 11,000・フル 13,750 税込・無料体験会 約60分・9:20〜21:00・不定休・駐車場完備・バス停「稲荷田」徒歩約2分・市内に南沢又店も）、LAVA yoga-lava.com/shop/fukushima/fukushimakuroiwa/ と Rintosull rintosull.jp/shop/fukushima/fukushimakuroiwa/（月4 8,800・ライト 10,800・デイタイム 9,800・プレミアムフリー 16,800・運営管理費 680/月・体験0円・月〜金 9:00〜22:45/土日祝 8:30〜20:45・金曜定休・南福島駅徒歩10分・無料駐車場は第二駐車場）、PEONIA select-type.com/p/pilates_room_peonia/（体験7,000・都度8,800・5回42,500・月会員 24,400/15,300/22,700・グループは新規募集停止中・9:00〜20:00・日祝ほか不定休・税区分の記載なし）。
+- 🚨変更: Amigo 通い放題フル 13,700→13,750円、PEONIA「要問合せ」「初回カウンセリング」→公式の料金表・体験7,000円、「2026年1月オープン」（公式に記載なし）削除。「福島駅と東口エリアを中心に展開」「いずれも駅から徒歩圏内」→実際の所在地（御山・黒岩・八島田）。FAQ 4問・description・更新日（title 不変）・sitemap 12-23。Amigo・PEONIA に公式リンクを追加（計測リンクではない）。
+- ⚠️判断待ち: 4店のカード・比較表の★（4.4・4.5）は出典・件数・取得日の記載がない（area-studios.ts の rating は全エリアで204件）。
+- 検証: 共有ロック取得後 next build 直接・precheck ✅ 612頁・表示テキスト差分は福島の1頁のみ・計測リンク deploy html 前後一致（felmat 1,314・afb 1,056・もしも 504・a8 106）・functions/api 4本保全。点検 12/23：/brands/ C5 は判断待ちで title 不変、/editors/ C3 誤検知。
