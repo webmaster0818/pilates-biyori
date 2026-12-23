@@ -13,26 +13,26 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/fukushima/' },
   title: 'ピラティス福島おすすめスタジオ｜料金プランの比較',
-  description: '福島（福島県）のおすすめピラティススタジオを比較しています。JR福島駅周辺の料金相場、マシン・パーソナル・女性専用の特徴、体験レッスン情報をまとめて掲載しています。',
+  description: '福島市のピラティススタジオを比較しています。Amigo・LAVA・Rintosull・PEONIA の料金、体験レッスン、営業時間、駐車場の有無を2026年12月23日に各公式サイトで確認して掲載しています。',
   keywords: 'ピラティス,福島,福島県,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '福島でピラティス、いくらから始められる？',
-    answer: '福島エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '月額制では、LAVA 福島黒岩店と Rintosull 福島黒岩店（LAVA店内）が月4回8,800円・通い放題10,800円（ほかに運営管理費680円/月）、Amigo マシンピラティススタジオが月4回8,800円・通い放題フル13,750円です（税込）。プライベートレッスンの Pilates room PEONIA は都度払い8,800円・5レッスン42,500円です（税区分の記載なし）。いずれも2026年12月23日に各公式サイトで確認しました。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
   },
   {
     question: '福島の駅近でおすすめのスタジオは？',
-    answer: '福島エリアではJR福島駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '最寄り駅からの徒歩分数を公式サイトで案内しているのは、LAVA 福島黒岩店と、その店内にある Rintosull 福島黒岩店です（南福島駅から徒歩10分）。Amigo マシンピラティススタジオは国道13号線沿いで、バス停「稲荷田」から徒歩約2分です。Pilates room PEONIA は八島田の自宅教室で、詳しい場所は予約時に案内されます（2026年12月23日 各公式サイトで確認）。',
   },
   {
     question: '福島でマシンピラティスができるスタジオは？',
-    answer: 'はい、福島にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'はい。Amigo マシンピラティススタジオ、LAVA 福島黒岩店、Rintosull 福島黒岩店でマシンピラティスのレッスンを受けられます。LAVA と Rintosull は女性専用です。Pilates room PEONIA では、GRATZ社の専用器具（アパレイタス）を使ったプライベートレッスンを受けられます。',
   },
   {
     question: '福島に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'はい。Amigo マシンピラティススタジオ（約60分・初めて利用する方限定）、LAVA 福島黒岩店、Rintosull 福島黒岩店の体験は無料です。Pilates room PEONIA の体験レッスンは7,000円です（2026年12月23日 各公式サイトで確認）。',
   },
   {
     question: '福島近隣のエリアは？',
@@ -59,13 +59,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月23日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス福島おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              福島県の県庁所在地です。福島駅と東口エリアを中心に展開しています。主要駅はJR福島駅です。本ページでは福島エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
+              福島市内の御山・黒岩・八島田にあるピラティススタジオをまとめました。料金・体験レッスン・営業時間は、2026年12月23日に各公式サイトで確認した内容です。
             </p>
           </div>
         </section>
@@ -97,7 +97,7 @@ export default function Page() {
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>福島でピラティススタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>体験レッスンが受けられるスタジオを知りたい</span></li>
-                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>JR福島駅付近で通いやすいスタジオを探している</span></li>
+                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>福島市内で車や電車で通えるスタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li>
               </ul>
             </div>
@@ -188,7 +188,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">福島ではJR福島駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">掲載しているスタジオは、福島駅前ではなく御山・黒岩・八島田にあります。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -225,20 +225,20 @@ export default function Page() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">主要駅</h3>
-                  <p className="text-warm-700">JR福島駅</p>
-                  <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
+                  <p className="text-warm-700">JR福島駅・南福島駅</p>
+                  <p className="text-warm-500 text-xs mt-2">LAVA・Rintosull 福島黒岩店は南福島駅から徒歩10分です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">エリアの特徴</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">福島県の県庁所在地です。福島駅と東口エリアを中心に展開しています。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">福島県の県庁所在地です。掲載しているスタジオは市内の御山・黒岩・八島田にあります。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">JR福島駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">LAVA・Rintosull 福島黒岩店は南福島駅から徒歩10分、Amigo はバス停「稲荷田」から徒歩約2分です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">Amigo は駐車場完備、LAVA・Rintosull 福島黒岩店は無料駐車場ありと公式サイトで案内しています。LAVA・Rintosull は店舗前の駐車場を利用できず、LAVA専用の第二駐車場を利用します。Pilates room PEONIA は公式ページに駐車場の記載がありません。</p>
                 </div>
               </div>
             </div>
@@ -276,7 +276,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              今回は福島（福島県）のおすすめピラティススタジオをご紹介しました。福島エリアにはマシンピラティス専門・パーソナル・女性専用など、特徴の異なる選択肢があります。
+              今回は福島（福島県）のおすすめピラティススタジオをご紹介しました。マシンピラティスの月額制スタジオと、プライベートレッスンの教室があります。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               料金や設備はスタジオによって異なります。気になるスタジオがあれば、まずは公式サイトで最新情報を確認し、体験レッスンへの参加をご検討ください。
@@ -291,7 +291,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              福島のスタジオで体験レッスンを実施中です。<br />
+              掲載している4つのスタジオで体験レッスンを受けられます。<br />
               体験レッスンへの参加をおすすめします。
             </p>
             <Link
