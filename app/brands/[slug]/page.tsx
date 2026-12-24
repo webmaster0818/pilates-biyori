@@ -66,8 +66,8 @@ const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: s
     list: LULUTO_OFFICIAL,
     heading: '全店舗一覧（公式・都道府県別{n}店舗と最寄駅）',
     button: '公式の全{n}店舗（最寄駅・住所つき）へ移動 ↓',
-    intro: 'ルルト公式の「体験予約・店舗一覧」に載っている国内の全{n}店舗（2026年11月1日オープンの本八幡店を含む）を、都道府県ごとに店舗名・アクセス・住所で掲載しています。アクセスは公式の一覧の表記で、車で通う店舗は駐車場の案内になっています（{asOf}確認）。',
-    note: '料金（月3回29,700円〜・入会金22,000円）は全店共通の公式の料金表のとおりです。体験料金（45分・500円〜5,000円）と体験の受付状況は店舗ごとに異なり、2026年12月15日時点で公式の店舗一覧では26店が体験受付を停止しているため、通いたい店舗の公式ページで確認してください。',
+    intro: 'ルルト公式の「体験予約・店舗一覧」に載っている国内の全{n}店舗（2027年1月中旬オープン予定のひばりヶ丘店を含む）を、都道府県ごとに店舗名・アクセス・住所で掲載しています。アクセスは公式の一覧の表記で、車で通う店舗は駐車場の案内になっています（{asOf}確認）。',
+    note: '料金（月3回29,700円〜・入会金22,000円）は全店共通の公式の料金表のとおりです。体験料金（45分・500円〜5,000円）と体験の受付状況は店舗ごとに異なり、2026年12月25日時点で公式の店舗一覧では29店が体験受付を停止しているため、通いたい店舗の公式ページで確認してください。',
   },
   // 2026-11-02 成長ルーチン:「ラピラティス」9.0位・「la pilates」15.6位（10/31→11/1 で10位圏外）。CLUB PILATES（13.1→9.7）で効いた公式の全店舗一覧の型
   'la-pilates': {
@@ -75,7 +75,7 @@ const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: s
     heading: '全店舗一覧（公式・都道府県別{n}店舗と最寄り駅）',
     button: '公式の全{n}店舗（最寄り駅・住所つき）へ移動 ↓',
     intro: 'La pilates（ラピラティス）公式の「スタジオ一覧」に載っている全{n}店舗を、都道府県ごとに店舗名・最寄り駅・住所で掲載しています。最寄り駅と住所は各店舗の公式ページの「最寄り駅」「住所」欄の表記です（{asOf}確認）。',
-    note: '公式トップページの店舗数の表記は「130店舗」で、スタジオ一覧に載っている店舗数（136店舗・2026年12月15日オープンの上大岡店と2027年1月オープン予定の7店を含む）とは6店舗の差があります（2026年12月15日確認）。料金（サブスク月1回12,000円〜・体験90分 通常14,000円→初回3,000円、税込）は公式のメニュー・料金ページと各店舗ページで同じ表記です。',
+    note: '公式トップページの店舗数の表記は「130店舗」で、スタジオ一覧に載っている店舗数（140店舗）との差は、2027年1〜2月オープン予定の10店です（2026年12月25日確認）。料金（サブスク月1回12,000円〜・体験90分 通常14,000円→初回3,000円、税込）は公式のメニュー・料金ページと各店舗ページで同じ表記です。',
   },
   // 2026-11-19 成長ルーチン: STUDIO IVY ブランドページ新設（「STUDIO IVY 口コミ／評判／単ワード」の受け皿）
   'studio-ivy': {
@@ -513,14 +513,14 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
               <h2 className="text-xl font-light text-warm-900 border-b border-warm-200 pb-2 mb-4">{brand.priceCompare.heading}</h2>
               {brand.priceCompare.lead && <p className="text-sm text-warm-700 leading-relaxed mb-4 font-light">{brand.priceCompare.lead}</p>}
               <div className="bg-white border border-warm-200 overflow-x-auto">
-                <table className="w-full text-sm">
+                <table className={`w-full text-sm${brand.priceCompare.columns ? ' min-w-[900px]' : ''}`}>
                   <thead>
                     <tr className="border-b border-warm-200 text-left bg-warm-50">
-                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">ブランド</th>
-                      <th className="px-4 py-2 text-xs font-medium text-warm-500">プラン</th>
-                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">月額（税込）</th>
-                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">1回あたり</th>
-                      <th className="px-4 py-2 text-xs font-medium text-warm-500">形式・時間</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">{brand.priceCompare.columns?.[0] ?? 'ブランド'}</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500">{brand.priceCompare.columns?.[1] ?? 'プラン'}</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">{brand.priceCompare.columns?.[2] ?? '月額（税込）'}</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500 whitespace-nowrap">{brand.priceCompare.columns?.[3] ?? '1回あたり'}</th>
+                      <th className="px-4 py-2 text-xs font-medium text-warm-500">{brand.priceCompare.columns?.[4] ?? '形式・時間'}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -529,7 +529,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                         <th scope="row" className="px-4 py-2 text-left font-medium text-warm-800 align-top whitespace-nowrap">
                           {r.href ? <Link href={r.href} className="underline decoration-warm-300 hover:text-warm-900">{r.brand}</Link> : r.brand}
                         </th>
-                        <td className="px-4 py-2 text-warm-700 align-top">{r.plan}</td>
+                        <td className={`px-4 py-2 text-warm-700 align-top${brand.priceCompare?.columns ? ' whitespace-nowrap' : ''}`}>{r.plan}</td>
                         <td className="px-4 py-2 text-warm-800 align-top whitespace-nowrap">{r.price}</td>
                         <td className="px-4 py-2 text-warm-700 align-top whitespace-nowrap">{r.perLesson}</td>
                         <td className="px-4 py-2 text-warm-600 align-top text-xs">{r.format}</td>

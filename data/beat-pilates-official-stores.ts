@@ -1,9 +1,9 @@
 // BEAT PILATES 公式「店舗一覧」（https://beat-pilates.com/studio/）に載っている全28店舗。住所・最寄駅・時間は一覧の表記どおり（「各店舗ページでご確認ください」の駅は空欄＝表示は「公式の一覧にアクセスの表記なし」）。
-// 2026-12-05 に公式から取得。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
+// 2026-12-05 に公式から取得。2026-12-25 に公式一覧と再照合（28店・住所と時間の表記とも変化なし）。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const BEAT_PILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月5日',
+  asOf: '2026年12月25日',
   sourceLabel: 'BEAT PILATES公式 店舗一覧',
   sourceUrl: 'https://beat-pilates.com/studio/',
   extraLabel: '時間（公式の店舗一覧の表記）',

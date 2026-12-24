@@ -4,7 +4,7 @@
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const LULUTO_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月15日', // 2026-12-15 公式一覧を再照合（100店・店舗名の増減0。富士店は公式HTML内でコメントアウトされたまま＝非表示）／2026-12-05 も増減0
+  asOf: '2026年12月25日', // 2026-12-25 公式一覧を再照合（ひばりヶ丘店〔2027年1月中旬オープン予定〕を追加＝101店・西宮北口店の徒歩を公式に合わせた）／2026-12-15 公式一覧を再照合（100店・店舗名の増減0。富士店は公式HTML内でコメントアウトされたまま＝非表示）／2026-12-05 も増減0
   sourceLabel: "ルルト公式 体験予約・店舗一覧",
   sourceUrl: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/",
   extraLabel: undefined,
@@ -55,6 +55,7 @@ export const LULUTO_OFFICIAL: OfficialStoreList = {
     { pref: "東京都", name: "ルルト日暮里店", access: "JR日暮里駅 東口より徒歩4分", address: "東京都荒川区東日暮里6丁目51−5 高島ハイム1F", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_nippori/" },
     { pref: "東京都", name: "ルルト大泉学園店", access: "大泉学園北口より徒歩4分", address: "東京都練馬区東大泉3-22-11 黒田第2学園ビル3階", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_oizumi-gakuen/" },
     { pref: "東京都", name: "ルルト西八王子店", access: "お客様駐車場あり", address: "東京都八王子市並木町35-1 ヤオコー八王子並木町店B2-1区画", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_nishihachioji/" },
+    { pref: "東京都", name: "ルルトひばりヶ丘店（2027年1月中旬オープン予定）", access: "西武池袋線 ひばりヶ丘駅 徒歩2分 / 駐車場・駐輪場なし", address: "東京都西東京市谷戸町3丁目27番9号 JCビルⅣ 4階", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_hibarigaoka/" },
     { pref: "神奈川県", name: "ルルト横浜店", access: "横浜駅 徒歩5分 / 神奈川駅 徒歩5分", address: "神奈川県横浜市神奈川区鶴屋町3丁目28-3 松原ダイヤモンドマンション202号室", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_yokohama/" },
     { pref: "神奈川県", name: "ルルト横浜2号店", access: "横浜駅 徒歩3分", address: "神奈川県横浜市西区高島２丁目１０−２０ 神奈川県印刷会館 3階", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_yokohama2/" },
     { pref: "神奈川県", name: "ルルト武蔵小杉店", access: "向河原駅 徒歩3分 / 武蔵小杉駅 徒歩8分", address: "神奈川県川崎市中原区下沼部1915 コーポラスノグチ102", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_musashikosugi/" },
@@ -95,7 +96,7 @@ export const LULUTO_OFFICIAL: OfficialStoreList = {
     { pref: "大阪府", name: "ルルト鶴橋店", access: "JR「鶴橋駅」から徒歩3分", address: "大阪府大阪市天王寺区味原町14-4 レザックセントラルビル 405", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_tsuruhashi/" },
     { pref: "大阪府", name: "ルルト近鉄八尾店", access: "近鉄大阪線「八尾駅」より徒歩5分", address: "大阪府八尾市光町1丁目46番地 ダイエービルド八尾ビル7階 B号室", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_kintetsu-yao/" },
     { pref: "兵庫県", name: "ルルト神戸店", access: "JR神戸駅徒歩2分", address: "兵庫県神戸市中央区相生町4丁目5-7 神戸パシフィックビル5F", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_kobe/" },
-    { pref: "兵庫県", name: "ルルト西宮北口店", access: "西宮北口駅徒歩2分", address: "兵庫県西宮市甲風園１丁目３−３ 須沢興産ビル502", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_nishinomiyakitaguchi/" },
+    { pref: "兵庫県", name: "ルルト西宮北口店", access: "西宮北口駅徒歩1分", address: "兵庫県西宮市甲風園１丁目３−３ 須沢興産ビル502", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_nishinomiyakitaguchi/" },
     { pref: "兵庫県", name: "ルルト姫路店", access: "JR姫路駅より徒歩1分", address: "兵庫県姫路市豊沢町156番地 アドバンスビル3A", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_himeji/" },
     { pref: "奈良県", name: "ルルト橿原店", access: "JR畝傍駅より車で4分", address: "奈良県橿原市醍醐町341-1 上東ビル201号室", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_kashihara/" },
     { pref: "奈良県", name: "ルルト奈良店", access: "奈良駅より車で10分", address: "奈良県奈良市柏木町421-1 柏木ビル 3D", url: "https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_nara/" },
