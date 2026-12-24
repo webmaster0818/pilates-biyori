@@ -39,13 +39,13 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 高槻店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp', reviewCount: 95,
-    price: '月額 7,800円〜', trial: '体験レッスンあり',
-    features: ['月額7,800円〜', '予約不要', 'サーキット形式', '2024年オープン'],
+    price: '月4回 8,580円〜／通い放題 12,980円（税込）', trial: '無料体験あり',
+    features: ['月4回8,580円〜', '予約不要', 'サーキット形式', '2024年オープン'],
     description: '2024年9月グランドオープンです。マシンピラティスとファンクショナルトレーニング（TRX）を組み合わせたサーキット形式のボディメイクスタジオです。予約不要で1回30分です。一人ずつ違う動きを行うため周りを気にせずトレーニング可能です。',
     access: 'JR京都線「高槻駅」徒歩5分 / 阪急京都線「高槻市駅」徒歩5分',
     address: '大阪府高槻市高槻町9-17 第3吉廣ビル3階',
-    popularPlan: { name: '通い放題プラン', description: 'マシンピラティス＋TRXサーキットです。予約不要・30分です。', price: '月額 7,800円〜（税込）' },
-    options: ['通い放題プラン', '体験レッスンあり', '予約不要', '30分レッスン'],
+    popularPlan: { name: '通い放題プラン', description: 'マシンピラティス＋TRXサーキットです。予約不要・30分です。', price: '月額 12,980円（税込・1日1回まで）' },
+    options: ['マンスリー4（月4回）8,580円／マンスリー8（月8回）10,780円／レギュラー（通い放題）12,980円（税込）', '入会時 施設利用料 2,200円・4か月目以降 運営管理費 月480円（税込・公式 2026年12月24日確認）', '無料体験あり', '予約不要', '30分レッスン'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['ボディメイク', '運動不足解消', '体幹強化', 'ダイエット'] },
     basicInfo: { hours: '平日 9:30-21:30 / 土祝 9:30-19:30', closed: '日曜日', facilities: ['リフォーマー', 'TRX', 'ロッカー', '更衣室'] },
   },
@@ -180,7 +180,7 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。高槻エリアのスタジオはほとんどが初心者歓迎です。URBAN CLASSIC PILATESは予約不要のサーキット形式で手軽に始められ、zen placeは丁寧な指導で初心者にも安心です。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷調整しやすく初心者におすすめです。高槻はマシン専門スタジオが充実しています。' },
-  { question: '高槻のピラティスの料金相場は？', answer: 'グループ月4回で9,625円程度です。通い放題はURBAN CLASSICが月額7,800円〜とリーズナブルです。パーソナルは1回7,200円〜9,900円です（lulutoは月3回 29,700円＝1回9,900円）。大阪市内に比べてお手頃です。' },
+  { question: '高槻のピラティスの料金相場は？', answer: 'グループ月4回で9,625円程度です。通い放題はURBAN CLASSICが月額12,980円（税込）とリーズナブルです。パーソナルは1回7,200円〜9,900円です（lulutoは月3回 29,700円＝1回9,900円）。大阪市内に比べてお手頃です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れたら週2〜3回に増やすと効果的です。URBAN CLASSICは予約不要で通い放題なので毎日でも気軽に通えます。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続で体の変化を実感される方が多くなっています。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円で試せます（luluto 高槻店は公式の店舗一覧で体験受付停止中と表示）。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
@@ -286,7 +286,7 @@ export default function TakatsukiPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">通い放題プラン</td>
-                    <td className="px-4 py-3">月額 7,800円〜14,960円</td>
+                    <td className="px-4 py-3">月額 12,980円〜14,960円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -300,7 +300,7 @@ export default function TakatsukiPage() {
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              高槻は大阪・京都間のベッドタウンで、都心部に比べて料金がリーズナブルです。特にURBAN CLASSIC PILATESの月額7,800円〜の通い放題はエリア最安クラスです。JR新快速で大阪や京都にもすぐ出られるため、zen placeの全国他店利用を活用される方もいます。
+              高槻は大阪・京都間のベッドタウンで、都心部に比べて料金がリーズナブルです。特にURBAN CLASSIC PILATESの月額12,980円の通い放題はエリア最安クラスです。JR新快速で大阪や京都にもすぐ出られるため、zen placeの全国他店利用を活用される方もいます。
             </p>
           </div>
         </section>
@@ -385,7 +385,7 @@ export default function TakatsukiPage() {
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">リーズナブルな通い放題です。</p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• URBAN CLASSIC（月額 7,800円〜）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC（月4回 8,580円〜）</li>
                   <li className="text-warm-700">• zen place（月4回 9,625円〜）</li>
                 </ul>
               </div>
@@ -435,7 +435,7 @@ export default function TakatsukiPage() {
                 <p className="text-3xl font-bold text-warm-800 mb-4">通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">割安の選択肢です。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• URBAN CLASSIC（7,800円〜）</li>
+                  <li>• URBAN CLASSIC（月4回 8,580円〜）</li>
                   <li>• zen place月4回（9,625円〜）</li>
                   <li>• SOELU（9,878円〜）</li>
                 </ul>
@@ -480,7 +480,7 @@ export default function TakatsukiPage() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">高槻の料金相場は通い放題で7,800円〜です。パーソナルは1回7,200円〜です。入会金やキャンペーンもご確認ください。</p>
+                <p className="text-warm-600 leading-relaxed">高槻の料金相場は通い放題で12,980円〜です。パーソナルは1回7,200円〜です。入会金やキャンペーンもご確認ください。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4">

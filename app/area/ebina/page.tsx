@@ -27,22 +27,22 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 海老名店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 7,800円〜',
+    price: '月4回 8,580円〜（税込）',
     trial: '体験レッスン 0円',
-    features: ['海老名駅徒歩4分', '予約不要', 'サーキット形式', '30分完結'],
-    description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式のボディメイクスタジオです。海老名駅から徒歩4分です。予約不要で仕事帰りや買い物ついでに通えます。30分完結で効率的です。',
-    access: '小田急小田原線・相鉄本線「海老名駅」徒歩4分',
-    address: '神奈川県海老名市中央1丁目',
+    features: ['海老名駅徒歩5分', '予約不要', 'サーキット形式', '30分完結'],
+    description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式のボディメイクスタジオです。海老名駅から徒歩5分です。予約不要で仕事帰りや買い物ついでに通えます。30分完結で効率的です。',
+    access: '小田急小田原線・相鉄本線「海老名駅」徒歩5分',
+    address: '神奈川県海老名市中央1-4-1 ビナウォーク 2F',
     popularPlan: {
       name: 'マンスリー4（月4回）',
       description: 'マシンピラティス＋ファンクショナルトレーニング月4回です。予約不要です。',
-      price: '月4回 7,800円（税込）',
+      price: '月4回 8,580円（税込）',
     },
     options: [
-      'マンスリー8（月8回）',
-      '通い放題プラン（14,080円）',
+      'マンスリー8（月8回）10,780円（税込）',
+      'レギュラー（通い放題・1日1回まで）12,980円（税込）',
       '体験レッスン 0円',
-      '入会金・事務手数料あり',
+      '入会時 施設利用料 2,200円・4か月目以降 運営管理費 月480円（税込・公式 2026年12月24日確認）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
@@ -153,11 +153,11 @@ const faqs = [
   },
   {
     question: '海老名のピラティスの料金相場はどのくらいですか？',
-    answer: 'グループ月4回で7,800円〜10,450円程度です。URBAN CLASSIC PILATESが月4回7,800円〜で最もリーズナブルです。パーソナルはRINNEが月4回34,800円（1回8,700円・税込・公式 11/27）、Mellunaが1回8,800円〜です。',
+    answer: 'グループ月4回で8,580円〜10,450円程度です。URBAN CLASSIC PILATESが月4回8,580円〜で最もリーズナブルです。パーソナルはRINNEが月4回34,800円（1回8,700円・税込・公式 11/27）、Mellunaが1回8,800円〜です。',
   },
   {
     question: '海老名駅から近いスタジオはどこですか？',
-    answer: 'URBAN CLASSIC PILATES海老名店が徒歩4分です。ルネサンスが徒歩7分です。Mellunaは徒歩10分です。RINNEは海老名駅からバスで5分（駐車場3台）です。',
+    answer: 'URBAN CLASSIC PILATES海老名店が徒歩5分です。ルネサンスが徒歩7分です。Mellunaは徒歩10分です。RINNEは海老名駅からバスで5分（駐車場3台）です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -277,7 +277,7 @@ export default function EbinaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">7,800円〜10,450円</td>
+                    <td className="px-4 py-3">8,580円〜10,450円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -291,7 +291,7 @@ export default function EbinaPage() {
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              海老名エリアは小田急線・相鉄線・JR相模線の3路線が乗り入れるターミナル駅で、ららぽーと海老名やビナウォークなど商業施設も充実しています。都心部と比べて料金がリーズナブルで、URBAN CLASSIC PILATESは月4回7,800円〜と非常に割安です。近隣の<Link href="/area/honatsugi/" className="text-warm-700 underline hover:text-warm-900">本厚木</Link>や<Link href="/area/sagami-ono/" className="text-warm-700 underline hover:text-warm-900">相模大野</Link>エリアのスタジオとも比較検討するのがおすすめです。
+              海老名エリアは小田急線・相鉄線・JR相模線の3路線が乗り入れるターミナル駅で、ららぽーと海老名やビナウォークなど商業施設も充実しています。都心部と比べて料金がリーズナブルで、URBAN CLASSIC PILATESは月4回8,580円〜と非常に割安です。近隣の<Link href="/area/honatsugi/" className="text-warm-700 underline hover:text-warm-900">本厚木</Link>や<Link href="/area/sagami-ono/" className="text-warm-700 underline hover:text-warm-900">相模大野</Link>エリアのスタジオとも比較検討するのがおすすめです。
             </p>
           </div>
         </section>
@@ -364,7 +364,7 @@ export default function EbinaPage() {
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">月額1万円以下で通えるスタジオです。</p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• URBAN CLASSIC（月4回 7,800円〜）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC（月4回 8,580円〜）</li>
                   <li className="text-warm-700">• ルネサンス（月額 8,800円〜）</li>
                 </ul>
               </div>
@@ -380,7 +380,7 @@ export default function EbinaPage() {
                 <h3 className="text-xl font-bold text-warm-900 mb-4">駅近・予約不要</h3>
                 <p className="text-warm-600 text-sm mb-4">手軽に通えるスタジオです。</p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• URBAN CLASSIC（徒歩4分・予約不要）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC（徒歩5分・予約不要）</li>
                 </ul>
               </div>
             </div>
@@ -412,7 +412,7 @@ export default function EbinaPage() {
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">グループレッスンが中心です。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• URBAN CLASSIC（7,800円〜/月4回）</li>
+                  <li>• URBAN CLASSIC（8,580円〜/月4回）</li>
                   <li>• ルネサンス（8,800円〜/月額）</li>
                 </ul>
               </div>
@@ -422,7 +422,7 @@ export default function EbinaPage() {
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回〜通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">本格レッスンで効果実感です。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• URBAN CLASSIC（14,080円/通い放題）</li>
+                  <li>• URBAN CLASSIC（12,980円/通い放題）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
@@ -455,7 +455,7 @@ export default function EbinaPage() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">海老名の料金相場はグループ月4回で7,800円〜10,450円です。パーソナルは1回8,700円前後（RINNEの月4回）〜です。</p>
+                <p className="text-warm-600 leading-relaxed">海老名の料金相場はグループ月4回で8,580円〜10,450円です。パーソナルは1回8,700円前後（RINNEの月4回）〜です。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4">

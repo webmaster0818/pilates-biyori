@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/toyosu/' },
-  title: '豊洲のピラティス6社を比較｜無料体験2社・月額最安7,800円〜',
+  title: '豊洲のピラティス6社を比較｜無料体験3社・月額最安8,580円〜',
   description: '豊洲エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,豊洲,東京,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較,月島,有明',
 }
@@ -117,7 +117,7 @@ const studios = [
     price: '月4回 8,800円〜',
     trial: '体験レッスン 無料',
     features: ['女性専用', '月島駅徒歩6分', 'LAVA運営', '低価格'],
-    description: 'ホットヨガLAVA運営の女性専用マシンピラティススタジオです。2025年10月オープンの新しい店舗で、月4回8,800円からと豊洲エリアで最もリーズナブルです。リフォーマーを使ったグループレッスンが中心です。LAVA会員は特典での利用も可能です。',
+    description: 'ホットヨガLAVA運営の女性専用マシンピラティススタジオです。2025年10月オープンの新しい店舗で、月4回8,800円から通えます。リフォーマーを使ったグループレッスンが中心です。LAVA会員は特典での利用も可能です。',
     access: '東京メトロ有楽町線・都営大江戸線「月島駅」出入口10 徒歩6分',
     address: '東京都中央区月島3-24-5 月島NRビル3F',
     popularPlan: {
@@ -127,6 +127,7 @@ const studios = [
     },
     options: [
       '2店舗通い放題プラン（13,800円/月）',
+      '運営管理費 月680円（税込）',
       'LAVA会員特典あり',
       '無料体験レッスン受付中',
       '入会金・登録手数料 キャンペーンあり',
@@ -137,8 +138,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '毎週日曜',
+      hours: '月〜金 8:30〜22:20／土・祝 8:00〜19:00（公式 2026年12月24日確認）',
+      closed: '毎週日曜・第4水曜（12月28日〜30日は臨時休業）',
       facilities: ['リフォーマー', '更衣室', 'ロッカー', 'パウダールーム'],
     },
   },
@@ -146,21 +147,22 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 月島店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月額 7,800円〜',
-    trial: '体験レッスン あり',
+    price: '月4回 8,580円〜／通い放題 12,980円（税込）',
+    trial: '無料体験あり（要予約）',
     features: ['月島駅徒歩1分', '予約不要', 'サーキット式', '低価格'],
-    description: '月島駅2番出口から徒歩1分です。マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式の30分トレーニングが特徴です。予約不要で好きな時間に通えて、月額7,800円からと始めやすい価格設定です。映像ガイド付きで初心者も安心です。',
+    description: '月島駅2番出口から徒歩1分です。マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式の30分トレーニングが特徴です。予約不要で好きな時間に通え、月会費は月4回8,580円（税込）からです。映像ガイド付きで初心者も安心です。',
     access: '都営大江戸線・東京メトロ有楽町線「月島駅」2番出口 徒歩1分',
     address: '東京都中央区佃3-2-10 オーケンビル 5F',
     popularPlan: {
       name: '通い放題プラン',
       description: 'マシンピラティス＋ファンクショナルトレーニングのサーキット30分が通い放題です。',
-      price: '月額 11,800円（税込）',
+      price: '月額 12,980円（税込）',
     },
     options: [
-      'ライトプラン（月額 7,800円）',
-      '運営管理費（月額 480円）',
-      '施設利用料 初回 2,200円',
+      'マンスリー4（月4回）8,580円／マンスリー8（月8回）10,780円（税込）',
+      '4か月目以降 運営管理費 月480円（税込・公式 2026年12月24日確認）',
+      '施設利用料 入会時 2,200円（税込）',
+      'キャンペーン：2・3か月目の月会費無料（12か月の継続が条件・途中解約は25,960円）',
       '映像ガイド付きで初心者安心',
     ],
     userProfile: {
@@ -216,7 +218,7 @@ const faqs = [
   },
   {
     question: '豊洲のピラティスの料金相場は？',
-    answer: 'グループ月4回で8,800円〜14,190円程度です。Rintosull月島が月4回8,800円で最安です。URBAN CLASSICは月額7,800円〜です。CLUB PILATESは月4回 14,190円です。パーソナルはELEMENTの通い放題55,000円/月が人気です。',
+    answer: 'グループ月4回で8,580円〜14,190円程度です。URBAN CLASSIC 月島が月4回8,580円で最安、Rintosull 月島が月4回8,800円です（いずれも税込・公式 2026年12月24日確認）。CLUB PILATESは月4回 14,190円です。パーソナルはELEMENTの通い放題55,000円/月が人気です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -240,7 +242,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'CLUB PILATESは無料イントロクラス（30分）、Rintosull月島は無料体験を実施中です。ELEMENTは体験3,300円、followは体験2,200円〜です。',
+    answer: 'CLUB PILATESは無料イントロクラス（30分）、Rintosull月島とURBAN CLASSIC月島は無料体験を実施中です。ELEMENTは体験3,300円、followは体験2,200円〜です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -464,7 +466,7 @@ export default function ToyosuPage() {
                   月額1万円以下で通えるスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• URBAN CLASSIC（月額 7,800円〜）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC（月4回 8,580円〜）</li>
                   <li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li>
                 </ul>
               </div>
@@ -530,7 +532,7 @@ export default function ToyosuPage() {
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• URBAN CLASSIC（7,800円〜/月）</li>
+                  <li>• URBAN CLASSIC（8,580円〜/月4回）</li>
                   <li>• Rintosull（8,800円/月4回）</li>
                 </ul>
               </div>
@@ -583,7 +585,7 @@ export default function ToyosuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  豊洲の料金相場はグループ月4回で8,800円〜14,190円です。入会金やキャンペーンもご確認ください。
+                  豊洲の料金相場はグループ月4回で8,580円〜14,190円です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -592,7 +594,7 @@ export default function ToyosuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  CLUB PILATESとRintosullは無料体験を実施しています。ELEMENTは3,300円、followは2,200円〜で体験可能です。
+                  CLUB PILATES・Rintosull・URBAN CLASSICは無料体験を実施しています。ELEMENTは3,300円、followは2,200円〜で体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

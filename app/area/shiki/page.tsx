@@ -25,7 +25,7 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 志木店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 7,800円〜',
+    price: '月4回 8,580円〜（税込）',
     trial: '体験レッスン 0円',
     features: ['志木駅徒歩2分', '予約不要', 'サーキット形式', '30分完結'],
     description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式のボディメイクスタジオです。志木駅から徒歩2分です。予約不要で仕事帰りや買い物ついでに通えるのが最大の魅力です。30分で効率的にトレーニングです。',
@@ -34,13 +34,13 @@ const studios = [
     popularPlan: {
       name: 'マンスリー4（月4回）',
       description: 'マシンピラティス＋ファンクショナルトレーニング月4回です。予約不要です。',
-      price: '月4回 7,800円（税込）',
+      price: '月4回 8,580円（税込）',
     },
     options: [
-      'マンスリー8（月8回）',
-      '通い放題プラン（14,080円）',
+      'マンスリー8（月8回）10,780円（税込）',
+      'レギュラー（通い放題・1日1回まで）12,980円（税込）',
       '体験レッスン 0円',
-      '入会金・事務手数料あり',
+      '入会時 施設利用料 2,200円・4か月目以降 運営管理費 月480円（税込・公式 2026年12月24日確認）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
@@ -153,7 +153,7 @@ const faqs = [
   },
   {
     question: '志木のピラティスの料金相場はどのくらいですか？',
-    answer: 'グループ月4回で7,800円〜11,000円程度です。URBAN CLASSIC PILATESが月4回7,800円〜と最もリーズナブルです。SOELUは月額7,678円〜でヨガ・よもぎ蒸しも楽しめます。',
+    answer: 'グループ月4回で8,580円〜11,000円程度です。URBAN CLASSIC PILATESが月4回8,580円〜と最もリーズナブルです。SOELUは月額7,678円〜でヨガ・よもぎ蒸しも楽しめます。',
   },
   {
     question: '志木駅から近いスタジオはどこですか？',
@@ -298,7 +298,7 @@ export default function ShikiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">7,800円〜11,000円</td>
+                    <td className="px-4 py-3">8,580円〜11,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -312,7 +312,7 @@ export default function ShikiPage() {
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              志木エリアは東武東上線沿線の中でもリーズナブルなスタジオが多く、URBAN CLASSIC PILATESは月4回7,800円〜と非常に割安なエリアです。都心のスタジオと比較して3〜5割安い料金設定のスタジオもあり、初めてピラティスを始める方にとって敷居が低い点が魅力です。近隣の<Link href="/area/urawa/" className="text-warm-700 underline hover:text-warm-900">浦和</Link>や<Link href="/area/ikebukuro/" className="text-warm-700 underline hover:text-warm-900">池袋</Link>エリアのスタジオとも比較のうえご検討ください。
+              志木エリアは東武東上線沿線の中でもリーズナブルなスタジオが多く、URBAN CLASSIC PILATESは月4回8,580円〜と非常に割安なエリアです。都心のスタジオと比較して3〜5割安い料金設定のスタジオもあり、初めてピラティスを始める方にとって敷居が低い点が魅力です。近隣の<Link href="/area/urawa/" className="text-warm-700 underline hover:text-warm-900">浦和</Link>や<Link href="/area/ikebukuro/" className="text-warm-700 underline hover:text-warm-900">池袋</Link>エリアのスタジオとも比較のうえご検討ください。
             </p>
           </div>
         </section>
@@ -401,7 +401,7 @@ export default function ShikiPage() {
                   月額1万円以下で通えるスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• URBAN CLASSIC（月4回 7,800円〜）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC（月4回 8,580円〜）</li>
                   <li className="text-warm-700">• SOELU（月額 7,678円〜）</li>
                 </ul>
               </div>
@@ -467,7 +467,7 @@ export default function ShikiPage() {
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• URBAN CLASSIC（7,800円〜/月4回）</li>
+                  <li>• URBAN CLASSIC（8,580円〜/月4回）</li>
                   <li>• SOELU（7,678円〜/月額）</li>
                 </ul>
               </div>
@@ -480,7 +480,7 @@ export default function ShikiPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• ピラティスミラー（12,100円/月6回）</li>
-                  <li>• URBAN CLASSIC（14,080円/通い放題）</li>
+                  <li>• URBAN CLASSIC（12,980円/通い放題）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
@@ -519,7 +519,7 @@ export default function ShikiPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  志木の料金相場はグループ月4回で7,800円〜11,000円です。都心と比べてリーズナブルなのが魅力です。
+                  志木の料金相場はグループ月4回で8,580円〜11,000円です。都心と比べてリーズナブルなのが魅力です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

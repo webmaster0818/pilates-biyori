@@ -58,30 +58,30 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 代々木上原店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月額 7,800円〜（通い放題 14,080円）',
-    trial: '体験レッスン 3,800円',
+    price: '月4回 8,580円〜（通い放題 12,980円・税込）',
+    trial: '無料体験あり（要予約）',
     features: ['予約不要', '30分サーキット', '代々木上原駅徒歩1分', 'マシン完備'],
     description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式のスタジオです。代々木上原駅から徒歩1分の好立地です。1回30分の短時間設計で、予約不要で通えるのが特徴です。忙しい方でも気軽に続けられます。',
     access: '小田急線・東京メトロ千代田線「代々木上原駅」徒歩1分',
-    address: '東京都渋谷区西原3丁目（代々木上原駅徒歩1分）',
+    address: '東京都渋谷区西原3-7-6 株式会社大又ビル 2F',
     popularPlan: {
       name: '通い放題プラン',
       description: '予約不要・30分のサーキット形式で何度でも通える人気プランです。',
-      price: '月額 14,080円（税込）',
+      price: '月額 12,980円（税込）',
     },
     options: [
-      '週1回プラン（月額 7,800円〜）',
-      '週2回プラン',
-      '通い放題プラン（月額 14,080円）',
-      '都度払いプラン',
+      'マンスリー4（月4回）8,580円（税込）',
+      'マンスリー8（月8回）10,780円（税込）',
+      'レギュラー（通い放題・1日1回まで）12,980円（税込）',
+      '入会時 施設利用料 2,200円・4か月目以降 運営管理費 月480円（税込・公式 2026年12月24日確認）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', '運動不足解消', '体幹強化', '時短トレーニング'],
     },
     basicInfo: {
-      hours: '平日 10:00〜21:00 / 土日祝 10:00〜18:00',
-      closed: '不定休',
+      hours: '平日 9:30〜21:30（13:00〜14:00は利用不可） / 土祝 9:30〜19:30',
+      closed: '日曜日',
       facilities: ['ロッカー', 'Wi-Fi', 'マシン完備'],
     },
   },
@@ -528,7 +528,7 @@ export default function YoyogiUeharaPage() {
                   月額1万円前後で通えるスタジオです。グループレッスンやサーキット形式で気軽に始められます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• URBAN CLASSIC PILATES（月額7,800円〜）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC PILATES（月額8,580円〜）</li>
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
                   <li className="text-warm-700">• studio GOD（チケット制・入会金なし）</li>
                 </ul>
@@ -629,7 +629,7 @@ export default function YoyogiUeharaPage() {
                   サーキット形式やグループレッスンが中心です。初心者が気軽に始められます。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• URBAN CLASSIC PILATES（月額7,800円〜）</li>
+                  <li>• URBAN CLASSIC PILATES（月額8,580円〜）</li>
                   <li>• studio GOD（チケット制）</li>
                 </ul>
               </div>
@@ -642,7 +642,7 @@ export default function YoyogiUeharaPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• zen place pilates（月4回 10,450円〜）</li>
-                  <li>• URBAN CLASSIC PILATES（通い放題 14,080円）</li>
+                  <li>• URBAN CLASSIC PILATES（通い放題 12,980円）</li>
                   <li>• the SILK（月4回 15,280円〜）</li>
                 </ul>
               </div>
