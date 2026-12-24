@@ -231,14 +231,10 @@ export default function Page() {
                   <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
-                  <h3 className="font-bold text-warm-900 mb-3">エリアの特徴</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">東京大学を擁する文京区の学術・医療エリアです。京成立石駅（都営大江戸線・東京メトロ丸ノ内線）が最寄りです。</p>
-                </div>
-                <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
                   <p className="text-warm-700 text-sm leading-relaxed">京成立石駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
                 </div>
-                <div className="bg-white rounded-lg p-5 border border-warm-200">
+                <div className="bg-white rounded-lg p-5 md:col-span-2 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
                   <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
                 </div>

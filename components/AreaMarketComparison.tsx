@@ -6,7 +6,6 @@ type StudioLike = {
   name: string
   price?: string
   trial?: string
-  rating?: number
 }
 
 function parseYen(text: string): number | null {
@@ -50,10 +49,6 @@ export function AreaMarketComparison({ areaName, studios }: { areaName: string; 
   const paidTrials = trialKnown.filter((v) => v > 0)
   const paidMin = paidTrials.length > 0 ? Math.min(...paidTrials) : null
 
-  // 評価: rating掲載スタジオのみ
-  const ratings = studios.map((s) => s.rating).filter((r): r is number => typeof r === 'number')
-  const ratingAvg = ratings.length > 0 ? Math.round((ratings.reduce((a, b) => a + b, 0) / ratings.length) * 100) / 100 : null
-
   // 月額: 「月4回 14,190円」「月額 7,800円」のように月単位と明記された価格のみ集計
   // （「2,750円/回」のような回数単価を月額として扱わないため、月を含む表記に限定する）
   const monthly = studios
@@ -64,7 +59,7 @@ export function AreaMarketComparison({ areaName, studios }: { areaName: string; 
     .filter((v): v is number => v !== null)
   const monthlyMin = monthly.length > 0 ? Math.min(...monthly) : null
 
-  if (freePct === null && ratingAvg === null && monthlyMin === null) return null
+  if (freePct === null && monthlyMin === null) return null
 
   return (
     <section className="py-12 bg-warm-50">
@@ -89,19 +84,6 @@ export function AreaMarketComparison({ areaName, studios }: { areaName: string; 
                 {paidMin !== null && (
                   <>。有料の場合の最低額は{paidMin.toLocaleString()}円です（全国の有料体験の中央値は{SURVEY.trial.paidMedian.toLocaleString()}円）</>
                 )}
-              </p>
-            </div>
-          )}
-
-          {ratingAvg !== null && (
-            <div>
-              <p className="font-bold text-warm-900 mb-2">掲載スタジオの平均評価（5点満点）</p>
-              <div className="space-y-2">
-                <Bar label={areaName} pct={(ratingAvg / 5) * 100} value={String(ratingAvg)} accent />
-                <Bar label="全国平均" pct={(SURVEY.rating.avg / 5) * 100} value={String(SURVEY.rating.avg)} />
-              </div>
-              <p className="text-xs text-warm-600 mt-2">
-                {areaName}は評価が掲載されている{ratings.length}店の平均、全国は{SURVEY.rating.sampled}スタジオの平均です。
               </p>
             </div>
           )}

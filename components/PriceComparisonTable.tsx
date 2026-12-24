@@ -2,14 +2,14 @@
 //    hooks を使っていないのに Client Component になっていたため、props の studios 配列が
 //    丸ごと RSC ペイロードとして HTML に埋め込まれ、表示していない年齢層・男女比・「不定休」まで
 //    ページに載っていた（2026-10-07）。Server Component なら使う項目しか HTML に出ない。
+// ⚠️ 店舗データの rating / reviewCount は出典・取得日が無いため表に出さない（2026-12-24 決定）。
+//    出典つきの★は StudioCard の「Googleの評価」（data/studio-reviews.ts）だけに出す。
 
 type Studio = {
   name: string
   price: string
   trial: string
   features: string[]
-  rating?: number
-  reviewCount?: number
   /** 比較表「パーソナル」の明示指定。未指定なら features の文言から判定する。
    *  Pilates Mee Life は「セミパーソナル」の語を含むがパーソナルプランが無い（2026-10-08 運営者指示）。 */
   personal?: boolean
@@ -80,11 +80,6 @@ export function PriceComparisonTable({ studios: rawStudios, areaName }: Props) {
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-1.5">
                     <span className="font-bold text-warm-900 text-sm truncate">{studio.name}</span>
-                    {studio.rating ? (
-                      <span className="text-xs text-warm-500 shrink-0">
-                        <span className="text-yellow-500">★</span>{studio.rating}
-                      </span>
-                    ) : null}
                   </div>
                   <div className="flex items-center gap-1.5 mt-0.5 flex-wrap">
                     <span className="text-warm-700 text-xs font-medium">{studio.price}</span>
@@ -114,7 +109,6 @@ export function PriceComparisonTable({ studios: rawStudios, areaName }: Props) {
               <tr className="bg-warm-800 text-white">
                 <th className="px-3 py-2.5 text-left font-bold whitespace-nowrap">スタジオ名</th>
                 <th className="px-3 py-2.5 text-left font-bold whitespace-nowrap">月額料金</th>
-                <th className="px-3 py-2.5 text-center font-bold whitespace-nowrap">評価</th>
                 <th className="px-3 py-2.5 text-center font-bold whitespace-nowrap">体験</th>
                 <th className="px-3 py-2.5 text-center font-bold whitespace-nowrap">女性専用</th>
                 <th className="px-3 py-2.5 text-center font-bold whitespace-nowrap">マシン</th>
@@ -130,15 +124,6 @@ export function PriceComparisonTable({ studios: rawStudios, areaName }: Props) {
                     </a>
                   </td>
                   <td className="px-3 py-2 text-warm-700 font-medium whitespace-nowrap">{studio.price}</td>
-                  <td className="px-3 py-2 text-center">
-                    {studio.rating ? (
-                      <>
-                        <span className="text-yellow-500">★</span>
-                        <span className="text-warm-700 font-medium">{studio.rating}</span>
-                        {studio.reviewCount ? <span className="text-warm-400 text-xs">({studio.reviewCount})</span> : null}
-                      </>
-                    ) : <span className="text-warm-300">-</span>}
-                  </td>
                   <td className="px-3 py-2 text-center text-warm-700 text-xs">{studio.trial}</td>
                   <td className="px-3 py-2 text-center">{extractWomenOnly(studio.features) ? <span className="text-pink-500 font-bold">○</span> : <span className="text-warm-300">-</span>}</td>
                   <td className="px-3 py-2 text-center">{extractMachine(studio.features) ? <span className="text-blue-500 font-bold">○</span> : <span className="text-warm-300">-</span>}</td>

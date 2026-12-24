@@ -6,13 +6,6 @@ import Image from 'next/image'
 import { STUDIO_REVIEWS } from '@/data/studio-reviews'
 import { brandSlugOf } from '@/lib/brandLink'
 
-type Review = {
-  author: string
-  rating: number
-  date: string
-  text: string
-}
-
 type Studio = {
   name: string
   officialUrl?: string
@@ -20,9 +13,6 @@ type Studio = {
    *  ⚠️ アフィリエイトリンクを設置している店舗には付けないこと（広告表示の観点で sponsored が必要）。 */
   dofollow?: boolean
   image?: string
-  rating?: number
-  reviewCount?: number
-  reviews?: Review[]
   price: string
   /** カードの「料金」欄に1行ずつ出す料金一覧。あれば price の代わりに出す（比較表は price のまま）。
    *  2026-10-09 Pilates Mee（クライアント指示: 一番上に「体験レッスン無料」＋公式の通常料金）。 */
@@ -64,6 +54,9 @@ type Studio = {
 /** エリアページのデータそのままの形（ageRange / パーセント表記の男女比 / 「不定休」等を含む）。
  *  この型のまま Client 側に渡さず、必ず StudioCard（サーバー側）を経由すること。 */
 export type StudioInput = Omit<Studio, 'userProfile' | 'basicInfo'> & {
+  /** 出典・取得日が無いため表示しない（StudioCard で落とす・2026-12-24）。 */
+  rating?: number
+  reviewCount?: number
   userProfile?: {
     ageRange?: string
     /** 年齢層は旧既定値のコピーが多く出典が無いので落とす。運営者からの指示など出典がある店舗だけ true にして残す（2026-10-08 Pilates Mee Life）。 */
@@ -87,7 +80,6 @@ type StudioCardProps = {
 
 export function StudioCardClient({ studio, index }: StudioCardProps) {
   const [activeTab, setActiveTab] = useState<'plan' | 'options' | 'users' | 'basic' | 'map'>('plan')
-  const [showReviews, setShowReviews] = useState(false)
   // 出せる値が無いタブは出さない（既定値で埋めない。2026-10-07）
   const hasUsers = !!(studio.userProfile?.ageRange || studio.userProfile?.genderRatio || (studio.userProfile?.purpose?.length ?? 0) > 0)
   // ⚠️ 以前はオプション・設備・人気プラン名に架空の既定値（ウェアレンタル月額2,200円／シャワー・ロッカー・
@@ -106,66 +98,8 @@ export function StudioCardClient({ studio, index }: StudioCardProps) {
         <div className={studio.image ? "md:w-2/3 p-6" : "p-6"}>
           <div className="flex items-center justify-between mb-3">
             <h3 className="text-xl font-bold text-warm-900">{index + 1}. {studio.name}</h3>
-            {studio.rating != null && (
-              <button
-                onClick={() => setShowReviews(!showReviews)}
-                className="flex items-center cursor-pointer hover:opacity-70 transition-opacity"
-                title="口コミを表示"
-              >
-                <span className="text-yellow-500 mr-1">★</span>
-                <span className="font-bold text-warm-800">{studio.rating}</span>
-                {studio.reviewCount && <span className="text-warm-400 text-xs ml-1">({studio.reviewCount})</span>}
-                <svg className={`w-3 h-3 ml-1 text-warm-400 transition-transform ${showReviews ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
-              </button>
-            )}
           </div>
 
-          {showReviews && studio.reviews && studio.reviews.length > 0 && (
-            <div className="mb-4 bg-warm-50 border border-warm-200 rounded-lg p-4 animate-in">
-              <div className="flex items-center justify-between mb-3">
-                <h4 className="font-bold text-warm-900 text-sm">Google Maps 口コミ</h4>
-                <button
-                  onClick={() => setShowReviews(false)}
-                  className="text-warm-500 hover:text-warm-800 text-xs"
-                >
-                  閉じる ×
-                </button>
-              </div>
-              <div className="space-y-3">
-                {studio.reviews.slice(0, 3).map((review, i) => (
-                  <div key={i} className="bg-white border border-warm-200 rounded p-3">
-                    <div className="flex items-center mb-2">
-                      <div className="flex">
-                        {[...Array(5)].map((_, starIndex) => (
-                          <span
-                            key={starIndex}
-                            className={starIndex < review.rating ? 'text-yellow-500' : 'text-warm-300'}
-                          >
-                            ★
-                          </span>
-                        ))}
-                      </div>
-                      <span className="text-warm-500 text-xs ml-2">{review.date}</span>
-                    </div>
-                    <p className="text-warm-700 text-sm leading-relaxed">{review.text}</p>
-                  </div>
-                ))}
-              </div>
-              <p className="text-warm-500 text-xs mt-3 text-center">
-                ※ 口コミはGoogle Mapsの投稿を参考に要約・再構成したものです
-              </p>
-              <p className="text-center mt-2">
-                <a
-                  href={`https://www.google.com/maps/search/${encodeURIComponent(studio.name)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-warm-500 text-xs hover:text-warm-700 underline"
-                >
-                  出典: Google Maps で口コミを見る →
-                </a>
-              </p>
-            </div>
-          )}
           <div className="flex flex-wrap gap-2 mb-4">
             {studio.features.map((feature, i) => (
               <span key={i} className="bg-warm-100 text-warm-700 px-3 py-1 rounded-full text-xs">

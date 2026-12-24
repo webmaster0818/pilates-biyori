@@ -463,9 +463,6 @@ export default function StudioConsultant({ initialAreaKey }: { initialAreaKey?: 
                     <h3 className="text-base font-bold text-warm-900">{s.name}</h3>
                     <p className="text-xs text-warm-500">{s.areaName}エリア</p>
                   </div>
-                  {s.rating && (
-                    <span className="shrink-0 text-sm font-bold text-warm-800">★ {s.rating.toFixed(1)}</span>
-                  )}
                 </div>
                 {reasons.length > 0 && (
                   <div className="mt-2 flex flex-wrap gap-1.5">

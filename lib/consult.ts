@@ -14,7 +14,6 @@ export type FlatStudio = {
   trial: string
   features: string[]
   description: string
-  rating?: number
   types: ('machine' | 'mat')[]
   hasFreeTrial: boolean
   priceMinYen: number | null
@@ -47,7 +46,6 @@ export const flatStudios: FlatStudio[] = Object.entries(areaStudios).flatMap(
         trial: s.trial,
         features: s.features || [],
         description: s.description,
-        rating: s.rating,
         types,
         hasFreeTrial: /無料|¥0|0円/.test(s.trial),
         priceMinYen: minYen(s.price),
@@ -224,7 +222,6 @@ export function recommend(ans: Answers): Scored[] {
     }
     if (s.beginner && !reasons.includes('運動が初めて')) reasons.push('初心者歓迎')
     if (s.women) reasons.push('女性専用')
-    score += s.rating ? s.rating - 4 : 0
     return { s, score, reasons: [...new Set(reasons)] }
   })
   if (ans.budget === 'low') {

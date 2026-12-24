@@ -162,7 +162,6 @@ type Store = {
   name: string
   price?: string
   trial?: string
-  rating?: number
   officialUrl?: string
   address?: string
   access?: string
@@ -229,20 +228,12 @@ function isFreeTrial(trial: string): boolean {
   return m ? parseInt(m[1], 10) === 0 : false
 }
 
-function ratingSummary(stores: Store[]): { avg: string; n: number } | null {
-  const rated = stores.filter((s) => s.rating != null)
-  if (rated.length < 5) return null
-  const avg = rated.reduce((a, s) => a + (s.rating ?? 0), 0) / rated.length
-  return { avg: avg.toFixed(2), n: rated.length }
-}
-
 export default async function BrandPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
   const brand = getBrand(slug)
   if (!brand) notFound()
   const stores = (STORES[slug] ?? []).slice().sort((a, b) => (PREF_OF[a.areaSlug]?.order ?? 999) - (PREF_OF[b.areaSlug]?.order ?? 999) || a.areaSlug.localeCompare(b.areaSlug))
   const prices = priceSummary(stores)
-  const rating = ratingSummary(stores)
   const freeTrial = stores.filter((s) => s.trial && isFreeTrial(s.trial)).length
 
   const os = brand.officialStores
@@ -382,7 +373,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
           {/* 結論ボックス */}
           <section className="bg-white border border-warm-200 p-6 mb-10">
             <p className="text-xs font-medium text-warm-400 uppercase tracking-[0.15em] mb-3">掲載状況の概要</p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
               <div>
                 <p className="text-2xl font-light text-warm-900">{os ? `${os.count}${os.approx ? '+' : ''}` : stores.length}</p>
                 <p className="text-xs text-warm-500 mt-1">{os ? `${os.countLabel ?? '全国店舗数'}（${os.asOf}時点）` : '当サイト掲載店舗'}</p>
@@ -395,16 +386,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                 <p className="text-2xl font-light text-warm-900">{freeTrial > 0 ? `${freeTrial}店舗` : '—'}</p>
                 <p className="text-xs text-warm-500 mt-1">無料体験の掲載店舗</p>
               </div>
-              <div>
-                <p className="text-2xl font-light text-warm-900">{rating ? `★${rating.avg}` : '—'}</p>
-                <p className="text-xs text-warm-500 mt-1">{rating ? `平均評価（${rating.n}店舗集計）` : '評価データ準備中'}</p>
-              </div>
             </div>
-            {rating && (
-              <p className="text-[11px] text-warm-400 mt-3 leading-relaxed">
-                ※平均評価は当サイトの各店舗ページに掲載している評価を集計したものです（{rating.n}店舗・調査時点）。
-              </p>
-            )}
             {os && (
               <p className="text-[11px] text-warm-400 mt-3 leading-relaxed">
                 ※{os.countLabel ?? '全国店舗数'}は

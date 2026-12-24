@@ -14,18 +14,18 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/fukaebashi/' },
   title: 'ピラティス深江橋おすすめスタジオ｜料金プランの比較',
-  description: '深江橋（大阪府）のおすすめピラティススタジオを比較しています。深江橋駅周辺の料金相場、マシン・パーソナル・女性専用の特徴、体験レッスン情報をまとめて掲載しています。',
+  description: '深江橋駅から徒歩4分のPilates Mee深江橋店の料金プラン（セミパーソナル月4回19,800円・パーソナル月4回39,600円）、体験レッスン0円の内容、設備、営業時間を公式サイトの情報をもとに掲載しています。',
   keywords: 'ピラティス,深江橋,大阪府,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '深江橋でピラティス、いくらから始められる？',
-    answer: 'Pilates Mee深江橋店の料金は、セミパーソナル（最大3名）月2回11,000円・月4回19,800円・通い放題37,500円、パーソナル月2回22,000円・月4回39,600円・月8回70,400円です（税込・2026年12月20日 公式店舗ページで確認）。姿勢専門 ブティックスタジオ クラウンは、2026年12月20日時点で公式サイトに接続できず、料金を確認できていないため掲載していません。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
+    answer: 'Pilates Mee深江橋店の料金は、セミパーソナル（最大3名）月2回11,000円・月4回19,800円・通い放題37,500円、パーソナル月2回22,000円・月4回39,600円・月8回70,400円です（税込・2026年12月24日 公式店舗ページで確認）。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
   },
   {
     question: '深江橋の駅近でおすすめのスタジオは？',
-    answer: 'Pilates Mee深江橋店は深江橋駅から徒歩4分です（公式店舗ページの最寄駅欄・大阪メトロ深江橋駅2番出口から）。営業時間は9:00〜21:15、定休日は不定休です（2026年12月20日 公式店舗ページで確認）。',
+    answer: 'Pilates Mee深江橋店は深江橋駅から徒歩4分です（公式店舗ページの最寄駅欄・大阪メトロ深江橋駅2番出口から）。営業時間は9:00〜21:15、定休日は不定休です（2026年12月24日 公式店舗ページで確認）。',
   },
   {
     question: '深江橋でマシンピラティスができるスタジオは？',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     question: '深江橋に体験レッスン無料スタジオはある？',
-    answer: 'はい。Pilates Mee深江橋店は体験レッスン0円です（入店から退店まで約60分・レッスン40分）。キャンペーンは変更されることがあるため、お申し込み前に公式サイトでご確認ください（2026年12月20日 公式店舗ページで確認）。',
+    answer: 'はい。Pilates Mee深江橋店は体験レッスン0円です（入店から退店まで約60分・レッスン40分）。キャンペーンは変更されることがあるため、お申し込み前に公式サイトでご確認ください（2026年12月24日 公式店舗ページで確認）。',
   },
   {
     question: '深江橋近隣のエリアは？',
@@ -60,13 +60,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 2026年12月24日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス深江橋おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              大阪メトロ中央線の深江橋は大阪市東成区のエリアです。セミパーソナル型と、マシン・マット両対応の多機能スタジオが選択肢です。主要駅は深江橋駅です。本ページでは深江橋エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
+              Osaka Metro中央線の深江橋駅周辺のエリアです。本ページでは、公式サイトで情報を確認できたPilates Mee深江橋店（深江橋駅から徒歩4分）の料金・体験レッスン・設備をご紹介します。
             </p>
           </div>
         </section>
@@ -90,7 +90,7 @@ export default function Page() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-6">
-              本ページでは、深江橋エリアのピラティススタジオをまとめてご紹介します。
+              深江橋エリアで、公式サイトの情報を確認できたスタジオは現在1店です（2026年12月24日時点）。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -102,7 +102,7 @@ export default function Page() {
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li>
               </ul>
             </div>
-            <p className="text-warm-600 leading-relaxed">以下では、各スタジオの料金・体験レッスン・特徴をご紹介します。</p>
+            <p className="text-warm-600 leading-relaxed">以下では、料金・体験レッスン・特徴をご紹介します。</p>
           </div>
         </section>
 
@@ -183,14 +183,14 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span>
                   <h3 className="text-lg font-bold text-warm-900">目的を明確にする</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。深江橋エリアにもマシン専門・女性専用・パーソナル特化など特徴の異なるスタジオがあるので、目的を整理してから選ぶのがおすすめです。</p>
+                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。Pilates Mee深江橋店は女性専用のマシンピラティススタジオで、セミパーソナルとパーソナルのプランがあります。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">深江橋では深江橋駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -204,7 +204,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span>
                   <h3 className="text-lg font-bold text-warm-900">料金プランの内訳を確認</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。深江橋でも入会金無料キャンペーンを実施するスタジオがあるので、タイミングを見計らうのも有効です。</p>
+                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。キャンペーンの有無は、お申し込み前に公式サイトでご確認ください。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -228,17 +228,13 @@ export default function Page() {
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">主要駅</h3>
                   <p className="text-warm-700">深江橋駅</p>
-                  <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
-                </div>
-                <div className="bg-white rounded-lg p-5 border border-warm-200">
-                  <h3 className="font-bold text-warm-900 mb-3">エリアの特徴</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">東京大学を擁する文京区の学術・医療エリアです。深江橋駅（都営大江戸線・東京メトロ丸ノ内線）が最寄りです。</p>
+                  <p className="text-warm-500 text-xs mt-2">Pilates Mee深江橋店の最寄駅です（徒歩4分）。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">深江橋駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">Pilates Mee深江橋店は、大阪メトロ深江橋駅の2番出口から徒歩4分です。詳しい道順は公式サイトの店舗ページに掲載されています。</p>
                 </div>
-                <div className="bg-white rounded-lg p-5 border border-warm-200">
+                <div className="bg-white rounded-lg p-5 md:col-span-2 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
                   <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
                 </div>
@@ -278,10 +274,10 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              今回は深江橋（大阪府）のおすすめピラティススタジオをご紹介しました。深江橋エリアにはマシンピラティス専門・パーソナル・女性専用など、特徴の異なる選択肢があります。
+              今回は深江橋（大阪府）のPilates Mee深江橋店をご紹介しました。女性専用のマシンピラティススタジオで、体験レッスンは0円です（2026年12月24日 公式店舗ページで確認）。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              料金や設備はスタジオによって異なります。気になるスタジオがあれば、まずは公式サイトで最新情報を確認し、体験レッスンへの参加をご検討ください。
+              料金やキャンペーンは変更されることがあります。公式サイトで最新情報を確認し、体験レッスンへの参加をご検討ください。
             </p>
             <p className="text-warm-700 font-medium text-center">本ページが、スタジオ選びの参考になれば幸いです。
             </p>
@@ -293,8 +289,8 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              深江橋のスタジオで体験レッスンを実施中です。<br />
-              体験レッスンへの参加をおすすめします。
+              Pilates Mee深江橋店の体験レッスンは0円です。<br />
+              ご予約前に、公式サイトで最新情報をご確認ください。
             </p>
             <Link
               href="#studios"

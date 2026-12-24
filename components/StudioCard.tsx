@@ -15,7 +15,8 @@ type StudioCardProps = {
  * データファイル（app/area/星/page.tsx）は書き換えない方針（2026-10-07）。
  */
 export function StudioCard({ studio, index }: StudioCardProps) {
-  const { userProfile, basicInfo, ...rest } = studio
+  // rating / reviewCount は出典・取得日が無いので渡さない（2026-12-24）
+  const { userProfile, basicInfo, rating: _rating, reviewCount: _reviewCount, ...rest } = studio
   const clean = {
     ...rest,
     userProfile: toDisplayUserProfile(userProfile),

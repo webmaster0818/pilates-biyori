@@ -6073,7 +6073,7 @@ export const areaStudios: Record<string, AreaData> = {
   'fukaebashi': {
     name: '深江橋',
     region: '近畿',
-    description: '大阪メトロ中央線の深江橋は大阪市東成区のエリアです。セミパーソナル型と、マシン・マット両対応の多機能スタジオが選択肢です。',
+    description: 'Osaka Metro中央線の深江橋駅周辺のエリアです。駅から徒歩4分に、女性専用のマシンピラティススタジオがあります。',
     studios: [
       {
         name: 'Pilates Mee深江橋店',
@@ -6086,23 +6086,13 @@ export const areaStudios: Record<string, AreaData> = {
         description: '女性専用のマシンピラティス専門スタジオです。1セッション最大3名のセミパーソナル形式で、グループより手厚くパーソナルより通いやすい価格帯です。深江橋駅から徒歩4分です。',
         access: '深江橋駅から徒歩4分',
         address: '大阪府大阪市城東区諏訪4丁目17-18 3階一号室',
-        trialSource: { url: 'https://m-pilates.com/shop/osaka/fukaebashi/', checkedAt: '2026年12月20日' },
+        trialSource: { url: 'https://m-pilates.com/shop/osaka/fukaebashi/', checkedAt: '2026年12月24日' },
         basicInfo: {
           hours: '9:00〜21:15',
           closed: '不定休',
           closedVerified: true, // 公式店舗ページ（m-pilates.com/shop/osaka/fukaebashi/）の定休日欄 12/20
           facilities: ['タワーリフォーマー3台', '着替えスペース', '女性専用トイレ', '全身鏡', 'Wi-Fi'],
         },
-      },
-      {
-        name: '姿勢専門 ブティックスタジオ クラウン（Crown-studio）',
-        officialUrl: 'https://www.crown-studio.net/',
-        price: '料金は公式サイト参照',
-        trial: '体験メニューあり（料金は公式サイト参照）',
-        features: ['マシン＆マット両対応', '姿勢改善専門', 'グループ＋パーソナル', '男女可'],
-        description: '姿勢改善を専門とする多機能スタジオです。マシン・マット両対応で、ヨガ等も併設しています。深江橋駅徒歩8分です（千日前線 新深江駅も近接）。',
-        access: '深江橋駅 徒歩8分',
-        address: '大阪府大阪市東成区深江南1-6-10 シティハイツ201',
       },
     ],
   },
