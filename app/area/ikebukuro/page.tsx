@@ -664,7 +664,7 @@ export default function IkebukuroPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">月額料金以外のコストに注意</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  レッスン料金以外に、入会金・事務手数料・施設維持費がかかるスタジオがあります。ピラティスKは施設維持費が別途月825円、CLUB PILATES目白店は入会金が必要です。トータルコストで比較し、キャンペーン期間中の入会を狙うと初期費用を抑えられます。
+                  レッスン料金以外に、入会金・事務手数料・施設維持費がかかるスタジオがあります。ピラティスKは施設維持費が別途月825円（税込・東京23区内の店舗は2027年2月度の会費から月1,210円）、CLUB PILATES目白店は入会金が必要です。トータルコストで比較し、キャンペーン期間中の入会を狙うと初期費用を抑えられます。
                 </p>
               </div>
             </div>

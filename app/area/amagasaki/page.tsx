@@ -40,7 +40,7 @@ const studios = [
     description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式です。一人ずつ違う動きを行うため運動久しぶりの方も安心',
     access: 'JR「尼崎駅」徒歩2分', address: '兵庫県尼崎市長洲本通1-2-1 エトワール尼崎 2F',
     popularPlan: { name: 'マンスリー４（月4回）', description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキットです（1日1回まで）。', price: '月4回 8,580円（税込）' },
-    options: ['マンスリー８ 10,780円／レギュラー（通い放題・1日1回まで）12,980円（税込）', '入会時のみ施設利用料 2,200円（税込）', '3ヶ月目から運営管理費 月480円（税込）'],
+    options: ['マンスリー８ 10,780円／レギュラー（通い放題・1日1回まで）12,980円（税込）', '入会時のみ施設利用料 2,200円（税込）', '4か月目以降は運営管理費 月480円（税込）'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '平日 9:30〜21:30（13:00〜14:00はメンテナンス）／土祝 9:30〜19:30（公式・2026年11月14日確認）', closed: '日曜日', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
@@ -101,7 +101,7 @@ export default function AmagasakiPage() {
               <table className="w-full text-sm border-collapse">
                 <thead><tr className="bg-warm-800 text-white"><th className="px-3 py-3 text-left">スタジオ</th><th className="px-3 py-3 text-left">駅からの徒歩分</th><th className="px-3 py-3 text-left">月額の下限</th><th className="px-3 py-3 text-left">体験料金</th><th className="px-3 py-3 text-left">入会時・別途の費用</th></tr></thead>
                 <tbody>
-                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">URBAN CLASSIC PILATES 尼崎店</td><td className="px-3 py-3">JR尼崎駅 徒歩2分</td><td className="px-3 py-3">マンスリー４（月4回）8,580円</td><td className="px-3 py-3">無料（予約制）</td><td className="px-3 py-3">施設利用料 2,200円（入会時）・3ヶ月目から運営管理費 月480円</td></tr>
+                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">URBAN CLASSIC PILATES 尼崎店</td><td className="px-3 py-3">JR尼崎駅 徒歩2分</td><td className="px-3 py-3">マンスリー４（月4回）8,580円</td><td className="px-3 py-3">無料（予約制）</td><td className="px-3 py-3">施設利用料 2,200円（入会時）・4か月目以降は運営管理費 月480円</td></tr>
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">Rintosull 阪神尼崎店（女性専用）</td><td className="px-3 py-3">阪神尼崎駅 西口 徒歩2分</td><td className="px-3 py-3">４・フルタイム（月4回）8,800円</td><td className="px-3 py-3">無料体験会 0円（約45分）</td><td className="px-3 py-3">運営管理費 月680円。体験当日の入会で入会金・登録金（各5,000円）0円</td></tr>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">SynerGym 塚口本店</td><td className="px-3 py-3">阪急塚口駅 南改札口 徒歩5分</td><td className="px-3 py-3">月4回 11,000円（通い放題のプラチナは16,500円）</td><td className="px-3 py-3">0円（通常4,400円）</td><td className="px-3 py-3">入会金 2,200円・会員証発行費用 3,300円（期間限定キャンペーンで0円）</td></tr>
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">ピラティスアヴニール 尼崎武庫之荘店</td><td className="px-3 py-3">阪急武庫之荘駅 北口 徒歩2分</td><td className="px-3 py-3">セミ（3人・1人あたり）月2回 8,910円／マンツーマン30分 月4回 19,360円</td><td className="px-3 py-3">初回90分 2,980円</td><td className="px-3 py-3">入会金 8,800円（32回券の購入で無料）</td></tr>

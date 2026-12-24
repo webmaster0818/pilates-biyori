@@ -83,11 +83,11 @@ const studios = [
     price: 'マンスリー4（月4回）13,420円（税込）',
     trial: '体験レッスン 0円',
     features: ['男女兼用', 'マシンピラティス', '中目黒駅徒歩2分', '池尻大橋に店舗なし'],
-    description: 'ピラティスKは池尻大橋駅の近くに店舗がありません（公式の店舗一覧・2026年11月14日確認）。近い店舗は中目黒店で、ブランドで初めての男女兼用（ジェンダーフリー）スタジオです。リフォーマーを使ったグループレッスンで、月4回13,420円（税込）・別途施設維持費 月825円です。',
+    description: 'ピラティスKは池尻大橋駅の近くに店舗がありません（公式の店舗一覧・2026年11月14日確認）。近い店舗は中目黒店で、ブランドで初めての男女兼用（ジェンダーフリー）スタジオです。リフォーマーを使ったグループレッスンで、月4回13,420円（税込）・別途施設維持費 月825円（2027年2月度の会費から月1,210円）です。',
     access: '東急東横線「中目黒駅」徒歩2分',
     address: '東京都目黒区上目黒1-26-1 中目黒アトラスタワー 2F',
     popularPlan: { name: 'マンスリー4メンバー', description: 'マシンピラティスのグループレッスン月4回です。', price: '月4回 13,420円（税込）' },
-    options: ['マンスリー8（月8回）16,170円（税込）', '施設維持費 月825円（税込）', '初期費用 13,530円（入会金5,500円＋登録料5,500円＋施設利用料2,530円・税込）'],
+    options: ['マンスリー8（月8回）16,170円（税込）', '施設維持費 月825円（税込・2027年2月度の会費から月1,210円）', '初期費用 13,530円（入会金5,500円＋登録料5,500円＋施設利用料2,530円・税込）'],
     userProfile: { ageRange: '20代〜40代が中心', purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '美容'] },
     basicInfo: { hours: '火・水・金 10:00-13:30／17:30-22:00、木 17:30-22:00、土・祝 10:00-18:00、日 10:00-17:30', closed: '月曜日', facilities: ['ロッカー', 'リフォーマー完備', 'パウダールーム'] },
   },
@@ -132,7 +132,7 @@ export default function IkejiriOhashiPage() {
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">AruPilates 池尻大橋（女性専用）</td><td className="px-3 py-3">池尻大橋駅 徒歩3分</td><td className="px-3 py-3">月2回 20,800円（5か月契約）／月4回 38,400円（5か月契約）</td><td className="px-3 py-3">初回60分 1,000円</td><td className="px-3 py-3">入会金 通常20,000円（体験当日の入会で0円）</td></tr>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">Habit Pilates studio 池尻大橋店（最大5名）</td><td className="px-3 py-3">池尻大橋駅 徒歩5分</td><td className="px-3 py-3">月2回 9,800円／月4回 18,000円</td><td className="px-3 py-3">0円（通常1,980円・体験当日のキャンペーン）</td><td className="px-3 py-3">入会金 30,000円（期間限定で無料）</td></tr>
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">ELEMENT 池尻大橋店（パーソナルジム）</td><td className="px-3 py-3">池尻大橋駅 徒歩10分</td><td className="px-3 py-3">月8回 31,200円（月4回プランなし）</td><td className="px-3 py-3">3,300円（体験当日の入会で無料）</td><td className="px-3 py-3">入会金 33,000円</td></tr>
-                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">ピラティスK 中目黒店（近隣・男女兼用）</td><td className="px-3 py-3">中目黒駅 徒歩2分</td><td className="px-3 py-3">月4回 13,420円</td><td className="px-3 py-3">0円</td><td className="px-3 py-3">初期費用 13,530円・施設維持費 月825円</td></tr>
+                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">ピラティスK 中目黒店（近隣・男女兼用）</td><td className="px-3 py-3">中目黒駅 徒歩2分</td><td className="px-3 py-3">月4回 13,420円</td><td className="px-3 py-3">0円</td><td className="px-3 py-3">初期費用 13,530円・施設維持費 月825円（2027年2月度から月1,210円・税込）</td></tr>
                 </tbody>
               </table>
             </div>

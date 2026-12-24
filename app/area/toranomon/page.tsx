@@ -95,7 +95,7 @@ const studios = [
     popularPlan: {
       name: 'マンスリー4メンバー（月4回）',
       description: '女性専用マシンピラティス月4回です。部位別プログラムも選べます。',
-      price: '月4回 13,420円（税込・別途施設維持費 月825円）',
+      price: '月4回 13,420円（税込・別途施設維持費 月825円、2027年2月度の会費から月1,210円）',
     },
     options: [
       'マンスリー4メンバー（13,420円）',
@@ -263,7 +263,7 @@ export default function ToranomonPage() {
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Lume Pilates 赤坂（港区赤坂3-13-3 赤坂セントラルビル3F）</td><td className="px-4 py-3">銀座線で1駅→溜池山王駅 徒歩6分</td><td className="px-4 py-3">赤坂駅 徒歩30秒・赤坂見附駅 徒歩5分</td><td className="px-4 py-3">パーソナル（男性可）・最大4名のグループ（女性限定）</td><td className="px-4 py-3">グループ 月2回 13,000円（11月は「3ヶ月間 料金半額」のキャンペーン）</td><td className="px-4 py-3">体験料金の記載なし</td><td className="px-4 py-3">平日 9:00〜22:00・土日祝 10:00〜18:00（公式のアクセス欄は19:00）／記載なし</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CREA Pilates 新橋/銀座店（中央区銀座7-2-14 第26ポールスタービル地下1階A室）</td><td className="px-4 py-3">銀座線で1駅→新橋駅 徒歩4分</td><td className="px-4 py-3">銀座駅 徒歩6分・有楽町駅 徒歩8分</td><td className="px-4 py-3">完全個室のパーソナル（女性専用）</td><td className="px-4 py-3">月2回 22,000円〜（10月25日確認）</td><td className="px-4 py-3">3,300円（90分・初めての方限定・10月25日確認）</td><td className="px-4 py-3">8:00〜20:00／不定休（10月25日確認）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 銀座店（中央区銀座5-9-12 ダイヤモンドビル3階）</td><td className="px-4 py-3">銀座線で2駅→銀座駅 徒歩2分</td><td className="px-4 py-3">東銀座駅 徒歩3分・新橋駅 徒歩10分</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">Light3（月3回）13,280円</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">7:30〜21:00／年末年始（12/29〜1/3）休み</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 銀座店（中央区銀座1-6-10 上一ビルディング7F）</td><td className="px-4 py-3">銀座線で2駅→銀座駅A13出口 徒歩4分</td><td className="px-4 py-3">銀座一丁目駅6番出口 徒歩1分・有楽町駅京橋口 徒歩6分</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">マンスリー4（月4回）13,420円（ほかに施設維持費 月825円）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月〜金 9:30〜16:00／17:30〜22:00・土日祝 9:30〜20:00／毎月第1月曜休み</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 銀座店（中央区銀座1-6-10 上一ビルディング7F）</td><td className="px-4 py-3">銀座線で2駅→銀座駅A13出口 徒歩4分</td><td className="px-4 py-3">銀座一丁目駅6番出口 徒歩1分・有楽町駅京橋口 徒歩6分</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">マンスリー4（月4回）13,420円（ほかに施設維持費 月825円、2027年2月度の会費から月1,210円）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月〜金 9:30〜16:00／17:30〜22:00・土日祝 9:30〜20:00／毎月第1月曜休み</td></tr>
         </tbody></table></div><p className="text-warm-500 text-xs mt-4 leading-relaxed">確認した公式ページ: studio fit S PLACE（studiofit.jp・料金は studiofit.jp/price/）、Studio-BMP（b-m-p.jp/studio/studios/toranomon/・料金は b-m-p.jp/studio/menu/）、Lume Pilates（lume-pilates.com）、CREA Pilates（crea.blue）、the SILK（情報引用元: <a href="https://the-silk.co.jp/studios/tokyo/ginza/" className="underline" target="_blank" rel="noopener noreferrer">the SILK公式サイト 銀座店</a>）、ピラティスK（pilates-k.jp/studio/tokyo/ginza）。Studio-BMP 虎ノ門店は店名に「虎ノ門」とありますが、公式の住所は港区赤坂1丁目・最寄りは溜池山王駅です。男女の利用可否はStudio-BMPの公式ページに記載がありません。キャンペーン・料金は変更されることがあるため、予約前に公式サイトをご確認ください。</p></div></section>
         <AreaConclusion studios={studios} areaName="虎ノ門" />
 

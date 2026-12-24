@@ -6362,7 +6362,7 @@ export const areaStudios: Record<string, AreaData> = {
         options: [
           '水素水プラス 1,080円（税込）',
           '入会時の施設利用料 2,000円（税込2,200円）',
-          '3ヶ月目より毎月 480円（税込）',
+          '4か月目以降 運営管理費 毎月 480円（税込）',
         ],
         userProfile: {
           ageRange: '公式サイトに記載なし',
