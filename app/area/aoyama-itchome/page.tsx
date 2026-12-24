@@ -19,7 +19,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/aoyama-itchome/' },
   title: '青山（青山一丁目・南青山・北青山）のピラティス9社を比較｜駅徒歩3分のスタジオも',
-  description: '青山（青山一丁目・南青山・北青山）と表参道・外苑前のピラティス9社を、料金・体験・マシン対応で比較。南青山・北青山の住所別早見表と、青山一丁目駅から徒歩3分のViel・B&B南青山も掲載しています（2026年10月時点）。',
+  description: '青山（青山一丁目・南青山・北青山）と表参道・外苑前のピラティス9社を、料金・体験・マシン対応で比較。南青山・北青山の住所別早見表と、青山一丁目駅から徒歩2〜3分の3社と、マシンに月4回通う場合の毎月の総額も掲載しています（2026年12月24日確認）。',
   keywords: 'ピラティス,青山一丁目,表参道,外苑前,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
@@ -60,7 +60,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
-    trial: '体験レッスン 0円',
+    trial: '体験レッスン 無料（0円）',
     features: ['女性専用', 'マシン専門', '表参道駅徒歩2分', '音楽レッスン'],
     description: '女性専用のマシンピラティス専門スタジオです。表参道駅から徒歩2分です。2025年5月オープンです。音楽に合わせたグループレッスンが特徴で、お腹・お尻・二の腕・脚・背中の部位に特化したボディメイクプログラムが充実しています。カジュアルかつスタイリッシュな店内で楽しくピラティスを続けられます。',
     access: '表参道駅 徒歩2分 / 渋谷駅 徒歩9分',
@@ -68,11 +68,12 @@ const studios = [
     popularPlan: {
       name: 'マンスリー4メンバー（月4回）',
       description: '平日・土日祝いつでも受講可能です。お好きな時間で受講できる人気プランです。',
-      price: '月4回 13,420〜13,420円（税込）',
+      price: '月4回 13,420円（税込）',
     },
     options: [
-      'マンスリー8メンバー（月8回 16,170〜16,170円）',
-      'プレミアムメンバー（毎日2レッスン 18,920〜18,920円）',
+      'マンスリー8メンバー（月8回 16,170円）',
+      'プレミアムメンバー（毎日2レッスン 18,920円）',
+      '施設維持費 月825円（東京23区内は2027年2月度の会費から月1,210円・公式 2026年12月24日確認）',
       '追加受講（1回 2,200円）',
     ],
     userProfile: {
@@ -104,7 +105,7 @@ const studios = [
       'マシンのグループセッション（本店 3,400〜3,950円／表参道店 3,200〜3,700円・税込）',
       'プライベートセッション（1回 6,990〜12,230円・税込・ランク別）',
       'インストラクター養成コース',
-      '体験レッスンあり',
+      '表参道店のグループ 4回券 12,000円（1か月有効）／8回券 20,000円／12回券 27,600円（税込・2026年12月24日確認）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心（全体の75%）',
@@ -219,7 +220,7 @@ const studios = [
     address: '東京都港区北青山一丁目4-5 VORT青山一丁目Dual’s 303',
     popularPlan: {
       name: 'マンスリー4回コース（女性）',
-      description: 'マンツーマンのマシンピラティス＆トレーニングです。使わなかった枠は1回分のみ翌月に繰り越し可能です。',
+      description: 'マンツーマンのマシンピラティス＆トレーニングです。使わなかった枠は1回分のみ翌月に繰り越し可能です（月2回コースは繰り越しできません）。',
       price: '月4回 50,000円',
     },
     options: [
@@ -267,7 +268,7 @@ const studios = [
     price: '月4回 33,600円（税込・マンツーマン50分）',
     trial: '無料（60分・おひとり様1回）',
     features: ['完全マンツーマン', 'マシン&マット', '男性も利用可', '青山一丁目駅徒歩2分'],
-    description: 'トーキョーフィットネス株式会社が運営する、マンツーマン専門のパーソナルピラティスです。50分のレッスンで、リフォーマーなどのマシンとマットを組み合わせます。個室のレンタルスタジオ（Pilates STAGE AOYAMA の個室）を使って指導します。料金は全店共通で、月1回9,900円〜月8回52,800円（税込）です（2026年11月27日 公式サイトで確認）。',
+    description: 'トーキョーフィットネス株式会社が運営する、マンツーマン専門のパーソナルピラティスです。50分のレッスンで、リフォーマーなどのマシンとマットを組み合わせます。個室のレンタルスタジオ（Pilates STAGE AOYAMA の個室）を使って指導します。料金は全店共通で、月1回9,900円〜月8回52,800円（税込）です（2026年12月24日 公式サイトで確認）。',
     access: '東京メトロ銀座線・半蔵門線・都営大江戸線「青山一丁目駅」徒歩2分／銀座線「外苑前駅」徒歩7分',
     address: '東京都港区南青山2-2-15',
     popularPlan: {
@@ -276,11 +277,11 @@ const studios = [
       price: '月4回 33,600円（税込）',
     },
     options: [
-      '月1回 9,900円／月2回 18,800円／月8回 52,800円（税込）',
+      '月1回 9,900円／月2回 18,800円／月3回 26,700円／月8回 52,800円（税込）',
       'チケット 4回 48,400円（有効3ヶ月）〜16回 140,800円（有効6ヶ月）',
       'インストラクター指名料 1回550円〜3,300円（指名なしは追加料金なし）',
       '入会時の費用は無料体験のときに案内（公式サイトに金額の記載なし）',
-      '12月31日までのキャンペーン：月1〜4回コースは初月の会費が無料（年末特大キャンペーン・公式 2026年12月1日確認）',
+      '12月31日までのキャンペーン：月1〜4回コースは初月の会費が無料（年末特大キャンペーン・公式 2026年12月24日確認）',
     ],
     userProfile: {
       genderRatio: '男女とも利用可（公式に「男性のお客様も多数」と記載）',
@@ -304,7 +305,7 @@ const faqs = [
   },
   {
     question: '青山一丁目エリアのピラティススタジオの料金相場は？',
-    answer: '青山一丁目・表参道エリアの料金相場は、グループレッスン月4回で9,600円〜16,280円程度です。ピラティスK 表参道店は月4回13,420円、BDC PILATES 表参道スタジオは月4回16,280円です（いずれも税込・公式・2026年10月確認）。パーソナルは1回5,500円〜が相場です。',
+    answer: '青山一丁目・表参道エリアの料金相場は、グループレッスン月4回で10,450円（zen place 六本木のマット）〜16,280円（BDC PILATES 表参道のマシン）です。マシンのグループに月4回通う場合、毎月かかる費用を足した額はピラティスK 表参道店が14,245円、BDC PILATES 表参道スタジオが17,050円です。マンツーマンは月4回33,600円（Dee Pilates 青山一丁目店）〜50,000円（Viel Aoyama・女性）です（公式サイト・2026年12月24日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -332,7 +333,7 @@ const faqs = [
   },
   {
     question: 'パーソナルとグループ、どちらがおすすめですか？',
-    answer: 'それぞれに利点があります。パーソナルはViel AoyamaやB&B南青山（いずれも青山一丁目駅 徒歩3分）で一人ひとりに合わせた指導を受けられます（a.pilatesの新規申込は現在紹介のみ）。グループはピラティスK（月4回13,420円）やBDC PILATES（月4回16,280円）があります（いずれも税込）。まずは体験レッスンで両方を試すことをおすすめします。',
+    answer: 'それぞれに利点があります。パーソナルはDee Pilates 青山一丁目店（青山一丁目駅 徒歩2分）、Viel Aoyama・B&B南青山（いずれも同駅 徒歩3分）で一人ひとりに合わせた指導を受けられます（a.pilatesの新規申込は現在紹介のみ）。グループはピラティスK（月4回13,420円）やBDC PILATES（月4回16,280円）があります（いずれも税込）。まずは体験レッスンで両方を試すことをおすすめします。',
   },
 ]
 
@@ -351,7 +352,7 @@ export default function AoyamaItchomePage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月24日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス青山・青山一丁目おすすめ9選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -372,15 +373,15 @@ export default function AoyamaItchomePage() {
           </div>
         </section>
         <AreaQuickAnswer areaName="青山・青山一丁目" rows={[
-          { label: '青山一丁目', text: '青山一丁目駅から徒歩3分の2社はどちらもマンツーマンです。Pilates & BodyMake Studio Viel Aoyama（月2回26,000円〜・体験8,800円）と、ピラティススタジオB&B南青山（4番南出口 徒歩3分・回数券で1回10,000円〜・体験9,000円）。' },
+          { label: '青山一丁目', text: '青山一丁目駅から徒歩3分以内の3社は、すべてマンツーマンです。Dee Pilates 青山一丁目店（徒歩2分・月1回9,900円／月4回33,600円・体験無料）、Pilates & BodyMake Studio Viel Aoyama（徒歩3分・月2回26,000円〜・体験8,800円）、ピラティススタジオB&B南青山（4番南出口 徒歩3分・回数券で1回10,000円〜・体験9,000円）。' },
           { label: '表参道側', text: 'グループで通うなら表参道駅の徒歩2分圏です。ピラティスK 表参道店（マシン・月4回13,420円・体験0円）、BDC PILATES 表参道（月4回16,280円・グループ体験1,100円は12月28日まで）、Sky Pilates Tokyo 表参道店（徒歩5分・1回3,200円〜）。' },
-          { label: '料金', text: '月額の最安はzen place pilates 六本木のマットグループ月4回10,450円、マシンのグループはピラティスK 月4回13,420円です（税込）。' },
-          { label: '体験', text: '無料はピラティスK 表参道店の1社。1,000円前後ならSky Pilates Tokyo 表参道店のマシングループ1,000円、zen place pilates 六本木のマットグループ1,000円、BDCのグループ1,100円（12月28日まで）、KASANEの980円です。' },
-        ]} note="掲載店の駅徒歩・月額・体験の早見表はすぐ下、南青山・北青山の住所別の早見表はその下にあります。値は各公式サイトの表記（2026年11月22日確認）です。" />
+          { label: '料金', text: '月額の最安はzen place pilates 六本木のマットグループ月4回10,450円、マシンのグループはピラティスK 月4回13,420円です（税込）。毎月の施設維持費などを足すと、マシン月4回の実際の支払いはピラティスK 14,245円、zen place 六本木 15,950円、BDC PILATES 17,050円です。' },
+          { label: '体験', text: '無料はピラティスK 表参道店（グループ）とDee Pilates 青山一丁目店（マンツーマン60分）の2社。1,000円前後ならSky Pilates Tokyo 表参道店のマシングループ1,000円、zen place pilates 六本木のマットグループ1,000円、BDCのグループ1,100円（12月28日まで）、KASANEの980円です。' },
+        ]} note="掲載店の駅徒歩・月額・体験の早見表はすぐ下、南青山・北青山の住所別の早見表はその下にあります。値は各公式サイトの表記（2026年12月24日確認。Pilates KASANE のみ11月22日確認）です。" />
         <section className="py-8 bg-white" id="by-station">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">青山一丁目・表参道のピラティス早見表｜駅徒歩・月額・体験</h2>
-            <p className="text-warm-600 leading-relaxed mb-6 text-sm">青山一丁目駅から徒歩3分の2社（どちらもマンツーマン）を先頭に、表参道・六本木側の掲載店を並べました。徒歩分・月額・体験料金・男性の利用可否は各スタジオの公式サイトの表記です（2026年11月22日確認・税込。Viel Aoyama は公式に税表記なし）。</p>
+            <p className="text-warm-600 leading-relaxed mb-6 text-sm">青山一丁目駅から徒歩3分以内の3社（すべてマンツーマン）を先頭に、表参道・六本木側の掲載店を並べました。徒歩分・月額・体験料金・男性の利用可否は各スタジオの公式サイトの表記です（2026年12月24日確認・税込。Pilates KASANE は11月22日確認、Viel Aoyama は公式に税表記なし）。</p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
                 <thead>
@@ -393,6 +394,7 @@ export default function AoyamaItchomePage() {
                   </tr>
                 </thead>
                 <tbody>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dee Pilates 青山一丁目店</td><td className="px-4 py-3">青山一丁目駅 徒歩2分／外苑前駅 徒歩7分</td><td className="px-4 py-3">マンツーマン（マシン・マット、男性可）</td><td className="px-4 py-3">月1回 9,900円（月4回 33,600円）</td><td className="px-4 py-3">無料（60分）</td></tr>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates & BodyMake Studio Viel Aoyama</td><td className="px-4 py-3">青山一丁目駅 徒歩3分</td><td className="px-4 py-3">マンツーマン（ピラティス＋筋トレ・男性料金あり）</td><td className="px-4 py-3">月2回 26,000円（女性）</td><td className="px-4 py-3">8,800円（60分・女性）</td></tr>
                   <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオB&B南青山</td><td className="px-4 py-3">青山一丁目駅 4番南出口 徒歩3分</td><td className="px-4 py-3">プライベート専門</td><td className="px-4 py-3">月額制なし（4回券 50,000円＝1回12,500円）</td><td className="px-4 py-3">9,000円（50分）</td></tr>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 表参道店</td><td className="px-4 py-3">表参道駅 B2出口 徒歩2分</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">月4回 13,420円</td><td className="px-4 py-3">0円</td></tr>
@@ -404,9 +406,11 @@ export default function AoyamaItchomePage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-warm-600 leading-relaxed mt-4 text-sm">青山一丁目駅から徒歩5分以内で通えるのは、掲載スタジオではViel・B&B南青山の2つで、どちらもマンツーマン（1回1万円台〜）です。月1万円台のグループレッスンで探すなら、銀座線で2駅の表参道側（ピラティスK・BDC PILATES・Pilates KASANE など）まで広げると選択肢が増えます。</p>
-            <p className="text-warm-600 leading-relaxed mt-3 text-sm">男性が通えるのは、Viel Aoyama（男性料金あり）・BDC PILATES 表参道スタジオ（女性専用は恵比寿店のみ）・Pilates KASANE 表参道店・zen place pilates 六本木（男女共用）です。ピラティスK 表参道店と a.pilates は女性専用です。B&B南青山と Sky Pilates Tokyo は、公式サイトで男女の利用条件の記載を確認できませんでした（2026年11月22日確認）。</p>
-            <p className="text-warm-600 leading-relaxed mt-3 text-sm">Viel Aoyama の料金は、女性が体験8,800円（60分）・都度13,200円・月2回26,000円・月4回50,000円・月8回98,000円、男性が都度22,000円・月4回88,000円、入会金33,000円です（公式の料金ページ）。口コミは Google マップに投稿があり、公式サイトのトップにもその Google の口コミ（2023年5〜6月の投稿5件）が表示されています。ホットペッパービューティーなどの口コミサイトへの掲載は見当たりませんでした（2026年11月11日確認）。</p>
+            <p className="text-warm-600 leading-relaxed mt-4 text-sm"><strong>マシンピラティスに月4回通うと毎月いくら？</strong> 月会費に、毎月かかる施設維持費などを足した額で比べます。グループは、Sky Pilates Tokyo 表参道店が4回券12,000円（1か月有効・月会費なし）、ピラティスK 表参道店が14,245円（月会費13,420円＋施設維持費825円。東京23区内は2027年2月度の会費から施設維持費が1,210円に変わり14,630円）、zen place pilates 六本木が15,950円（15,400円＋設備運営管理費550円）、BDC PILATES 表参道が17,050円（16,280円＋施設維持費770円）です。Pilates KASANE 表参道店は月会費15,400円（11月22日確認・毎月の別費用は未確認）です。マンツーマンは、Dee Pilates が33,600円、Viel Aoyama（女性）が50,000円、B&B南青山が4回券50,000円（1年有効）です。</p>
+            <p className="text-warm-600 leading-relaxed mt-4 text-sm"><strong>体験と入会特典の期限</strong>：BDC PILATES のグループ体験1,100円は12月28日（月）まで・限定15名です。zen place の入会キャンペーンは、12月28日までに初めて体験した方が対象です。Dee Pilates は12月31日まで、月1〜4回コースの初月会費が無料です。</p>
+            <p className="text-warm-600 leading-relaxed mt-4 text-sm">青山一丁目駅から徒歩5分以内で通えるのは、掲載スタジオではDee Pilates・Viel Aoyama・B&B南青山の3つで、すべてマンツーマンです。月4回で1回あたりに直すと、Dee Pilates が8,400円、Viel Aoyama（女性）と B&B南青山が12,500円です。月1万円台のグループレッスンで探すなら、銀座線で2駅の表参道側（ピラティスK・BDC PILATES・Pilates KASANE など）まで広げると選択肢が増えます。</p>
+            <p className="text-warm-600 leading-relaxed mt-3 text-sm">男性が通えるのは、Dee Pilates 青山一丁目店・Viel Aoyama（男性料金あり）・BDC PILATES 表参道スタジオ（女性専用は恵比寿店のみ）・Pilates KASANE 表参道店・zen place pilates 六本木（男女共用）です。ピラティスK 表参道店と a.pilates は女性専用です。B&B南青山と Sky Pilates Tokyo は、公式サイトで男女の利用条件の記載を確認できませんでした（2026年12月24日確認）。</p>
+            <p className="text-warm-600 leading-relaxed mt-3 text-sm">Viel Aoyama の料金は、女性が体験8,800円（60分）・都度13,200円・月2回26,000円・月4回50,000円・月8回98,000円、男性が都度22,000円・月4回88,000円、入会金33,000円です（公式の料金ページ・2026年12月24日確認）。口コミは Google マップに投稿があり、公式サイトのトップにもその Google の口コミ（2023年5〜6月の投稿5件）が表示されています。ホットペッパービューティーなどの口コミサイトへの掲載は見当たりませんでした（2026年11月11日確認）。</p>
           </div>
         </section>
         <AreaConclusion studios={studios} areaName="青山一丁目" />
@@ -467,12 +471,12 @@ export default function AoyamaItchomePage() {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3">北青山1-4-5</td><td className="px-4 py-3 font-medium">Viel Aoyama</td><td className="px-4 py-3">青山一丁目駅 徒歩3分</td><td className="px-4 py-3">2026年10月11日</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3">北青山3-12-7</td><td className="px-4 py-3 font-medium">ピラティスK 表参道店</td><td className="px-4 py-3">表参道駅 B2出口 徒歩2分／渋谷駅 徒歩9分</td><td className="px-4 py-3">2026年10月19日</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山1-9-3</td><td className="px-4 py-3 font-medium">B&B南青山</td><td className="px-4 py-3">青山一丁目駅 4番南出口 徒歩3分／乃木坂駅 3番出口 徒歩5分</td><td className="px-4 py-3">2026年10月11日</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山2-2-15</td><td className="px-4 py-3 font-medium">Dee Pilates 青山一丁目店</td><td className="px-4 py-3">青山一丁目駅 徒歩2分／外苑前駅 徒歩7分</td><td className="px-4 py-3">2026年11月27日</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山3-3-16</td><td className="px-4 py-3 font-medium">Sky Pilates Tokyo 本店</td><td className="px-4 py-3">表参道駅・外苑前駅 徒歩7分</td><td className="px-4 py-3">2026年10月19日</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山5-7-17</td><td className="px-4 py-3 font-medium">BDC PILATES 表参道スタジオ（A studio）</td><td className="px-4 py-3">表参道駅 徒歩2分</td><td className="px-4 py-3">2026年10月19日</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3">北青山1-4-5</td><td className="px-4 py-3 font-medium">Viel Aoyama</td><td className="px-4 py-3">青山一丁目駅 徒歩3分</td><td className="px-4 py-3">2026年12月24日</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3">北青山3-12-7</td><td className="px-4 py-3 font-medium">ピラティスK 表参道店</td><td className="px-4 py-3">表参道駅 B2出口 徒歩2分／渋谷駅 徒歩9分</td><td className="px-4 py-3">2026年12月24日</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山1-9-3</td><td className="px-4 py-3 font-medium">B&B南青山</td><td className="px-4 py-3">青山一丁目駅 4番南出口 徒歩3分／乃木坂駅 3番出口 徒歩5分</td><td className="px-4 py-3">2026年12月24日</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山2-2-15</td><td className="px-4 py-3 font-medium">Dee Pilates 青山一丁目店</td><td className="px-4 py-3">青山一丁目駅 徒歩2分／外苑前駅 徒歩7分</td><td className="px-4 py-3">2026年12月24日</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山3-3-16</td><td className="px-4 py-3 font-medium">Sky Pilates Tokyo 本店</td><td className="px-4 py-3">表参道駅・外苑前駅 徒歩7分</td><td className="px-4 py-3">2026年12月24日</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3">南青山5-7-17</td><td className="px-4 py-3 font-medium">BDC PILATES 表参道スタジオ（A studio）</td><td className="px-4 py-3">表参道駅 徒歩2分</td><td className="px-4 py-3">2026年12月24日</td></tr>
                 </tbody>
               </table>
             </div>
@@ -515,21 +519,21 @@ export default function AoyamaItchomePage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">5,500円〜22,000円</td>
+                    <td className="px-4 py-3">10,450円〜16,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 5,500円〜22,000円</td>
+                    <td className="px-4 py-3">1回 6,600円〜22,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜980円</td>
+                    <td className="px-4 py-3">無料〜9,000円</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              青山一丁目は商業施設やオフィスが集まる繁華街エリアのため、駅近の好立地スタジオが多く、やや高めの料金設定が目立ちます。一方で大手チェーンの進出も多いため、キャンペーンや月額通い放題プランを上手に活用すれば、実質的なコストを抑えることも可能です。近隣の表参道エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              グループの下限は zen place 六本木のマット月4回、上限は BDC PILATES 表参道のマシン月4回です。パーソナルは、下限が Dee Pilates の月8回コース（1回あたり6,600円）、上限が a.pilates の初回レッスンです。体験は、ピラティスK と Dee Pilates が無料、マンツーマンの Viel Aoyama が8,800円、B&B南青山が9,000円です（公式・2026年12月24日確認）。近隣の表参道エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
             </p>
           </div>
         </section>
@@ -616,7 +620,7 @@ export default function AoyamaItchomePage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額1万円前後で通えるスタジオです。体験レッスン無料のスタジオもあります。
+                  グループレッスンを月1万円台で受けられるスタジオです。体験レッスン無料のスタジオもあります。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
@@ -630,19 +634,19 @@ export default function AoyamaItchomePage() {
                   完全マンツーマンで本格的なマシンピラティスを学びたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• a.pilates（女優・モデル御用達）</li>
-                  <li className="text-warm-700">• Sky Pilates（STOTT PILATES公認）</li>
+                  <li className="text-warm-700">• Viel Aoyama（月4回 50,000円・女性）</li>
+                  <li className="text-warm-700">• Dee Pilates（月4回 33,600円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">駅近アクセス</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  表参道駅・外苑前駅から徒歩5分以内です。仕事帰りにも通いやすい立地です。
+                  青山一丁目駅・表参道駅から徒歩2分のスタジオです。仕事帰りにも通いやすい立地です。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• BDC PILATES（表参道駅 徒歩2分）</li>
+                  <li className="text-warm-700">• Dee Pilates（青山一丁目駅 徒歩2分）</li>
                   <li className="text-warm-700">• ピラティスK（表参道駅 徒歩2分）</li>
-                  <li className="text-warm-700">• a.pilates（表参道駅 徒歩2分）</li>
+                  <li className="text-warm-700">• BDC PILATES（表参道駅 徒歩2分）</li>
                 </ul>
               </div>
             </div>
@@ -698,7 +702,7 @@ export default function AoyamaItchomePage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• Pilates KASANE（15,400円〜）</li>
-                  <li>• BDC PILATES 8回（29,260円）</li>
+                  <li>• ピラティスK 月8回（16,170円）</li>
                   <li>• zen place リフォーマー（15,400円〜）</li>
                   <li>• BDC PILATES（16,280円）</li>
                 </ul>
@@ -707,10 +711,11 @@ export default function AoyamaItchomePage() {
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 30,000円〜</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  完全プライベートレッスンです。上質な空間で本格指導しています。
+                  マンツーマンのプライベートレッスンです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• a.pilates（女優・モデル御用達）</li>
+                  <li>• Viel Aoyama（月4回 50,000円・女性）</li>
+                  <li>• Dee Pilates（33,600円）</li>
                   <li>• zen place プライベート（38,280円〜）</li>
                 </ul>
               </div>
@@ -740,7 +745,7 @@ export default function AoyamaItchomePage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  青山一丁目・表参道エリアの料金相場はグループレッスン月4回で9,600円〜15,400円程度です。パーソナルは1回5,500円〜です。無理なく継続できる予算を決めることをおすすめします。
+                  青山一丁目・表参道エリアの料金相場はグループレッスン月4回で10,450円〜16,280円です。パーソナルは1回6,600円〜です。無理なく継続できる予算を決めることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -819,7 +824,7 @@ export default function AoyamaItchomePage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜980円です。<br />
+              グループの体験レッスンは無料〜3,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

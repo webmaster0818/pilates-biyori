@@ -18,7 +18,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/seijo-gakuenmae/' },
   title: '成城学園前のピラティス8社を比較｜駅徒歩分・月額料金・体験料金',
-  description: '成城学園前のピラティススタジオ8社（駅徒歩1〜2分のCLUB PILATES・&a・Evolv、南口3分のzen place、パーソナル専門のSTUDIO IVY ほか）を、住所・駅からの徒歩分数・月額料金・体験料金で比較しています。各公式サイトで確認した値（2026年10月16日確認）です。',
+  description: '成城学園前のピラティス8社（駅徒歩1〜2分のCLUB PILATES・&a・Evolv、南口3分のzen place、パーソナル専門のSTUDIO IVY ほか）を、駅からの徒歩分数・月額・体験料金で比較。マシンに月4回通う場合の毎月の総額も掲載しています（公式サイトで2026年12月24日確認）。',
   keywords: 'ピラティス,成城学園前,東京,世田谷区,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
@@ -28,9 +28,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ体験 3,300円→初回キャンペーン 1,000円／マシングループ体験 5,000円→3,000円（公式・2026年10月16日確認）',
+    trial: 'マットグループ体験 3,300円→初回キャンペーン 1,000円／マシングループ体験 5,000円→3,000円（公式・2026年12月24日確認）',
     features: ['男女共用', 'マット・マシン・プライベート', '他店利用可', '南口徒歩3分'],
-    description: '成城学園前駅の南口から徒歩3分、サンク成城ビル2階のスタジオです。マットグループ、リフォーマーを使うマシングループ（レベル別8種類）、プライベートから選べます。zen placeのグループ店は他店利用ができ、ピラティス・常温ヨガ・ホットヨガのレッスンを受けられます（店舗・レッスンにより差額あり）。スタジオページでは初心者向けに「32回パッケージ」とマットグループ通い放題（月額16,940円）を案内しています（公式スタジオページ・税込・2026年10月16日確認）。',
+    description: '成城学園前駅の南口から徒歩3分、サンク成城ビル2階のスタジオです。マットグループ、リフォーマーを使うマシングループ（レベル別8種類）、プライベートから選べます。zen placeのグループ店は他店利用ができ、ピラティス・常温ヨガ・ホットヨガのレッスンを受けられます（店舗・レッスンにより差額あり）。スタジオページでは初心者向けに「32回パッケージ」とマットグループ通い放題（月額16,940円）を案内しています（公式スタジオページ・税込・2026年12月24日確認）。',
     access: '小田急小田原線「成城学園前駅」南口 徒歩3分',
     address: '〒157-0066 東京都世田谷区成城2丁目36-6 サンク成城ビル 2階',
     popularPlan: {
@@ -69,7 +69,7 @@ const studios = [
       price: '月6回まで 12,100円（税込）',
     },
     options: [
-      '入会金 11,000円（税込）',
+      '入会金 11,000円（税込・2027年1月24日までの新春キャンペーンは入会金0円＋月会費初月無料。4か月継続が条件）',
       'チケットプラン 1回 2,750円（税込）',
       'プライベートレッスン 30分 4,400円／50分 6,600円（税込・月会費プラン外も可）',
       '7回目以降の追加利用 1回 1,100円（税込）',
@@ -91,7 +91,7 @@ const studios = [
     price: '月4回 13,090円／月8回 24,090円／通い放題 37,290円（税込・公式の体験予約ページ 2026年11月12日確認）',
     trial: '30分の体験レッスン 無料',
     features: ['駅徒歩1分', '成城コルティ北棟2F', '4段階レベル分け', '30分の無料体験'],
-    description: '成城学園前駅から徒歩1分、成城コルティ北棟2階にあるマシンピラティスのグループスタジオです（公式の店舗名は「クラブピラティス成城学園店」）。初心者から上級者まで4段階のレベル分けがあります。月会費は月4回13,090円・月8回24,090円・通い放題37,290円で、入会金5,500円と事務手数料2,200円（税込）が別途かかります。休会は年4か月までです（休会費1,500円・税別）（公式店舗ページ・2026年10月16日確認）。',
+    description: '成城学園前駅から徒歩1分、成城コルティ北棟2階にあるマシンピラティスのグループスタジオです（公式の店舗名は「クラブピラティス成城学園店」）。初心者から上級者まで4段階のレベル分けがあります。月会費は月4回13,090円・月8回24,090円・通い放題37,290円で、入会金5,500円と事務手数料2,200円（税込）が別途かかります。休会は年4か月までです（休会費1,500円・税別）（公式店舗ページ・2026年12月24日確認）。',
     access: '成城学園前駅 徒歩1分',
     address: '〒157-0066 東京都世田谷区成城六丁目4番14号 成城コルティ北棟2F',
     popularPlan: {
@@ -115,7 +115,7 @@ const studios = [
     price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）',
     trial: '初回体験レッスン 4,500円（税込・50分）',
     features: ['1対1のパーソナル専門', '1レッスン50分', '男性も受講可', '駅徒歩5分'],
-    description: 'インストラクターと1対1で受けるパーソナル専門のマシンピラティススタジオです（公式の店舗名は「STUDIO IVY 成城学園前店」）。リフォーマーを使い、体験時のカウンセリングをもとにプログラムを組みます。料金は月2回15,000円・月4回28,000円・月8回52,000円で、1回あたり6,500〜7,500円です（公式店舗ページ・税込・2026年10月16日確認）。',
+    description: 'インストラクターと1対1で受けるパーソナル専門のマシンピラティススタジオです（公式の店舗名は「STUDIO IVY 成城学園前店」）。リフォーマーを使い、体験時のカウンセリングをもとにプログラムを組みます。料金は月2回15,000円・月4回28,000円・月8回52,000円で、1回あたり6,500〜7,500円です（公式店舗ページ・税込・2026年12月24日確認）。',
     access: '小田急小田原線・東京メトロ千代田線「成城学園前駅」徒歩5分',
     address: '〒157-0066 東京都世田谷区成城2-37-11 アクアリオ3F',
     popularPlan: {
@@ -144,7 +144,7 @@ const studios = [
     price: '月4回 21,780円／月8回 27,280円／月15回 36,080円／通い放題 54,780円（税込・通常価格）',
     trial: '体験レッスン 500円（税込）→ 0円（公式表示・手ぶらセット付）',
     features: ['マシンピラティス×EMS', '20分のレッスン', '南口徒歩2分', '金曜定休'],
-    description: 'ホットヨガのLAVAグループが運営する、EMSスーツを着てマシンピラティスを行うスタジオです。1レッスン20分です。成城学園前駅の南口から徒歩2分、ローソン左側の入口から地下1階に進みます。月会費の通常価格は月4回21,780円〜通い放題54,780円で、一定期間の継続を条件にした割引価格（月4回20,130円など）があります。スーツレンタル代・運営管理費は別途必要です（公式店舗ページ・税込・2026年10月16日確認）。',
+    description: 'ホットヨガのLAVAグループが運営する、EMSスーツを着てマシンピラティスを行うスタジオです。1レッスン20分です。成城学園前駅の南口から徒歩2分、ローソン左側の入口から地下1階に進みます。月会費の通常価格は月4回21,780円〜通い放題54,780円で、一定期間の継続を条件にした割引価格（月4回20,130円など）があります。別途、レンタルスーツが月2,200円、運営管理費が月770円かかります（公式店舗ページ・税込・2026年12月24日確認）。',
     access: '小田急小田原線「成城学園前駅」南口 徒歩2分（公式・2026年11月12日確認）',
     address: '東京都世田谷区成城2-34-1 小泉ビルB1F',
     popularPlan: {
@@ -154,6 +154,7 @@ const studios = [
     },
     options: [
       '入会金 33,000円（税込・体験当日入会で0円）',
+      'レンタルスーツ 月2,200円・運営管理費 月770円が別途（税込）',
       '継続条件付きの割引: M4 20,130円／M8 23,980円／M15 32,780円／通い放題 51,480円（税込）',
       'スーツレンタル代・運営管理費は別途',
     ],
@@ -161,7 +162,7 @@ const studios = [
       purpose: ['ボディメイク', '時短トレーニング', 'ダイエット', '運動不足解消'],
     },
     basicInfo: {
-      hours: '月〜木 8:30〜21:45／土日祝 7:30〜18:30',
+      hours: '月〜木 8:30〜21:30／土日祝 7:30〜19:00（公式 2026年12月24日確認）',
       closed: '金曜日',
       facilities: ['マシンピラティス', 'EMSスーツ', '手ぶらセット（体験時）'],
     },
@@ -173,7 +174,7 @@ const studios = [
     price: '料金は公式サイトに掲載なし（問い合わせ）',
     trial: '体験レッスンあり（スタジオグループで1人1回）',
     features: ['マシングループは最大3人', 'プライベートレッスンあり', 'タワー付きリフォーマー', '成城6丁目'],
-    description: '公式の店舗名は「Two Threeピラティススタジオ成城学園前 ピラスル」です。マシンピラティスのグループレッスンは最大3人までの少人数制で、マンツーマンのプライベートレッスンもあります。タワー付きのリフォーマーなど複数のピラティスマシンを備え、運営会社は自社でピラティスアカデミーを運営しています。休会は継続期間を過ぎてから最大6か月まで可能です（休会手数料なし）。公式の店舗ページに料金と駅からの徒歩分数の記載はありません（2026年10月16日確認）。',
+    description: '公式の店舗名は「Two Threeピラティススタジオ成城学園前 ピラスル」です。マシンピラティスのグループレッスンは最大3人までの少人数制で、マンツーマンのプライベートレッスンもあります。タワー付きのリフォーマーなど複数のピラティスマシンを備え、運営会社は自社でピラティスアカデミーを運営しています。休会は継続期間を過ぎてから最大6か月まで可能で、休会手数料がかかる場合があると案内されています。公式の店舗ページに料金と駅からの徒歩分数の記載はありません（2026年12月24日確認）。',
     access: '成城学園前駅の北口側（成城6丁目）。徒歩分数は公式に記載なし',
     address: '東京都世田谷区成城6-13-6 メゾン今村 2F',
     popularPlan: {
@@ -184,7 +185,7 @@ const studios = [
     options: [
       'プライベートレッスン',
       '体験当日の入会でキャンペーンあり（公式FAQ）',
-      '休会 最大6か月（手数料なし）',
+      '休会 最大6か月（手数料がかかる場合あり）',
     ],
     userProfile: {
       purpose: ['姿勢改善', 'ボディメイク', '運動不足解消'],
@@ -199,7 +200,7 @@ const studios = [
     price: '1回券 12,000円／4回券 36,300円（税込・通常コース）',
     trial: '体験レッスン 12,000円（当日に回数券購入・月額コース申込で5,500円＋入会金無料）',
     features: ['パーソナル専門（マンツーマン）', '完全予約制', '男性も受講可', '北口徒歩1分'],
-    description: '成城学園前駅の北口から徒歩1分、アーバンスクエア3階のパーソナル専門マシンピラティススタジオです。完全予約制のプライベート空間でマンツーマン指導を行い、医療系国家資格を持つトレーナーも在籍していると公式サイトで紹介しています。料金は回数券制（通常コース 1回券12,000円・4回券36,300円）で、平日13:00〜17:00開始枠限定の月額制（月3回26,400円・月4回33,000円）もあります。体験は所要55〜60分です（着替え・説明を含む）（公式店舗ページ・税込・2026年10月16日確認）。',
+    description: '成城学園前駅の北口から徒歩1分、アーバンスクエア3階のパーソナル専門マシンピラティススタジオです。完全予約制のプライベート空間でマンツーマン指導を行い、医療系国家資格を持つトレーナーも在籍していると公式サイトで紹介しています。料金は回数券制（通常コース 1回券12,000円・4回券36,300円）で、平日13:00〜17:00開始枠限定の月額制（月3回26,400円・月4回33,000円）もあります。体験は所要55〜60分です（着替え・説明を含む）（公式店舗ページ・税込・2026年12月24日確認）。',
     access: '小田急小田原線「成城学園前駅」北口 徒歩1分',
     address: '〒157-0066 東京都世田谷区成城6丁目12-7 アーバンスクエア 3階',
     popularPlan: {
@@ -217,7 +218,7 @@ const studios = [
       purpose: ['姿勢改善', '肩こり・腰痛ケア', '体の使い方の改善'],
     },
     basicInfo: {
-      hours: '9:00〜21:00／9:00〜18:00（曜日により異なる・定休日あり。公式の店舗ページで確認）',
+      hours: '火〜金 9:00〜21:00／土日祝 9:00〜18:00（月曜定休・公式 2026年12月24日確認）',
       facilities: ['個室（完全予約制）'],
     },
   },
@@ -237,7 +238,7 @@ const studios = [
       price: '月6回まで 12,100円（税込）',
     },
     options: [
-      '入会金 11,000円（税込）',
+      '入会金 11,000円（税込・2027年1月24日までの新春キャンペーンは入会金0円＋月会費初月無料。4か月継続が条件）',
       'チケットプラン 1回 2,750円（税込）',
       'プライベートレッスン 30分 4,400円／50分 6,600円（税込）',
       '7回目以降の追加利用 1回 1,100円（税込）',
@@ -312,7 +313,7 @@ export default function SeijoGakuenmaeAreaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月24日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス成城学園前おすすめ8選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -333,7 +334,7 @@ export default function SeijoGakuenmaeAreaPage() {
           </div>
         </section>
         {/* 駅別早見表（2026-10-16 追加・2026-11-12 h1 直下へ移動し公式で再確認） */}
-        <section className="py-8 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">成城学園前のピラティス早見表（駅からの距離・月額の下限・体験）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">駅の出口（南口・北口）と徒歩分数は各スタジオの公式サイトの表記です（2026年11月12日に全店の公式ページで再確認・料金は税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
+        <section className="py-8 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">成城学園前のピラティス早見表（駅からの距離・月額の下限・体験）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">駅の出口（南口・北口）と徒歩分数は各スタジオの公式サイトの表記です（2026年12月24日に全店の公式ページで再確認・料金は税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES（成城コルティ北棟2F）</td><td className="px-4 py-3">徒歩1分</td><td className="px-4 py-3">マシン・グループ／男女可</td><td className="px-4 py-3">月4回 13,090円</td><td className="px-4 py-3">30分 無料</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Evolv 成城学園前店</td><td className="px-4 py-3">南口 徒歩2分</td><td className="px-4 py-3">EMS×マシン・20分</td><td className="px-4 py-3">月4回 21,780円（通常）</td><td className="px-4 py-3">500円→0円</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">PILATES YOGA &amp;a 成城学園前店</td><td className="px-4 py-3">北口 徒歩1分</td><td className="px-4 py-3">マンツーマン／男性可</td><td className="px-4 py-3">平日昼 月3回 26,400円（回数券は4回券 36,300円）</td><td className="px-4 py-3">12,000円（当日入会で5,500円）</td></tr>
@@ -342,7 +343,7 @@ export default function SeijoGakuenmaeAreaPage() {
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 成城学園前</td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">1対1のパーソナル／男性可</td><td className="px-4 py-3">月2回 15,000円</td><td className="px-4 py-3">4,500円</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilasuru 成城学園前店（成城6-13-6）</td><td className="px-4 py-3">北口側（公式に徒歩分数の記載なし）</td><td className="px-4 py-3">マシン・グループ最大3人／プライベート</td><td className="px-4 py-3">公式に料金掲載なし</td><td className="px-4 py-3">あり</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 千歳船橋（近隣）</td><td className="px-4 py-3">千歳船橋駅 北口 徒歩1分</td><td className="px-4 py-3">マシン・30分・女性専用</td><td className="px-4 py-3">月6回まで 12,100円</td><td className="px-4 py-3">0円</td></tr>
-        </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">男性も通えるのは、公式に記載のある CLUB PILATES・zen place・STUDIO IVY・&amp;a です。ピラティスミラーは18歳以上の女性専用です。Evolv と Pilasuru は今回、公式サイトで男女の利用条件を確認できませんでした（Pilasuru の運営会社は「店舗によっては女性専用」と案内）。</p></div></section>
+        </tbody></table></div><p className="text-warm-700 text-sm leading-relaxed mb-3"><strong>マシンピラティスに月4回通うと毎月いくら？</strong> 毎月かかる別費用を足した額は、ピラティスミラーが12,100円（月6回まで）、CLUB PILATES が13,090円、zen place のリフォーマーグループが15,950円（15,400円＋設備運営管理費550円）、Evolv が24,750円（21,780円＋レンタルスーツ2,200円＋運営管理費770円）です。マンツーマンは STUDIO IVY が28,000円、&amp;a が33,000円（平日昼限定の月額制）〜36,300円（4回券）です。zen place のマットグループなら月4回11,000円（設備運営管理費込み）で通えます。</p><p className="text-warm-700 text-sm leading-relaxed mb-3"><strong>朝と夜に通える店・定休日</strong>：CLUB PILATES は水曜が7:30から、月〜金は21:00まで。zen place は平日 8:30〜21:00・土日祝 8:00〜17:00、Evolv は月〜木 8:30〜21:30・土日祝 7:30〜19:00（金曜定休）、STUDIO IVY は 8:00〜21:00、&amp;a は火〜金 9:00〜21:00・土日祝 9:00〜18:00（月曜定休）です。ピラティスミラーは木曜休館です。</p><p className="text-warm-700 text-sm leading-relaxed mb-3"><strong>いまの入会特典</strong>：ピラティスミラーは2027年1月24日まで、入会金11,000円が0円、月会費が初月無料です（4か月の継続が条件で、途中で退会・休会すると12,100円がかかります）。STUDIO IVY は入会金と事務手数料が通常23,300円で、体験当日の入会なら入会金20,000円が割引の対象です。</p><p className="text-warm-600 leading-relaxed mt-4 text-sm">男性も通えるのは、公式に記載のある CLUB PILATES・zen place・STUDIO IVY・&amp;a です。ピラティスミラーは18歳以上の女性専用です。Evolv と Pilasuru は今回、公式サイトで男女の利用条件を確認できませんでした（Pilasuru の運営会社は「店舗によっては女性専用」と案内）。</p></div></section>
         <AreaConclusion studios={studios} areaName="成城学園前" />
 
 
@@ -409,7 +410,7 @@ export default function SeijoGakuenmaeAreaPage() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              成城学園前のピラティス料金相場（2026年10月16日確認）
+              成城学園前のピラティス料金相場（2026年12月24日確認）
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
@@ -544,7 +545,7 @@ export default function SeijoGakuenmaeAreaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">駅近・好アクセス</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  成城学園前駅から徒歩1分以内です。仕事帰りや買い物ついでにサクッと通えるスタジオです。
+                  成城学園前駅から徒歩2分以内です。仕事帰りや買い物ついでにサクッと通えるスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• CLUB PILATES 成城学園前（駅徒歩1分）</li>
@@ -587,7 +588,7 @@ export default function SeijoGakuenmaeAreaPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜12,100円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4〜6回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   グループレッスンが中心です。手軽に始めたい方向けです。
@@ -599,7 +600,7 @@ export default function SeijoGakuenmaeAreaPage() {
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 11,000〜16,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜16,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   マシン完備の大手スタジオです。世界ブランドの品質を体験できます。

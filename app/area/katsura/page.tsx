@@ -16,7 +16,7 @@ import { AreaQuickAnswer } from '@/components/AreaQuickAnswer'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/katsura/' },
   title: 'ピラティス桂おすすめ5選人気スタジオの料金プランの比較',
-  description: '京都桂エリアのおすすめピラティススタジオ5選を比較しています。マシンピラティス、体験レッスン、料金相場、選び方まで詳しくご案内します。初心者でも安心して通えるスタジオが見つかります。',
+  description: '京都桂エリアのおすすめピラティススタジオ5選を比較しています。桂駅西口 徒歩1分のRintosullは月4回8,800円・体験0円。マシンに月4回通う場合の毎月の総額と、年末年始の休みも掲載しています（2026年12月24日確認）。',
   keywords: 'ピラティス,桂,京都,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較,嵐山',
 }
 
@@ -48,8 +48,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '美尻・美脚', '姿勢改善'],
     },
     basicInfo: {
-      hours: '月〜金 8:50〜22:20／土・祝 7:50〜20:00（日によって異なる場合あり）',
-      closed: '毎週日曜・第4水曜（公式 2026年11月21日確認）',
+      hours: '月〜金 8:50〜22:20／土・祝 7:45〜20:00（日によって異なる場合あり）',
+      closed: '毎週日曜・第4水曜（12月28日〜30日は臨時休業・公式 2026年12月24日確認）',
       facilities: ['リフォーマー', '大画面スクリーン', '更衣室', 'ロッカー'],
     },
   },
@@ -69,8 +69,8 @@ const studios = [
       price: '月額 14,800円〜（税込）/ 1回あたり6,800円〜',
     },
     options: [
-      'ライト 月2回 14,800円／スタンダード 月4回 28,800円／プレミアム 月7回 47,600円（税込・エリアA・公式の店舗ページ 2026年10月29日確認）',
-      '体験レッスン（通常9,900円→LINE予約限定2,980円・税込、公式サイト2026年10月29日確認）',
+      'ライト 月2回 14,800円／スタンダード 月4回 28,800円／プレミアム 月7回 47,600円（税込・エリアA・公式の店舗ページ 2026年12月24日確認）',
+      '体験レッスン（通常9,900円→LINE予約限定2,980円・税込、公式サイト2026年12月24日確認）',
       'パーソナルレッスン',
     ],
     userProfile: {
@@ -116,22 +116,22 @@ const studios = [
     name: 'STUDIO IVY 四条大宮店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '1回 6,250円〜',
-    trial: '体験レッスンあり',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）',
+    trial: '体験レッスン 4,500円（税込）',
     features: ['四条大宮駅徒歩5分', 'パーソナル専門', 'オーダーメイド', '月謝制'],
-    description: '桂から阪急で1駅の四条大宮にあるパーソナル専門マシンピラティススタジオです。完全プライベート空間でお客様のお悩みに沿ったオーダーメイドプログラムを提供しています。月謝制で継続しやすい料金設定です。',
+    description: '桂駅から阪急で約6分の四条大宮にあるパーソナル専門マシンピラティススタジオです。完全プライベート空間でお客様のお悩みに沿ったオーダーメイドプログラムを提供しています。月謝制で継続しやすい料金設定です。',
     access: '嵐電嵐山本線「四条大宮駅」徒歩5分 / 阪急京都線「大宮駅」徒歩5分（桂駅から阪急で約6分）',
     address: '京都府京都市下京区仏光寺通堀川西入晒屋町622-1 ナレッジスペース四条大宮302',
     popularPlan: {
       name: 'パーソナルレッスン月4回',
       description: '完全プライベート空間でのマンツーマンマシンピラティスです。',
-      price: '月額 15,000円〜（税込）/ 1レッスン6,250円〜',
+      price: '月4回 28,000円（税込・1回あたり7,000円）',
     },
     options: [
-      '月4回プラン（15,000円〜）',
-      '月8回プラン',
-      '体験レッスン',
-      '入会金 20,000円',
+      '月2回コース 15,000円（1回あたり7,500円）',
+      '月8回コース 52,000円（1回あたり6,500円）',
+      '月12回コース 75,000円（1回あたり6,250円）',
+      '入会金・事務手数料 通常23,300円（公式 2026年12月24日確認）',
     ],
     userProfile: {
       ageRange: '30代〜50代が中心',
@@ -162,7 +162,7 @@ const studios = [
       '4・フルタイム（四条烏丸店で月4回）8,800円',
       'ライト・フルタイム（四条烏丸店＋1店舗で通い放題）13,800円',
       'プレミアム フリー・フルタイム（Rintosull・LAVA等の系列全店で通い放題）16,800円',
-      '体験レッスン0円（いずれも税込・公式店舗ページ 2026年11月11日確認）',
+      '体験レッスン0円（いずれも税込・公式店舗ページ 2026年12月24日確認）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -170,8 +170,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '美脚・美尻'],
     },
     basicInfo: {
-      hours: '公式の店舗ページに記載なし',
-      closed: '毎週日曜・第4木曜（公式 2026年11月11日確認）',
+      hours: '月〜金 8:50〜22:20／土・祝 7:20〜19:35（公式 2026年12月24日確認）',
+      closed: '毎週日曜・第4木曜（12月28日〜30日は臨時休業・公式 2026年12月24日確認）',
       facilities: ['リフォーマー', '大画面スクリーン', '更衣室', 'ロッカー'],
     },
   },
@@ -184,7 +184,7 @@ const faqs = [
   },
   {
     question: '桂のピラティスの料金相場は？',
-    answer: 'グループ通い放題が月額13,800円〜です（Rintosull）。パーソナルは月額14,800円〜です（DEP）。Studio ViVは入会金・年会費0円で始められます。',
+    answer: 'グループ通い放題が月額13,800円〜です（Rintosull）。パーソナルはDEPが月2回14,800円・月4回28,800円、STUDIO IVY 四条大宮が月2回15,000円・月4回28,000円です。Studio ViVは入会金・年会費0円で始められます。',
   },
   {
     question: '桂駅から最も近いスタジオはどこですか？',
@@ -212,7 +212,7 @@ const faqs = [
   },
   {
     question: '複数のスタジオを使い分けることはできますか？',
-    answer: 'Rintosullの2店舗通い放題プラン（13,800円/月）なら、桂店と四条烏丸店を使い分けて通えます。なお、四条烏丸店も桂店と同じく毎週日曜が定休日です（公式店舗ページ・2026年11月11日確認）。',
+    answer: 'Rintosullの2店舗通い放題プラン（13,800円/月）なら、桂店と四条烏丸店を使い分けて通えます。なお、四条烏丸店も桂店と同じく毎週日曜が定休日です（公式店舗ページ・2026年12月24日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -235,7 +235,7 @@ export default function KatsuraPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月24日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス桂おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -257,11 +257,13 @@ export default function KatsuraPage() {
         </section>
 
         <AreaQuickAnswer areaName="桂（Rintosull 京都桂店）" rows={[
+          { label: '毎月いくら', text: 'マシンピラティスに月4回通う場合、毎月かかる費用を足した額は、Rintosull 京都桂店（グループ）が9,480円（月会費8,800円＋運営管理費680円）、DEP 京都桂店（マンツーマン）が28,800円、阪急で約6分の STUDIO IVY 四条大宮（マンツーマン）が28,000円です。Studio ViV は公式サイトで月額を確認できませんでした。' },
+          { label: '年末年始', text: 'Rintosull 京都桂店・京都四条烏丸店は12月28日〜30日が臨時休業、DEP 京都桂店は12月29日〜1月3日が休みです。' },
           { label: '料金', text: 'Rintosull（リントスル）京都桂店の月会費は、4・フルタイム（京都桂店で月4回）8,800円、ライト・フルタイム（京都桂店＋1店舗で通い放題）13,800円、プレミアム フリー・フルタイム（LAVA などを含む系列全店で通い放題）16,800円です（税込）。別途、運営管理費が月680円、入会時に施設使用料2,500円がかかります。入会金・登録金（各5,000円）は体験当日の入会で0円です。12月末までのキャンペーンでは、系列全店通い放題（通常16,800円）が利用開始月を含む3ヶ月間 月2,980円になります（来店当日の登録・過去5ヶ月以内にRintosullの体験会受講やLAVAなどの月額登録がない方・特別価格の終了後12ヶ月の継続が条件）。' },
           { label: '体験', text: '無料体験会は0円・所要約45分で、施設の見学とマシンピラティスのプチ体験を行います。体験用の着替えは無料で用意されているため手ぶらで参加でき、予約は希望時間の2時間前まで受け付けています。公式FAQでは、会員の87%以上がマシンピラティス未経験から始めたと案内されています。' },
-          { label: '場所', text: '京都市西京区川島有栖川町50-2 ECS第24ビル 3F（阪急「桂」駅西口 徒歩1分）。駐車場・駐輪場はありません。定休日は毎週日曜・第4水曜、営業時間は月〜金 8:50〜22:20・土祝 7:50〜20:00です（日によって異なる場合あり）。女性専用で、現金は使えないキャッシュレス専用店です。' },
+          { label: '場所', text: '京都市西京区川島有栖川町50-2 ECS第24ビル 3F（阪急「桂」駅西口 徒歩1分）。駐車場・駐輪場はありません。定休日は毎週日曜・第4水曜、営業時間は月〜金 8:50〜22:20・土祝 7:45〜20:00です（日によって異なる場合あり）。12月28日〜30日は臨時休業です。女性専用で、現金は使えないキャッシュレス専用店です。' },
           { label: '口コミ', text: '公式の店舗ページに会員の声（「京都桂店の口コミ」）が載っています。Googleマップには口コミが308件・評価4.9（2026年8月17日の取得時点）あり、当サイトの要約は店舗ページにまとめています。' },
-        ]} note={<>Rintosull 京都桂店の公式の店舗ページの表記です（2026年11月21日確認）。出典: <a href="https://rintosull.jp/shop/kyoto/kyotokatsura/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 京都桂店（公式）</a>。口コミの要約・公式の会員の声は<Link href="/brands/rintosull-katsura/" className="underline">Rintosull 京都桂店の口コミ・レビュー</Link>、Rintosull 全体の料金・全店舗一覧は<Link href="/brands/rintosull/" className="underline">Rintosull（リントスル）の料金・店舗一覧</Link>、ほかの4スタジオは<a href="#studios" className="underline">スタジオ紹介</a>をご覧ください。</>} />
+        ]} note={<>Rintosull 京都桂店の公式の店舗ページの表記です（2026年12月24日確認）。DEP・STUDIO IVY の値も各公式サイトで同日に確認しました。出典: <a href="https://rintosull.jp/shop/kyoto/kyotokatsura/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 京都桂店（公式）</a>。口コミの要約・公式の会員の声は<Link href="/brands/rintosull-katsura/" className="underline">Rintosull 京都桂店の口コミ・レビュー</Link>、Rintosull 全体の料金・全店舗一覧は<Link href="/brands/rintosull/" className="underline">Rintosull（リントスル）の料金・店舗一覧</Link>、ほかの4スタジオは<a href="#studios" className="underline">スタジオ紹介</a>をご覧ください。</>} />
 
         <TableOfContents areaName="桂" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -341,8 +343,8 @@ export default function KatsuraPage() {
                 <thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">種別</th><th className="px-4 py-3 text-left">料金相場</th></tr></thead>
                 <tbody>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループ通い放題</td><td className="px-4 py-3">13,800円〜16,800円/月</td></tr>
-                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン（月4回）</td><td className="px-4 py-3">14,800円〜25,000円</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">0円〜2,980円</td></tr>
+                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン（月4回）</td><td className="px-4 py-3">28,000円〜28,800円</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">0円〜4,500円</td></tr>
                 </tbody>
               </table>
             </div>
@@ -367,7 +369,7 @@ export default function KatsuraPage() {
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">Rintosull桂店は日曜定休に注意</h3>
-                <p className="text-warm-600 leading-relaxed">Rintosull京都桂店は毎週日曜・第4水曜が定休日です。2店舗通い放題プラン（13,800円）で併用できるRintosull京都四条烏丸店も毎週日曜・第4木曜が定休日のため、日曜に通いたい場合は他のスタジオを検討してください（公式店舗ページ・2026年11月21日確認）。桂から烏丸駅まで阪急で約10分です。</p>
+                <p className="text-warm-600 leading-relaxed">Rintosull京都桂店は毎週日曜・第4水曜が定休日です。2店舗通い放題プラン（13,800円）で併用できるRintosull京都四条烏丸店も毎週日曜・第4木曜が定休日のため、日曜に通いたい場合は他のスタジオを検討してください（公式店舗ページ・2026年12月24日確認）。桂から烏丸駅まで阪急で約10分です。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">近隣エリアも視野に入れよう</h3>
@@ -422,7 +424,7 @@ export default function KatsuraPage() {
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div>
-                <p className="text-warm-600 leading-relaxed">桂の相場はグループ通い放題13,800円〜です。パーソナルは14,800円〜です。Studio ViVは入会金・年会費0円で始められます。</p>
+                <p className="text-warm-600 leading-relaxed">桂の相場はグループ通い放題13,800円〜です。パーソナルは月4回28,000円〜28,800円、月2回なら14,800円〜です。Studio ViVは入会金・年会費0円で始められます。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div>
@@ -471,7 +473,7 @@ export default function KatsuraPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜2,980円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜4,500円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>

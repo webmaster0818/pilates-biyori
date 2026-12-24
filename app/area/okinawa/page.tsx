@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Navigation } from '@/components/Navigation'
 import { SiteFooter } from '@/components/SiteFooter'
 import { StudioCard } from '@/components/StudioCard'
+import { AreaQuickAnswer } from '@/components/AreaQuickAnswer'
 import { RelatedAreas } from '@/components/RelatedAreas'
 import { TableOfContents } from '@/components/TableOfContents'
 import Script from 'next/script'
@@ -15,7 +16,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/okinawa/' },
   title: 'ピラティス沖縄おすすめ12選人気スタジオの料金プランの比較',
-  description: '沖縄エリアのおすすめピラティススタジオ12選を比較しています。マシンピラティス、体験レッスン、料金相場、選び方まで詳しくご案内します。初心者でも安心して通えるスタジオが見つかります。',
+  description: '沖縄エリアのおすすめピラティススタジオ12選を比較しています。豊見城市豊崎（イーアス沖縄豊崎）・那覇・北谷のマシンピラティスを、体験料・月額・営業時間の早見表で掲載しています（2026年12月24日確認）。',
   keywords: 'ピラティス,沖縄,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
@@ -35,13 +36,13 @@ const studios = [
       description: 'グループレッスン月4回プランです。初心者から始められる人気プランです。',
       price: '月4回 11,990円（税表記なし）',
     },
-    options: ['月8回 15,290円', '通い放題 18,590円', '入会金 5,500円（税表記なし）', '30分の体験レッスン 無料', '料金は公式の店舗ページ（2026年11月9日確認）'],
+    options: ['月8回 15,290円', '通い放題 18,590円', '入会金 5,500円（税表記なし・現在はキャンペーンで0円）', '事務手数料 2,200円（税込）', '30分の体験レッスン 無料', '料金は公式の店舗ページ（2026年12月24日確認）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['ボディメイク', '姿勢改善', '体幹強化', 'リハビリ'],
     },
     basicInfo: {
-      hours: '月 7:30〜20:50 / 火〜木 6:30〜20:50 / 金 7:30〜20:50 / 土 6:30〜20:20 / 日 7:30〜17:20（公式 2026年11月9日確認）',
+      hours: '月 7:30〜20:50 / 火〜木 6:30〜20:50 / 金 7:30〜20:50 / 土 6:30〜20:20 / 日 7:30〜17:20（公式 2026年12月24日確認）',
       closed: '公式に記載なし',
       facilities: ['ロッカー', 'パウダールーム', '最新マシン完備'],
     },
@@ -64,7 +65,8 @@ const studios = [
     options: [
       'ライト・フルタイム（那覇新都心店＋1店舗で通い放題）月額 13,800円',
       'プレミアム フリー・フルタイム（Rintosull・LAVA等の系列全店で通い放題）月額 16,800円',
-      '料金はいずれも税込（公式店舗ページ・2026年11月11日確認）',
+      '運営管理費 月680円',
+      '料金はいずれも税込（公式店舗ページ・2026年12月24日確認）',
       '水素水サーバー利用可',
     ],
     userProfile: {
@@ -74,7 +76,7 @@ const studios = [
     },
     basicInfo: {
       hours: '公式の店舗ページに記載なし',
-      closed: '毎週日曜・第4木曜（公式 2026年11月9日確認）',
+      closed: '毎週日曜・第4木曜（12月28日〜30日は臨時休業・公式 2026年12月24日確認）',
       facilities: ['ロッカー', 'パウダールーム', '水素水サーバー', '女性専用', '無料駐車場'],
     },
   },
@@ -175,9 +177,9 @@ const studios = [
     name: 'ピラティスアクス 那覇新都心店',
     image: '/images/studios/pilates-axe.webp',
     price: '月4回 10,780円〜',
-    trial: 'グループ体験 1,000円（11月のキャンペーン・通常2,750円）／パーソナル体験 4,400円（税込・公式 2026年11月11日確認）',
+    trial: 'グループ体験 1,000円（12月29日までのキャンペーン・通常2,750円）／パーソナル体験 4,400円（税込・公式 2026年12月24日確認）',
     features: ['グループ&パーソナル', 'マシン完備', 'おもろまち駅徒歩8分', 'トップインストラクター'],
-    description: 'グループレッスンとパーソナルレッスンの両方に対応するマシンピラティススタジオです。おもろまち駅から徒歩8分です。グループレッスンは女性限定、パーソナルレッスンは男女とも対象です。月額制のほか、1回ごとのビジター料金（グループ 4,180円・パーソナル 10,450円）もあります（公式店舗ページ・税込・2026年11月11日確認）。',
+    description: 'グループレッスンとパーソナルレッスンの両方に対応するマシンピラティススタジオです。おもろまち駅から徒歩8分です。グループレッスンは女性限定、パーソナルレッスンは男女とも対象です。月額制のほか、1回ごとのビジター料金（グループ 4,180円・パーソナル 10,450円）もあります（公式店舗ページ・税込・2026年12月24日確認）。',
     access: 'ゆいレールおもろまち駅から徒歩8分',
     address: '沖縄県那覇市おもろまち4丁目9-3-1 CREビル4F',
     popularPlan: {
@@ -189,7 +191,7 @@ const studios = [
       'グループ月8回（18,400円）',
       'パーソナル月2回（16,500円）・月4回（30,800円）・月8回（52,800円）',
       'ビジター 1回 グループ 4,180円／パーソナル 10,450円',
-      '入会金 11,000円・事務手数料 3,300円（11月は入会金0円などのキャンペーン）',
+      '入会金 11,000円・事務手数料 3,300円（12月29日までのキャンペーンでは入会金0円、体験当日の入会で事務手数料0円）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -268,22 +270,22 @@ const studios = [
     name: 'ピラティスアクス 北谷店',
     image: '/images/studios/pilates-axe.webp',
     price: '月4回 10,780円〜',
-    trial: 'グループ体験 1,000円（11月のキャンペーン・通常2,750円）／パーソナル体験 4,400円（税込・公式 2026年11月12日確認）',
+    trial: 'グループ体験 1,000円（12月29日までのキャンペーン・通常2,750円）／パーソナル体験 4,400円（税込・公式 2026年12月24日確認）',
     features: ['グループ&パーソナル', '北谷エリア', '24時間ジム併設', 'マシン完備'],
     description: '北谷エリアのマシンピラティススタジオです。グループレッスンとパーソナルレッスンの両方に対応しています。24時間利用可能なジムも併設されており、ピラティスと合わせてトレーニングを楽しめます。北谷バス停から徒歩2分の好アクセスです。',
     access: '北谷バス停から徒歩2分',
     address: '沖縄県中頭郡北谷町北谷1-3-1 當山ビル3階',
     popularPlan: {
       name: 'グループ月4回メンバー',
-      description: '女性限定のマシンピラティスのグループレッスンです。24時間ジム使い放題付きは通常16,280円で、11月のキャンペーンでは10,780円です（公式の店舗ページ）。',
+      description: '女性限定のマシンピラティスのグループレッスンです。24時間ジム使い放題付きは通常16,280円で、12月29日までのキャンペーンでは10,780円です（公式の店舗ページ）。',
       price: '月4回 10,780円（税込）',
     },
     options: [
-      'グループ月8回＋24時間ジム 23,980円（11月のキャンペーンで18,400円・税込・公式 2026年11月12日確認）',
-      'パーソナル月2回 16,500円・月2回＋24時間ジム 22,000円・月4回＋24時間ジム 33,000円（11月のキャンペーンで月4回＋ジム 30,800円・税込）',
-      '入会金 11,000円・事務手数料 3,300円（11月は入会金0円などのキャンペーン）',
+      'グループ月8回＋24時間ジム 23,980円（12月29日までのキャンペーンで18,400円・税込・公式 2026年12月24日確認）',
+      'パーソナル月2回 16,500円・月2回＋24時間ジム 22,000円・月4回＋24時間ジム 33,000円（12月29日までのキャンペーンで月2回＋ジム 16,500円、月4回＋ジム 30,800円・税込）',
+      '入会金 11,000円・事務手数料 3,300円（12月29日までのキャンペーンでは入会金0円、体験当日の入会で事務手数料0円）',
       '会員は北谷店の24時間ジムも利用可（公式の店舗ページ）',
-      'バーチャルレッスンは現在停止中（公式 2026年11月10日確認）',
+      'バーチャルレッスンは現在停止中・体験予約は公式LINEから（公式 2026年12月24日確認）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -351,7 +353,7 @@ const studios = [
       purpose: ['本格的なピラティス', 'インストラクター志望', '姿勢改善', 'リハビリ'],
     },
     basicInfo: {
-      hours: '9:00〜21:00',
+      hours: '8:00〜21:00（公式 2026年12月24日確認）',
       closed: '年末年始',
       facilities: ['ロッカー', 'リフォーマー', 'キャデラック', 'チェア', 'バレル'],
     },
@@ -359,8 +361,8 @@ const studios = [
   {
     name: 'Studio KRN',
     image: '/images/studios/studio-krn-okinawa.webp',
-    price: '1回 7,500円〜',
-    trial: '要問合せ',
+    price: '1回 7,500円〜9,000円（税込・60分・担当者により異なる）',
+    trial: '体験メニューの記載なし（新規は初回にアセスメント15分 1,000円が別途）',
     features: ['国際資格保有', '完全予約制', '銘苅エリア', '多彩なマシン'],
     description: '那覇市銘苅にある完全予約制のプライベートピラティススタジオです。国際資格を持つインストラクターが多彩なマシンを使って指導しています。リフォーマー、キャデラック、チェアなど本格的な設備で、一人ひとりの目標に合わせたレッスンを提供します。',
     access: 'ゆいレール古島駅から徒歩15分',
@@ -368,10 +370,11 @@ const studios = [
     popularPlan: {
       name: 'パーソナルレッスン',
       description: '国際資格保有インストラクターによる完全プライベートレッスンです。',
-      price: '1回 7,500円（税込/60分）',
+      price: '1回 7,500円（ゆうか）／9,000円（代表かりん）（税込/60分）',
     },
     options: [
-      '回数券割引あり',
+      '入会費・年会費なし（公式の料金ページ・2026年12月24日確認）',
+      '新規の男性は紹介のみ',
       '完全予約制',
       '各種マシン完備',
       '詳細は公式サイト参照',
@@ -382,7 +385,7 @@ const studios = [
     },
     basicInfo: {
       hours: '9:00〜21:00',
-      closed: '不定休',
+      closed: '12月30日〜1月2日（1月3日は10:00〜17:00・公式 2026年12月24日確認）',
       facilities: ['完全個室', 'ロッカー', 'リフォーマー', 'キャデラック', 'チェア'],
     },
   },
@@ -399,7 +402,7 @@ const faqs = [
   },
   {
     question: '沖縄のピラティススタジオの料金相場は？',
-    answer: '沖縄エリアのピラティススタジオの料金相場は、グループレッスンで月4回8,800円〜15,400円程度です。パーソナルレッスンは1回6,000円〜15,000円が相場です。体験レッスンは無料〜6,000円と幅があります。Rintosullやピラティスアクスは比較的リーズナブルです。',
+    answer: '沖縄エリアのピラティススタジオの料金相場は、グループレッスンで月4回8,800円〜15,400円です。パーソナルレッスンは1回6,000円〜15,000円です。体験レッスンは無料〜6,000円と幅があります。Rintosullやピラティスアクスは比較的リーズナブルです。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -446,7 +449,7 @@ export default function OkinawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月24日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス沖縄おすすめ12選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -467,12 +470,18 @@ export default function OkinawaPage() {
           </div>
         </section>
 
-        <section className="py-12 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">豊崎・豊見城と那覇のマシンピラティス早見表（アクセス・体験・月額）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">「マシンピラティス 豊崎」で探す方向けに、豊見城市豊崎（イーアス沖縄豊崎）の店を先頭に、豊見城・那覇のグループ形式のマシン店を並べました。豊崎で公式に確認できたマシンピラティスの店は Pilates KASANE の1店です。住所・アクセス・体験・月額・営業時間は各スタジオの公式サイトの表記です（2026年11月9日確認・特記のない金額は税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody>
+        <AreaQuickAnswer areaName="沖縄（豊崎・那覇・北谷）" rows={[
+          { label: '豊崎', text: '豊崎のマシンピラティスは、イーアス沖縄豊崎 3階の Pilates KASANE イーアス沖縄豊崎店です。体験は0円（Basic プログラム）、月4回15,400円、8:00〜21:00の営業で、男女とも通えます。ウェアは無料で借りられます。イーアス沖縄豊崎の館の営業時間は、12月31日が10:00〜19:00、1月1日からは通常の10:00〜21:00です。スタジオの年末年始の時間は店舗にご確認ください。' },
+          { label: '豊見城', text: '同じ豊見城市の田頭には Rintosull イオンタウン豊見城店（女性専用・無料駐車場）があります。月4回8,800円に運営管理費680円を足して毎月9,480円、体験会は無料です。12月28日〜30日は臨時休業です。' },
+          { label: '那覇', text: 'グループは、おもろまち駅 徒歩3分の Rintosull 那覇新都心店（女性専用・月4回8,800円＋運営管理費680円）、同駅 徒歩8分のピラティスアクス（月4回10,780円）、県庁前駅 徒歩9分の CLUB PILATES 那覇（男女可・月4回11,990円）です。' },
+          { label: '北谷', text: 'グループはピラティスアクス 北谷店（月4回10,780円）、マンツーマンは gg（月2回15,450円〜・体験5,150円）です。' },
+        ]} note="料金・時間は各公式サイトの表記です（2026年12月24日確認）。Pilates KASANE の料金・体験は11月9日の確認、場所と営業時間は12月24日にイーアス沖縄豊崎の公式ページで確認しました。" />
+        <section className="py-12 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">豊崎・豊見城と那覇のマシンピラティス早見表（アクセス・体験・月額）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">「マシンピラティス 豊崎」で探す方向けに、豊見城市豊崎（イーアス沖縄豊崎）の店を先頭に、豊見城・那覇のグループ形式のマシン店を並べました。豊崎で公式に確認できたマシンピラティスの店は Pilates KASANE の1店です。住所・アクセス・体験・月額・営業時間は各スタジオの公式サイトの表記です（2026年12月24日確認。Pilates KASANE の料金・体験は11月9日確認・特記のない金額は税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates KASANE イーアス沖縄豊崎店（豊見城市豊崎3-35 iias沖縄豊崎3階）</td><td className="px-4 py-3">豊崎美らSUNビーチ前バス停 徒歩3分・イーアス沖縄豊崎バス停 徒歩4分／那覇空港から車で約20分。駐車場あり</td><td className="px-4 py-3">マシン（リフォーマー）の少人数グループ・パーソナル／男女可</td><td className="px-4 py-3">0円（Basic プログラム）</td><td className="px-4 py-3">月4回 15,400円・月6回 19,800円・月8回 24,200円（入会金 15,400円→0円）</td><td className="px-4 py-3">8:00〜21:00・年中無休</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull イオンタウン豊見城店（豊見城市字田頭155-1 イオンタウン豊見城1F）<br /><span className="text-xs text-warm-500">※下のスタジオ紹介には未掲載（2026年10月開店・豊崎ではなく田頭）</span></td><td className="px-4 py-3">車：小禄バイパス「名嘉地」交差点付近。無料駐車場あり</td><td className="px-4 py-3">マシン（リフォーマー）のグループ／女性専用</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">月4回 8,800円・通い放題 13,800円〜16,800円（入会金・登録金 各5,000円は体験当日の入会で0円）</td><td className="px-4 py-3">営業時間は記載なし・毎週日曜と第4水曜休み</td></tr>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 那覇新都心店（那覇市おもろまち4-2-8 2F）</td><td className="px-4 py-3">ゆいレール おもろまち駅 徒歩3分。駐車場あり（2時間まで無料）</td><td className="px-4 py-3">マシン（リフォーマー）のグループ／女性専用</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">月4回 8,800円・通い放題 13,800円〜16,800円（入会金・登録金 各5,000円は体験当日の入会で0円）</td><td className="px-4 py-3">営業時間は記載なし・毎週日曜と第4木曜休み</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 那覇（那覇市松尾1-20-15）</td><td className="px-4 py-3">ゆいレール 県庁前駅 徒歩9分</td><td className="px-4 py-3">マシン（リフォーマー）のグループ・最大12名／男女可</td><td className="px-4 py-3">30分の体験レッスン 無料</td><td className="px-4 py-3">月4回 11,990円・月8回 15,290円・通い放題 18,590円（税表記なし・入会金 5,500円）</td><td className="px-4 py-3">月 7:30〜20:50・火〜木 6:30〜20:50・金 7:30〜20:50・土 6:30〜20:20・日 7:30〜17:20</td></tr>
-        </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">那覇・北谷・嘉手納のほかのスタジオ（ルルト・isM・アクス・gg など）は<a href="#studios" className="underline">スタジオ紹介</a>をご覧ください。</p><p className="text-warm-500 leading-relaxed mt-2 text-xs">確認元（2026年11月9日）: <a href="https://pilates-kasane.jp/studio/studio-iias_okinawatoyosaki/" target="_blank" rel="noopener" className="underline">Pilates KASANE イーアス沖縄豊崎店</a>・<a href="https://pilates-kasane.jp/price/" target="_blank" rel="noopener" className="underline">料金</a>／<a href="https://rintosull.jp/shop/okinawa/aeon_tomigusuku/" target="_blank" rel="noopener" className="underline">Rintosull イオンタウン豊見城店</a>／<a href="https://rintosull.jp/shop/okinawa/nahashintoshin/" target="_blank" rel="noopener" className="underline">Rintosull 那覇新都心店</a>／<a href="https://clubpilates.co.jp/studio/naha/" target="_blank" rel="noopener" className="underline">CLUB PILATES 那覇</a></p></div></section>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull イオンタウン豊見城店（豊見城市字田頭155-1 イオンタウン豊見城1F）<br /><span className="text-xs text-warm-500">※下のスタジオ紹介には未掲載（2026年10月開店・豊崎ではなく田頭）</span></td><td className="px-4 py-3">車：小禄バイパス「名嘉地」交差点付近。無料駐車場あり</td><td className="px-4 py-3">マシン（リフォーマー）のグループ／女性専用</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">月4回 8,800円・通い放題 13,800円〜16,800円（入会金・登録金 各5,000円は体験当日の入会で0円）</td><td className="px-4 py-3">月〜金 8:40〜22:20・土祝 8:50〜21:00／毎週日曜と第4水曜休み（12月28日〜30日は臨時休業）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 那覇新都心店（那覇市おもろまち4-2-8 2F）</td><td className="px-4 py-3">ゆいレール おもろまち駅 徒歩3分。駐車場あり（2時間まで無料）</td><td className="px-4 py-3">マシン（リフォーマー）のグループ／女性専用</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">月4回 8,800円・通い放題 13,800円〜16,800円（入会金・登録金 各5,000円は体験当日の入会で0円）</td><td className="px-4 py-3">月〜金 8:30〜22:20・土祝 8:00〜19:50／毎週日曜と第4木曜休み（12月28日〜30日は臨時休業）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 那覇（那覇市松尾1-20-15）</td><td className="px-4 py-3">ゆいレール 県庁前駅 徒歩9分</td><td className="px-4 py-3">マシン（リフォーマー）のグループ・最大12名／男女可</td><td className="px-4 py-3">30分の体験レッスン 無料</td><td className="px-4 py-3">月4回 11,990円・月8回 15,290円・通い放題 18,590円（税表記なし・入会金 5,500円は現在0円・事務手数料 2,200円）</td><td className="px-4 py-3">月 7:30〜20:50・火〜木 6:30〜20:50・金 7:30〜20:50・土 6:30〜20:20・日 7:30〜17:20</td></tr>
+        </tbody></table></div><p className="text-warm-700 text-sm leading-relaxed mb-3"><strong>マシンピラティスに月4回通うと毎月いくら？</strong> 運営管理費680円を足した額は、Rintosull イオンタウン豊見城店・那覇新都心店が各9,480円です。月会費だけで見ると、ピラティスアクス 那覇新都心店・北谷店が10,780円、CLUB PILATES 那覇が11,990円、豊崎の Pilates KASANE が15,400円です。マンツーマンは、gg が28,840円、ピラティスisM 那覇店が30,000円、ルルト 那覇小禄が38,400円です。</p><p className="text-warm-600 leading-relaxed mt-4 text-sm">那覇・北谷・嘉手納のほかのスタジオ（ルルト・isM・アクス・gg など）は<a href="#studios" className="underline">スタジオ紹介</a>をご覧ください。</p><p className="text-warm-500 leading-relaxed mt-2 text-xs">確認元（2026年12月24日。Pilates KASANE の公式ページは11月9日）: <a href="https://toyosaki.iias.jp/shop/detail/934301" target="_blank" rel="noopener" className="underline">イーアス沖縄豊崎の店舗ページ</a>・<a href="https://pilates-kasane.jp/studio/studio-iias_okinawatoyosaki/" target="_blank" rel="noopener" className="underline">Pilates KASANE イーアス沖縄豊崎店</a>・<a href="https://pilates-kasane.jp/price/" target="_blank" rel="noopener" className="underline">料金</a>／<a href="https://rintosull.jp/shop/okinawa/aeon_tomigusuku/" target="_blank" rel="noopener" className="underline">Rintosull イオンタウン豊見城店</a>／<a href="https://rintosull.jp/shop/okinawa/nahashintoshin/" target="_blank" rel="noopener" className="underline">Rintosull 那覇新都心店</a>／<a href="https://clubpilates.co.jp/studio/naha/" target="_blank" rel="noopener" className="underline">CLUB PILATES 那覇</a></p></div></section>
 
         <TableOfContents areaName="沖縄" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -547,7 +556,7 @@ export default function OkinawaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">6,000円〜11,990円</td>
+                    <td className="px-4 py-3">8,800円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
