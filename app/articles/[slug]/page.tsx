@@ -1,6 +1,7 @@
 import { getArticleBySlug, getArticleSlugs } from '@/lib/mdx'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import remarkGfm from 'remark-gfm'
+import { fixStrong } from '@/lib/fix-strong'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Navigation } from '@/components/Navigation'
@@ -194,7 +195,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             {/* 記事本文 */}
             <div className="prose prose-lg max-w-none mb-16 article-content reveal-on">
               <MDXRemote
-                source={content}
+                source={fixStrong(content)}
                 // 本文先頭の「# 見出し」は記事タイトルと重複して h1 が2個になるため h2 で描画する
                 components={{ ...articleComponents, h1: (props: React.ComponentProps<'h2'>) => <h2 {...props} /> }}
                 options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
