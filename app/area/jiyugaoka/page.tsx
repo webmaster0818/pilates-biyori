@@ -14,7 +14,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/jiyugaoka/' },
-  title: '自由が丘のピラティス6社を比較｜無料体験2社・月額最安10,450円〜',
+  title: '自由が丘のピラティス7社を比較｜無料体験2社・月額最安10,450円〜',
   description: '自由が丘エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,自由が丘,東京,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -190,6 +190,46 @@ const studios = [
       facilities: ['リフォーマー'],
     },
   },
+  {
+    // 2026-12-25 掲載依頼（相互リンク了承済み・店舗からの返信 12/25）。値は店舗の連絡と公式 https://personal-gym-lea.com/price/ （2026-12-25 確認）
+    name: 'パーソナルジム＆ピラティスLea 自由が丘店',
+    officialUrl: 'https://personal-gym-lea.com/',
+    trialSource: { url: 'https://personal-gym-lea.com/price/', checkedAt: '2026-12-25' },
+    image: '/images/studios/lea-jiyugaoka.webp',
+    price: '都度払い 45分 7,200円／60分 8,900円、月4回 45分 26,400円／60分 32,000円（税込）',
+    priceList: [
+      '体験トレーニング：3,400円（70〜80分・当日にコースへ入会すると無料）',
+      '都度払い：45分 7,200円／60分 8,900円／90分 13,300円（90分はストレッチ30分を含む）',
+      '月額プラン 45分：月2回 13,800円／月4回 26,400円／月8回 48,000円',
+      '月額プラン 60分：月2回 17,200円／月4回 32,000円／月8回 60,800円',
+      '回数券：60分 3回 25,500円／5回 40,000円／10回 76,000円、45分 8回 52,800円（有効期限6か月）',
+      '入会金：35,600円 → 今なら0円（2026年12月25日時点の公式表示）',
+    ],
+    trial: '体験トレーニング 3,400円（70〜80分・税込。当日にコースへ入会すると無料）',
+    features: ['マンツーマン', 'マシンピラティス', '月会費なしの都度払いあり', '自由が丘駅南口徒歩30秒', '男女利用可'],
+    description: 'パーソナルトレーニングとマシンピラティスを、マンツーマンで受けられるジムです。ピラティスではタワー付きリフォーマーやチェアを使い、料金はパーソナルトレーニングと同じです。月会費なしの都度払いのほか、月額プランと回数券があります。マットピラティスやペアストレッチも行っています。',
+    access: '東急東横線・大井町線「自由が丘駅」南口から徒歩30秒',
+    address: '〒152-0035 東京都目黒区自由が丘1丁目9-4 ホワイトビル3階',
+    popularPlan: {
+      name: '都度払い（60分）',
+      description: '月会費なしで、1回ごとに支払うマンツーマンのプランです。',
+      price: '1回 8,900円（税込）',
+    },
+    options: [
+      '指名料 1,100円〜1,650円（税込）',
+      '初回体験時限定の回数券（60分 3回 21,000円／5回 33,000円／10回 64,000円・税込・利用は1回のみ）',
+    ],
+    userProfile: {
+      genderRatio: '男女利用可',
+      purpose: ['姿勢改善', 'ボディメイク', '健康維持'],
+    },
+    basicInfo: {
+      hours: '7:45〜22:00',
+      closed: '年中無休',
+      closedVerified: true,
+      facilities: ['タワー付きリフォーマー', 'チェア'],
+    },
+  },
 ]
 
 const faqs = [
@@ -219,7 +259,7 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'zen place自由が丘は男性も通えます。ピラティスミラー（18歳以上の女性専用）とthe SILKは女性専用です。',
+    answer: 'zen place自由が丘と、パーソナルジム＆ピラティスLea 自由が丘店は男性も通えます。ピラティスミラー（18歳以上の女性専用）とthe SILKは女性専用です。',
   },
   {
     question: '子連れで通えるスタジオはありますか？',
@@ -250,9 +290,9 @@ export default function JiyugaokaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス自由が丘おすすめ6選<br className="hidden md:block" />
+              ピラティス自由が丘おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -277,7 +317,7 @@ export default function JiyugaokaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、自由が丘エリアでおすすめのピラティススタジオ6選をまとめました。
+              本ページでは、自由が丘エリアでおすすめのピラティススタジオ7選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -316,7 +356,7 @@ export default function JiyugaokaPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              自由が丘のおすすめピラティススタジオ6選
+              自由が丘のおすすめピラティススタジオ7選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -348,11 +388,11 @@ export default function JiyugaokaPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,800円〜</td>
+                    <td className="px-4 py-3">1回 7,200円〜（45分）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜2,200円</td>
+                    <td className="px-4 py-3">無料〜3,400円</td>
                   </tr>
                 </tbody>
               </table>
@@ -527,12 +567,13 @@ export default function JiyugaokaPage() {
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 8,800円〜/回</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 7,200円〜/回</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
                 <p className="text-sm text-warm-600 mb-4">
                   完全オーダーメイドです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• パーソナルジム＆ピラティスLea（45分 7,200円〜/回）</li>
                   <li>• 自由が丘ピラティススタジオ（8,800円〜/回）</li>
                 </ul>
               </div>
@@ -641,7 +682,7 @@ export default function JiyugaokaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜2,200円です。<br />
+              初回限定の体験レッスンは無料〜3,400円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
