@@ -49,15 +49,15 @@ const studios = [
   },
   {
     name: 'STUDIO TOU（スタジオトウ）京橋', reviewCount: 72,
-    price: '月4回 10,000円〜', trial: '体験レッスンあり',
-    features: ['グループ＆プライベート', '男性利用可', 'チケット制あり', 'アットホーム'],
-    description: '京橋エリアのピラティス専門スタジオです。グループレッスンとプライベートレッスンの両方に対応しています。月謝制・チケット制から選べる柔軟な料金体系で、通いやすいスタジオです。男女問わず利用可能で、アットホームな雰囲気の中で丁寧な指導を受けられます。',
-    access: 'JR大阪環状線・京阪本線「京橋駅」徒歩圏内',
-    address: '大阪府大阪市都島区京橋エリア（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: '月4回プラン', description: 'グループ＆プライベート選択可能です。', price: '月4回 10,000円〜（税込）' },
-    options: ['チケット制プラン', 'プライベートレッスン', 'グループレッスン', '体験レッスンあり'],
+    price: 'グループ 月2回 8,800円／月5回 12,100円／通い放題 14,300円・プライベート 月2回 13,200円／月4回 26,400円', trial: 'グループ体験 3回 3,000円／プライベート体験 5,000円（税込・公式の店舗ページ・2026年12月25日確認）',
+    features: ['京橋駅徒歩約2分', 'グループ＆プライベート', '男性利用可', '回数券あり'],
+    description: '京橋駅から徒歩約2分、サンプラザビル京橋2階のマシンピラティススタジオです。マンツーマンのプライベートレッスンと、少人数のマシングループレッスンの両方を受けられます。グループは月5回まで12,100円、通い放題14,300円、プライベートは月4回26,400円で、回数券もあります（税込・グループは他店利用なしのプラン）。男性も通えますが、新規男性会員は専用料金です（2026年12月25日に公式サイトで確認）。',
+    access: '京阪・JR「京橋駅」徒歩約2分',
+    address: '大阪府大阪市都島区東野田町2-8-31 サンプラザビル京橋2階',
+    popularPlan: { name: 'グループ 週1回（月5回まで）', description: '少人数のマシングループレッスンを月5回まで受けられるプランです（他店利用なし）。', price: '月額 12,100円（税込）' },
+    options: ['グループ（他店利用なし）：月2回 8,800円・月5回まで 12,100円・通い放題 14,300円', 'プライベート：月2回 13,200円・月4回 26,400円・月8回 52,800円', '回数券（マンツーマン）：1回 8,800円・5回 38,500円・10回 66,000円', '男性会員のマンツーマン：1回券 15,400円・10回券 132,000円', '入会金（システム手数料）1,100円'],
     userProfile: { ageRange: '30代〜60代が中心', purpose: ['姿勢改善', '体幹強化', 'リハビリ', '健康維持'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'キャデラック', 'マット', '更衣室'] },
+    basicInfo: { hours: '9:00〜21:00', closed: '不定休', facilities: ['リフォーマー', 'キャデラック', 'マット', '更衣室'] },
   },
   {
     name: 'SOELU（ソエル）京橋店',
@@ -77,11 +77,11 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。京橋エリアのスタジオはほとんどが初心者歓迎です。Rintosullは映像×インストラクターのハイブリッドレッスンで分かりやすい構成です。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷調整しやすく初心者におすすめです。京橋はマシン専門スタジオが充実しています。' },
-  { question: '京橋のピラティスの料金相場は？', answer: 'グループ月4回で10,000円〜程度です。Rintosullが月額8,800円〜です。パーソナルは1回8,000円〜15,000円程度です。梅田エリアより比較的リーズナブルです。' },
+  { question: '京橋のピラティスの料金相場は？', answer: 'グループは、STUDIO TOUが月2回8,800円・月5回まで12,100円・通い放題14,300円（他店利用なし）、Rintosullが月額8,800円〜です。マンツーマンは、STUDIO TOUのプライベートが月2回13,200円・月4回26,400円、1回券が8,800円です（税込・STUDIO TOUは2026年12月25日に公式で確認）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れたら週2〜3回に増やすと効果的です。Rintosullには通い放題プランがあるので、頻度を上げたい方にもおすすめです。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続で体の変化を実感される方が多くなっています。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
-  { question: '男性でも通えるスタジオはありますか？', answer: 'STUDIO TOUは男性も通えます。Rintosull、YO・GANは女性専用です。' },
+  { question: '男性でも通えるスタジオはありますか？', answer: 'STUDIO TOUは男性も通えます。新規男性会員は専用料金で、マンツーマンの1回券が15,400円、10回券が132,000円です（税込・2026年12月25日に公式で確認）。Rintosull、YO・GANは女性専用です。' },
   { question: 'JR京橋駅と京阪京橋駅、どちらからが便利？', answer: 'どちらの駅からも主要スタジオは徒歩1〜5分程度です。Rintosullは両駅から徒歩1分、YO・GANは京阪モールホテル館内なので京阪側が便利です。' },
   { question: '京橋と他のエリアで迷っています', answer: '京橋はJR・京阪が交差するターミナル駅で大阪ビジネスパークにも近く、仕事帰りに通いやすいのが魅力です。梅田や天王寺と比べて混雑も少なめで、落ち着いてレッスンを受けたい方におすすめです。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。姿勢改善は比較的早く、ボディメイクは3ヶ月程度の継続がおすすめです。' },
@@ -102,7 +102,7 @@ export default function KyobashiOsakaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス京橋（大阪）おすすめ4選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -195,8 +195,8 @@ export default function KyobashiOsakaPage() {
                 </thead>
                 <tbody>
                   <tr className="border-b border-warm-200">
-                    <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,000円〜</td>
+                    <td className="px-4 py-3 font-medium">グループレッスン（月5回まで）</td>
+                    <td className="px-4 py-3">12,100円（STUDIO TOU）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">通い放題プラン</td>
@@ -370,12 +370,12 @@ export default function KyobashiOsakaPage() {
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 11,000〜14,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">月4回〜8回</p>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月5回まで</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  本格的なマシンレッスンです。
+                  少人数のマシングループレッスンです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• このページの掲載スタジオでは該当なし（各スタジオの料金は上の店舗カードを参照）</li>
+                  <li>• STUDIO TOU（月5回まで 12,100円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
@@ -414,7 +414,7 @@ export default function KyobashiOsakaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  京橋の料金相場はグループ月4回で10,000円〜です。通い放題なら8,800円〜です。入会金やキャンペーンもご確認ください。
+                  京橋のグループレッスンは、STUDIO TOUの月5回まで12,100円が目安です。通い放題なら8,800円〜です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

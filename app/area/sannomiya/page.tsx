@@ -85,29 +85,30 @@ const studios = [
   {
     name: 'STUDIO TOU 神戸三宮',
     image: '/images/studios/studio-tou-sannomiya.webp',
-    price: '1回 6,000円〜',
-    trial: '体験レッスンあり',
-    features: ['阪急三宮駅前', 'プライベート充実', 'マシン専門', '予約制'],
-    description: '東京・大阪・神戸で展開するピラティス専門スタジオです。阪急三宮駅前ビル7F・8Fです。プライベートレッスンを中心に、マシンピラティスの本格指導です。完全予約制で一人ひとりに合わせたプログラムです。',
-    access: '阪急線「神戸三宮駅」徒歩1分',
-    address: '兵庫県神戸市中央区北長狭通1-4-1 HK阪急三宮駅前ビル7F/8F',
+    price: 'グループ 月2回 8,800円／月5回 12,100円／通い放題 14,300円・プライベート 月2回 13,200円／月4回 26,400円',
+    trial: 'グループ体験 3回 3,000円／プライベート体験 5,000円（税込・公式の店舗ページ・2026年12月25日確認）',
+    features: ['三宮・花時計前駅 徒歩約3分', 'グループ＆プライベート', 'マシン専門', '通い放題あり'],
+    description: '三宮・花時計前駅から徒歩約3分、日住神戸三宮ビルディング4階のマシンピラティススタジオです。マンツーマンのプライベートレッスンと、少人数のマシングループレッスンの両方を受けられます。グループは月5回まで12,100円、通い放題14,300円、プライベートは月4回26,400円です（税込・グループは他店利用なしのプラン・2026年12月25日に公式の店舗ページで確認）。',
+    access: '地下鉄海岸線「三宮・花時計前駅」徒歩約3分／JR「三ノ宮駅」徒歩約5分',
+    address: '兵庫県神戸市中央区三宮町1-2-1 日住神戸三宮ビルディング4階',
     popularPlan: {
-      name: 'プライベートレッスン',
-      description: 'マシンピラティスの完全プライベートレッスンです。',
-      price: '1回 6,000円〜（税込）',
+      name: 'グループ 週1回（月5回まで）',
+      description: '少人数のマシングループレッスンを月5回まで受けられるプランです（他店利用なし）。',
+      price: '月額 12,100円（税込）',
     },
     options: [
-      'プライベートレッスン（1回 6,000円〜）',
-      '回数券あり',
-      '体験レッスン',
-      '完全予約制',
+      'グループ（他店利用なし）：月2回 8,800円・月5回まで 12,100円・通い放題 14,300円',
+      'プライベート：月2回 13,200円・月4回 26,400円・月8回 52,800円',
+      '回数券（マンツーマン）：1回 8,800円・5回 38,500円・10回 66,000円',
+      '男性会員のマンツーマン：1回券 15,400円・10回券 132,000円',
+      '入会金（システム手数料）1,100円',
     ],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['姿勢改善', '体幹強化', 'ボディメイク', 'リハビリ'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '9:00〜21:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', '更衣室', 'ロッカー'],
     },
@@ -195,7 +196,7 @@ const faqs = [
   },
   {
     question: '三宮のピラティスの料金相場は？',
-    answer: 'グループ月4回で9,625円〜13,420円程度です。zen placeが月4回9,625円〜で最もリーズナブルです。ピラティスKは月4回13,420円〜です。',
+    answer: 'グループ月4回で9,625円〜13,420円程度です。zen placeが月4回9,625円〜で最もリーズナブルです。ピラティスKは月4回13,420円〜です。STUDIO TOU 神戸三宮は月2回8,800円・月5回まで12,100円・通い放題14,300円です（税込・他店利用なし・2026年12月25日に公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -215,7 +216,7 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'zen place三宮、STUDIO TOU、Skywalkは男性も通えます。ピラティスKは女性専用です。',
+    answer: 'zen place三宮、STUDIO TOU、Skywalkは男性も通えます。STUDIO TOUの新規男性会員は専用料金で、マンツーマンの1回券が15,400円です（税込・2026年12月25日に公式で確認）。ピラティスKは女性専用です。',
   },
   {
     question: '無料で体験できるスタジオは？',
@@ -242,7 +243,7 @@ export default function SannomiyaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス三宮おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -336,11 +337,11 @@ export default function SannomiyaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">6,000円〜16,940円</td>
+                    <td className="px-4 py-3">9,625円〜13,420円（STUDIO TOUは月5回まで12,100円）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 6,000円〜</td>
+                    <td className="px-4 py-3">1回あたり6,600円〜（STUDIO TOU プライベート月2回・月4回）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -463,7 +464,6 @@ export default function SannomiyaPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates 三宮スタジオ（地下鉄海岸線「三宮・花時計前駅」4番出口 徒歩1分）</li>
                   <li className="text-warm-700">• ピラティスK 神戸三宮店（地下鉄海岸線「三宮・花時計前駅」4番出口 徒歩1分）</li>
-                  <li className="text-warm-700">• STUDIO TOU 神戸三宮（阪急線「神戸三宮駅」徒歩1分）</li>
                 </ul>
               </div>
             </div>
@@ -575,7 +575,7 @@ export default function SannomiyaPage() {
                   <h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  三宮の掲載スタジオでは、zen place pilates 三宮スタジオ（地下鉄海岸線「三宮・花時計前駅」4番出口 徒歩1分）、ピラティスK 神戸三宮店（地下鉄海岸線「三宮・花時計前駅」4番出口 徒歩1分）、STUDIO TOU 神戸三宮（阪急線「神戸三宮駅」徒歩1分）が駅から近いスタジオです。通う時間帯の経路もご確認ください。
+                  三宮の掲載スタジオでは、zen place pilates 三宮スタジオ（地下鉄海岸線「三宮・花時計前駅」4番出口 徒歩1分）、ピラティスK 神戸三宮店（地下鉄海岸線「三宮・花時計前駅」4番出口 徒歩1分）が駅から近いスタジオです。STUDIO TOU 神戸三宮は同じ三宮・花時計前駅から徒歩約3分です。通う時間帯の経路もご確認ください。
                 </p>
               </div>
             </div>

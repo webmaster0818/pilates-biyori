@@ -230,8 +230,8 @@ export const areaStudios: Record<string, AreaData> = {
         officialUrl: 'https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808',
         image: '/images/studios/luluto-morioka.webp',
         rating: 4.4,
-        price: '要問合せ',
-        trial: '公式の店舗ページで「定員満了のため新規のお客様の受付を停止」と表示（2026年12月5日確認）',
+        price: '月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円（入会金 22,000円・体験日の入会で無料）',
+        trial: '公式の店舗ページで「定員満了のため新規のお客様の受付を停止」と表示（2026年12月25日確認）',
         features: ['理学療法士監修', '完全マンツーマン', '姿勢改善'],
         description:
           '理学療法士が考案した完全マンツーマンレッスンです。解剖学に基づき姿勢改善・身体機能向上を目指すプログラムです。',
