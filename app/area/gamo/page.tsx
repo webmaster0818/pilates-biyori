@@ -14,30 +14,34 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/gamo/' },
   title: 'ピラティス蒲生おすすめスタジオ｜料金プランの比較',
-  description: '蒲生（埼玉県）のおすすめピラティススタジオを比較しています。蒲生駅周辺の料金相場、マシン・パーソナル・女性専用の特徴、体験レッスン情報をまとめて掲載しています。',
+  description: '蒲生駅から電車で1駅の新越谷・南越谷駅前にあるマシンピラティス3店を比較しています。月4回8,800円〜の料金、体験0円〜5,500円、営業時間を2026年12月25日に各公式サイトで確認して掲載しています。',
   keywords: 'ピラティス,蒲生,埼玉県,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '蒲生でピラティス、いくらから始められる？',
-    answer: '蒲生エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '掲載している3店では、女性専用グループレッスンのRintosull 南越谷店が月4回8,800円です（税込・ほかに運営管理費680円/月）。マンツーマンのスタジオは、exeed pilates 南越谷店が月2回16,500円・月4回32,000円、パーソナルマシンピラティスSAKURA 越谷店が月4回33,000円です（税込・2026年12月25日 各公式サイトで確認）。',
   },
   {
     question: '蒲生の駅近でおすすめのスタジオは？',
-    answer: '蒲生エリアでは蒲生駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '掲載している3店は、いずれも蒲生駅の隣の新越谷駅から徒歩1分です。JR武蔵野線の南越谷駅からは、Rintosull 南越谷店とSAKURA 越谷店が徒歩1分、exeed pilates 南越谷店が徒歩2分です。',
   },
   {
     question: '蒲生でマシンピラティスができるスタジオは？',
-    answer: 'はい、蒲生にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: '掲載している3店は、すべてマシンピラティスに対応しています。Rintosull 南越谷店はリフォーマーを使う女性専用のグループレッスン、SAKURA 越谷店は女性専用のマンツーマン、exeed pilates 南越谷店は筋力トレーニングや整体ストレッチも組み合わせるマンツーマンです。',
   },
   {
     question: '蒲生に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Rintosull 南越谷店の体験会は0円です。exeed pilates 南越谷店は3,300円で、体験当日に入会すると0円になります。SAKURA 越谷店は5,500円で、体験時のレンタルウェアは無料です（税込・2026年12月25日 各公式サイトで確認）。',
+  },
+  {
+    question: '早朝や夜に通えるスタジオは？',
+    answer: '公式サイトの営業時間は、Rintosull 南越谷店が月〜金8:20〜22:30・土祝7:20〜20:00（日曜・第4木曜定休）、SAKURA 越谷店が8:00〜21:30（12/29〜1/3は休業）、exeed pilates 南越谷店が平日8:00〜23:00・土日8:00〜20:00（不定休）です。',
   },
   {
     question: '蒲生近隣のエリアは？',
-    answer: '蒲生周辺の都道府県内には他にもピラティススタジオがあります。本ページ下部の「関連エリア」セクションから近隣エリアの情報もご覧いただけます。複数エリアを比較して、ご自身に合うスタジオをお探しください。',
+    answer: '本ページ下部の「関連エリア」から、近隣エリアのスタジオ情報をご覧いただけます。複数のエリアを比較して、通いやすいスタジオをお探しください。',
   },
 ]
 
@@ -60,13 +64,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス蒲生おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              東武スカイツリーラインの蒲生は越谷市のエリアで、徒歩約10分の新越谷・南越谷（大型乗換駅）と一体です。蒲生駅の駅前にスタジオはないため、実際の比較対象は新越谷・南越谷駅前に集まるマシンピラティス専門店になります。主要駅は蒲生駅です。本ページでは蒲生エリア（駅近＋徒歩圏・近隣駅）で公式情報をもとに比較できるピラティススタジオをまとめました。
+              東武スカイツリーラインの蒲生駅は埼玉県越谷市にあり、JR武蔵野線の南越谷駅に接続する新越谷駅の隣の駅です。本ページでは、蒲生駅から電車で1駅の新越谷・南越谷駅前にあるマシンピラティス3店について、2026年12月25日に各公式サイトで確認した料金・体験・営業時間をまとめました。
             </p>
           </div>
         </section>
@@ -98,7 +102,7 @@ export default function Page() {
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>蒲生でピラティススタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>体験レッスンが受けられるスタジオを知りたい</span></li>
-                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>蒲生駅付近で通いやすいスタジオを探している</span></li>
+                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>蒲生駅から電車で1駅の範囲で通えるスタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li>
               </ul>
             </div>
@@ -127,11 +131,11 @@ export default function Page() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              蒲生のピラティス料金相場【業界一般の目安】
+              蒲生から通えるピラティススタジオの料金の目安
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                蒲生エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
+                掲載している3店の公式料金を、レッスンの形式別にまとめました（税込・2026年12月25日確認）。<strong>最新の料金は各スタジオの公式サイトでご確認ください。</strong>
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
@@ -145,28 +149,28 @@ export default function Page() {
                   <tbody>
                     <tr className="border-b border-warm-200">
                       <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
+                      <td className="px-4 py-3">8,800円</td>
+                      <td className="px-4 py-3 text-warm-600">Rintosull 南越谷店の料金です。ほかに運営管理費が月680円かかります。</td>
                     </tr>
                     <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
+                      <td className="px-4 py-3 font-medium">パーソナルレッスン（月4回）</td>
+                      <td className="px-4 py-3">32,000円〜33,000円</td>
+                      <td className="px-4 py-3 text-warm-600">exeed pilates 南越谷店とSAKURA 越谷店の料金です。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">回数券</td>
+                      <td className="px-4 py-3">8回 70,400円／10回 84,000円</td>
+                      <td className="px-4 py-3 text-warm-600">8回はSAKURA 越谷店、10回はexeed pilates 南越谷店（有効期限なし）の料金です。</td>
                     </tr>
-                    <tr className="border-b border-warm-200">
+                    <tr className="border-b border-warm-200 bg-warm-50">
                       <td className="px-4 py-3 font-medium">体験レッスン</td>
-                      <td className="px-4 py-3">無料〜3,300円</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
+                      <td className="px-4 py-3">0円〜5,500円</td>
+                      <td className="px-4 py-3 text-warm-600">Rintosullは0円、exeed pilatesは3,300円（当日入会で0円）、SAKURAは5,500円です。</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
+              <p className="text-warm-500 text-xs mt-4">※ 上記は掲載3店の公式料金です。キャンペーンの内容は各スタジオの公式サイトでご確認ください。</p>
             </div>
           </div>
         </section>
@@ -183,14 +187,14 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span>
                   <h3 className="text-lg font-bold text-warm-900">目的を明確にする</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。蒲生エリアにもマシン専門・女性専用・パーソナル特化など特徴の異なるスタジオがあるので、目的を整理してから選ぶのがおすすめです。</p>
+                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。掲載している3店には、女性専用のグループレッスンと、マンツーマンのスタジオがあります。目的を整理してから選ぶことをおすすめします。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">蒲生では蒲生駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">掲載している3店は、蒲生駅から電車で1駅の新越谷駅の駅前にあります。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -204,7 +208,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span>
                   <h3 className="text-lg font-bold text-warm-900">料金プランの内訳を確認</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。蒲生でも入会金無料キャンペーンを実施するスタジオがあるので、タイミングを見計らうのも有効です。</p>
+                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。入会金は、exeed pilates 南越谷店が0円、Rintosull 南越谷店が体験当日の入会で0円、SAKURA 越谷店が33,000円です。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -228,15 +232,15 @@ export default function Page() {
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">主要駅</h3>
                   <p className="text-warm-700">蒲生駅</p>
-                  <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
+                  <p className="text-warm-500 text-xs mt-2">掲載しているスタジオの最寄り駅は、隣の新越谷駅とJR武蔵野線の南越谷駅です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">蒲生駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">蒲生駅から新越谷駅までは、東武スカイツリーラインで1駅です。掲載している3店は、いずれも新越谷駅から徒歩1分です。詳しい道順は各スタジオの公式サイトでご確認ください。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 md:col-span-2 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">Rintosull 南越谷店には駐車場・駐輪場がありません。exeed pilates 南越谷店は、店舗周辺のコインパーキングの利用を案内しています。SAKURA 越谷店は、道路の向かい側にコインパーキングがあると案内しています。</p>
                 </div>
               </div>
             </div>
@@ -274,7 +278,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              今回は蒲生（埼玉県）のおすすめピラティススタジオをご紹介しました。蒲生エリアにはマシンピラティス専門・パーソナル・女性専用など、特徴の異なる選択肢があります。
+              今回は蒲生（埼玉県）のおすすめピラティススタジオをご紹介しました。掲載している3店は、いずれも蒲生駅から電車で1駅の新越谷・南越谷駅前にあります。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               料金や設備はスタジオによって異なります。気になるスタジオがあれば、まずは公式サイトで最新情報を確認し、体験レッスンへの参加をご検討ください。
@@ -289,7 +293,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              蒲生のスタジオで体験レッスンを実施中です。<br />
+              掲載している3店では、いずれも体験レッスンを受けられます。<br />
               体験レッスンへの参加をおすすめします。
             </p>
             <Link
