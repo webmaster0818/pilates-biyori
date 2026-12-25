@@ -12,11 +12,17 @@ function parseYen(text: string): number | null {
   return m ? parseInt(m[1], 10) : null
 }
 
+function isFreeTrial(trial: string): boolean {
+  const body = trial.replace(/（[^（）]*(?:（[^（）]*）[^（）]*)*）|\([^()]*\)/g, '')
+  const m = (body.split('→').pop() ?? '').match(/無料|[\d,]+円/)
+  return m !== null && (m[0] === '無料' || m[0] === '0円')
+}
+
 export function AreaConclusion({ areaName, studios }: { areaName: string; studios: StudioLike[] }) {
   const total = studios.length
 
-  // 無料体験: trialに「無料」を含むスタジオ数（金額表記のみ・不明は無料に数えない）
-  const freeCount = studios.filter((s) => s.trial && s.trial.includes('無料')).length
+  // 無料体験: 括弧書きを除いて最初に出る体験料が「無料」または「0円」の店（「入会金無料」「当日入会で無料」は数えない）
+  const freeCount = studios.filter((s) => s.trial && isFreeTrial(s.trial)).length
 
   // 月額最安: 「月4回 14,190円」「月額 7,800円」のように月単位と明記された価格のみ
   const monthly = studios
