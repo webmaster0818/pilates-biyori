@@ -178,7 +178,8 @@ const studios = [
     name: 'Dr.ピラティス 広尾店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808',
     image: '/images/studios/dr-pilates.webp',
-    price: '月4回(45分) 29,700円〜 / 月4回(60分) 39,600円〜',
+    price: '都度払い 60分 15,700〜22,000円／75分 19,500〜27,500円／90分 23,500〜33,000円（税込）',
+    priceList: ['都度払い：60分 15,700〜22,000円／75分 19,500〜27,500円／90分 23,500〜33,000円', '月額プラン・回数券の記載なし', '税込・公式の料金ページ・2026年12月25日確認。店舗ページには料金表の記載なし'],
     trial: '体験トレーニング 3,300円（入会金0円・公式の店舗ページ表示・2026年10月23日確認）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
     description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。広尾エリアです（詳細は公式サイト参照）。',
@@ -245,7 +246,7 @@ export default function HirooPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス広尾おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -343,7 +344,7 @@ export default function HirooPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 9,800円〜25,000円</td>
+                    <td className="px-4 py-3">1回 6,250円（STUDIO IVY）〜22,000円（Dr.ピラティス 60分の上限）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>

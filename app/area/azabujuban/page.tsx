@@ -86,7 +86,8 @@ const studios = [
     name: 'Dr.ピラティス 麻布十番店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808',
     image: '/images/studios/dr-pilates.webp',
-    price: '月4回(45分) 29,700円〜 / 月4回(60分) 39,600円〜',
+    price: '都度払い 45分 9,600円／60分 12,800円／90分 19,200円（税込）',
+    priceList: ['都度払い：45分 9,600円／60分 12,800円／90分 19,200円', '回数券（60分）：16回 198,400円／24回 288,000円／32回 371,200円', '月額プランの記載なし', '税込・公式の料金ページ・2026年12月25日確認。店舗ページには料金表の記載なし'],
     trial: '体験トレーニング 無料（入会金も0円・公式の店舗ページ表示・2026年10月23日確認）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
     description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。麻布十番エリアです（詳細は公式サイト参照）。',
@@ -136,7 +137,7 @@ const faqs = [
   },
   {
     question: '麻布十番エリアの料金相場は？',
-    answer: 'グループ月4回で9,600円〜15,400円程度です。パーソナルは1回6,250円〜10,000円です。体験は無料〜2,200円です。',
+    answer: 'グループ月4回で9,600円〜15,400円程度です。パーソナルは1回6,250円〜12,800円です（12,800円はDr.ピラティス 麻布十番店の都度払い60分）。体験は無料〜2,200円です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -183,7 +184,7 @@ export default function AzabujubanPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス麻布十番おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較

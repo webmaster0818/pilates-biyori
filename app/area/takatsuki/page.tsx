@@ -104,7 +104,8 @@ const studios = [
     name: 'Dr.ピラティス 高槻店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808',
     image: '/images/studios/dr-pilates.webp',
-    price: '月4回(45分) 29,700円〜 / 月4回(60分) 39,600円〜',
+    price: '月4回(45分) 35,980円 / 月4回(60分) 40,380円（月会費21,980円＋1回ごとの料金・税込）',
+    priceList: ['ライフメイクプラン：月会費 21,980円＋1回ごとに 45分3,500円／60分4,600円／90分6,800円（利用は月8回まで）', '月4回通う場合：45分 35,980円（当サイト計算）／60分 40,380円（公式の例）', '回数券（60分）：16回 148,800円／24回 213,600円／32回 275,200円', '税込・公式の料金ページと店舗ページ・2026年12月25日確認'],
     trial: '体験トレーニング 無料（入会金も0円・公式の店舗ページ表示・2026年10月23日確認）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
     description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。高槻エリアです（詳細は公式サイト参照）。',
@@ -180,7 +181,7 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。高槻エリアのスタジオはほとんどが初心者歓迎です。URBAN CLASSIC PILATESは予約不要のサーキット形式で手軽に始められ、zen placeは丁寧な指導で初心者にも安心です。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷調整しやすく初心者におすすめです。高槻はマシン専門スタジオが充実しています。' },
-  { question: '高槻のピラティスの料金相場は？', answer: 'グループ月4回で9,625円程度です。通い放題はURBAN CLASSICが月額12,980円（税込）とリーズナブルです。パーソナルは1回7,200円〜9,900円です（lulutoは月3回 29,700円＝1回9,900円）。大阪市内に比べてお手頃です。' },
+  { question: '高槻のピラティスの料金相場は？', answer: 'グループ月4回で9,625円程度です。通い放題はURBAN CLASSICが月額12,980円（税込）とリーズナブルです。パーソナルは1回あたり7,200円〜約10,100円です（lulutoは月3回 29,700円＝1回9,900円、Dr.ピラティス 高槻店は60分を月4回で40,380円＝1回約10,100円）。大阪市内に比べてお手頃です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れたら週2〜3回に増やすと効果的です。URBAN CLASSICは予約不要で通い放題なので毎日でも気軽に通えます。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続で体の変化を実感される方が多くなっています。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円で試せます（luluto 高槻店は公式の店舗一覧で体験受付停止中と表示）。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
@@ -205,7 +206,7 @@ export default function TakatsukiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス高槻おすすめ9選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -290,7 +291,7 @@ export default function TakatsukiPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 7,200円〜9,900円</td>
+                    <td className="px-4 py-3">1回あたり 7,200円〜約10,100円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>

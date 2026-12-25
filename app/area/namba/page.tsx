@@ -56,7 +56,8 @@ const studios = [
     name: 'Dr.ピラティス なんば店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808',
     image: '/images/studios/dr-pilates.webp',
-    price: '月4回(45分) 29,700円〜 / 月4回(60分) 39,600円〜',
+    price: '月4回(45分) 35,980円 / 月4回(60分) 40,380円（月会費21,980円＋1回ごとの料金・税込）',
+    priceList: ['ライフメイクプラン：月会費 21,980円＋1回ごとに 45分3,500円／60分4,600円／90分6,800円（利用は月8回まで）', '月4回通う場合：45分 35,980円（当サイト計算）／60分 40,380円（公式の例）', '回数券（60分）：16回 148,800円／24回 213,600円／32回 275,200円', '税込・公式の料金ページと店舗ページ・2026年12月25日確認'],
     trial: '体験トレーニング 無料（入会金も0円・公式の店舗ページ表示・2026年10月23日確認）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
     description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。なんばエリアです（詳細は公式サイト参照）。',
@@ -123,7 +124,7 @@ export default function NambaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティスなんばおすすめ2選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -221,7 +222,7 @@ export default function NambaPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 14,190円〜</td>
+                    <td className="px-4 py-3">月4回 35,980円〜（1回あたり約9,000円・Dr.ピラティス なんば店 45分）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -395,7 +396,7 @@ export default function NambaPage() {
                   完全プライベートレッスンです。短期集中で成果を目指したい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• Dr.ピラティス なんば店（60分 月4回 39,600円〜）</li>
+                  <li>• Dr.ピラティス なんば店（60分 月4回 40,380円）</li>
                 </ul>
               </div>
             </div>
