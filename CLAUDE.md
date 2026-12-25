@@ -1998,3 +1998,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 原因: CommonMark の規則で、閉じの `**` の直前が全角かっこ・句点・リンクの `]` `)` で直後が文字だと太字にならない（「**語（補足）**は」など）。行内の後ろの対も巻き込まれ、太字の範囲が逆転していた箇所もあった。
 - 対策: `lib/fix-strong.ts`（MDX に渡す前に、崩れる行の対だけ `<strong>` に置換）を記事ページに適用。原稿は従来どおり `**` で書いてよい。エリア頁3つ（`data/studio-reviews.ts`）は MDX ではない文字列なので `**` を削除＝データの文字列に `**` を書かないこと。
 - 検証: 全615頁で本文の `**` 残り0・表示テキスト差分は `**` の除去のみ。title・本文・sitemap lastmod は変更なし。precheck ✅・計測リンク deploy html 前後一致・functions/api 4本保全。
+
+### 2026-12-25 ①朝ルーチン: 蒲生エリア頁 3店を公式と照合（source ac75f29c / deploy fb78720f7f・本番 09:33 反映）
+- 公式（12/25 生HTML）: Rintosull 南越谷店 /shop/saitama/minami-koshigaya/（8,800/13,800/16,800＋運営管理費680・体験会0円・月〜金 8:20〜22:30/土祝 7:20〜20:00・日曜/第4木曜定休）、SAKURA 越谷店 /studios/koshigaya/（33,000/63,800・回数券8枚70,400・入会金33,000・体験5,500・8:00〜21:30・12/29〜1/3休・南越谷4-11-16 CAPITAL STATION 401）、exeed 南越谷店（月2/3/4 16,500/24,500/32,000・入会金0・体験3,300→当日入会0円・平日8〜23/土日8〜20・南越谷4-11-4 セントエルモ新越谷603・男性可）。
+- 🚨変更: exeed「月額プランは公式参照」「体験5,500円」→公式値。SAKURA の店名「南越谷・新越谷店」→公式の「越谷店」。「蒲生駅周辺にスタジオが集まっている」「徒歩約10分／12〜15分」（根拠なし・頁内で食い違い）→3店とも隣駅の新越谷・南越谷駅前と明記。料金相場の「業界一般の目安」→掲載3店の公式値。FAQ 6問・description・sitemap 12-25（title 不変）。brands-aggregate.json は該当1行だけ更新（全体の再生成は他の差分が大きいため行っていない）。
+- 調査のみ: ルキナの felmat リンク（Q113418）は8頁＝/area/ の higashikurume・minowa・atami・kyoto-yawata（data/area-studios.ts）、urawa（北浦和）・matsudo（北小金）・naha（各 page.tsx）、/brands/lucina/（data/brands.ts）。各1本。ほかに /ai-soudan/ の JS にも area-studios.ts 由来で入る。
+- 検証: next build 直接・precheck ✅・表示テキスト差分は /area/gamo/ の1頁のみ・計測リンク deploy html 前後一致（felmat 2,365・afb 1,080・もしも 808・A8 106）・functions/api 4本保全。
