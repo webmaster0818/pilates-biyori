@@ -88,19 +88,19 @@ const studios = [
     name: 'アーバンクラシックピラティス 四条河原町店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 9,680円〜',
-    trial: '体験レッスンあり',
+    price: '月4回 8,580円〜',
+    trial: '無料体験会（要予約・公式の店舗ページ 2026年12月25日確認）',
     features: ['サーキット形式', '30分完結', '予約不要', '駅徒歩3分'],
-    description: '阪急京都河原町駅から徒歩3分のサーキット形式ピラティススタジオです。30分完結のプログラムで、忙しい方でも効率的にトレーニングできます。予約不要で思い立った時にすぐ通えるのが最大の魅力です。月4回9,680円〜とリーズナブルな価格設定で、手軽にマシンピラティスを始められます。',
+    description: '阪急京都河原町駅から徒歩3分のサーキット形式ピラティススタジオです。30分完結のプログラムで、忙しい方でも効率的にトレーニングできます。予約不要で思い立った時にすぐ通えるのが最大の魅力です。月4回8,580円〜とリーズナブルな価格設定で、手軽にマシンピラティスを始められます。',
     access: '阪急京都線「京都河原町駅」徒歩3分',
     address: '京都府京都市下京区四条河原町エリア（詳細は公式サイトでご確認ください）',
     popularPlan: {
       name: 'マンスリー4',
       description: 'サーキット形式の30分完結マシンピラティスです。予約不要で好きな時に通えます。',
-      price: '月4回 9,680円〜（税込）',
+      price: '月4回 8,580円〜（税込）',
     },
     options: [
-      'マンスリー4（月4回 9,680円〜）',
+      'マンスリー4（月4回 8,580円〜）',
       'サーキット形式・30分完結',
       '予約不要',
       '体験レッスンあり',
@@ -192,7 +192,7 @@ const faqs = [
   },
   {
     question: '四条河原町のピラティスの料金相場は？',
-    answer: 'Rintosullは月4回8,800円〜、アーバンクラシックピラティスは月4回9,680円〜、zen place pilatesは月4回10,450円〜、ピラティスKは月4回13,420円〜です。目的と頻度に合わせてお選びください。',
+    answer: 'Rintosullは月4回8,800円〜、アーバンクラシックピラティスは月4回8,580円〜、zen place pilatesは月4回10,450円〜、ピラティスKは月4回13,420円〜です。目的と頻度に合わせてお選びください。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -427,7 +427,7 @@ export default function ShijoKawaramachiPage() {
                 <p className="text-warm-600 text-sm mb-4">月額8,800円〜のスタジオもあります。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li>
-                  <li className="text-warm-700">• アーバンクラシックピラティス（月4回 9,680円〜）</li>
+                  <li className="text-warm-700">• アーバンクラシックピラティス（月4回 8,580円〜）</li>
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
                 </ul>
               </div>
@@ -484,7 +484,7 @@ export default function ShijoKawaramachiPage() {
                 <p className="text-sm text-warm-600 mb-4">手軽に始めたい方に適しています。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• Rintosull（8,800円〜/月4回）</li>
-                  <li>• アーバンクラシック（9,680円〜/月4回）</li>
+                  <li>• アーバンクラシック（8,580円〜/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -585,7 +585,7 @@ export default function ShijoKawaramachiPage() {
               今回は四条河原町エリアのおすすめピラティススタジオ5選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              四条河原町は京都最大の繁華街で、阪急・地下鉄・京阪の3路線が利用できる好立地です。全国150店舗で他店利用可能なzen place pilates（グループ体験1,000円）、女性専用マシン専門のピラティスK（体験0円）、予約不要・30分完結のアーバンクラシックピラティス（月4回9,680円〜）、LAVA系列で初心者87%以上のRintosull（体験無料）、有資格トレーナーによる結果重視のPilates MUSE（24時間使い放題）と、それぞれ特徴の異なるスタジオが揃っています。
+              四条河原町は京都最大の繁華街で、阪急・地下鉄・京阪の3路線が利用できる好立地です。全国150店舗で他店利用可能なzen place pilates（グループ体験1,000円）、女性専用マシン専門のピラティスK（体験0円）、予約不要・30分完結のアーバンクラシックピラティス（月4回8,580円〜）、LAVA系列で初心者87%以上のRintosull（体験無料）、有資格トレーナーによる結果重視のPilates MUSE（24時間使い放題）と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               まずは無料体験ができるピラティスKやRintosullから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。

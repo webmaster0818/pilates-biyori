@@ -12,6 +12,7 @@ import { AreaModifierSections } from '@/components/AreaModifierSections'
 import { FAQSchema } from '@/components/FAQSchema'
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema'
 import ConsultantSection from '@/components/ConsultantSection'
+import { AreaQuickAnswer } from '@/components/AreaQuickAnswer'
 
 
 
@@ -42,7 +43,7 @@ const studios = [
       'リフォーマーグループ月4回（月額15,400円）',
       'リフォーマーグループ月8回（月額25,300円）',
       'プライベート月4回（月額38,280円〜）',
-      '入会金 33,000円（体験当日入会で無料・公式 2026年11月8日確認）',
+      '入会金 33,000円（体験当日入会で無料・公式 2026年12月25日確認）',
     ],
     userProfile: {
       ageRange: '30代〜50代が中心',
@@ -112,7 +113,7 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', 'ヨガ&ピラティス両方', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '月〜金 8:50〜22:20 / 土・祝 7:20〜19:35（日によって異なる場合あり）',
       closed: '毎週日曜日・第4木曜日',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'キャッシュレス専用'],
     },
@@ -239,7 +240,7 @@ export default function GionShijoPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス祇園四条おすすめ5選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -259,6 +260,12 @@ export default function GionShijoPage() {
             </nav>
           </div>
         </section>
+        <AreaQuickAnswer areaName="祇園四条" rows={[
+          { label: '近い順', text: '祇園四条駅から鴨川を渡った阪急 京都河原町駅の側では、アーバンクラシックピラティス 四条河原町店（京都河原町駅 徒歩3分）が当サイトの掲載店ではいちばん近い候補です。このページの表で比べている5社は、京都河原町駅から阪急で1駅の烏丸駅（徒歩1〜2分に4社）と、2駅の大宮駅（1社）にあります。' },
+          { label: '月額', text: '月4回はアーバンクラシック 8,580円、Rintosull 8,800円、zen place マット10,450円・マシン15,400円、ピラティスK 13,420円です（税込）。毎月の管理費は別で、Rintosull 680円、zen place 550円、ピラティスK 825円、アーバンクラシック 480円（4か月目以降）です。' },
+          { label: '体験', text: 'アーバンクラシック・ピラティスK・Rintosullは無料。zen placeは2026年12月1日〜28日の体験でマット1,000円・マシン3,000円（通常3,300円・5,000円）です。' },
+          { label: '男性', text: 'アーバンクラシックとzen placeは男性も通えます。ピラティスKとRintosullは女性専用です。' },
+        ]} note={<>値は各公式サイトの表記です（2026年12月25日確認）。アーバンクラシックピラティス 四条河原町店は<Link href="/area/shijo-kawaramachi/" className="underline">四条河原町のピラティス比較</Link>に掲載しています（<a href="https://urbanclassic.jp/pilates-studio/shijokawaramachi/" target="_blank" rel="nofollow noopener" className="underline">公式の店舗ページ</a>）。</>} />
         {/* 祇園四条駅からの早見表（2026-10-24 新設・2026-11-08 h1 直下へ移して月額・営業時間の列を追加） */}
         <section className="py-6 bg-white" id="from-gion-shijo">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -269,15 +276,15 @@ export default function GionShijoPage() {
                   <tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">最寄り駅（公式表記）／祇園四条駅から</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間／定休日</th></tr>
                 </thead>
                 <tbody>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都（立売東町14 イシズミ本社ビル9階）</td><td className="px-4 py-3">阪急 烏丸駅・地下鉄 四条駅 12番出口 徒歩1分／京都河原町駅から阪急で1駅</td><td className="px-4 py-3">マット月4回 10,450円／マシン月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 1,000円／マシン 3,000円（初回体験キャンペーン）</td><td className="px-4 py-3">平日 7:00〜22:00・土日祝 7:10〜18:00／記載なし</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都（立売東町14 イシズミ本社ビル9階）</td><td className="px-4 py-3">阪急 烏丸駅・地下鉄 四条駅 12番出口 徒歩1分／京都河原町駅から阪急で1駅</td><td className="px-4 py-3">マット月4回 10,450円／マシン月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 1,000円／マシン 3,000円（2026年12月1日〜28日の体験が対象・通常3,300円／5,000円）</td><td className="px-4 py-3">平日 7:00〜22:00・土日祝 7:10〜18:00／記載なし</td></tr>
                   <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 京都四条烏丸店（立売西町66 京都証券ビル6F）</td><td className="px-4 py-3">阪急 烏丸駅 東改札 徒歩1分・地下鉄 四条駅 1番出口 徒歩4分／京都河原町駅から阪急で1駅</td><td className="px-4 py-3">月4回 13,420円＋施設維持費 月825円</td><td className="px-4 py-3">マシングループ（女性専用）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">火・水・金 10:00〜15:00／17:00〜22:00、木 17:30〜22:00、土祝 10:00〜19:00、日 10:00〜17:30／月曜</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 京都四条烏丸店（立売中之町94 四条KSビル2F）</td><td className="px-4 py-3">阪急 烏丸駅 15番出口 徒歩2分・地下鉄 四条駅 1番出口 徒歩5分／京都河原町駅から阪急で1駅</td><td className="px-4 py-3">月4回 8,800円＋運営管理費 月680円</td><td className="px-4 py-3">マシングループ（女性専用）</td><td className="px-4 py-3">無料体験会 0円（約45分）</td><td className="px-4 py-3">店舗ページに記載なし／毎週日曜・第4木曜</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 京都四条烏丸店（立売中之町94 四条KSビル2F）</td><td className="px-4 py-3">阪急 烏丸駅 15番出口 徒歩2分・地下鉄 四条駅 1番出口 徒歩5分／京都河原町駅から阪急で1駅</td><td className="px-4 py-3">月4回 8,800円＋運営管理費 月680円</td><td className="px-4 py-3">マシングループ（女性専用）</td><td className="px-4 py-3">無料体験会 0円（約45分）</td><td className="px-4 py-3">月〜金 8:50〜22:20・土祝 7:20〜19:35／毎週日曜・第4木曜</td></tr>
                   <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates KASANE 四条烏丸店（立売西町71 GRAND CUBE四条7階）</td><td className="px-4 py-3">阪急 烏丸駅 15番口 徒歩1分／京都河原町駅から阪急で1駅</td><td className="px-4 py-3">グループ月4回 15,400円（入会金0円）</td><td className="px-4 py-3">マシングループ（男性も入会可）</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">8:00〜21:00／年中無休</td></tr>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates MUSE 京都四条大宮（四条大宮町27-4 KODOビル4F）</td><td className="px-4 py-3">阪急 大宮駅・嵐電 四条大宮駅 徒歩約1分／京都河原町駅から阪急で2駅</td><td className="px-4 py-3">セルフ月額 10,000円（会員は24時間マシン利用可）＋事務手数料 11,000円</td><td className="px-4 py-3">少人数グループ・パーソナル（女性専用）</td><td className="px-4 py-3">3,000円（50分の少人数グループ）</td><td className="px-4 py-3">パーソナル受付 9:00〜12:00／13:00〜20:00／記載なし</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-warm-500 text-xs leading-relaxed mt-3">徒歩分・月額・体験・営業時間は各スタジオの公式ページの表記です（2026年11月8日確認・税込）。掲載5社はいずれも祇園四条駅の西側（四条烏丸・四条大宮）にあり、京阪「祇園四条駅」から四条大橋を渡った先の阪急「京都河原町駅」から、阪急京都線で烏丸駅は1駅、大宮駅は2駅です。祇園四条駅のすぐ近く（祇園・河原町側）には、当サイトが公式サイトで料金を確認できたピラティススタジオがまだありません。会社帰りに通うなら、職場や乗り換え駅に近い烏丸の4社を候補にすると比べやすくなります。</p>
+            <p className="text-warm-500 text-xs leading-relaxed mt-3">徒歩分・月額・体験・営業時間は各スタジオの公式ページの表記です（税込。zen place・ピラティスK・Rintosullは2026年12月25日、Pilates KASANE・Pilates MUSEは2026年11月8日確認）。掲載5社はいずれも祇園四条駅の西側（四条烏丸・四条大宮）にあり、京阪「祇園四条駅」から四条大橋を渡った先の阪急「京都河原町駅」から、阪急京都線で烏丸駅は1駅、大宮駅は2駅です。祇園四条駅により近い河原町側には、京都河原町駅 徒歩3分のアーバンクラシックピラティス 四条河原町店（マンスリー4 8,580円・マンスリー8 10,780円・通い放題 12,980円、税込）があります。会社帰りに通うなら、職場や乗り換え駅に近い烏丸の4社を候補にすると比べやすくなります。</p>
           </div>
         </section>
         <AreaConclusion studios={studios} areaName="祇園四条" />
@@ -361,7 +368,7 @@ export default function GionShijoPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,800円〜15,400円</td>
+                    <td className="px-4 py-3">zen place 京都 月4回 38,280円（1回あたり9,570円）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -371,7 +378,7 @@ export default function GionShijoPage() {
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              祇園四条は観光地としても人気のエリアですが、地元の方が日常的に通えるスタジオも増えています。町家を改装したスタジオなど祇園四条ならではの趣ある空間でピラティスを楽しめるのが魅力です。料金は大阪と同程度か、やや抑えめの傾向です。近隣の四条河原町エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              祇園四条は観光地としても人気のエリアですが、ピラティススタジオは隣の河原町・烏丸側に集まっています。近隣の四条河原町エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
             </p>
           </div>
         </section>
@@ -440,7 +447,7 @@ export default function GionShijoPage() {
               </div>
               <div className="mt-6 p-4 bg-white rounded border border-warm-200">
                 <p className="text-sm text-warm-600">
-                  <strong>祇園四条エリアの豆知識：</strong>祇園四条は四季折々の風情が楽しめるエリアです。観光シーズンは周辺の混雑で移動に時間がかかることがあるため、時間に余裕を持って出発することをおすすめします。町家スタジオなど祇園四条ならではの空間でピラティスを楽しめるのも魅力のひとつです。
+                  <strong>祇園四条エリアの豆知識：</strong>祇園四条は四季折々の風情が楽しめるエリアです。観光シーズンは周辺の混雑で移動に時間がかかることがあるため、時間に余裕を持って出発することをおすすめします。
                 </p>
               </div>
             </div>

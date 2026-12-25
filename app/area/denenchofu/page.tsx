@@ -27,11 +27,11 @@ const studios = [
     image: '/images/studios/tsutaya-conditioning-pilates-shonan.webp',
     price: '月4回 13,200円／月8回 22,000円（税込）', trial: '体験レッスン 0円（1人1回まで）',
     features: ['女性専用', '田園調布駅徒歩約2分', '少人数制マシンピラティス', '2025年1月オープン'],
-    description: '2025年1月7日にグランドオープンした女性専用・少人数制のマシンピラティススタジオです。公式サイトでは「鍛えるのではなく“整えるピラティス”」と紹介されています。月会費は月4回まで13,200円・月8回まで22,000円の2プランで、上限を超える分は1回3,850円で追加受講できます。店内には本に囲まれたスタジオとブックラウンジがあります（公式店舗ページ・税込・2026年10月16日確認）。',
+    description: '2025年1月7日にグランドオープンした女性専用・少人数制のマシンピラティススタジオです。公式サイトでは「鍛えるのではなく“整えるピラティス”」と紹介されています。月会費は月4回まで13,200円・月8回まで22,000円の2プランで、上限を超える分は1回3,850円で追加受講できます。2026年11月25日からは1対1のパーソナル（60分 11,000円・2027年1月31日までは8,250円）も始まりました。店内には本に囲まれたスタジオとブックラウンジがあります（公式店舗ページ・お知らせ・税込・2026年12月25日確認）。',
     access: '東急東横線・東急目黒線「田園調布駅」徒歩約2分',
     address: '〒145-0071 東京都大田区田園調布2-40-19 田園調布フォースDC 1F',
     popularPlan: { name: '通常会員 月4回まで', description: '女性専用・少人数制のマシンピラティスです。月内に4回まで受講できます。', price: '月4回 13,200円（税込）' },
-    options: ['月8回まで 22,000円', '回数追加受講 1回 3,850円（店頭申込）', '会員登録料 2,200円（初回のみ・公式の店舗ページ 2026年12月1日確認）', '初月の月会費は利用開始日に応じて日割り'],
+    options: ['月8回まで 22,000円', '回数追加受講 1回 3,850円（店頭申込）', '会員登録料 2,200円（初回のみ・公式の店舗ページ 2026年12月1日確認）', '初月の月会費は利用開始日に応じて日割り', 'パーソナル 60分 11,000円（2027年1月31日までは8,250円・チケットの有効期限90日）', '2026年12月25日〜2027年1月31日は入会特典で月会費2カ月分0円'],
     userProfile: { genderRatio: '女性100%（女性専用）', purpose: ['姿勢改善', 'コンディショニング', '運動習慣づくり'] },
     basicInfo: { hours: 'レッスンスケジュール（公式サイトのPDF）で確認', closed: '年中無休（年末年始を除く）', facilities: ['更衣室', 'ブックラウンジ', '駐輪場'] },
   },
@@ -52,13 +52,13 @@ const studios = [
     name: 'STUDIO IVY 奥沢店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）', trial: '初回体験レッスン 4,500円（税込・通常1回8,800円・2026年11月11日 公式で確認）',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）', trial: '初回体験レッスン 4,500円（税込・通常1回8,800円・2026年12月25日 公式で確認）',
     features: ['1対1のパーソナル専門', '1レッスン50分', '男性も受講可', '奥沢駅徒歩4分'],
-    description: 'インストラクターと1対1で受けるパーソナル専門のマシンピラティススタジオです。リフォーマーを使い、カウンセリングの内容をもとにプログラムを組みます。所在地は世田谷区奥沢で、最寄りは東急目黒線の奥沢駅です（徒歩4分）。田園調布駅からは北東へ直線で約500mです。料金は月2回15,000円・月4回28,000円・月8回52,000円・月12回75,000円です（1回あたり6,250〜7,500円）（公式店舗ページ・税込・2026年11月11日確認）。',
+    description: 'インストラクターと1対1で受けるパーソナル専門のマシンピラティススタジオです。リフォーマーを使い、カウンセリングの内容をもとにプログラムを組みます。所在地は世田谷区奥沢で、最寄りは東急目黒線の奥沢駅です（徒歩4分）。田園調布駅からは北東へ直線で約500mです。料金は月2回15,000円・月4回28,000円・月8回52,000円・月12回75,000円です（1回あたり6,250〜7,500円）。月額のほかに回数券（4回券32,000円・6回券45,000円・有効期限2ヶ月）があり、回数券は入会金・事務手数料なしで買えます（公式の店舗ページ・料金ページ・税込・2026年12月25日確認）。',
     access: '東急目黒線「奥沢駅」徒歩4分（田園調布駅から直線約500m）',
     address: '〒158-0083 東京都世田谷区奥沢4-9-11 ルアナ奥沢01',
     popularPlan: { name: 'STANDARD（月4回コース）', description: '1対1のパーソナルマシンピラティスです。週1ペースです。', price: '月4回 28,000円（税込・1回あたり7,000円）' },
-    options: ['BASIC 月2回 15,000円（1回あたり7,500円）', 'PREMIUM 月8回 52,000円（1回あたり6,500円）', '月12回 75,000円（1回あたり6,250円）', '1レッスン50分', 'ウォーターサーバーあり'],
+    options: ['BASIC 月2回 15,000円（1回あたり7,500円）', 'PREMIUM 月8回 52,000円（1回あたり6,500円）', '月12回 75,000円（1回あたり6,250円）', '回数券 1回 8,800円／4回券 32,000円／6回券 45,000円（有効期限2ヶ月・入会金なし）', '入会金・事務手数料 通常23,300円（月額コース・公式の料金ページ）', '1レッスン50分', 'ウォーターサーバーあり'],
     userProfile: { purpose: ['姿勢改善', 'ボディライン', '肩こり・腰痛ケア'] },
     basicInfo: { hours: '8:00〜21:00', facilities: ['リフォーマー', '更衣室', 'ウォーターサーバー'] },
   },
@@ -66,13 +66,13 @@ const studios = [
     name: 'Dr.ピラティス 田園調布店',
     image: '/images/studios/dr-pilates.webp',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808', reviewCount: 72,
-    price: 'パーソナル 45分 8,300円〜（都度払い）', trial: '体験トレーニング 0円（公式店舗ページ・2026年11月11日確認）',
+    price: 'パーソナル 45分 8,300円〜（都度払い）', trial: '体験トレーニング 0円（公式店舗ページ・2026年12月25日確認）',
     features: ['駅徒歩30秒', '医学的アプローチ', 'マンツーマン専門', '9:00〜22:00営業'],
-    description: '田園調布駅（東口）から徒歩30秒、「Rehello by BOOKOFF 田園調布店」の2階にあるマンツーマン専門のパーソナルピラティスジムです。「ピラティスで整えて、トレーニングで鍛える」二段階アプローチが特徴で、公式サイトでは、アメリカの準医療資格（ATC）やメジャーリーグでの指導経験をもとにメソッドを構築したと紹介されています。料金は都度払い（45分 8,300円／60分 11,000円）、月4回・月8回の定額制、16〜32回のチケット制から選べます。公式店舗ページでは入会金・体験トレーニングとも0円と表示されています（税込・2026年10月21日確認）。',
+    description: '田園調布駅（東口）から徒歩30秒、「Rehello by BOOKOFF 田園調布店」の2階にあるマンツーマン専門のパーソナルピラティスジムです。「ピラティスで整えて、トレーニングで鍛える」二段階アプローチが特徴で、公式サイトでは、アメリカの準医療資格（ATC）やメジャーリーグでの指導経験をもとにメソッドを構築したと紹介されています。料金は都度払い（45分 8,300円／60分 11,000円／90分 16,500円）と、60分のチケット制（16回 172,800円／24回 252,000円／32回 326,400円）です。入会金・体験トレーニングはどちらも0円です（公式の店舗ページと料金ページ・税込・2026年12月25日確認）。',
     access: '東急東横線・目黒線「田園調布駅」徒歩30秒',
     address: '〒145-0071 東京都大田区田園調布2-50-9 第二開発ビル 2F',
-    popularPlan: { name: 'ライフメイクプラン（月4回）', description: 'マンツーマンの定額制です。45分なら1回あたり7,425円、60分なら9,900円です。', price: '月4回 45分 29,700円／60分 39,600円（税込）' },
-    options: ['月8回プラン（45分 57,600円／60分 76,800円）', 'スポット 60分 11,000円／90分 16,500円', '回数チケット（16・24・32回）', '入会金 0円（公式店舗ページの表記）', '指名料 1,100円〜5,500円', 'レンタルウェア上下 500円'],
+    popularPlan: { name: 'ワークアウトプラン（60分・16回チケット）', description: 'マンツーマンのチケット制です。1回あたり10,800円で、24回は10,500円、32回は10,200円です。', price: '16回 172,800円（税込）' },
+    options: ['スポット 45分 8,300円／60分 11,000円／90分 16,500円', '60分チケット 24回 252,000円／32回 326,400円', '入会金 0円（公式店舗ページの表記）', '指名料 1,100円〜5,500円', 'レンタルウェア上下 500円'],
     userProfile: { purpose: ['姿勢改善', '肩こり・腰痛ケア', 'ボディメイク', 'トレーニングとの併用'] },
     basicInfo: { hours: '9:00〜22:00', facilities: ['個室', '更衣室', '体組成計', '水素水サーバー', 'レンタルウェア・タオル'] },
   },
@@ -91,7 +91,7 @@ const studios = [
 ]
 
 const faqs = [
-  { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。STUDIO IVY 奥沢店は公式サイトで「入会者の80％が初心者」と紹介しています。少人数のTSUTAYA Conditioning PILATESや最大3名のPilates Meeも、初めての方が体験から始めやすい形式です。' },
+  { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。STUDIO IVY 奥沢店は公式の店舗ページで「入会者の約7割がマシンピラティス未経験の方」と紹介しています。少人数のTSUTAYA Conditioning PILATESや最大3名のPilates Meeも、初めての方が体験から始めやすい形式です。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷調整しやすく初心者におすすめです。田園調布はマシン専門スタジオが充実しています。' },
   { question: '田園調布のピラティスの料金相場は？', answer: '掲載5店の公式料金（税込）では、少人数・セミパーソナルの月4回が13,200円（TSUTAYA Conditioning PILATES）〜19,800円です（Pilates Mee）。1対1のパーソナルは1回あたり6,250円（STUDIO IVY 月12回）〜16,500円（Dr.ピラティス 90分スポット）です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れたら週2〜3回に増やすと効果的です。Pilates Meeの通い放題プランなら毎日でも通えます。' },
@@ -118,7 +118,7 @@ export default function DenenchofuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               田園調布のピラティス・マシンピラティスおすすめ5選<br className="hidden md:block" />
               駅徒歩2分圏の料金・体験レッスンを比較
@@ -141,18 +141,19 @@ export default function DenenchofuPage() {
 
         <AreaQuickAnswer areaName="田園調布" rows={[
           { label: '店舗数', text: '田園調布駅から徒歩2分圏に4社（Dr.ピラティス 徒歩30秒、TSUTAYA Conditioning PILATES・Pilates Mee・ピラティスステーションライト 各徒歩2分）、隣の奥沢駅にSTUDIO IVY 奥沢店（徒歩4分）があり、計5社を掲載しています。' },
-          { label: '料金', text: 'マシンのグループはTSUTAYA Conditioning PILATES 月4回13,200円（女性専用・少人数）、セミパーソナル（最大3名）はPilates Mee 月2回11,000円〜、回数券制のステーションライトはグループ1回2,850〜3,500円。マンツーマンはSTUDIO IVY 月4回28,000円・Dr.ピラティス 月4回29,700円（45分）です（税込）。' },
-          { label: '体験', text: 'TSUTAYA Conditioning PILATES・Pilates Mee・Dr.ピラティスが0円。ピラティスステーションライトはグループ3,500円、STUDIO IVYは4,500円です（2026年11月21日 公式で確認）。Pilates Meeの体験は入店から退店まで60分（レッスン40分＋カウンセリング・料金説明20分）と公式FAQにあります。' },
+          { label: '料金', text: 'マシンのグループはTSUTAYA Conditioning PILATES 月4回13,200円（女性専用・少人数）、セミパーソナル（最大3名）はPilates Mee 月2回11,000円〜、回数券制のステーションライトはグループ1回2,850〜3,500円。マンツーマンはSTUDIO IVY 月4回28,000円（50分）、Dr.ピラティス 都度45分8,300円・60分11,000円、TSUTAYAのパーソナル 60分11,000円（2027年1月31日までは8,250円）です（税込）。' },
+          { label: '体験', text: 'TSUTAYA Conditioning PILATES・Pilates Mee・Dr.ピラティスが0円。ピラティスステーションライトはグループ3,500円、STUDIO IVYは4,500円です（2026年12月25日 公式で確認）。Pilates Meeの体験は入店から退店まで60分（レッスン40分＋カウンセリング・料金説明20分）と公式FAQにあります。' },
           { label: 'マシン', text: '掲載5店はすべてリフォーマーなどのマシンで受けられます。マットのレッスンもあると公式に書かれているのはDr.ピラティス（公式FAQ「マシンだけでなく、マットやトレーニングなども提供」）です。女性専用はTSUTAYA Conditioning PILATESとPilates Mee、男性も受けられると公式FAQに書かれているのはSTUDIO IVYです。Dr.ピラティスとステーションライトは公式店舗ページに性別の記載がありません。' },
+          { label: '回数券', text: '月謝なしで通えるのは3店です。ピラティスステーションライト（グループ1回3,500円・10枚30,500円）、STUDIO IVY（1回8,800円・4回券32,000円・有効期限2ヶ月・入会金なし）、Dr.ピラティス（都度45分8,300円〜・60分16回172,800円・入会金0円）。ステーションライトだけ入会金11,000円がかかります（税込）。' },
           { label: '選び方', text: '月1万円台でマシンを続けたいならTSUTAYAかPilates Mee、月謝なしで通いたいならステーションライト、マンツーマンならDr.ピラティスかSTUDIO IVYが候補です。' },
-        ]} note="値は各公式サイトの表記（2026年11月21日確認）。駅からの距離・月額はすぐ下、入会金・営業時間はその下の早見表にまとめています。" />
+        ]} note="値は各公式サイトの表記（2026年12月25日確認）。駅からの距離・月額はすぐ下、入会金・営業時間はその下の早見表にまとめています。" />
 
         {/* 駅別早見表（2026-10-16 追加・徒歩分数は公式表記、直線距離は国土地理院の住所検索の座標から算出） */}
-        <section className="py-8 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">田園調布駅からの距離で比べる早見表</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">掲載5店のうち4店は田園調布駅から徒歩2分以内に集まっています。STUDIO IVYだけは世田谷区奥沢にあり、最寄りは東急目黒線の奥沢駅です。徒歩分数・住所・料金は各スタジオの公式サイトの表記です（2026年11月21日再確認・税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式（マシン）</th><th className="px-4 py-3 text-left">女性専用か</th><th className="px-4 py-3 text-left">料金の目安</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dr.ピラティス 田園調布店</td><td className="px-4 py-3">田園調布駅 徒歩30秒（田園調布2-50-9）</td><td className="px-4 py-3">マンツーマン（マシン・マット）</td><td className="px-4 py-3">公式店舗ページに記載なし</td><td className="px-4 py-3">45分 8,300円〜（都度）</td><td className="px-4 py-3">0円</td></tr>
+        <section className="py-8 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">田園調布駅からの距離で比べる早見表</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">掲載5店のうち4店は田園調布駅から徒歩2分以内に集まっています。STUDIO IVYだけは世田谷区奥沢にあり、最寄りは東急目黒線の奥沢駅です。徒歩分数・住所・料金は各スタジオの公式サイトの表記です（2026年12月25日再確認・税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式（マシン）</th><th className="px-4 py-3 text-left">女性専用か</th><th className="px-4 py-3 text-left">料金の目安</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dr.ピラティス 田園調布店</td><td className="px-4 py-3">田園調布駅 徒歩30秒（田園調布2-50-9）</td><td className="px-4 py-3">マンツーマン（マシン・マット）</td><td className="px-4 py-3">公式店舗ページに記載なし</td><td className="px-4 py-3">都度 45分 8,300円／60分 11,000円（60分チケットは1回10,200円〜）</td><td className="px-4 py-3">0円</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 田園調布店</td><td className="px-4 py-3">田園調布駅 徒歩2分（田園調布3-4-5）</td><td className="px-4 py-3">最大3名のセミパーソナル／パーソナル（マシン）</td><td className="px-4 py-3">女性専用</td><td className="px-4 py-3">月2回 11,000円／月4回 19,800円</td><td className="px-4 py-3">無料</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスステーションライト 田園調布stn.</td><td className="px-4 py-3">田園調布駅 徒歩2分（田園調布2-51-4）</td><td className="px-4 py-3">定員3名のリフォーマーグループ／マシンプライベート</td><td className="px-4 py-3">公式店舗ページに記載なし</td><td className="px-4 py-3">グループ1回 2,850〜3,500円（回数券）</td><td className="px-4 py-3">グループ 3,500円／プライベート 7,700円</td></tr>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">TSUTAYA Conditioning PILATES 田園調布店</td><td className="px-4 py-3">田園調布駅 徒歩約2分（田園調布2-40-19）</td><td className="px-4 py-3">少人数のマシン</td><td className="px-4 py-3">女性専用</td><td className="px-4 py-3">月4回 13,200円／月8回 22,000円</td><td className="px-4 py-3">0円（1人1回）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">TSUTAYA Conditioning PILATES 田園調布店</td><td className="px-4 py-3">田園調布駅 徒歩約2分（田園調布2-40-19）</td><td className="px-4 py-3">少人数のマシン／パーソナル（60分）</td><td className="px-4 py-3">女性専用</td><td className="px-4 py-3">月4回 13,200円／月8回 22,000円</td><td className="px-4 py-3">0円（1人1回）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 奥沢店</td><td className="px-4 py-3">奥沢駅 徒歩4分／田園調布駅から直線約500m（奥沢4-9-11）</td><td className="px-4 py-3">1対1のパーソナル（リフォーマー）</td><td className="px-4 py-3">男性も可（公式FAQ）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円（1回6,250〜7,500円）</td><td className="px-4 py-3">4,500円</td></tr>
         </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">男性も受けられると公式に書かれているのは STUDIO IVY（公式FAQ「男性の方にもお受けいただいております」）です。Dr.ピラティス（マンツーマン）とピラティスステーションライトは公式店舗ページに性別の記載がないため、予約時にご確認ください。Pilates Mee と TSUTAYA Conditioning PILATES は女性専用です。月謝制ではなく回数券で通いたい場合は、ピラティスステーションライトのWATT制（1WATT 3,500円〜60WATT 171,000円）が候補になります。</p></div></section>
 
@@ -197,12 +198,12 @@ export default function DenenchofuPage() {
 
 
         {/* 初期費用・営業時間の早見表（2026-10-21 追加・各公式店舗ページで当日確認した表示のみ。記載の無い項目は「記載なし」） */}
-        <section className="py-12 bg-warm-50" id="fees-hours"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">入会金・体験料金・営業時間の早見表</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">月額だけでなく、入会時にかかる費用と通える時間帯も店舗ごとに異なります。下表は各スタジオの公式店舗ページ（ステーションライトは公式の料金表）に表示されている内容です（2026年11月21日確認・税込）。公式店舗ページに記載の無い項目は「記載なし」としています。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">入会時の費用</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">1回あたりの目安</th><th className="px-4 py-3 text-left">営業時間</th><th className="px-4 py-3 text-left">定休日</th></tr></thead><tbody>
-          <tr className="border-b border-warm-200 bg-white"><td className="px-4 py-3 font-medium">Dr.ピラティス 田園調布店</td><td className="px-4 py-3">入会金 0円</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">45分 7,200円（月8回）〜8,300円（都度）</td><td className="px-4 py-3">9:00〜22:00</td><td className="px-4 py-3">記載なし</td></tr>
+        <section className="py-12 bg-warm-50" id="fees-hours"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">入会金・体験料金・営業時間の早見表</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">月額だけでなく、入会時にかかる費用と通える時間帯も店舗ごとに異なります。下表は各スタジオの公式店舗ページ（ステーションライトとSTUDIO IVYの入会時の費用は公式の料金ページ）に表示されている内容です（2026年12月25日確認・税込）。公式店舗ページに記載の無い項目は「記載なし」としています。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">入会時の費用</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">1回あたりの目安</th><th className="px-4 py-3 text-left">営業時間</th><th className="px-4 py-3 text-left">定休日</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200 bg-white"><td className="px-4 py-3 font-medium">Dr.ピラティス 田園調布店</td><td className="px-4 py-3">入会金 0円</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">45分 8,300円（都度）／60分 10,200円（32回チケット）〜11,000円（都度）</td><td className="px-4 py-3">9:00〜22:00</td><td className="px-4 py-3">記載なし</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 田園調布店</td><td className="px-4 py-3">記載なし（公式店舗ページの料金一覧に入会金の表示なし）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 4,950円（月4回）〜5,500円（月2回）</td><td className="px-4 py-3">9:00〜21:15</td><td className="px-4 py-3">不定休</td></tr>
           <tr className="border-b border-warm-200 bg-white"><td className="px-4 py-3 font-medium">ピラティスステーションライト 田園調布stn.</td><td className="px-4 py-3">入会金 11,000円（公式の料金表・月謝なしの回数券制）</td><td className="px-4 py-3">グループ 3,500円・プライベート 7,700円・セミ 4,400円/名</td><td className="px-4 py-3">グループ 2,850〜3,500円（回数券の枚数による）</td><td className="px-4 py-3">記載なし</td><td className="px-4 py-3">記載なし</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">TSUTAYA Conditioning PILATES 田園調布店</td><td className="px-4 py-3">会員登録料 2,200円（初回のみ）</td><td className="px-4 py-3">0円（1人1回）</td><td className="px-4 py-3">月4回 3,300円／月8回 2,750円（月会費÷回数）</td><td className="px-4 py-3">レッスンスケジュール（PDF）で確認</td><td className="px-4 py-3">年中無休（年末年始を除く）</td></tr>
-          <tr className="border-b border-warm-200 bg-white"><td className="px-4 py-3 font-medium">STUDIO IVY 奥沢店</td><td className="px-4 py-3">記載なし</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">6,250円（月12回）〜7,500円（月2回）</td><td className="px-4 py-3">8:00〜21:00</td><td className="px-4 py-3">記載なし</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">TSUTAYA Conditioning PILATES 田園調布店</td><td className="px-4 py-3">会員登録料 2,200円（初回のみ）。2026年12月25日〜2027年1月31日は入会特典で月会費2カ月分0円</td><td className="px-4 py-3">0円（1人1回）</td><td className="px-4 py-3">月4回 3,300円／月8回 2,750円（月会費÷回数）</td><td className="px-4 py-3">レッスンスケジュール（PDF）で確認</td><td className="px-4 py-3">年中無休（年末年始を除く）</td></tr>
+          <tr className="border-b border-warm-200 bg-white"><td className="px-4 py-3 font-medium">STUDIO IVY 奥沢店</td><td className="px-4 py-3">入会金・事務手数料 通常23,300円（回数券で通う場合はなし）</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">6,250円（月12回）〜7,500円（月2回）</td><td className="px-4 py-3">8:00〜21:00</td><td className="px-4 py-3">記載なし</td></tr>
         </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">1回あたりの目安は、Dr.ピラティス・Pilates Mee・STUDIO IVY は公式店舗ページの「1回あたり」表記、TSUTAYA Conditioning PILATES は月会費を月の上限回数で割った値です。Pilates Mee の通い放題コース（月37,500円）は、公式店舗ページでは月10回利用で1回あたり3,750円と案内されています。駐輪場は TSUTAYA Conditioning PILATES の公式店舗ページに「あり」と記載があります。</p></div></section>
 
         {/* 近隣駅（2026-10-21 追加・駅数は東急線の路線図による） */}
@@ -289,7 +290,7 @@ export default function DenenchofuPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">体験レッスンの料金差に注意</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  田園調布エリアのスタジオは体験レッスンの料金はスタジオにより幅があります。TSUTAYA Conditioning PILATESは0円（1人1回まで）、Pilates Meeは体験レッスン無料、STUDIO IVYは4,500円、Dr.ピラティス田園調布店は0円です（各公式店舗ページ・2026年11月11日確認）。ピラティスステーションライトは店舗ページに記載がなく、公式の料金表ではグループ3,500円・マシンプライベート7,700円・セミプライベート4,400円/名です。事前に確認してからご予約ください。
+                  田園調布エリアのスタジオは体験レッスンの料金はスタジオにより幅があります。TSUTAYA Conditioning PILATESは0円（1人1回まで）、Pilates Meeは体験レッスン無料、STUDIO IVYは4,500円、Dr.ピラティス田園調布店は0円です（各公式店舗ページ・2026年12月25日確認）。ピラティスステーションライトは店舗ページに記載がなく、公式の料金表ではグループ3,500円・マシンプライベート7,700円・セミプライベート4,400円/名です。事前に確認してからご予約ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -547,7 +548,7 @@ export default function DenenchofuPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              掲載店の体験レッスンは0円〜7,700円です（ステーションライトのマシンプライベート体験が7,700円・2026年11月11日確認）。<br />
+              掲載店の体験レッスンは0円〜7,700円です（ステーションライトのマシンプライベート体験が7,700円・2026年12月25日確認）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
