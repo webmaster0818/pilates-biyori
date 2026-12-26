@@ -2038,3 +2038,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - ⚠️ trial に「無料」の語を書くと AreaMarketComparison が体験0円と数える（「当日入会で無料」も）→「体験料なし」と書く。
 - 検証: next build 直接・precheck ✅・表示テキスト差分は対象9頁のみ・計測リンク deploy html 前後一致（felmat 2,365・afb 1,056・もしも 504・A8 106・hatmiso 8）・functions/api 4本保全。
 - 本番: push 09:33 → 27分動かず空コミット 10:00（5f1df9b779）→ 10:22 反映・9頁とも ?cb= で新値あり・旧値0・sitemap 12-26 10件・/api/contact 400。
+
+## 2026-12-26 12:00 成長① 14頁の公式照合（src 5e4ee254／deploy 93ab93a204）
+- 早見表＋料金の答えを h1 直下に新設: honmachi・yoyogi・sapporo。/brands/ に月4回の比較表（`PRICE_ROWS`・12/26 確認値の直書き＝料金改定時は手で更新）。
+- 訂正: zen place 江坂はグレード01（月4回 10,450円）・同じビルの4階へ移転（shin-osaka・esaka・suita・aggregate・official-stores）／DEP 高松はエリアB（17,000・32,000・54,600円）／本町の STABE・ヴィオラ・SHIN／代々木 exeed／札幌 BodySoul・LATECO・スター。
+- 🔁 期限つきの値: zen の初回体験 12/28 まで（yoyogi・sapporo・brands・fuchu）、Ua・MIKOTO 12/30 まで、Pilates Bodywork 12/31 まで（kitahama）、CLUB PILATES 府中 12月入会限定（fuchu）、K の施設維持費 東京23区は 2027年2月度から 1,210円（yoyogi）。
+- 公式 403 で未確認: studio COLERE（honmachi の2店）。
