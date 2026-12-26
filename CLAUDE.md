@@ -2029,3 +2029,12 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 同じ数え方のくせが `AreaMarketComparison`（183頁で使用）に残る＝「入会金無料」を体験0円と数える。100頁以上の共通部品なので**判断待ち**（未変更）
 - **赤坂**: STUDIO IVY 赤坂ANNEX の無料体験は公式で 12/1〜1/31 に更新、毎月の総額（noa 12,210・zen 15,950・the SILK 15,980）を答えに追加、体験の上限 6,600→9,900円（ena 等でなく zen プライベート・BMP 80分）。熊本の STUDIO IVY 熊本大江店も 12/1〜1/31 に更新
 - STUDIO IVY の全店の無料体験の期限は 12/25 に取得済み（赤坂・熊本以外で本文に期限のある八王子・京都駅前は公式も 12/31 のまま＝**1/1 以降に要更新**）
+
+### 2026-12-26 ①朝ルーチン: 体験料金の幅を掲載店の公式値で再計算（既定案）＋自由が丘（source 08d29fb2 / deploy 7a5179d917）
+- 幅（相場表・予約欄・FAQ）: abeno 0〜5,500円（上限 LAULE'A）・harajuku 0〜12,000円（&a 北参道。体験当日の回数券購入で5,500円）・ikebukuro 0〜3,000円（Celestia）・kameido 0〜4,400円（health fit）・otsuka 0〜3,300円（ELEMENT）・shinjuku／takadanobaba 0〜4,500円（STUDIO IVY）・yotsuya 0〜1,000円（zen place）。幅は公式で体験料を確認できた店だけで計算（zen place はマットグループ1,000円で数え、マシン3,000円・プライベートは含めない）。kichijoji は「無料〜4,500円」が公式と一致・12/25 更新済みのため未変更。
+- カード: Rintosull 天王寺/新宿西口・LAULE'A・health fit・ELEMENT 大塚/高田馬場・YUZU 大塚・IVY 新宿/高田馬場の体験を公式値に。&a 北参道「1回5,500円〜」→1回券12,000円／4回券40,800円。otsuka の K 説明文に残っていた「体験2,000円」→0円。yotsuya の「掲載2店・四ツ谷駅周辺の店なし」→3店（Dee 四ツ谷店 徒歩3分）。
+- jiyugaoka: title「無料体験2社」→4社（the SILK・ピラティスミラー・Dr.ピラティス・LaLa）。Lea は公式と一致（男女可は公式トップ・料金ページに記載なし＝店舗の申告のみ）。
+- ⚠️判断待ち: 公式の店舗一覧に見当たらない店 = shinjuku の ELEMENT 新宿・URBAN 新宿・NATURAglam 新宿・STUDIO IVY 新宿（公式は新宿曙橋店）、takadanobaba の URBAN・NATURAglam（CALDO は公式の全店一覧を取得できず未確認）。noapilates.jp は robots.txt が 403＝取得不可、Pilates KASANE は robots で拒否のため、いずれも今回の確認対象外。
+- ⚠️ trial に「無料」の語を書くと AreaMarketComparison が体験0円と数える（「当日入会で無料」も）→「体験料なし」と書く。
+- 検証: next build 直接・precheck ✅・表示テキスト差分は対象9頁のみ・計測リンク deploy html 前後一致（felmat 2,365・afb 1,056・もしも 504・A8 106・hatmiso 8）・functions/api 4本保全。
+- 本番: push 09:33 → 27分動かず空コミット 10:00（5f1df9b779）→ 10:22 反映・9頁とも ?cb= で新値あり・旧値0・sitemap 12-26 10件・/api/contact 400。
