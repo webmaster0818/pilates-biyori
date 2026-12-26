@@ -1,9 +1,9 @@
 // WECLE（ウィークル）公式の店舗一覧（https://wecle.jp/ ・各店舗ページ）のうち営業中の24店舗。住所・アクセスは各店舗ページの表記、extra は店舗ページの営業時間。
-// 2026-11-27 に公式から取得（トップの都道府県別件数は30件だが、うち6件〔東陽町イースト21・自由が丘・武蔵小金井・鶴見・朝霞台・福井フェニックス〕はOPEN前のため含めない）。⚠️ 値を手で書き足さない。
+// 2026-11-27 に公式から取得・2026-12-27 に全店を公式と照合（トップの都道府県別件数は30件だが、うち6件〔東陽町イースト21・自由が丘・武蔵小金井・鶴見・朝霞台・福井フェニックス〕はOPEN前のため含めない）。⚠️ 値を手で書き足さない。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const WECLE_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年11月27日',
+  asOf: '2026年12月27日',
   sourceLabel: 'WECLE公式 店舗一覧',
   sourceUrl: 'https://wecle.jp/shoplist/',
   extraLabel: '営業時間（公式の店舗ページ）',

@@ -1,9 +1,9 @@
 // Mapila（マピラ）公式「スタジオ一覧」（https://pilates-mapila.jp/studio/）に載っている全9店舗。住所・アクセスは各店舗ページの表記、extra は店舗ページの休館日。
-// 2026-11-27 に公式から取得（PocketMapila 木津川・成田は別サイトで一覧に無いため含めない）。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
+// 2026-11-27 に公式から取得・2026-12-27 に全店を公式と照合（PocketMapila 木津川・成田は別サイトで一覧に無いため含めない）。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const MAPILA_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年11月27日',
+  asOf: '2026年12月27日',
   sourceLabel: 'Mapila公式 スタジオ一覧',
   sourceUrl: 'https://pilates-mapila.jp/studio/',
   extraLabel: '休館日（公式の店舗ページ）',

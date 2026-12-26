@@ -1,9 +1,9 @@
 // Dee Pilates 公式「スタジオ一覧」（https://dee-pilates.jp/location/）に載っている全15店舗。住所・アクセスは一覧の表記、extra は各店舗ページの「営業時間」。
-// 2026-11-27 に公式から取得（一覧ページの title は「14店舗」だが本文・一覧の掲載は15店舗）。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
+// 2026-11-27 に公式から取得・2026-12-27 に全店を公式と照合（一覧ページの title は「14店舗」だが本文・一覧の掲載は15店舗）。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const DEE_PILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年11月27日',
+  asOf: '2026年12月27日',
   sourceLabel: 'Dee Pilates公式 スタジオ一覧',
   sourceUrl: 'https://dee-pilates.jp/location/',
   extraLabel: '営業時間（公式の店舗ページ）',
