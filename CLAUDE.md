@@ -2044,3 +2044,11 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 訂正: zen place 江坂はグレード01（月4回 10,450円）・同じビルの4階へ移転（shin-osaka・esaka・suita・aggregate・official-stores）／DEP 高松はエリアB（17,000・32,000・54,600円）／本町の STABE・ヴィオラ・SHIN／代々木 exeed／札幌 BodySoul・LATECO・スター。
 - 🔁 期限つきの値: zen の初回体験 12/28 まで（yoyogi・sapporo・brands・fuchu）、Ua・MIKOTO 12/30 まで、Pilates Bodywork 12/31 まで（kitahama）、CLUB PILATES 府中 12月入会限定（fuchu）、K の施設維持費 東京23区は 2027年2月度から 1,210円（yoyogi）。
 - 公式 403 で未確認: studio COLERE（honmachi の2店）。
+
+## 2026-12-26 16:00 遅れ挽回① エリア11頁の公式照合（src 67eb2276／deploy 5821250467）
+- 料金の答え＋早見表（`id="quick-table"`）を h1 直下に新設: matsumoto・makuharihongo・hankyu-itami・atami・kugayama・kamakura・hiroshima・kakuozan・sagami-ono・ibusuki。marunouchi は既存の早見表に the SILK の行を追加。
+- テンプレ4頁（matsumoto・makuharihongo・hankyu-itami・atami）の「料金相場【業界一般の目安】」は出典が無いので掲載店の公式料金に置き換えた。同じ文を使うほかのテンプレ頁には残っている。
+- 所在地の訂正: 指宿の warabi pilates は鹿児島市（下荒田・笹貫駅前）で指宿市内に店は無い／広島 juncus は上幟町の1か所。
+- ⚠️ `trial` は「無料」だけでなく「0円」も体験無料として数えられる（熱海 SOLIC の「カウンセリング0円」で体験無料100%と出た→「無償の…」と書いて回避）。
+- 🔁 期限つき: zen の初回体験 12/28 まで（kamakura・hiroshima・marunouchi）、the SILK 八重洲の年末年始休み 1/3 まで（marunouchi）、Nag 星が丘の土日の営業時間は 2027/1/3 から 19:00 まで（kakuozan）、ルキナ熱海の休業 1/12〜14（atami）、BREST 相模大野のモニター体験500円は先着20名、REVEARTH の体験0円・スターの550円はキャンペーン（hankyu-itami）。
+- 未確認: ELEMENT 久我山（公式の店舗一覧に無い）・Flow 鹿児島（公式不明）・PILATES STUDIO MJ と POLARIS（公式本文を読めず）・ルキナ熱海の会費（2025/10改訂資料のまま）。
