@@ -175,8 +175,8 @@ const studios = [
   {
     name: 'PILATES YOGA &a 北参道',
     image: '/images/studios/pilates-and-a-yoga.webp',
-    price: '1回 5,500円〜',
-    trial: '体験レッスン 5,500円（回数券購入時）',
+    price: '1回券 12,000円／4回券 40,800円（税込）',
+    trial: '体験レッスン 12,000円（税込・体験当日に回数券を購入すると5,500円・公式・2026年12月26日確認）',
     features: ['北参道駅徒歩1分', '国家資格保持者', '完全予約制', 'パーソナル'],
     description: '完全予約制のプライベートピラティス・ヨガスタジオです。北参道駅から徒歩1分です。理学療法士・柔道整復師・鍼灸師など医療系国家資格を持つトレーナーが多数在籍しています。丁寧なカウンセリングと的確な身体評価に基づくオーダーメイドプログラムです。',
     access: '東京メトロ副都心線「北参道駅」2番出口 徒歩1分 / JR「原宿駅」徒歩12分',
@@ -184,7 +184,7 @@ const studios = [
     popularPlan: {
       name: 'パーソナルレッスン回数券',
       description: '完全予約制のプライベートピラティス・ヨガレッスンです。',
-      price: '詳細は公式サイトでご確認ください',
+      price: '4回券 40,800円（税込・有効期限2ヶ月）',
     },
     options: [
       '体験当日入会で入会金無料',
@@ -291,7 +291,7 @@ export default function HarajukuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス原宿おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -389,11 +389,11 @@ export default function HarajukuPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 5,500円〜7,700円</td>
+                    <td className="px-4 py-3">1回 5,500円〜12,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜5,500円</td>
+                    <td className="px-4 py-3">0円〜12,000円（2026年12月26日に公式サイトで体験料を確認できた掲載店の金額。12,000円の&amp;a 北参道は体験当日の回数券購入で5,500円）</td>
                   </tr>
                 </tbody>
               </table>
@@ -581,7 +581,7 @@ export default function HarajukuPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>&#8226; Sky Pilates Tokyo（5,500円〜/回）</li>
-                  <li>&#8226; PILATES YOGA &amp;a（5,500円〜/回）</li>
+                  <li>&#8226; PILATES YOGA &amp;a（1回券 12,000円）</li>
                   <li>&#8226; Pilates salon CROWN（7,700円/回）</li>
                 </ul>
               </div>
@@ -690,7 +690,7 @@ export default function HarajukuPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜5,500円です。<br />
+              初回限定の体験レッスンは0円〜12,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

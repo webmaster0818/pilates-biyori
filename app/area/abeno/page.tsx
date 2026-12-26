@@ -87,7 +87,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '月4回 8,800円〜',
-    trial: '体験レッスンあり',
+    trial: '体験会 0円（公式・2026年12月26日確認）',
     features: ['女性専用', '天王寺駅徒歩3分', 'LAVA運営', 'リーズナブル'],
     description: 'ホットヨガ大手LAVAが運営する女性専用マシンピラティススタジオです。JR天王寺駅から徒歩3分、アベノセンタービル4Fです。大画面映像を見ながらリフォーマーでトレーニングです。',
     access: 'JR「天王寺駅」中央改札口 徒歩3分 / 大阪メトロ「天王寺駅」14番出口 徒歩1分',
@@ -118,7 +118,7 @@ const studios = [
     name: 'PILATES & PERSONAL GYM LAULE\'A',
     image: '/images/studios/laulea-tennoji.webp',
     price: 'チケット制（公式サイト）',
-    trial: '体験レッスンあり',
+    trial: '体験 90分 4,400円〜5,500円（パーソナル・トレーナーにより異なる・公式・2026年12月26日確認）',
     features: ['阿倍野駅徒歩10秒', 'パーソナル', '少人数制', 'ジム併設'],
     description: '阿倍野駅から徒歩10秒、天王寺駅から徒歩5分です。ピラティスとパーソナルトレーニングの両方が受けられるスタジオです。完全オーダーメイドのパーソナルレッスンと最大4名の少人数制グループレッスンを提供しています。',
     access: '大阪メトロ谷町線「阿倍野駅」徒歩10秒 / 大阪メトロ御堂筋線「天王寺駅」徒歩5分',
@@ -211,7 +211,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'スタジオバランスは無料体験があります。Rintosullはキャンペーン時無料です。zen placeはグループ体験1,000円です。ピラティスKは体験0円です（公式・2026年12月22日確認）。',
+    answer: 'スタジオバランスは無料体験があります。ピラティスKの体験レッスンとRintosullの体験会は0円です。zen placeはマットグループの体験が1,000円です（いずれも公式・2026年12月26日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -234,7 +234,7 @@ export default function AbenoPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス阿倍野おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -336,7 +336,7 @@ export default function AbenoPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜2,000円</td>
+                    <td className="px-4 py-3">0円〜5,500円（2026年12月26日に公式サイトで体験料を確認できた掲載店の金額）</td>
                   </tr>
                 </tbody>
               </table>
@@ -558,7 +558,7 @@ export default function AbenoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、pilates K 天王寺店が「体験レッスン 0円」、zen place pilates 天王寺スタジオが「グループ体験 1,000円」、スタジオバランス あべの店が「無料体験あり」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、pilates K 天王寺店が「体験レッスン 0円」、zen place pilates 天王寺スタジオが「グループ体験 1,000円」、Rintosull天王寺店が「体験会 0円」、LAULE&apos;Aが「体験 90分 4,400円〜5,500円」、スタジオバランス あべの店が「無料体験あり」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -628,7 +628,7 @@ export default function AbenoPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              初回限定の体験レッスンは0円〜5,500円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

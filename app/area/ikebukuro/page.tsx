@@ -346,7 +346,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILK・CLUB PILATES・Dr.ピラティスは無料体験があります。zen placeはグループ体験1,000円です。ピラティスKは体験0円です（公式・2026年12月22日確認）。',
+    answer: 'ピラティスK・the SILK・CLUB PILATES・Dr.ピラティス・24/7ピラティス・LaLa Pilates・Lastyleは体験0円です。有料の体験は、zen placeのマットグループが1,000円、BDC PILATESのグループがキャンペーン価格の1,100円、Celestiaが30分3,000円です（いずれも公式・2026年12月26日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -369,7 +369,7 @@ export default function IkebukuroPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス池袋おすすめ11選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -761,7 +761,7 @@ export default function IkebukuroPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスンは無料〜2,000円です。<br />
+              初回限定の体験レッスンは0円〜3,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

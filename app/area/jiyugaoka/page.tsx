@@ -14,7 +14,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/jiyugaoka/' },
-  title: '自由が丘のピラティス7社を比較｜無料体験2社・月額最安10,450円〜',
+  title: '自由が丘のピラティス7社を比較｜無料体験4社・月額最安10,450円〜',
   description: '自由が丘エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,自由が丘,東京,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -290,7 +290,7 @@ export default function JiyugaokaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス自由が丘おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -612,7 +612,7 @@ export default function JiyugaokaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKとDr.ピラティスは無料体験を実施しています。zen placeは1,000円、ピラティスミラーは0円で体験可能です。
+                  the SILK・Dr.ピラティス・ピラティスミラー・LaLa Pilatesは体験0円です。zen placeのマットグループは1,000円、パーソナルジム＆ピラティスLeaは3,400円（当日にコースへ入会すると無料）で体験できます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

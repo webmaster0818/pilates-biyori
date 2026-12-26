@@ -132,7 +132,7 @@ export default function YotsuyaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス四ツ谷おすすめ3選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -162,7 +162,7 @@ export default function YotsuyaPage() {
               本ページでは、四ツ谷エリアから通えるおすすめのピラティススタジオ3選をまとめました。
             </p>
             <p className="text-warm-700 leading-relaxed mb-8 bg-warm-50 border border-warm-200 rounded p-4 text-sm">
-              ※掲載の2店はどちらも四ツ谷駅・四谷三丁目駅の周辺にある店舗ではありません（zen place pilates 飯田橋スタジオは飯田橋駅、ピラティスK 新宿店は新宿エリア）。四ツ谷から電車で通える近隣の店舗として紹介しています。
+              ※掲載3店のうち四ツ谷駅の近くにあるのはDee Pilates 四ツ谷店（徒歩3分）です。zen place pilates 飯田橋スタジオは飯田橋駅、ピラティスK 新宿店は新宿エリアにあり、四ツ谷から電車で通える近隣の店舗として紹介しています。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -199,7 +199,7 @@ export default function YotsuyaPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
               四ツ谷エリアのおすすめピラティススタジオ3選
             </h2>
-            <p className="text-warm-600 text-sm text-center mb-8">※掲載の2店はどちらも四ツ谷駅・四谷三丁目駅の周辺にある店舗ではありません（zen place pilates 飯田橋スタジオは飯田橋駅、ピラティスK 新宿店は新宿エリア）。四ツ谷から電車で通える近隣の店舗として紹介しています。</p>
+            <p className="text-warm-600 text-sm text-center mb-8">※掲載3店のうち四ツ谷駅の近くにあるのはDee Pilates 四ツ谷店（徒歩3分）です。zen place pilates 飯田橋スタジオは飯田橋駅、ピラティスK 新宿店は新宿エリアにあり、四ツ谷から電車で通える近隣の店舗として紹介しています。</p>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
                 <StudioCard key={index} studio={studio} index={index} />
@@ -234,13 +234,13 @@ export default function YotsuyaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜2,000円</td>
+                    <td className="px-4 py-3">0円〜1,000円（2026年12月26日に公式サイトで体験料を確認できた掲載店の金額）</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              上の表は掲載2店（zen place pilates 飯田橋スタジオ・ピラティスK 新宿店）の料金から作っています。どちらも四ツ谷駅周辺の店舗ではないため、近隣の新宿・飯田橋エリアのページもあわせて比較してみてください。
+              上の表のうちグループレッスンとパーソナルレッスンは、zen place pilates 飯田橋スタジオとピラティスK 新宿店の料金から作っています。どちらも四ツ谷駅周辺の店舗ではないため、近隣の新宿・飯田橋エリアのページもあわせて比較してみてください。
             </p>
           </div>
         </section>
@@ -255,7 +255,7 @@ export default function YotsuyaPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">四ツ谷からの乗り換えと出口を事前確認</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  掲載の2店は四ツ谷駅周辺ではなく、飯田橋駅（南北線で2駅）と新宿エリア（丸ノ内線）にあります。初回訪問時は余裕を持って10分前に到着できるよう、乗り換えと出口を事前にご確認ください。
+                  Dee Pilates 四ツ谷店は四ツ谷駅から徒歩3分です。ほかの2店は飯田橋駅（南北線で2駅）と新宿エリア（丸ノ内線）にあります。初回訪問時は余裕を持って10分前に到着できるよう、乗り換えと出口を事前にご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -454,7 +454,7 @@ export default function YotsuyaPage() {
               今回は四ツ谷エリアのおすすめピラティススタジオについてご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              四ツ谷はJR中央線・丸ノ内線・南北線が利用でき、新宿・飯田橋方面にも好アクセスです。当サイトの掲載店は四ツ谷駅周辺にはなく、飯田橋駅・新宿エリアの2店を紹介しています。
+              四ツ谷はJR中央線・丸ノ内線・南北線が利用でき、新宿・飯田橋方面にも好アクセスです。本ページでは、四ツ谷駅から徒歩3分のDee Pilates 四ツ谷店と、飯田橋駅・新宿エリアの2店を紹介しています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               本ページの情報を、スタジオ選びにお役立てください。
@@ -472,7 +472,7 @@ export default function YotsuyaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン1,000円〜です。<br />
+              初回限定の体験レッスンは0円〜1,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
     price: '1回2,750円〜（通い放題プランあり）',
-    trial: '体験レッスンあり',
+    trial: '体験トレーニング 3,300円（体験当日に入会すると体験料なし・公式・2026年12月26日確認）',
     features: ['通い放題マンツーマン', 'マシンピラティス', '大塚駅徒歩4分', 'ウェアタオル無料'],
     description: '通い放題型のマンツーマンマシンピラティススタジオです。大塚駅から徒歩4分の好立地です。1回あたり2,750円からという業界屈指のコストパフォーマンスで、パーソナルレッスンが受け放題です。ウェア・タオル・ドリンク・プロテインが全て無料なので、手ぶらで通えるのも魅力です。',
     access: '大塚駅から徒歩4分',
@@ -58,7 +58,7 @@ const studios = [
     name: 'パーソナルマシンピラティスYUZU 大塚店',
     image: '/images/studios/yuzu-pilates.webp',
     price: 'パーソナルレッスン（要問い合わせ）',
-    trial: '体験レッスンあり',
+    trial: '体験レッスン 500円（税込・公式・2026年12月26日確認）',
     features: ['パーソナル専門', '女性インストラクター', 'キッズスペース完備', 'マシンピラティス'],
     description: 'パーソナル専門のマシンピラティススタジオです。女性インストラクターが一人ひとりの目標に合わせた丁寧な指導を提供しています。キッズスペース完備で、小さなお子様連れのママも安心して通えるのが大きな特徴です。産後ケアや姿勢改善を目的とした方に特に人気です。',
     access: '大塚駅から徒歩圏内',
@@ -92,7 +92,7 @@ const studios = [
     price: '月4回 13,420円',
     trial: '体験レッスン 0円（公式・2026年12月22日確認）',
     features: ['女性専用', 'マシンピラティス', '池袋駅（大塚から1駅）', '音楽×マシン'],
-    description: '大塚から山手線で1駅の池袋にある女性専用マシンピラティススタジオです。音楽に合わせた独自のグループマシンピラティスレッスンが人気です。月4回13,420円からとリーズナブルな料金設定で、体験レッスンは2,000円で受けられます。',
+    description: '大塚から山手線で1駅の池袋にある女性専用マシンピラティススタジオです。音楽に合わせた独自のグループマシンピラティスレッスンが人気です。月4回13,420円からとリーズナブルな料金設定で、体験レッスンは0円です。',
     access: '池袋駅（大塚からJR山手線で1駅・約2分）',
     address: '東京都豊島区西池袋エリア',
     popularPlan: {
@@ -161,7 +161,7 @@ const faqs = [
   },
   {
     question: '大塚エリアのピラティススタジオの料金相場は？',
-    answer: '大塚エリアのピラティススタジオの料金は、ELEMENT大塚店の1回2,750円〜（通い放題）からzen place pilatesの月4回10,450円〜、ピラティスKの月4回13,420円まで幅があります。体験レッスンは1,000円〜2,000円程度が一般的です。',
+    answer: '大塚エリアのピラティススタジオの料金は、ELEMENT大塚店の1回2,750円〜（通い放題）からzen place pilatesの月4回10,450円〜、ピラティスKの月4回13,420円まで幅があります。体験レッスンは、ピラティスKが0円、YUZUが500円、zen placeのマットグループが1,000円、ELEMENTが3,300円です（公式・2026年12月26日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -204,7 +204,7 @@ export default function OtsukaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス大塚おすすめ4選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -309,7 +309,7 @@ export default function OtsukaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜2,000円</td>
+                    <td className="px-4 py-3">0円〜3,300円（2026年12月26日に公式サイトで体験料を確認できた掲載店の金額）</td>
                   </tr>
                 </tbody>
               </table>
@@ -602,7 +602,7 @@ export default function OtsukaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン1,000円〜2,000円です。<br />
+              初回限定の体験レッスンは0円〜3,300円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

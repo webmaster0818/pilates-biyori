@@ -122,7 +122,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '1回 6,250円〜',
-    trial: '体験レッスンあり',
+    trial: '初回体験レッスン 4,500円（税込・公式・2026年12月26日確認）',
     features: ['パーソナル専門', 'マシンピラティス', '高田馬場駅近', '完全個室'],
     description: '全国展開のパーソナルマシンピラティス専門スタジオです。高田馬場駅から徒歩圏内です。月謝制で1レッスン6,250円〜とパーソナルとしてはリーズナブルな価格設定です。完全プライベート空間でオーダーメイドのプログラムを提供しています。一人ひとりの目標や身体の状態に合わせた指導が魅力です。',
     access: 'JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内',
@@ -153,7 +153,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
     price: '月4回 22,000円〜',
-    trial: '体験レッスンあり',
+    trial: '体験トレーニング 3,300円（体験当日に入会すると体験料なし・公式・2026年12月26日確認）',
     features: ['パーソナル', '30分レッスン', '手ぶらで参加可能', '高田馬場駅近'],
     description: '30分の短時間集中パーソナルピラティス＆トレーニングスタジオです。高田馬場駅から徒歩圏内です。ウェア・タオル・シューズ無料レンタルで手ぶら通い可能です。ピラティスと筋トレを組み合わせたオリジナルメニューで効率的にボディメイクを目指せます。忙しい方にもおすすめです。',
     access: 'JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内',
@@ -283,7 +283,7 @@ const faqs = [
   },
   {
     question: '高田馬場エリアの料金相場は？',
-    answer: 'グループレッスン月4回で8,800円〜15,400円程度が相場です。パーソナルはSTUDIO IVYの1回6,250円〜などです。chocoZAPなら月額3,278円でセルフ利用も可能です。体験は無料〜2,000円のスタジオが中心です。',
+    answer: 'グループレッスン月4回で8,800円〜15,400円程度が相場です。パーソナルはSTUDIO IVYの1回6,250円〜などです。chocoZAPなら月額3,278円でセルフ利用も可能です。体験レッスンは、the SILKとピラティスKが0円、zen placeのマットグループが1,000円、ELEMENTが3,300円、STUDIO IVYが4,500円です（公式・2026年12月26日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -329,7 +329,7 @@ export default function TakadanobabaPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス高田馬場おすすめ8選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -417,7 +417,7 @@ export default function TakadanobabaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜2,000円</td>
+                    <td className="px-4 py-3">0円〜4,500円（2026年12月26日に公式サイトで体験料を確認できた掲載店の金額）</td>
                   </tr>
                 </tbody>
               </table>
@@ -718,7 +718,7 @@ export default function TakadanobabaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜2,000円です。<br />
+              初回限定の体験レッスンは0円〜4,500円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

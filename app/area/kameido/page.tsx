@@ -149,7 +149,7 @@ const studios = [
     name: 'ピラティス＆うごくスタジオ health fit',
     image: '/images/studios/healthfit-kameido.webp',
     price: '1回 2,200円〜',
-    trial: '体験レッスンあり',
+    trial: 'トライアルレッスン グループ 2,200円／パーソナル 4,400円（税込・公式・2026年12月26日確認）',
     features: ['地域密着型', '少人数制', 'ヨガ&ピラティス', 'アットホーム'],
     description: '亀戸駅近くの地域密着型ピラティス＆ヨガスタジオです。姿勢改善ピラティスとヨガ、体力づくりのプログラムを提供しています。少人数制でアットホームな雰囲気の中、きめ細やかな指導が受けられます。',
     access: 'JR総武線「亀戸駅」周辺',
@@ -235,7 +235,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILK 亀戸店は手ぶらで無料体験可能です。ウェア・タオルの無料貸出もあるので、仕事帰りでもそのまま体験できます。zen place pilates 錦糸町はグループ体験1,000円、ピラティスKオリナス錦糸町は体験0円で試せます。',
+    answer: 'the SILK 亀戸店は手ぶらで無料体験可能です。ウェア・タオルの無料貸出もあるので、仕事帰りでもそのまま体験できます。zen place pilates 錦糸町はグループ体験1,000円、ピラティスKオリナス錦糸町とPilates Mee亀戸店は体験0円、health fitはグループ2,200円・パーソナル4,400円です（いずれも公式・2026年12月26日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -259,7 +259,7 @@ export default function KameidoPage() {
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-400 text-xs mb-2">
-              更新日 @2026年12月01日
+              更新日 @2026年12月26日
             </p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス亀戸おすすめ6選
@@ -379,7 +379,7 @@ export default function KameidoPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜2,000円</td>
+                    <td className="px-4 py-3">0円〜4,400円（2026年12月26日に公式サイトで体験料を確認できた掲載店の金額）</td>
                   </tr>
                 </tbody>
               </table>
@@ -751,7 +751,7 @@ export default function KameidoPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜2,000円です。
+              初回限定の体験レッスンは0円〜4,400円です。
               <br />
               まずは体験レッスンへの参加をおすすめします。
             </p>

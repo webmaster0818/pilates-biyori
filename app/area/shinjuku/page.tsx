@@ -88,7 +88,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '通い放題プランあり',
-    trial: '体験レッスンあり',
+    trial: '体験会 0円（公式・2026年12月26日確認）',
     features: ['女性専用マシンピラティス', 'LAVA系列', '通い放題', 'ホットヨガ併設'],
     description: 'ホットヨガスタジオLAVA系列の女性専用マシンピラティススタジオです。新宿西口駅前の好立地で、マシンピラティスとホットヨガの両方を楽しめます。通い放題プランが人気で、コストを抑えながらしっかりと身体を鍛えられます。ピラティスとヨガを組み合わせたプログラムで、より効果的なボディメイクが可能です。',
     access: '大江戸線「新宿西口駅」徒歩すぐ / JR「新宿駅」西口 徒歩5分',
@@ -120,7 +120,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '月2回 15,000円〜',
-    trial: '体験レッスンあり',
+    trial: '初回体験レッスン 4,500円（税込・公式の料金ページの通常料金・2026年12月26日確認）',
     features: ['完全個室パーソナル', 'オーダーメイドプログラム', '男性利用可', 'プライベート空間'],
     description: '完全個室のパーソナルピラティススタジオです。一人ひとりの身体の状態や目標に合わせたオーダーメイドプログラムを提供しています。月2回15,000円からスタートでき、パーソナルレッスンとしてはリーズナブルです。プライベートな空間で集中してトレーニングできるので、人目が気になる方にもおすすめです。',
     access: 'JR「新宿駅」徒歩圏内',
@@ -333,7 +333,7 @@ const faqs = [
   },
   {
     question: '新宿のピラティススタジオの料金相場は？',
-    answer: '新宿エリアのピラティススタジオの料金相場は、グループレッスン月4回で9,680円〜15,000円程度です。パーソナルレッスンはSTUDIO IVYの月2回15,000円からELEMENTの月4回22,000円など、スタジオにより異なります。体験レッスンは無料〜2,000円程度なので、まずは体験で試してみるのがおすすめです。',
+    answer: '新宿エリアのピラティススタジオの料金相場は、グループレッスン月4回で9,680円〜15,000円程度です。パーソナルレッスンはSTUDIO IVYの月2回15,000円からELEMENTの月4回22,000円など、スタジオにより異なります。体験レッスンは、ピラティスK・Rintosull・Dr.ピラティス・the SILK・Dee Pilatesが0円、zen placeのマットグループが1,000円、STUDIO IVYが通常4,500円です（公式・2026年12月26日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -380,7 +380,7 @@ export default function ShinjukuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス新宿おすすめ11選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -808,7 +808,7 @@ export default function ShinjukuPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜2,000円です。<br />
+              初回限定の体験レッスンは0円〜4,500円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
