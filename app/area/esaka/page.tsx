@@ -28,22 +28,22 @@ const studios = [
     name: 'zen place pilates 江坂',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
-    price: '月4回 9,625円〜',
-    trial: '体験レッスン 1,000円（マットグループの初回体験キャンペーン・通常2,200円〜）',
+    price: '月4回 10,450円〜',
+    trial: '体験レッスン 1,000円（マットグループの初回体験キャンペーン・通常3,300円〜）',
     features: ['マシン完備', '男性利用可', '江坂駅徒歩1分', '全国他店利用可'],
-    description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。御堂筋線江坂駅から徒歩1分の好立地です。マットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
+    description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。御堂筋線江坂駅から徒歩1分で、2026年12月に同じビルの4階へ拡張移転しました。マットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
     access: '御堂筋線「江坂駅」徒歩1分',
-    address: '大阪府吹田市豊津町9-44 ハートランド江坂 5F',
+    address: '大阪府吹田市豊津町9-44 ハートランド江坂 4F',
     popularPlan: {
       name: 'マットグループ月4回',
       description: 'マットピラティスのグループレッスンです。全国のzen placeスタジオで他店利用可能です。',
-      price: '月4回 9,625円（税込）',
+      price: '月4回 10,450円（税込）',
     },
     options: [
-      'マットグループフリー（月額14,960円）',
+      'マットグループフリー（月額16,940円）',
       'リフォーマーグループ月4回（月額15,400円）',
-      'プライベート月4回（月額33,880円〜）',
-      '入会金 22,000円（体験当日入会で無料）',
+      'プライベート月4回（月額38,280円〜）',
+      '入会金 33,000円（体験当日入会で無料）',
     ],
     userProfile: {
       ageRange: '30代〜50代が中心',
@@ -324,7 +324,7 @@ export default function EsakaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス江坂おすすめ8選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -529,11 +529,11 @@ export default function EsakaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額1万円以下で通えるリーズナブルなスタジオです。
+                  月4回 11,000円以下で通えるスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li>
-                  <li className="text-warm-700">• zen place pilates（月4回 9,625円〜）</li>
+                  <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
                   <li className="text-warm-700">• ピラティスアクス（月4回 9,680円〜）</li>
                 </ul>
               </div>
@@ -595,14 +595,14 @@ export default function EsakaPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• Rintosull（8,800円〜）</li>
-                  <li>• zen place（9,625円〜）</li>
+                  <li>• zen place（10,450円〜）</li>
                   <li>• ピラティスアクス（9,680円〜）</li>
                 </ul>
               </div>

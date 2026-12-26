@@ -29,7 +29,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
     price: '月4回 22,000円〜（税込）',
-    trial: '体験トレーニング 3,300円（当日入会で無料）',
+    trial: '体験トレーニング 3,300円（当日入会なら体験料なし）',
     features: ['マンツーマン', '1回30分', 'ウェイトトレーニング併用', '月1回カウンセリング', '女性トレーナー在籍日あり', '男女利用可'],
     description:
       'パーソナルマシンピラティスとウェイトトレーニングを組み合わせ、一人ひとりの目的に合わせたプログラムを提供するマンツーマン専門店です。姿勢改善や身体の使い方の改善といったコンディショニングにも対応しています。月1回のカウンセリングで目標設定と進捗を確認しながら継続できる仕組みがあり、女性トレーナーが在籍する曜日もあるため、初心者でも通いやすい環境です。1回30分のレッスンが中心で、月額制の通い放題プランにも対応しています。ウェア・靴・タオル・プロテイン・ドリンク・アメニティがすべて無料レンタルで手ぶらで通えます。JR「代々木駅」から徒歩5分、男女ともに利用できます。',
@@ -84,7 +84,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 10:00〜22:00 / 土日祝 9:00〜18:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', 'ラダーバレル', 'マット', 'ロッカー'],
     },
@@ -126,7 +126,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
-    trial: '体験レッスン 0円（公式の店舗ページ・2026年11月13日確認）',
+    trial: '体験レッスン 0円（公式の店舗ページ・2026年12月26日確認）',
     features: ['女性専用', '新宿三丁目駅徒歩1分', '部位別プログラム', 'マシン専門'],
     description: '女性専用マシンピラティス専門スタジオです。新宿三丁目駅から徒歩1分です。音楽に合わせた楽しいレッスンと部位別ボディメイクプログラムが充実しています。強度や目的に合わせて選べるクラスが豊富です。',
     access: '東京メトロ「新宿三丁目駅」徒歩1分 / 「新宿駅」徒歩6分（公式表記）',
@@ -157,7 +157,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5912521&p_id=6687&pc_id=19098&pl_id=85402',
     image: '/images/studios/mapila-shinjuku.webp',
     price: '月額 8,800円〜',
-    trial: '体験レッスンあり',
+    trial: '体験レッスン 0円',
     features: ['新宿三丁目駅直結', '月額8,800円〜', 'ホットヨガ併設', '手ぶらで体験可能'],
     description: 'マシンピラティスとホットヨガを併設したスタジオです。新宿三丁目駅E6出口直結という抜群のアクセスです。月額8,800円〜と代々木・新宿エリアでは最安クラスの料金設定です。体験はウェア・タオル・靴下付きで手ぶらで参加可能です。',
     access: '東京メトロ「新宿三丁目駅」E6出口直結 / JR「新宿駅」東南口 徒歩5分',
@@ -218,22 +218,22 @@ const studios = [
   {
     name: 'exeed Pilates studio 新宿・代々木店',
     image: '/images/studios/exeed-pilates-yoyogi.webp',
-    price: 'パーソナル 月8回 52,800円〜',
-    trial: '体験レッスンあり',
+    price: 'パーソナル 月2回 16,500円／月4回 32,000円（税込・50分）',
+    trial: '体験レッスン 0円（「今だけ体験料無料」・通常 5,500円）',
     features: ['完全個室', '代々木駅徒歩4分', '理学療法士監修', '23時まで営業'],
     description: '完全個室のマシンピラティス専門パーソナルスタジオです。代々木駅から徒歩4分、南新宿駅から徒歩2分です。理学療法士が監修した安心のプログラムです。ピラティスとパーソナルトレーニングの両方に対応しています。朝8時から夜23時まで営業しています。',
     access: 'JR「代々木駅」北口 徒歩4分 / 小田急線「南新宿駅」徒歩2分 / JR「新宿駅」南口 徒歩5分',
     address: '東京都渋谷区代々木2-26-2 第2桑野ビル3-C',
     popularPlan: {
-      name: 'パーソナル月8回プラン',
-      description: '完全個室でのマンツーマンマシンピラティス月8回です。',
-      price: '月8回 52,800円〜（税込・1回あたり約6,600円）',
+      name: 'パーソナル月4回プラン',
+      description: '完全個室でのマンツーマンマシンピラティス（1回50分）を月4回受けるプランです。最低利用期間は3ヶ月です。',
+      price: '月4回 32,000円（税込・1回あたり 8,000円）',
     },
     options: [
-      '月4回プランあり',
-      '月8回プラン（52,800円〜）',
-      'ピラティス＋パーソナルトレーニング対応',
-      '体験レッスンあり',
+      '月2回 16,500円／月3回 24,300円（最低3ヶ月）',
+      '都度払い 1回 8,800円',
+      '4回券 32,800円／8回券 64,800円',
+      '入会金 0円',
     ],
     userProfile: {
       ageRange: '30代〜50代が中心',
@@ -241,7 +241,7 @@ const studios = [
     },
     basicInfo: {
       hours: '8:00〜23:00',
-      closed: '月曜日',
+      closed: '公式サイトに記載なし',
       facilities: ['リフォーマー', '完全個室', '更衣室'],
     },
   },
@@ -289,7 +289,7 @@ const faqs = [
   },
   {
     question: '代々木のピラティスの料金相場は？',
-    answer: 'グループレッスンは月4回で8,800円〜15,070円程度です。Mapilaが月額8,800円〜で最安、zen placeが月4回10,450円〜、ピラティスKが月4回13,420円〜です。パーソナルはexeedが月8回52,800円〜です。',
+    answer: 'グループレッスンは月4回で8,800円〜15,280円程度です。Mapilaが月額8,800円〜で最安、zen placeが月4回10,450円〜、ピラティスKが月4回13,420円〜です。マンツーマンの月4回は ELEMENT 代々木店が22,000円（30分）、exeedが32,000円（50分）です（税込・2026年12月26日に公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -313,7 +313,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILKとRintosullは無料体験があります。zen placeはグループ体験1,000円です。ピラティスK 新宿店は体験0円です（公式の店舗ページ・2026年11月13日確認）。',
+    answer: 'the SILKとRintosullは無料体験があります。zen placeはグループ体験1,000円です。ピラティスK 新宿店と Mapila 新宿店も体験0円、exeed は「今だけ体験料無料」（通常5,500円）です（各公式・2026年12月26日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -336,7 +336,7 @@ export default function YoyogiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               代々木のピラティスおすすめ8選<br className="hidden md:block" />
               代々木駅・南新宿駅・新宿駅南口から通えるスタジオを料金と体験で比較
@@ -358,6 +358,17 @@ export default function YoyogiPage() {
         </section>
         {/* 2026-10-28 自社カニバリ「代々木 ピラティス」: 代々木駅側の主ページはこのページ。代々木上原駅は /area/yoyogi-uehara/ */}
         <section className="bg-white pt-6"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="border border-warm-300 bg-warm-50 px-4 py-3 text-sm text-warm-800 leading-relaxed">🔀 このページはJR・都営大江戸線の<strong>代々木駅</strong>と、隣接する南新宿駅・新宿駅南口から通うスタジオの比較です。代々木駅から徒歩5分以内は、exeed Pilates studio 新宿・代々木店（北口 徒歩4分）、Studio Forward 代々木（北口 徒歩4分）、ELEMENT 代々木店（徒歩5分）の3店です（各カードのアクセス欄の表記）。小田急線・千代田線の<strong>代々木上原駅</strong>で探す方は、駅周辺の9店を比べた<Link href="/area/yoyogi-uehara/" className="underline decoration-warm-400 hover:text-warm-900 font-medium">代々木上原のピラティス比較</Link>をご覧ください（代々木駅とは路線も場所も異なります）。</p></div></section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">代々木のピラティス早見表（料金・体験・駅徒歩分）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed"><p className="font-bold mb-1">料金の答え（税込・2026年12月26日に各公式ページで確認）</p><p>代々木駅から徒歩5分以内の3店はいずれもマンツーマンで、月4回は ELEMENT 代々木店 <strong>22,000円</strong>（1回30分）、exeed Pilates studio 32,000円（1回50分）です。Studio Forward は1回60分 8,800円の都度払いです。</p><p className="mt-2">グループで月4回なら新宿駅側が候補で、Mapila 新宿店 8,800円〜、zen place 新宿南口（マット）10,450円、Rintosull 新宿西口駅前店 10,800円、ピラティスK 新宿店 13,420円、the SILK 新宿店 15,280円です。体験は Mapila・Rintosull・ピラティスK・the SILK が無料です。</p></div><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">料金</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ELEMENT 代々木店</td><td className="px-4 py-3">代々木駅 徒歩5分</td><td className="px-4 py-3">マンツーマン30分</td><td className="px-4 py-3">月4回 22,000円／月8回 40,000円／通い放題 55,000円（入会金 33,000円・体験後の入会で 16,500円）</td><td className="px-4 py-3">3,300円</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">exeed Pilates studio 新宿・代々木店</td><td className="px-4 py-3">代々木駅 徒歩4分・南新宿駅 徒歩2分</td><td className="px-4 py-3">マンツーマン50分・完全個室</td><td className="px-4 py-3">1回 8,800円／月2回 16,500円／月3回 24,300円／月4回 32,000円（月額は最低3ヶ月・入会金 0円）</td><td className="px-4 py-3">0円（「今だけ」の表記・通常 5,500円）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Studio Forward 代々木</td><td className="px-4 py-3">代々木駅 北口 徒歩4分・南新宿駅 徒歩2分</td><td className="px-4 py-3">マンツーマン60分・ペア50分</td><td className="px-4 py-3">1回 8,800円／ペア 1人 4,400円（税表記なし）</td><td className="px-4 py-3">4,400円（ペア 3,300円）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Mapila 新宿店</td><td className="px-4 py-3">新宿三丁目駅 E6出口</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">月4回 8,800円〜（公式の料金表は店舗により 7,700〜8,800円）</td><td className="px-4 py-3">0円</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 新宿南口（グレード01）</td><td className="px-4 py-3">新宿駅 ミライナタワー改札 徒歩3分</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">マット 月4回 10,450円／マシン 月4回 15,400円（別途 設備運営管理費 月550円）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（12月28日までの初回体験）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 新宿西口駅前店</td><td className="px-4 py-3">新宿駅 中央西口 徒歩3分</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月4回 10,800円／ライト・フルタイム 15,800円（別途 運営管理費 月680円）</td><td className="px-4 py-3">無料体験会</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 新宿店</td><td className="px-4 py-3">新宿三丁目駅 C4出口 徒歩1分</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（別途 施設維持費 月825円。2027年2月度会費から東京23区は 1,210円）</td><td className="px-4 py-3">0円</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 新宿店</td><td className="px-4 py-3">新宿西口駅 D5出口 徒歩1分</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円（別途 施設利用料 月700円）</td><td className="px-4 py-3">無料</td></tr>
+        </tbody></table></div><p className="text-warm-500 leading-relaxed mt-3 text-xs">確認した公式ページ: <a href="https://element-gym.com/element-top/pilates/pilates-all/yoyogi/" target="_blank" rel="noopener" className="underline">ELEMENT 代々木店</a>／<a href="https://exeed-pilates.com/" target="_blank" rel="noopener" className="underline">exeed Pilates studio</a>／<a href="https://studioforward.jp/" target="_blank" rel="noopener" className="underline">Studio Forward</a>／<a href="https://pilates-mapila.jp/" target="_blank" rel="noopener" className="underline">Mapila</a>／<a href="https://www.zenplace.co.jp/studios/pilates-shinjuku" target="_blank" rel="noopener" className="underline">zen place 新宿南口</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://rintosull.jp/shop/tokyo/shinjukunishi/" target="_blank" rel="noopener" className="underline">Rintosull</a>／<a href="https://www.pilates-k.jp/" target="_blank" rel="noopener" className="underline">ピラティスK</a>／<a href="https://the-silk.co.jp/studios/tokyo/shinjuku/" target="_blank" rel="noopener" className="underline">the SILK 新宿店</a>。</p></div></section>
 
         <TableOfContents areaName="代々木" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -432,11 +443,11 @@ export default function YoyogiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,000円〜52,800円</td>
+                    <td className="px-4 py-3">8,800円〜15,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 6,600円〜52,800円</td>
+                    <td className="px-4 py-3">月4回 22,000円（ELEMENT・30分）〜32,000円（exeed・50分）／都度 1回 8,800円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -533,7 +544,7 @@ export default function YoyogiPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額1万円以下で通えるスタジオです。
+                  月4回 11,000円以下で通えるスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• Mapila（月額 8,800円〜）</li>
@@ -596,7 +607,7 @@ export default function YoyogiPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   グループレッスンが中心です。
@@ -620,13 +631,15 @@ export default function YoyogiPage() {
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 16,000〜21,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">通い放題</p>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 15,000〜20,000円</h3>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月8回〜通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">
                   毎日通いたい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• Rintosull（15,800円/ライト・フルタイム）</li>
                   <li>• ピラティスK（16,170円/月8回）</li>
+                  <li>• zen place（マットのフリー 16,940円）</li>
                 </ul>
               </div>
             </div>
@@ -655,7 +668,7 @@ export default function YoyogiPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  代々木エリアの料金相場はグループ月4回で8,800円〜15,070円です。入会金やキャンペーンもご確認ください。
+                  代々木エリアの料金相場はグループ月4回で8,800円〜15,280円、マンツーマン月4回で22,000円〜32,000円です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -664,7 +677,7 @@ export default function YoyogiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKとRintosullは無料体験があります。zen placeは1,000円、ピラティスK 新宿店は0円で体験可能です。
+                  the SILKとRintosullは無料体験があります。zen placeは1,000円、ピラティスK 新宿店と Mapila 新宿店は0円で体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

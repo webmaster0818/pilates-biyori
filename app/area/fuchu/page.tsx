@@ -67,7 +67,7 @@ const studios = [
       description: '15種類の器具を使った本格グループレッスンです。4段階のレベル分けで安心です。',
       price: '月4回 13,090円（税表記なし）',
     },
-    options: ['月8回 24,090円', '通い放題 37,290円', '入会金 5,500円（税込）・事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年11月14日確認）'],
+    options: ['月8回 24,090円', '通い放題 37,290円', '入会金 5,500円（税込）・事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年12月26日確認）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['体幹強化', '姿勢改善', 'ボディメイク', 'パフォーマンス向上'],
@@ -123,7 +123,8 @@ const studios = [
       '月2回コース（22,000円）',
       '月4回コース（39,600円）',
       '月8回コース（70,400円）',
-      '料金は公式の料金プランページ（2026年11月17日確認）',
+      '入会金 33,000円（体験当日の入会で0円）・ビジター 1回 13,200円',
+      '料金は公式の料金プランページ（2026年12月26日確認）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
@@ -149,7 +150,7 @@ const faqs = [
   },
   {
     question: '府中のピラティスの料金相場は？',
-    answer: '公式サイトで確認できたグループ月4回は、zen place 府中の9,625円（税込）〜CLUB PILATES 府中店の13,090円（税表記なし）です（2026年11月14日確認）。studio 6senseは月額6,000円通い放題で最もリーズナブルです。パーソナルはSTUDIO Uが月2回22,000円〜です。',
+    answer: '公式サイトで確認できたグループ月4回は、zen place 府中の9,625円（税込）〜CLUB PILATES 府中店の13,090円（税表記なし）です（2026年11月14日確認）。studio 6senseは月額6,000円通い放題で最もリーズナブルです。パーソナルはSTUDIO Uが月2回22,000円・月4回39,600円（1回あたり8,800円〜11,000円）です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -196,7 +197,7 @@ export default function FuchuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス府中おすすめ4選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -218,11 +219,12 @@ export default function FuchuPage() {
         </section>
 
         <AreaQuickAnswer areaName="府中" rows={[
-          { label: '料金', text: 'クラブピラティス（CLUB PILATES）府中店の料金は、月4回 13,090円／月8回 24,090円／通い放題 37,290円です（公式の店舗ページ・税表記なし）。入会金 5,500円（税込）と事務手数料 2,200円（税込）が別途かかります。11月入会限定で、体験当日の入会なら入会金0円・月会費2ヶ月20%OFF（プランで割引内容が異なる・6ヶ月の契約必須期間あり）です。' },
+          { label: '料金', text: 'クラブピラティス（CLUB PILATES）府中店の料金は、月4回 13,090円／月8回 24,090円／通い放題 37,290円です（公式の店舗ページ・税表記なし）。入会金 5,500円（税込）と事務手数料 2,200円（税込）が別途かかります。12月入会限定で、体験当日の入会なら入会金0円です（レッスン開始月から6ヶ月の契約必須期間あり）。' },
           { label: '体験', text: 'CLUB PILATES 府中店は30分の体験レッスンが無料です。zen place pilates 府中はマットグループ1,000円・マシングループ3,000円（2026年12月1日〜28日に体験した方が対象の初回体験キャンペーン）です。' },
           { label: '場所', text: 'CLUB PILATES 府中店は府中市宮町2-16-7 NSビル1F（京王線府中駅 徒歩4分）、zen place pilates 府中は宮町2-15-13 第15三ツ木ビル 9F（府中駅南口 徒歩4分）です。' },
-          { label: '月4回', text: 'zen place 府中（グレード02）のマットグループ月4回は9,625円（税込・別途設備運営管理費 月550円）で、CLUB PILATES の月4回より安い料金です。' },
-        ]} note={<>値は各スタジオの公式サイトの表記です（2026年11月14日確認）。出典: <a href="https://clubpilates.co.jp/studio/fuchu/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 府中店（公式）</a>・<a href="https://www.zenplace.co.jp/studios/pilates-fuchu" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 府中（公式）</a>。キャンペーンは期間限定のため、申し込む前に公式サイトでご確認ください。</>} />
+          { label: '月4回', text: 'zen place 府中（グレード02）のマットグループ月4回は9,625円（税込・別途設備運営管理費 月550円）で、CLUB PILATES の月4回より安い料金です。マットだけなら studio 6sense が月額6,000円で通い放題です。' },
+          { label: '個人指導', text: 'マンツーマンは女性専用の PERSONAL TRAINING STUDIO U 府中（府中駅 徒歩3分）で、月2回 22,000円／月4回 39,600円／月8回 70,400円（1回あたり 8,800円〜11,000円・税込）、体験は50分 5,500円です。入会金 33,000円は体験当日の入会で0円になります。' },
+        ]} note={<>値は各スタジオの公式サイトの表記です（2026年12月26日確認）。出典: <a href="https://clubpilates.co.jp/studio/fuchu/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 府中店（公式）</a>・<a href="https://www.zenplace.co.jp/studios/pilates-fuchu" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 府中（公式）</a>・<a href="https://studio6sense-pilates.com/class/" target="_blank" rel="noopener noreferrer" className="underline">studio 6sense（公式）</a>・<a href="https://p-studio-u-fuchu.com/price/" target="_blank" rel="noopener noreferrer" className="underline">STUDIO U 府中（公式）</a>。キャンペーンは期間限定のため、申し込む前に公式サイトでご確認ください。</>} />
 
         <TableOfContents areaName="府中" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -297,15 +299,15 @@ export default function FuchuPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">6,000円〜22,000円</td>
+                    <td className="px-4 py-3">9,625円（zen place・マット）〜13,090円（CLUB PILATES）／通い放題 6,000円（studio 6sense・マット）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 39,600円〜</td>
+                    <td className="px-4 py-3">1回あたり 8,800円〜11,000円（STUDIO U・月2回 22,000円〜月8回 70,400円）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円（グループ。zen place のマシングループ体験 3,000円を含む）</td>
+                    <td className="px-4 py-3">無料〜3,000円（グループ。zen place のマシングループ体験 3,000円を含む）／パーソナル 5,500円（STUDIO U）</td>
                   </tr>
                 </tbody>
               </table>
@@ -465,6 +467,7 @@ export default function FuchuPage() {
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• studio 6sense（6,000円/通い放題）</li>
                   <li>• zen place（9,625円〜/月4回）</li>
                 </ul>
               </div>
@@ -480,12 +483,13 @@ export default function FuchuPage() {
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 16,000〜29,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">通い放題</p>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 24,000円〜</h3>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月8回〜通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">
                   毎日通いたい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• CLUB PILATES（月8回 24,090円）</li>
                   <li>• CLUB PILATES（通い放題 37,290円）</li>
                 </ul>
               </div>

@@ -24,19 +24,19 @@ const studios = [
     name: 'スタジオカラーズ',
     image: '/images/studios/studio-colors-honmachi.webp',
     price: 'パーソナル 1回 8,800円〜',
-    trial: '体験レッスンあり',
+    trial: '体験レッスン 55分 5,500円（税込）',
     features: ['マンツーマン基本', '本町駅徒歩3分', '多彩なメソッド', 'マシン豊富'],
     description: 'ピラティス・ボディコード・ジャイロキネシス・ヨガを融合させたオリジナルのコンディショニングスタジオです。本町駅3番出口から徒歩3分です。マンツーマンレッスンを基本とし、カウンセリング後に体調や姿勢に合わせたプログラムを提供しています。豊富なマシンを完備しています。',
     access: '大阪メトロ御堂筋線「本町駅」3番出口 徒歩3分',
-    address: '大阪府大阪市中央区安土町3-2-4',
+    address: '大阪府大阪市中央区安土町3-2-4 4F',
     popularPlan: {
       name: 'パーソナルレッスン',
       description: 'カウンセリング＋マシンを使ったマンツーマンレッスンです。',
       price: '1回 8,800円〜（税込）',
     },
     options: [
-      'デュエットレッスン（2名）',
-      'グループレッスン',
+      'デュエットレッスン（2名）11,000円（1名あたり 5,500円）',
+      'グループレッスン（マット・定員4名）2,200円',
       'ボディコードレッスン',
       'ジャイロキネシスレッスン',
     ],
@@ -46,36 +46,35 @@ const studios = [
     },
     basicInfo: {
       hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      closed: '木曜日',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', 'バレル', '更衣室'],
     },
   },
   {
     name: 'STABE 本町スタジオ',
     image: '/images/studios/stabe-honmachi.webp',
-    price: 'グループ 1回 3,300円〜',
-    trial: '体験レッスンあり',
-    features: ['理学療法士監修', '最大6名少人数制', '四つ橋線本町徒歩3分', '産前産後対応'],
-    description: '理学療法士と健康管理士が監修したプログラムを提供するピラティス・ヨガ専門スタジオです。四つ橋線本町駅から徒歩3分です。最大6名の少人数制です。カナダ直輸入のマシン完備です。シルクサスペンションも体験可能です。産前産後ケアにも対応しています。',
+    price: 'グループ 1回 3,500円／プライベート 1回 8,000円（税込）',
+    trial: 'プライベート体験 7,000円（税込）',
+    features: ['STOTT PILATES公認インストラクター', '1クラス3〜5名の少人数制', '四つ橋線本町徒歩3分', '男女とも利用可'],
+    description: '靱公園の近くにあるマシンピラティス・ヨガのスタジオです。四つ橋線本町駅から徒歩3分です。STOTT PILATES公認のインストラクターによるマンツーマンと、1クラス3〜5名の少人数グループ（ヨガ・マット・チェア・シルクサスペンション）があります（公式サイト・2026年12月26日確認）。',
     access: '大阪メトロ四つ橋線「本町駅」徒歩3分',
     address: '大阪府大阪市西区靱本町1-15-20 大洋ビル 5F',
     popularPlan: {
-      name: 'グループレッスン',
-      description: '最大6名の少人数制マシンピラティスです。理学療法士監修です。',
-      price: '1回 3,300円〜（税込）',
+      name: 'プライベート 4回チケット',
+      description: 'マンツーマンのレッスン4回分です（有効期間2ヶ月）。',
+      price: '30,000円（税込・1回あたり 7,500円）',
     },
     options: [
-      'プライベートレッスン',
-      'シルクサスペンション',
-      'ヨガクラス',
-      '産前産後ケアプログラム',
+      'プライベートレッスン（1回 8,000円）',
+      'シルクサスペンション（土曜・月2回不定期）',
+      'ヨガ・マット・チェアの少人数グループ（1回 3,500円）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
-      purpose: ['姿勢改善', 'リハビリ', 'ボディメイク', '産前産後ケア'],
+      purpose: ['姿勢改善', 'ボディメイク', '体幹強化'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '月〜日・祝 10:00〜20:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'シルクサスペンション', 'マット', '更衣室', 'ロッカー'],
     },
@@ -83,22 +82,21 @@ const studios = [
   {
     name: 'ヴィオラトリコロール 本町リフォーマースタジオ',
     image: '/images/studios/viola-honmachi.webp',
-    price: '月4回 12,100円〜',
-    trial: '体験レッスン 3,000円',
+    price: '会員4回券 14,500円（2ヶ月有効）／非会員 1回 5,000円（税込）',
+    trial: 'グループ体験 3,000円／プライベート体験 7,000円（税込）',
     features: ['老舗20年', 'リフォーマー専用', '3路線アクセス', 'インストラクター養成'],
     description: '2005年創業の大阪老舗ヨガ・ピラティススタジオによるリフォーマー専用スタジオです。御堂筋線本町駅・堺筋線堺筋本町駅・中央線の3路線アクセスです。インストラクター養成スクールも運営する本格派です。グループ・プライベートに対応しています。',
-    access: '大阪メトロ御堂筋線「本町駅」/ 堺筋線「堺筋本町駅」/ 中央線利用可',
+    access: '大阪メトロ御堂筋線「本町駅」徒歩5分 / 堺筋線・中央線「堺筋本町駅」17番出口 徒歩3分',
     address: '大阪府大阪市中央区安土町2-5-5 本町明大ビル 3F',
     popularPlan: {
-      name: 'リフォーマーグループ月4回',
-      description: 'リフォーマー専用スタジオでのグループレッスン月4回です。',
-      price: '月4回 12,100円（税込）',
+      name: 'リフォーマーグループ 会員4回券',
+      description: 'リフォーマー専用スタジオのグループレッスン4回分です（有効期間2ヶ月）。',
+      price: '14,500円（税込）',
     },
     options: [
-      '通い放題プラン',
-      'プライベートレッスン',
-      '体験レッスン 3,000円',
-      'ヨガクラスも受講可',
+      '会員 1回券 4,000円／8回券 25,600円（4ヶ月）',
+      'パーソナル 1回 10,400円／4回 38,000円',
+      '入会金 7,700円・施設利用料 2,500円',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
@@ -113,29 +111,28 @@ const studios = [
   {
     name: 'SHIN pilates studio 堺筋本町店',
     image: '/images/studios/shin-pilates-honmachi.webp',
-    price: 'グループ 1回 3,300円〜',
-    trial: '体験レッスンあり',
-    features: ['ピラティス専門', '堺筋本町エリア', 'グループ&プライベート', '少人数制'],
-    description: '堺筋本町・谷町四丁目に2拠点を構えるピラティス専門スタジオです。グループレッスンとプライベートレッスンの両方に対応しています。少人数制で一人ひとりに合わせた丁寧な指導です。おしゃれな空間でモチベーションアップです。',
-    access: '大阪メトロ堺筋線「堺筋本町駅」周辺',
-    address: '大阪府大阪市中央区（詳細は公式サイトでご確認ください）',
+    price: 'プライベート 月2回 18,600円／月4回 35,000円（税込）',
+    trial: 'プライベート体験 6,600円（税込）',
+    features: ['ピラティス専門', '堺筋本町駅徒歩2分', 'マンツーマン', '男性も利用可'],
+    description: '堺筋本町・谷町四丁目に2拠点を構えるピラティス専門スタジオです。マシンを使う1対1のプライベートレッスン（1時間）が中心で、グループレッスンは公式の料金ページで「中止中」と案内されています（2026年12月26日確認）。',
+    access: '大阪メトロ「堺筋本町駅」3番・7番出口 徒歩2分',
+    address: '大阪府大阪市中央区北久宝寺町1丁目7番7号 藤和シティーコープビル202室',
     popularPlan: {
-      name: 'グループレッスン',
-      description: '少人数制のマシンピラティスグループレッスンです。',
-      price: '1回 3,300円〜（税込）',
+      name: 'プライベート 月4回',
+      description: 'マシンを使う1対1のレッスン（1時間）を月4回受けるプランです。',
+      price: '月額 35,000円（税込・1回あたり 8,750円）',
     },
     options: [
-      'プライベートレッスン',
-      '回数券プラン',
-      '月額プラン',
-      '谷町四丁目店との併用可',
+      '1回 9,500円／5回チケット 45,000円（2ヶ月有効）',
+      '月2回 18,600円／月3回 27,000円／月6回 51,000円',
+      '入会金 11,000円・事務手数料 2,200円',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', '姿勢改善', '体幹強化', 'ダイエット'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '平日 8:00〜21:00 / 土日祝 8:00〜16:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'],
     },
@@ -231,7 +228,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。本町エリアのスタジオはほとんどが初心者歓迎です。STABEは理学療法士監修で安心してスタートできます。',
+    answer: '問題ありません。本町エリアのスタジオはほとんどが初心者歓迎です。STABEやスタジオカラーズはマンツーマンで受けられるので、自分のペースで始められます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -239,7 +236,7 @@ const faqs = [
   },
   {
     question: '本町エリアのピラティスの料金相場は？',
-    answer: 'グループ1回3,300円〜、月4回で4,980円〜（MIKOTO pilates studio ライト）です。パーソナルはスタジオカラーズが1回8,800円〜です。',
+    answer: 'グループは、MIKOTO pilates studio のライト（マット中心・月4回）が4,980円、ヴィオラトリコロールのリフォーマー会員4回券が14,500円（2ヶ月有効）です。1回ごとならスタジオカラーズのマット2,200円、STABE 3,500円です。マンツーマンは MIKOTO 1回7,980円、STABE 8,000円、スタジオカラーズ 8,800円、SHIN pilates studio 9,500円です（税込・2026年12月26日に各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -251,7 +248,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。ヴィオラトリコロールは3,000円で体験可能です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。体験料金は MIKOTO pilates studio が無料、ヴィオラトリコロールのグループが3,000円、スタジオカラーズが5,500円です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -259,11 +256,11 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'スタジオカラーズ、STABEは男性も通えます。',
+    answer: 'STABE は公式で「年齢、男女問わず」、SHIN pilates studio も男性の利用に対応しています。スタジオカラーズは、男性は現会員の紹介がある場合のみの受付です。studio COLERE は女性専用です。',
   },
   {
     question: '産前産後でも通えますか？',
-    answer: 'STABEは産前産後ケアにも対応しています。理学療法士監修のプログラムで安心して通えます。スタジオカラーズもカウンセリングベースで個別対応可能です。',
+    answer: 'SHIN pilates studio には産前産後コースを修了したインストラクターがいて、公式で産前の方にも対応すると案内しています。通えるかどうかは体の状態によって変わるため、主治医に確認したうえで、予約前にスタジオへご相談ください。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -286,7 +283,7 @@ export default function HonmachiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス本町おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -306,6 +303,14 @@ export default function HonmachiPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">本町のピラティス早見表（料金・体験・駅徒歩分）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed"><p className="font-bold mb-1">料金の答え（税込・2026年12月26日に各公式ページで確認）</p><p>本町でグループに月4回通う場合、いちばん安いのは MIKOTO pilates studio のライト <strong>4,980円</strong>（マット中心・肥後橋駅 徒歩1分）で、初回体験は無料です。リフォーマーのグループに通うなら、ヴィオラトリコロールの会員4回券が14,500円（2ヶ月有効）です。</p><p className="mt-2">マンツーマンの1回料金は、MIKOTO 7,980円・STABE 8,000円・スタジオカラーズ 8,800円・SHIN pilates studio 9,500円・ヴィオラトリコロール 10,400円です。SHIN のグループレッスンは公式の料金ページで「中止中」となっています。</p></div><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">料金</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">MIKOTO pilates studio</td><td className="px-4 py-3">肥後橋駅 6番出口 徒歩1分</td><td className="px-4 py-3">マット中心のグループ・プライベート</td><td className="px-4 py-3">ライト（月4回）4,980円／通い放題 7,980円／パーソナル 1回 7,980円（入会金 19,800円）</td><td className="px-4 py-3">無料</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ヴィオラトリコロール 本町リフォーマースタジオ</td><td className="px-4 py-3">御堂筋線 本町駅 徒歩5分・堺筋本町駅 17番出口 徒歩3分</td><td className="px-4 py-3">リフォーマーのグループ・プライベート</td><td className="px-4 py-3">会員：1回券 4,000円／4回券 14,500円（2ヶ月）／8回券 25,600円（4ヶ月）。非会員 1回 5,000円。パーソナル 1回 10,400円（入会金 7,700円・施設利用料 2,500円）</td><td className="px-4 py-3">グループ 3,000円／プライベート 7,000円</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STABE 本町スタジオ</td><td className="px-4 py-3">四つ橋線 本町駅 徒歩3分</td><td className="px-4 py-3">プライベート・少人数グループ（3〜5名）</td><td className="px-4 py-3">プライベート 1回 8,000円／4回チケット 30,000円（2ヶ月）、グループ 1回 3,500円</td><td className="px-4 py-3">プライベート 7,000円</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">スタジオカラーズ</td><td className="px-4 py-3">本町駅 3番出口 徒歩3分</td><td className="px-4 py-3">プライベート中心・マットのグループ（定員4名）</td><td className="px-4 py-3">プライベート60分 8,800円／デュエット 11,000円（2名分）／グループ 2,200円</td><td className="px-4 py-3">55分 5,500円</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">SHIN pilates studio 堺筋本町店</td><td className="px-4 py-3">堺筋本町駅 3番・7番出口 徒歩2分</td><td className="px-4 py-3">プライベート（グループは中止中）</td><td className="px-4 py-3">1回 9,500円／月2回 18,600円／月4回 35,000円／月6回 51,000円（入会金 11,000円・事務手数料 2,200円）</td><td className="px-4 py-3">6,600円</td></tr>
+        </tbody></table></div><p className="text-warm-500 leading-relaxed mt-3 text-xs">確認した公式ページ: <a href="https://mikoto-pilates.com/" target="_blank" rel="noopener" className="underline">MIKOTO pilates studio</a>／<a href="https://yoga-viola.com/wp/reformer-studio/reformer_price/" target="_blank" rel="noopener" className="underline">ヴィオラトリコロール</a>／<a href="https://stabe.jp/lesson/" target="_blank" rel="noopener" className="underline">STABE</a>／<a href="https://www.studio-colors.com/price/" target="_blank" rel="noopener" className="underline">スタジオカラーズ</a>／<a href="https://shin-pilates.com/plan/" target="_blank" rel="noopener" className="underline">SHIN pilates studio</a>。studio COLERE の2店は公式サイトを今回確認できなかったため表に入れていません（下のカードは以前に確認した値です）。</p></div></section>
 
         <TableOfContents areaName="本町" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -380,15 +385,15 @@ export default function HonmachiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">3,300円〜12,100円</td>
+                    <td className="px-4 py-3">月4回 4,980円（MIKOTO・マット中心）〜4回券 14,500円（ヴィオラ・リフォーマー）／1回 2,200円〜5,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 3,300円〜8,800円</td>
+                    <td className="px-4 py-3">1回 6,800円（COLERE 月4回券）〜10,400円（ヴィオラ）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">3,000円〜4,000円</td>
+                    <td className="px-4 py-3">無料（MIKOTO）〜7,000円（STABE・ヴィオラのプライベート）</td>
                   </tr>
                 </tbody>
               </table>
@@ -481,11 +486,11 @@ export default function HonmachiPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額1万2,100円以下で通えるスタジオです。
+                  グループの費用を抑えて通えるスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• MIKOTO pilates studio（ライト 月4回 4,980円）</li>
-                  <li className="text-warm-700">• ヴィオラトリコロール（月4回 12,100円〜）</li>
+                  <li className="text-warm-700">• ヴィオラトリコロール（リフォーマー 会員4回券 14,500円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -501,10 +506,10 @@ export default function HonmachiPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">専門性重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  理学療法士・マスタートレーナーです。
+                  資格やメソッドで選びたい方向けです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• STABE（理学療法士監修）</li>
+                  <li className="text-warm-700">• STABE（STOTT PILATES公認インストラクター）</li>
                   <li className="text-warm-700">• スタジオカラーズ（多彩なメソッド）</li>
                 </ul>
               </div>
@@ -543,36 +548,38 @@ export default function HonmachiPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜12,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜15,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• MIKOTO pilates studio（4,980円/ライト 月4回）</li>
-                  <li>• ヴィオラトリコロール（12,100円/月4回）</li>
+                  <li>• ヴィオラトリコロール（14,500円/会員4回券）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">1回 3,300円〜</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">1回 2,200円〜</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">都度払い</p>
                 <p className="text-sm text-warm-600 mb-4">
                   少人数制グループです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• STABE（3,300円〜/回）</li>
-                  <li>• SHIN pilates（3,300円〜/回）</li>
+                  <li>• スタジオカラーズ（マット 2,200円/回）</li>
+                  <li>• STABE（3,500円/回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 8,800円〜/回</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 8,000円〜/回</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
                 <p className="text-sm text-warm-600 mb-4">
                   完全オーダーメイドです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• スタジオカラーズ（8,800円〜/回）</li>
+                  <li>• STABE（8,000円/回）</li>
+                  <li>• スタジオカラーズ（8,800円/回）</li>
+                  <li>• SHIN pilates studio（9,500円/回）</li>
                 </ul>
               </div>
             </div>
@@ -601,7 +608,7 @@ export default function HonmachiPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  本町エリアの料金相場はグループ月4回で12,100円〜です。都度払い3,300円〜のスタジオもあります。
+                  本町エリアのグループは、マット中心なら月4回4,980円（MIKOTO）、リフォーマーなら会員4回券14,500円（ヴィオラトリコロール）が目安です。都度払い2,200円〜のスタジオもあります。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -610,7 +617,7 @@ export default function HonmachiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ヴィオラトリコロールは3,000円で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
+                  MIKOTO pilates studio は無料、ヴィオラトリコロールのグループは3,000円で体験できます。体験レッスンで実際の雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -680,7 +687,7 @@ export default function HonmachiPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン3,000円〜4,000円です。<br />
+              体験料金は無料〜7,000円です（スタジオと形式で異なります）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

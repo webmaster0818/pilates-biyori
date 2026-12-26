@@ -118,19 +118,19 @@ const studios = [
     name: 'ピラティススタジオDEP 高松店',
     officialUrl: 'https://px.a8.net/svt/ejp?a8mat=4B650J+3U4MO2+5IM0+5YJRM',
     image: '/images/studios/pilates-studio-dep.webp',
-    price: 'ライト 月2回 14,800円〜（税込）',
+    price: 'ライト 月2回 17,000円〜（税込）',
     trial: '初回体験 2,980円（税込・通常9,900円・LINE予約限定）',
-    features: ['理学療法士・作業療法士が担当', '50分パーソナル', '駐車場5台', '料金エリアA'],
-    description: 'ピラティススタジオDEP（株式会社DEP・公式の店舗一覧に全国59店舗）の高松店です。理学療法士または作業療法士の国家資格を持つインストラクターが担当する50分のパーソナルマシンピラティスで、初回は90〜120分かけてカウンセリングと身体評価を行います（DEP公式）。月額は料金エリアA（ライト月2回 14,800円〜）です。',
+    features: ['理学療法士・作業療法士が担当', '50分パーソナル', '駐車場5台', '料金エリアB'],
+    description: 'ピラティススタジオDEP（株式会社DEP・公式の店舗一覧に全国58店舗）の高松店です。理学療法士または作業療法士の国家資格を持つインストラクターが担当する50分のパーソナルマシンピラティスで、初回は90〜120分かけてカウンセリングと身体評価を行います（DEP公式）。月額は料金エリアB（ライト月2回 17,000円〜）です。',
     access: 'ことでん伏石駅から2.6km・車で6分（最寄りのバス停「労住協不動産センタービル」から徒歩1分・公式の店舗ページ）',
     address: '香川県高松市松縄町1022-4 ビューティーリゾートアイリス2F',
     popularPlan: {
       name: '月額会員プラン',
       description: '50分のパーソナルレッスンです（初回は90〜120分）。ライト月2回・スタンダード月4回・プレミアム月7回です。',
-      price: 'ライト 14,800円／スタンダード 28,800円／プレミアム 47,600円（税込）',
+      price: 'ライト 17,000円／スタンダード 32,000円／プレミアム 54,600円（税込）',
     },
     options: [
-      'ライト 月2回 14,800円／スタンダード 月4回 28,800円／プレミアム 月7回 47,600円（税込・エリアA）',
+      'ライト 月2回 17,000円／スタンダード 月4回 32,000円／プレミアム 月7回 54,600円（税込・エリアB）',
       '都度払い 1回 9,900円（エリアA）',
       '初回レッスン 90〜120分（カウンセリング＋身体評価）',
       'オンラインレッスン 月4回受け放題 3,000円（公式の料金ページ）',
@@ -157,7 +157,7 @@ const studios = [
     popularPlan: {
       name: 'ピラティス月4回プラン',
       description: '少人数制セミプライベートレッスンです。定員6名で丁寧な指導です。',
-      price: '月4回 4,600円（税込）',
+      price: '月4回 4,600円（公式に税表記なし）',
     },
     options: [
       'ピラティス月4回（4,600円）',
@@ -188,7 +188,7 @@ const faqs = [
   },
   {
     question: '高松のピラティスの料金相場は？',
-    answer: '公式で確認できたマシンピラティスの月4回は、グループが Rintosull 高松店 8,800円・GRANLAB Pilates 10,450円、パーソナルが DEP 高松店 28,800円・La pilates 高松店 40,000円です（税込・2026年12月7日確認）。通い放題は GRANLAB のフルプラン 14,850円・Rintosull のライト・フルタイム 13,800円です。',
+    answer: '公式で確認できたマシンピラティスの月4回は、グループが Rintosull 高松店 8,800円・GRANLAB Pilates 10,450円、パーソナルが DEP 高松店 32,000円・La pilates 高松店 40,000円です（税込・2026年12月26日確認）。マシンにこだわらなければ、少人数制教室の d.branch studio が月4回4,600円です。通い放題は GRANLAB のフルプラン 14,850円・Rintosull のライト・フルタイム 13,800円です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -235,7 +235,7 @@ export default function TakamatsuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月07日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス高松おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -256,7 +256,7 @@ export default function TakamatsuPage() {
           </div>
         </section>
 
-        <section className="py-6 bg-white" id="by-price"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">高松のピラティス料金早見表｜月額・体験・アクセス</h2><p className="text-warm-700 leading-relaxed mb-4 text-sm"><strong>高松のマシンピラティスの月4回は Rintosull 高松店 8,800円・GRANLAB Pilates 10,450円</strong>（グループ・税込）。体験が無料なのはこの2店で、マンツーマンのパーソナルは DEP 高松店（スタンダード月4回 28,800円）と La pilates 高松店（月4回 40,000円）です。駅から近いのは片原町駅徒歩1分の GRANLAB、ほかの3店は駐車場があり車で通いやすい立地です。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">GRANLAB Pilates（丸の内12-3）</td><td className="px-4 py-3">ことでん片原町駅 徒歩1分</td><td className="px-4 py-3">月4回 10,450円／通い放題フル 14,850円</td><td className="px-4 py-3">マシン（リフォーマー）・50分/30分・男性も可</td><td className="px-4 py-3">初回体験 無料（約60分）</td><td className="px-4 py-3">7:00〜22:00</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 高松店（仏生山町甲1319-1 ハローズ仏生山店1F）</td><td className="px-4 py-3">車：国道193号線沿い（無料駐車場）</td><td className="px-4 py-3">月4回 8,800円／ライト・フルタイム 13,800円／プレミアム 16,800円（別途 運営管理費 月680円）</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">月〜金 8:40〜22:00・土祝 7:30〜18:30／毎週日曜・第4木曜休み</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオDEP 高松店（松縄町1022-4 ビューティーリゾートアイリス2F）</td><td className="px-4 py-3">車：駐車スペース5台</td><td className="px-4 py-3">ライト月2回 14,800円／スタンダード月4回 28,800円／プレミアム月7回 47,600円（都度 1回 9,900円）</td><td className="px-4 py-3">マシンのパーソナル50分（初回90〜120分）</td><td className="px-4 py-3">初回 2,980円（通常9,900円・LINE予約限定）</td><td className="px-4 py-3">月火金 9:00〜20:00・水木土日 9:00〜19:00／12/29〜1/3休み</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">La pilates 高松店（今里町1-8-12）</td><td className="px-4 py-3">最寄り駅 栗林駅（徒歩分の記載なし）・敷地内に駐車場</td><td className="px-4 py-3">月2回 22,000円／月4回 40,000円／月6回 54,000円（1回あたり 9,000〜11,000円）</td><td className="px-4 py-3">整体×マシンのパーソナル・女性専用</td><td className="px-4 py-3">90分お試し 3,000円（通常14,000円・初回限定）</td><td className="px-4 py-3">9:00〜21:00（最終受付20:00）／年末年始休み</td></tr></tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">料金・体験・営業時間は各スタジオの公式サイトの表記です（2026年12月7日確認・税込）。確認元: <a href="https://granlab.info/" target="_blank" rel="noopener" className="underline">GRANLAB Pilates</a>（片原町駅徒歩1分は<a href="https://granlab.jp/fitness/" target="_blank" rel="noopener" className="underline">同じ住所のGRANLAB AIフィットネスの店舗案内</a>）／<a href="https://rintosull.jp/shop/kagawa/takamatsu/" target="_blank" rel="noopener" className="underline">Rintosull 高松店</a>／<a href="https://dep-pilates.com/shop/shikoku/takamatsu/" target="_blank" rel="noopener" className="underline">DEP 高松店</a>・<a href="https://dep-pilates.com/price/" target="_blank" rel="noopener" className="underline">DEP 料金</a>（高松店は料金エリアA）／<a href="https://la-pilates.jp/studio/takamatsu/" target="_blank" rel="noopener" className="underline">La pilates 高松店</a>。d.branch studio は公式サイトを確認できなかったため、表に入れていません（下のカードの値は以前の掲載情報です）。</p></div></section>
+        <section className="py-6 bg-white" id="by-price"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">高松のピラティス料金早見表｜月額・体験・アクセス</h2><p className="text-warm-700 leading-relaxed mb-4 text-sm"><strong>高松のマシンピラティスの月4回は Rintosull 高松店 8,800円・GRANLAB Pilates 10,450円</strong>（グループ・税込）。体験が無料なのはこの2店で、マンツーマンのパーソナルは DEP 高松店（スタンダード月4回 32,000円）と La pilates 高松店（月4回 40,000円）です。駅から近いのは片原町駅徒歩1分の GRANLAB、ほかの3店は駐車場があり車で通いやすい立地です。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">GRANLAB Pilates（丸の内12-3）</td><td className="px-4 py-3">ことでん片原町駅 徒歩1分</td><td className="px-4 py-3">月4回 10,450円／通い放題フル 14,850円</td><td className="px-4 py-3">マシン（リフォーマー）・50分/30分・男性も可</td><td className="px-4 py-3">初回体験 無料（約60分）</td><td className="px-4 py-3">7:00〜22:00</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 高松店（仏生山町甲1319-1 ハローズ仏生山店1F）</td><td className="px-4 py-3">車：国道193号線沿い（無料駐車場）</td><td className="px-4 py-3">月4回 8,800円／ライト・フルタイム 13,800円／プレミアム 16,800円（別途 運営管理費 月680円）</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">月〜金 8:40〜22:00・土祝 7:30〜18:30／毎週日曜・第4木曜休み</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオDEP 高松店（松縄町1022-4 ビューティーリゾートアイリス2F）</td><td className="px-4 py-3">車：駐車スペース5台</td><td className="px-4 py-3">ライト月2回 17,000円／スタンダード月4回 32,000円／プレミアム月7回 54,600円（都度 1回 9,900円）</td><td className="px-4 py-3">マシンのパーソナル50分（初回90〜120分）</td><td className="px-4 py-3">初回 2,980円（通常9,900円・LINE予約限定）</td><td className="px-4 py-3">月火金 9:00〜20:00・水木土日 9:00〜19:00／12/29〜1/3休み</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">La pilates 高松店（今里町1-8-12）</td><td className="px-4 py-3">最寄り駅 栗林駅（徒歩分の記載なし）・敷地内に駐車場</td><td className="px-4 py-3">月2回 22,000円／月4回 40,000円／月6回 54,000円（1回あたり 9,000〜11,000円）</td><td className="px-4 py-3">整体×マシンのパーソナル・女性専用</td><td className="px-4 py-3">90分お試し 3,000円（通常14,000円・初回限定）</td><td className="px-4 py-3">9:00〜21:00（最終受付20:00）／年末年始休み</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">d.branch studio（高松町3012-20）</td><td className="px-4 py-3">高松市高松町</td><td className="px-4 py-3">ピラティス 月4回 4,600円（入会金 5,000円・年会費無料）</td><td className="px-4 py-3">少人数のヨガ・ピラティス教室</td><td className="px-4 py-3">500円</td><td className="px-4 py-3">完全予約制</td></tr></tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">料金・体験・営業時間は各スタジオの公式サイトの表記です（2026年12月26日確認・d.branch studio は税表記なし、ほかは税込）。確認元: <a href="https://granlab.info/" target="_blank" rel="noopener" className="underline">GRANLAB Pilates</a>（片原町駅徒歩1分は<a href="https://granlab.jp/fitness/" target="_blank" rel="noopener" className="underline">同じ住所のGRANLAB AIフィットネスの店舗案内</a>）／<a href="https://rintosull.jp/shop/kagawa/takamatsu/" target="_blank" rel="noopener" className="underline">Rintosull 高松店</a>／<a href="https://dep-pilates.com/shop/shikoku/takamatsu/" target="_blank" rel="noopener" className="underline">DEP 高松店</a>・<a href="https://dep-pilates.com/price/" target="_blank" rel="noopener" className="underline">DEP 料金</a>（高松店は料金エリアB）／<a href="https://la-pilates.jp/studio/takamatsu/" target="_blank" rel="noopener" className="underline">La pilates 高松店</a>／<a href="http://www.d-branch.jp/schedule/" target="_blank" rel="noopener" className="underline">d.branch studio</a>。</p></div></section>
 
         <TableOfContents areaName="高松" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -335,7 +335,7 @@ export default function TakamatsuPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">月4回 28,800円（DEP）〜40,000円（La pilates）</td>
+                    <td className="px-4 py-3">月4回 32,000円（DEP）〜40,000円（La pilates）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -507,13 +507,13 @@ export default function TakamatsuPage() {
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜15,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 17,000円〜</h3>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月2回〜</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  マシン専門スタジオです。
+                  マンツーマンのマシンピラティスです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• ピラティススタジオDEP 高松店（月額 14,800円〜）</li>
+                  <li>• ピラティススタジオDEP 高松店（ライト 月2回 17,000円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">

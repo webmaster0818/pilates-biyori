@@ -50,7 +50,7 @@ const studios = [
     trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常2,200円〜／2026-11-02公式確認）',
     features: ['マット＆マシン', '全国展開', '北5条西6丁目', 'エデュケーター養成'],
     description: '全国100店舗以上を展開する大手ピラティススタジオです。マットピラティスからマシンピラティスまで幅広いレッスンを提供しています。初心者からエデュケーター養成まで対応し、アットホームな雰囲気で長く続けられるスタジオです。',
-    access: 'アクセスは公式の店舗ページでご確認ください',
+    access: 'JR「札幌駅」徒歩3分',
     address: '北海道札幌市中央区北5条西6丁目1-23 第二北海道通信ビル 508',
     popularPlan: {
       name: 'グループレッスン体験',
@@ -107,12 +107,12 @@ const studios = [
   {
     name: 'スターピラティス 札幌駅前スタジオ',
     image: '/images/studios/star-pilates-sapporo.webp',
-    price: '月2回 5,500円〜',
-    trial: '体験レッスン あり',
+    price: '月2回 5,500円／月4回 8,800円（税込）',
+    trial: '初心者専用体験 550円（キャンペーン・通常 1,100円）',
     features: ['業界最安値級', 'チカホ直結', '酸素カプセル', 'セルフエステ無料'],
     description: '業界最安値級の月額5,500円から始められるマシンピラティスです。チカホ直結の札幌グランドホテル別館内で天候を気にせず通えます。酸素カプセル・水素吸入・セルフエステマシンが追加料金なしで利用可能です。初心者専用プログラムが充実し、85%が初心者から始めることをおすすめします。',
-    access: 'チカホ直結・札幌グランドホテル別館5F',
-    address: '札幌市中央区北1条西4丁目2−12 札幌グランドホテル別館5F',
+    access: 'チカホ直結・札幌グランドホテル別館6F',
+    address: '札幌市中央区北1条西4丁目2−12 札幌グランドホテル別館6F',
     popularPlan: {
       name: '月2回メンバー',
       description: '業界最安値級の月額5,500円です。初心者でも続けやすいプランです。',
@@ -120,7 +120,8 @@ const studios = [
     },
     options: [
       '月4回メンバー（8,800円）',
-      '追加レッスンチケット（1回 2,750円）',
+      '追加レッスンチケット（1回 2,200円）',
+      '登録料 5,500円（税込）',
       'セルフエステマシン（1日1回無料）',
       '酸素カプセル・水素吸入（別途料金）',
     ],
@@ -170,7 +171,7 @@ const studios = [
     name: 'LATECO（ラティコ）',
     image: '/images/studios/lateco-sapporo.webp',
     price: '月4回 15,400円',
-    trial: '体験レッスン 2,000円',
+    trial: '体験レッスン 0円（通常 3,850円・当日入会で入会金・事務手数料・初月月謝も0円）',
     features: ['加圧×ピラティス', '女性専用', 'AI姿勢解析', '大通駅徒歩3分'],
     description: '北海道初の加圧・マシンピラティス専門スタジオです。大通駅から徒歩3分です。加圧ベルトで血流を制限し成長ホルモンの分泌を促進です。AI姿勢解析で姿勢・バランスを可視化し、効果的なトレーニングを実現しています。完全予約制・少人数制（8名限定）で密を避けて安心です。',
     access: '大通駅から徒歩3分',
@@ -200,29 +201,30 @@ const studios = [
   {
     name: 'BodySoul（ボディソウル）',
     image: '/images/studios/bodysoul-sapporo.webp',
-    price: '要問合せ',
-    trial: '体験レッスン あり',
+    price: '月4回 5,940円／通い放題 7,700円（税込）',
+    trial: '体験レッスン 1回 2,750円（税込）',
     features: ['北海道初', 'マット専門', '2004年開設', 'インストラクター養成'],
     description: '2004年開設、北海道初のマットピラティス専門スタジオです。20年以上の実績があり、多くの会員が1回のレッスンで身体の変化を実感できます。初心者でも安心して始められる丁寧な指導が魅力です。グループレッスンとプライベートレッスンの両方に対応しています。',
-    access: '詳細は公式サイト参照',
-    address: '北海道札幌市（詳細は公式サイト参照）',
+    access: '地下鉄東豊線「環状通東駅」出口2 徒歩1分',
+    address: '北海道札幌市東区北15条東16丁目1-5 ダイアパレスターミナル15 2F',
     popularPlan: {
-      name: 'グループレッスン',
-      description: '少人数制で仲間と楽しく続けられます。初心者も安心のプログラムです。',
-      price: '要問合せ',
+      name: 'レギュラー会員（月4回）',
+      description: '少人数制のグループレッスンを月4回受けられる会員です。5回目以降は1回1,485円です。',
+      price: '月額 5,940円（税込）',
     },
     options: [
-      'プライベートレッスン（マンツーマン指導）',
+      'フリー会員（通い放題）7,700円・セレクト会員（月4回・1ヶ月前から予約可）6,930円',
+      '6レッスンチケット 13,200円・入会金 5,500円',
+      'プライベートレッスン 60分 ビジター 6,600円／会員 5,500円',
       'インストラクター養成コース（FTP認定ライセンス）',
-      'グループレッスン',
     ],
     userProfile: {
       ageRange: '40代〜60代が中心',
       purpose: ['腰痛改善', '肩こり解消', '体形改善', 'リハビリ'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
-      closed: '詳細は公式サイト参照',
+      hours: '月・火・木・金 9:30〜12:00 / 土 9:30〜14:30 / 月〜木 17:30〜20:30',
+      closed: '日曜・祝日・毎月末日',
       facilities: ['マットピラティス専門', '少人数制', 'インストラクター養成'],
     },
   },
@@ -323,15 +325,15 @@ const faqs = [
   },
   {
     question: '札幌で一番安いピラティススタジオはどこですか？',
-    answer: 'スターピラティス札幌駅前スタジオが月2回5,500円で業界最安値級です。月4回でも8,800円とリーズナブルです。さらにセルフエステマシンが1日1回無料で利用できます。',
+    answer: '月4回で比べると、マットは BodySoul のレギュラー会員 5,940円（通い放題は7,700円）、マシンはスターピラティス 札幌駅前スタジオの8,800円（月2回は5,500円）がいちばん安い料金です（掲載10店・税込・2026年12月26日に公式で確認）。入会時は BodySoul が入会金5,500円、スターピラティスが登録料5,500円です。',
   },
   {
     question: '女性専用のピラティススタジオはありますか？',
-    answer: 'はい、4つあります。ピラティスK札幌駅前店、La pilates札幌店、LATECO、Repilates札幌円山店はすべて女性専用スタジオです。男性の目を気にせず集中してトレーニングできます。',
+    answer: 'はい。掲載店では、Pilates Mee（大通り店・円山公園店）、24/7ピラティス 札幌店、ピラティスK 札幌駅前店、La pilates 札幌店、LATECO、Repilates 札幌円山店の7店が女性専用です。男性の目を気にせず集中してトレーニングできます。',
   },
   {
     question: '体験レッスンはありますか？料金はいくらですか？',
-    answer: 'ほとんどのスタジオで体験レッスンを実施しています。ピラティスK札幌駅前店は無料、zen place pilates札幌は1,000円、LATECOは2,000円、La pilatesは3,000円台、Repilatesは0円（通常3,300円）です。',
+    answer: 'ほとんどのスタジオで体験レッスンを実施しています。無料なのは Pilates Mee・24/7ピラティス・ピラティスK札幌駅前店・LATECO（通常3,850円）・Repilates（通常3,300円）です。スターピラティスは初心者専用体験550円、zen place pilates札幌はマットグループ1,000円、BodySoulは1回2,750円、La pilatesは3,000円です（2026年12月26日に公式で確認）。',
   },
   {
     question: 'マシンピラティスとマットピラティスの違いは何ですか？',
@@ -370,7 +372,7 @@ export default async function SapporoAreaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス札幌おすすめ10選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -390,6 +392,18 @@ export default async function SapporoAreaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">札幌のピラティス早見表（月額・体験・駅徒歩分）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed"><p className="font-bold mb-1">料金の答え（税込・2026年12月26日に各公式ページで確認）</p><p>札幌でグループに月4回通う場合、マットでいちばん安いのは BodySoul のレギュラー会員 <strong>5,940円</strong>（環状通東駅 徒歩1分）、マシンではスターピラティス 札幌駅前スタジオの <strong>8,800円</strong>です。マシンの女性専用は、ピラティスK 札幌駅前店 13,420円、Repilates 札幌円山店 14,190円、LATECO 15,400円です。</p><p className="mt-2">マンツーマンの月4回は 24/7ピラティス 札幌店が27,000円〜、La pilates 札幌店が40,000円です。体験は Pilates Mee・24/7ピラティス・ピラティスK・LATECO・Repilates が無料です。</p></div><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">アクセス</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">料金</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">BodySoul</td><td className="px-4 py-3">東豊線 環状通東駅 出口2 徒歩1分</td><td className="px-4 py-3">マットのグループ・プライベート</td><td className="px-4 py-3">月4回 5,940円／通い放題 7,700円／1回 2,750円（入会金 5,500円）</td><td className="px-4 py-3">1回 2,750円</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">スターピラティス 札幌駅前スタジオ</td><td className="px-4 py-3">札幌駅前通地下歩行空間 8番出入口横</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">月2回 5,500円／月4回 8,800円（登録料 5,500円）</td><td className="px-4 py-3">初心者専用 550円（通常 1,100円）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 札幌（グレード02）</td><td className="px-4 py-3">JR札幌駅 徒歩3分</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">マット 月4回 9,625円／マシン 月4回 15,400円（別途 設備運営管理費 月550円）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（12月28日までの初回体験）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 札幌駅前店</td><td className="px-4 py-3">さっぽろ駅 徒歩3分</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（別途 施設維持費 月825円）</td><td className="px-4 py-3">0円</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Repilates 札幌円山店</td><td className="px-4 py-3">中央区北1条西20丁目</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月3回 12,900円／月4回 14,190円（公式トップの表記・税表記なし）</td><td className="px-4 py-3">0円（期間限定・通常 3,300円）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">LATECO</td><td className="px-4 py-3">大通駅 徒歩3分</td><td className="px-4 py-3">加圧×マシンのグループ・女性専用</td><td className="px-4 py-3">月4回 15,400円／月6回 19,250円／月8回 23,100円（入会金 5,500円・事務手数料 3,300円）</td><td className="px-4 py-3">0円（通常 3,850円）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 札幌大通り店／札幌円山公園店</td><td className="px-4 py-3">大通駅 徒歩6分／円山公園駅 徒歩2分</td><td className="px-4 py-3">最大3名のセミパーソナル・パーソナル・女性専用</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円、パーソナル 月4回 39,600円</td><td className="px-4 py-3">無料</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">24/7ピラティス 札幌店</td><td className="px-4 py-3">すすきの駅 徒歩5分</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜（入会金不要）</td><td className="px-4 py-3">無料</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">La pilates 札幌店</td><td className="px-4 py-3">大通駅 34番出口 徒歩1分</td><td className="px-4 py-3">整体×マシンのマンツーマン・女性専用</td><td className="px-4 py-3">月1回 12,000円／月2回 22,000円／月4回 40,000円</td><td className="px-4 py-3">3,000円（通常 14,000円）</td></tr>
+        </tbody></table></div><p className="text-warm-500 leading-relaxed mt-3 text-xs">確認した公式ページ: <a href="https://bodysoul.me/" target="_blank" rel="noopener" className="underline">BodySoul</a>／<a href="https://starpilates.jp/sapporoeki/" target="_blank" rel="noopener" className="underline">スターピラティス 札幌駅前</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://www.pilates-k.jp/" target="_blank" rel="noopener" className="underline">ピラティスK</a>／<a href="https://lateco-studio.com/" target="_blank" rel="noopener" className="underline">LATECO</a>／<a href="https://m-pilates.com/" target="_blank" rel="noopener" className="underline">Pilates Mee</a>ほか各店の公式ページ。体験の割引や初月の割引は時期で変わるため、申し込む前に公式でご確認ください。</p></div></section>
 
         <TableOfContents areaName="札幌" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -461,7 +475,8 @@ export default async function SapporoAreaPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• スターピラティス 札幌駅前スタジオ（月2回 5,500円〜）</li>
                   <li className="text-warm-700">• スターピラティス 月4回（8,800円）</li>
-                  <li className="text-warm-700">• zen place pilates 札幌（体験 1,000円）</li>
+                  <li className="text-warm-700">• BodySoul（マット 月4回 5,940円）</li>
+                  <li className="text-warm-700">• zen place pilates 札幌（マット 月4回 9,625円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -527,6 +542,7 @@ export default async function SapporoAreaPage() {
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• スターピラティス 札幌駅前（月2回 5,500円〜）</li>
                   <li>• スターピラティス 月4回（8,800円）</li>
+                  <li>• BodySoul（マット 月4回 5,940円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -579,7 +595,7 @@ export default async function SapporoAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  札幌エリアの料金相場はグループで月4回5,500円〜15,400円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  札幌エリアの料金相場はグループの月4回で5,940円〜15,400円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -617,18 +633,18 @@ export default async function SapporoAreaPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">グループレッスン</h3>
-                  <p className="text-3xl font-bold text-warm-800 mb-2">5,500円〜15,400円</p>
-                  <p className="text-sm text-warm-600">スターピラティスは月2回5,500円〜と札幌最安クラスです。ピラティスK札幌駅前店は月4回13,420円＋施設維持費825円です。LATECO（ラティコ）は月4回15,400円で女性専門の加圧×マシンピラティスです。</p>
+                  <p className="text-3xl font-bold text-warm-800 mb-2">月4回 5,940円〜15,400円</p>
+                  <p className="text-sm text-warm-600">マットは BodySoul の月4回5,940円、マシンはスターピラティスの月4回8,800円（月2回5,500円）が掲載店でいちばん安い料金です。ピラティスK札幌駅前店は月4回13,420円＋施設維持費825円です。LATECO（ラティコ）は月4回15,400円で女性専門の加圧×マシンピラティスです。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">パーソナル・サブスクプラン</h3>
                   <p className="text-3xl font-bold text-warm-800 mb-2">12,000円〜/月1回</p>
-                  <p className="text-sm text-warm-600">La pilates札幌店はサブスク月1回12,000円〜で整体×マシンピラティスの組み合わせです。zen place pilates札幌はプライベートレッスンも対応しています。BodySoul・Repilatesなど地元スタジオはパーソナル対応で料金要問合せです。</p>
+                  <p className="text-sm text-warm-600">La pilates札幌店はサブスク月1回12,000円〜で整体×マシンピラティスの組み合わせです。zen place pilates札幌はプライベートレッスンも対応しています。24/7ピラティス 札幌店は月2回14,500円〜、BodySoul のプライベート（60分）は1回6,600円、会員は5,500円です。</p>
                 </div>
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
                 <h3 className="font-bold text-warm-900 mb-3">入会金・体験レッスン費用</h3>
-                <p className="text-sm text-warm-600">入会金は10,000円〜22,000円が相場です。キャンペーン期間中は0円になるスタジオもあります。体験レッスンはzen placeが1,000円〜、La pilatesは2,000円で体験可能です。まずは複数スタジオの体験を回って比較するのがおすすめです。</p>
+                <p className="text-sm text-warm-600">入会金・登録料は、スターピラティス・BodySoul・LATECO が5,500円、zen place 札幌が22,000円です。キャンペーン期間中は0円になるスタジオもあります。体験レッスンはzen placeが1,000円〜、La pilatesは3,000円で体験可能です。まずは複数スタジオの体験を回って比較するのがおすすめです。</p>
               </div>
             </div>
           </div>
@@ -759,7 +775,7 @@ export default async function SapporoAreaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,300円です。<br />
+              初回限定の体験レッスン無料〜3,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

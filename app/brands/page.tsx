@@ -14,6 +14,25 @@ export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/brands/' },
 }
 
+// 月4回の公式料金（税込）。2026-12-26 に各公式ページで確認した店舗の値だけを載せる（確認していないブランドは入れない）
+const PRICE_ROWS: [string, string, string, string, string][] = [
+  ['rintosull', 'Rintosull', 'マシンのグループ・女性専用', '8,800円〜（新宿西口は 10,800円）', '無料'],
+  ['urban-classic', 'URBAN CLASSIC PILATES', '30分サーキット', '8,580円（祐天寺）', '無料'],
+  ['mapila', 'Mapila', 'マシンのグループ', '7,700円〜8,800円（店舗により異なる）', '0円'],
+  ['zen-place', 'zen place pilates', 'マット・マシンのグループ', 'マット 9,625円〜10,450円／マシン 15,400円', 'マット 1,000円／マシン 3,000円（12月28日まで）'],
+  ['club-pilates', 'CLUB PILATES', 'マシンのグループ', '13,090円（府中店・店舗ごとに異なる）', '無料（30分）'],
+  ['pilates-k', 'ピラティスK', 'マシンのグループ・女性専用', '13,420円（新宿店・札幌駅前店）', '0円'],
+  ['lala-pilates', 'LaLa Pilates', 'マシンのグループ・女性向け', '13,640円（学芸大学）', '0円'],
+  ['the-silk', 'the SILK', 'マシンのグループ・女性専用', '15,280円（新宿店）', '無料'],
+  ['pilates-mee', 'Pilates Mee', '最大3名のセミパーソナル・女性専用', '19,800円', '無料'],
+  ['element', 'ELEMENT', 'マンツーマン30分', '22,000円（代々木店）', '3,300円'],
+  ['24-7pilates', '24/7ピラティス', 'マンツーマン・女性専用', '27,000円〜（札幌店）', '無料'],
+  ['studio-ivy', 'STUDIO IVY', 'マンツーマン50分', '28,000円（学芸大学店）', '4,500円'],
+  ['dep', 'ピラティススタジオDEP', 'マンツーマン50分', '28,800円／32,000円／37,200円（料金エリアで異なる）', '2,980円（LINE予約限定）'],
+  ['dr-pilates', 'Dr.ピラティス', 'マンツーマン', '29,700円（45分・学芸大学）', '0円'],
+  ['la-pilates', 'La pilates', '整体×マシンのマンツーマン・女性専用', '40,000円（札幌店・高松店）', '3,000円'],
+]
+
 export default function BrandsHub() {
   const sorted = BRANDS.slice().sort((a, b) => (STORES[b.slug]?.length ?? 0) - (STORES[a.slug]?.length ?? 0))
   return (
@@ -35,6 +54,38 @@ export default function BrandsHub() {
           <p className="text-sm text-warm-600 font-light leading-relaxed mb-10">
             当サイトに掲載している全国のピラティススタジオをブランド別に掲載しています。各ブランドページでは、掲載店舗の実データから料金プラン・体験レッスン・店舗一覧を確認できます。
           </p>
+
+          <section className="mb-10 bg-white border border-warm-200 p-5 md:p-6" id="brand-price">
+            <h2 className="text-lg font-medium text-warm-900 mb-3">大手ピラティスの月4回の料金と体験を比較（税込）</h2>
+            <p className="text-sm text-warm-700 leading-relaxed mb-4">
+              月4回の料金は、グループなら Rintosull・URBAN CLASSIC・Mapila が8,000円前後から、ピラティスK・CLUB PILATES・the SILK が13,000円〜15,000円台です。マンツーマンは ELEMENT（30分）の22,000円から、STUDIO IVY・DEP・Dr.ピラティスの28,000円〜37,200円、整体つきの La pilates が40,000円です。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border-collapse">
+                <thead>
+                  <tr className="bg-warm-800 text-white">
+                    <th className="px-3 py-2 text-left">ブランド</th>
+                    <th className="px-3 py-2 text-left">形式</th>
+                    <th className="px-3 py-2 text-left">月4回</th>
+                    <th className="px-3 py-2 text-left">体験</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {PRICE_ROWS.map(([slug, name, style, price, trial]) => (
+                    <tr key={slug} className="border-b border-warm-200">
+                      <td className="px-3 py-2 font-medium"><Link href={`/brands/${slug}/`} className="underline decoration-warm-300 hover:text-warm-900">{name}</Link></td>
+                      <td className="px-3 py-2">{style}</td>
+                      <td className="px-3 py-2">{price}</td>
+                      <td className="px-3 py-2">{trial}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-warm-500 leading-relaxed mt-3">
+              各ブランドの公式サイトで2026年12月26日に確認した月額です（カッコ内は確認した店舗。CLUB PILATES は公式に税表記なし）。入会金・施設維持費などは別にかかる場合があり、料金は店舗によって異なります。
+            </p>
+          </section>
 
           <div className="grid md:grid-cols-2 gap-4">
             {sorted.map((b) => {

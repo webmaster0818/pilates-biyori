@@ -32,12 +32,12 @@ const studios = [
     popularPlan: {
       name: '月6回プラン',
       description: 'マシンピラティス月6回まで定額です。7回目以降は1回1,100円で追加可能です。',
-      price: '月会費 11,000円（税込）',
+      price: '月会費 12,100円（税込）',
     },
     options: [
       'プライベートレッスン（30分 4,400円 / 50分 6,600円・月会費プラン未登録でも利用可）',
       '7回目以降の追加利用（1回 1,100円）',
-      '体験レッスン（2,200円・1人1回まで）',
+      'チケット 1回 2,750円（税込・公式の料金ページ）',
       '入会金 11,000円（公式店舗ページ表記・2026年10月25日確認・税込）',
     ],
     userProfile: {
@@ -179,7 +179,7 @@ const faqs = [
   },
   {
     question: '学芸大学エリアの料金相場は？',
-    answer: '少人数制のピラティスミラーが月6回12,100円です。マンツーマンはSTUDIO IVYの月2回15,000円〜、月4回だと28,000円（IVY）〜39,600円（Dr.ピラティス60分）です（各公式・2026年10月25日確認・税込）。',
+    answer: 'グループは、ピラティスミラーが月6回まで12,100円、LaLa Pilates が月4回13,640円、zen place のマットグループが月4回10,450円です。マンツーマンはSTUDIO IVYの月2回15,000円〜、月4回だと28,000円（IVY）〜39,600円（Dr.ピラティス60分）です（各公式・2026年12月26日確認・税込）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -226,7 +226,7 @@ export default function GakugeiDaigakuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               学芸大学のピラティスおすすめ5選<br className="hidden md:block" />
               駅からの徒歩分・体験料金・定休日で比較
@@ -335,7 +335,7 @@ export default function GakugeiDaigakuPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">11,000円（月6回）</td>
+                    <td className="px-4 py-3">12,100円（ピラティスミラー・月6回まで）／13,640円（LaLa Pilates・月4回）／マット 10,450円（zen place）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -558,7 +558,7 @@ export default function GakugeiDaigakuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  学芸大学エリアはグループ月6回11,000円〜、パーソナル月2回15,000円〜と幅広い価格帯です。まずは体験レッスンでスタジオの雰囲気をご確認ください。
+                  学芸大学エリアはグループ月6回12,100円〜、パーソナル月2回15,000円〜と幅広い価格帯です。まずは体験レッスンでスタジオの雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

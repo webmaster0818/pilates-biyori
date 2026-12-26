@@ -24,15 +24,15 @@ const studios = [
     name: 'zen place pilates 江坂スタジオ',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 156,
-    price: '月4回 9,625円〜', trial: 'グループ体験 1,000円',
+    price: '月4回 10,450円〜', trial: 'グループ体験 1,000円',
     features: ['江坂駅徒歩1分', '男性利用可', 'マット&マシン', '全国他店利用'],
-    description: 'ピラティス専門の大手スタジオです。江坂駅から徒歩1分の好立地です。マットグループ・マシングループ・プライベートの3タイプから選べます。全国150店舗以上で他店利用可能です。正統派ピラティスをベースにした質の高い指導が特徴です。',
+    description: 'ピラティス専門の大手スタジオです。江坂駅から徒歩1分で、2026年12月に同じビルの4階へ拡張移転しました。マットグループ・マシングループ・プライベートの3タイプから選べます。全国150店舗以上で他店利用可能です。正統派ピラティスをベースにした質の高い指導が特徴です。',
     access: '大阪メトロ御堂筋線「江坂駅」徒歩1分',
-    address: '大阪府吹田市豊津町9-44 ハートランド江坂 5階',
-    popularPlan: { name: 'フリープラン（マットグループ）', description: 'マットグループレッスン通い放題です。全国店舗で他店利用可能です。', price: '月額 14,960円〜（税込）' },
-    options: ['月4回プラン（9,625円〜）', 'マシングループ体験（3,000円）', 'プライベートレッスン', '体験当日入会で入会金無料'],
+    address: '大阪府吹田市豊津町9-44 ハートランド江坂 4階',
+    popularPlan: { name: 'フリープラン（マットグループ）', description: 'マットグループレッスン通い放題です。全国店舗で他店利用可能です。', price: '月額 16,940円〜（税込）' },
+    options: ['月4回プラン（10,450円〜）', 'マシングループ体験（3,000円）', 'プライベートレッスン', '体験当日入会で入会金無料'],
     userProfile: { ageRange: '30代〜50代が中心', purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'] },
-    basicInfo: { hours: '月〜金 10:00〜20:00 / 土日祝 10:00〜16:00', closed: '不定休', facilities: ['リフォーマー', 'マット', 'ロッカー', '更衣室'] },
+    basicInfo: { hours: '平日 9:00〜22:00 / 土日祝 7:00〜16:00', closed: '不定休', facilities: ['リフォーマー', 'マット', 'ロッカー', '更衣室'] },
   },
   {
     name: 'La pilates（ラピラティス）江坂店',
@@ -78,7 +78,7 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。吹田エリアのスタジオはほとんどが初心者歓迎です。zen placeは丁寧な指導で定評があります。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷調整しやすく初心者におすすめです。吹田市内はマシン専門スタジオが充実しています。' },
-  { question: '吹田のピラティスの料金相場は？', answer: 'グループ月4回で9,625円〜10,000円程度です。zen placeが月4回9,625円〜です。' },
+  { question: '吹田のピラティスの料金相場は？', answer: 'グループ月4回で10,000円〜10,450円程度です。zen placeが月4回10,450円〜です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れたら週2〜3回に増やすと効果的です。zen placeのフリープランなら毎日でも通えます。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続で体の変化を実感される方が多くなっています。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円で気軽に試せます。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
@@ -103,7 +103,7 @@ export default function SuitaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス吹田おすすめ4選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -197,7 +197,7 @@ export default function SuitaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,625円〜10,000円</td>
+                    <td className="px-4 py-3">10,000円〜10,450円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -205,7 +205,7 @@ export default function SuitaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">通い放題プラン</td>
-                    <td className="px-4 py-3">月額 14,960円〜</td>
+                    <td className="px-4 py-3">月額 16,940円〜</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -302,10 +302,10 @@ export default function SuitaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額1万円以下から通えます。
+                  月4回 1万円台前半までで通えます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• zen place（月4回 9,625円〜）</li>
+                  <li className="text-warm-700">• zen place（月4回 10,450円〜）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -362,24 +362,24 @@ export default function SuitaPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• zen place月4回（9,625円〜）</li>
+                  <li>• zen place月4回（10,450円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 10,000〜15,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 11,000〜17,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回〜通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">
                   本格レッスンを十分な頻度で受けられます。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• zen placeフリー（14,960円〜）</li>
+                  <li>• zen placeフリー（16,940円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
@@ -419,7 +419,7 @@ export default function SuitaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  吹田の料金相場はグループ月4回で9,625円〜10,000円です。通い放題は14,960円〜です。入会金やキャンペーンもご確認ください。
+                  吹田の料金相場はグループ月4回で10,000円〜10,450円です。通い放題は16,940円〜です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

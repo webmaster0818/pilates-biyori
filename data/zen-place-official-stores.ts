@@ -135,7 +135,7 @@ export const ZEN_PLACE_OFFICIAL: OfficialStoreList = {
     { pref: "京都府", name: "zen place pilates 京都", access: "阪急「烏丸駅」、京都市営地下鉄「四条駅」12番出口徒歩1分", address: "京都府京都市下京区四条通富小路西入立売東町14イシズミ本社ビル 9階", url: "https://www.zenplace.co.jp/studios/pilates-kyoto", extra: "グレード01" },
     { pref: "京都府", name: "zen place pilates 京都西院", access: "阪急京都線 西院駅 西改札口から徒歩1分", address: "京都府京都市右京区西院東淳和院町1-1アフレ西院５F", url: "https://www.zenplace.co.jp/studios/pilates-kyotosaiin", extra: "グレード01" },
     { pref: "大阪府", name: "zen place pilates 千里中央", access: "北大阪急行電鉄「千里中央駅」北口徒歩３分", address: "大阪府豊中市新千里東町1丁目4-2千里ライフサイエンスセンタービル 2階", url: "https://www.zenplace.co.jp/studios/pilates-senrichuo", extra: "グレード01" },
-    { pref: "大阪府", name: "zen place pilates 江坂", access: "御堂筋線4番出口「江坂駅」徒歩1分", address: "大阪府吹田市豊津町9-44ハートランド江坂 5階", url: "https://www.zenplace.co.jp/studios/pilates-esaka", extra: "グレード01" },
+    { pref: "大阪府", name: "zen place pilates 江坂", access: "御堂筋線4番出口「江坂駅」徒歩1分", address: "大阪府吹田市豊津町9-44ハートランド江坂 4階", url: "https://www.zenplace.co.jp/studios/pilates-esaka", extra: "グレード01" },
     { pref: "大阪府", name: "zen place pilates 豊中", access: "阪急宝塚線「豊中駅」東口徒歩5分", address: "大阪府豊中市本町3丁目1-57 ルミエール豊中 5階", url: "https://www.zenplace.co.jp/studios/pilates-toyonaka", extra: "グレード02" },
     { pref: "大阪府", name: "zen place pilates 高槻", access: "JR京都線（東海道本線）「高槻駅」南口徒歩2分", address: "大阪府高槻市紺屋町6-5イマホリビル 3階", url: "https://www.zenplace.co.jp/studios/pilates-takatsuki", extra: "グレード02" },
     { pref: "大阪府", name: "zen place pilates 南森町", access: "谷町線・堺筋線、JR東西線「南森町駅」4B出口徒歩1分", address: "大阪府大阪市北区天神橋2丁目3-16AXIS南森町II 4階", url: "https://www.zenplace.co.jp/studios/pilates-minamimorimachi", extra: "グレード02" },

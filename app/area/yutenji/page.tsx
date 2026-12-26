@@ -106,10 +106,10 @@ const studios = [
   {
     name: 'GRACE pilates&yoga studio',
     image: '/images/studios/grace-yutenji.webp',
-    price: '1回 2,000円〜',
-    trial: '体験レッスンあり',
+    price: '10回券 20,000円／5回券 11,000円／3回券 7,500円／ドロップイン 3,000円',
+    trial: '公式に体験料金の記載なし（ドロップイン 1回 3,000円）',
     features: ['ピラティス&ヨガ', 'アットホーム', '祐天寺エリア', '少人数制'],
-    description: 'ピラティスとヨガの両方が楽しめるスタジオです。1回2,000円〜というリーズナブルな価格設定で、少人数制の丁寧なレッスンが特徴です。祐天寺の落ち着いた雰囲気に合ったアットホームな空間で、初心者から経験者まで幅広く対応しています。',
+    description: 'ピラティスとヨガの両方が楽しめるスタジオです。グループレッスン専用で、月会費はなくチケット制です。3回券7,500円（1ヶ月）・5回券11,000円（2ヶ月）・10回券20,000円（3ヶ月）・ドロップイン3,000円で、10回券なら1回あたり2,000円です（公式の料金ページ・税表記なし・2026年12月26日確認）。祐天寺の落ち着いた雰囲気に合ったアットホームな空間で、初心者から経験者まで幅広く対応しています。',
     access: '東急東横線「祐天寺駅」徒歩圏内',
     address: '東京都目黒区（祐天寺エリア）',
   },
@@ -118,7 +118,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。祐天寺のスタジオは初心者歓迎です。URBAN CLASSIC PILATESは無料体験があり、NATURAglamは月4回4,800円（税別）〜で気軽に始められます。zen placeもマットグループ体験1,000円からです。',
+    answer: '問題ありません。祐天寺のスタジオは初心者歓迎です。URBAN CLASSIC PILATESは無料体験があり、NATURAglamは月4回5,280円（税込）〜で気軽に始められます。zen placeもマットグループ体験1,000円からです。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -173,7 +173,7 @@ export default function YutenjiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス祐天寺おすすめ4選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -194,11 +194,12 @@ export default function YutenjiPage() {
           </div>
         </section>
 
-        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">祐天寺のピラティス早見表（月額・体験・駅徒歩分）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed"><p className="font-bold mb-1">料金の答え（税込・2026年11月26日に各公式ページで確認）</p><p>祐天寺駅周辺でマシンピラティスに月4回通う場合、いちばん安いのは東口徒歩1分の URBAN CLASSIC PILATES 祐天寺（30分サーキット）の 8,580円で、体験は無料です。グループでリフォーマーを使うなら zen place pilates 祐天寺のリフォーマーグループが月4回 15,400円（体験 3,000円）。マットなら女性専用の NATURAglam 祐天寺スタジオが月4回 5,280円（体験 1,000円）で、zen place のマットグループは月4回 10,450円（体験 1,000円）です。</p></div><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">場所・駅徒歩</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間・定休</th></tr></thead><tbody>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">祐天寺のピラティス早見表（月額・体験・駅徒歩分）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed"><p className="font-bold mb-1">料金の答え（税込・2026年12月26日に各公式ページで確認）</p><p>祐天寺駅周辺でマシンピラティスに月4回通う場合、いちばん安いのは東口徒歩1分の URBAN CLASSIC PILATES 祐天寺（30分サーキット）の 8,580円で、体験は無料です。グループでリフォーマーを使うなら zen place pilates 祐天寺のリフォーマーグループが月4回 15,400円（体験 3,000円）。マットなら女性専用の NATURAglam 祐天寺スタジオが月4回 5,280円（体験 1,000円）で、zen place のマットグループは月4回 10,450円（体験 1,000円）です。</p></div><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">場所・駅徒歩</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間・定休</th></tr></thead><tbody>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 祐天寺</td><td className="px-4 py-3">目黒区祐天寺2-14-19 四宮ビル3F（祐天寺駅 東口2 徒歩1分）</td><td className="px-4 py-3">マシン（リフォーマー）＋TRXの30分サーキット・予約不要・男性も可</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（入会時 施設利用料 2,200円・4か月目から運営管理費 月480円・都度払いなし）</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">平日 9:30〜21:30・土祝 9:30〜19:30／日曜定休</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 祐天寺（グレード01）</td><td className="px-4 py-3">目黒区祐天寺2-3-11 第6エスペランス2階（祐天寺駅 東口 徒歩2分）</td><td className="px-4 py-3">マット・リフォーマーのグループ／プライベート・男女共用</td><td className="px-4 py-3">マットグループ 月4回 10,450円／リフォーマーグループ 月4回 15,400円（入会金 33,000円〔当日入会で無料〕・設備運営管理費 月550円）</td><td className="px-4 py-3">マット 1,000円（通常3,300円）／マシン 3,000円（通常5,000円）／プライベート 9,900円</td><td className="px-4 py-3">平日 7:30〜21:00・土日祝 7:30〜17:30</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">NATURAglam 祐天寺スタジオ</td><td className="px-4 py-3">目黒区五本木2-5-20（祐天寺駅 徒歩5分・学芸大学駅 徒歩7〜8分）</td><td className="px-4 py-3">マット（ヨガ・ピラティス）・女性専用・常温・7スタジオ共通</td><td className="px-4 py-3">月4回 5,280円／月8回 8,580円（入会金・事務手数料 0円のキャンペーン中）</td><td className="px-4 py-3">1,000円</td><td className="px-4 py-3">公式の料金ページに記載なし（スケジュール制）</td></tr>
-        </tbody></table></div><p className="text-warm-500 leading-relaxed mt-3 text-xs">確認した公式ページ（2026年11月26日）: <a href="https://urbanclassic.jp/pilates-studio/yutenji/" target="_blank" rel="noopener" className="underline">URBAN CLASSIC PILATES 祐天寺</a>／<a href="https://www.zenplace.co.jp/studios/pilates-yuutenji" target="_blank" rel="noopener" className="underline">zen place pilates 祐天寺</a>・<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://www.naturaglam.com/membershipfee/" target="_blank" rel="noopener" className="underline">NATURAglam 料金・システム</a>・<a href="https://www.naturaglam.com/yutenji/access/" target="_blank" rel="noopener" className="underline">祐天寺スタジオ アクセス</a>。GRACE pilates&amp;yoga studio は公式サイトを確認できなかったため表に含めていません。他の比較サイトで紹介されている TSUTAYA Conditioning PILATES 祐天寺店は、2026年9月30日で営業を終了しています（<a href="https://tc.tsite.jp/news/2pPrwJBa" target="_blank" rel="noopener" className="underline">公式のお知らせ</a>）。</p></div></section>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">GRACE pilates&amp;yoga studio</td><td className="px-4 py-3">祐天寺エリア（公式ページの文中に住所の記載なし）</td><td className="px-4 py-3">ピラティス・ヨガのグループ専用・チケット制</td><td className="px-4 py-3">3回券 7,500円（1ヶ月）／5回券 11,000円（2ヶ月）／10回券 20,000円（3ヶ月）／ドロップイン 3,000円（税表記なし）</td><td className="px-4 py-3">体験料金の記載なし</td><td className="px-4 py-3">公式の料金ページに記載なし（予約制）</td></tr>
+        </tbody></table></div><p className="text-warm-500 leading-relaxed mt-3 text-xs">確認した公式ページ（2026年12月26日）: <a href="https://urbanclassic.jp/pilates-studio/yutenji/" target="_blank" rel="noopener" className="underline">URBAN CLASSIC PILATES 祐天寺</a>／<a href="https://www.zenplace.co.jp/studios/pilates-yuutenji" target="_blank" rel="noopener" className="underline">zen place pilates 祐天寺</a>・<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://www.naturaglam.com/membershipfee/" target="_blank" rel="noopener" className="underline">NATURAglam 料金・システム</a>・<a href="https://www.naturaglam.com/yutenji/access/" target="_blank" rel="noopener" className="underline">祐天寺スタジオ アクセス</a>／<a href="https://www.grace-yutenji.com/" target="_blank" rel="noopener" className="underline">GRACE pilates&amp;yoga studio</a>。他の比較サイトで紹介されている TSUTAYA Conditioning PILATES 祐天寺店は、2026年9月30日で営業を終了しています（<a href="https://tc.tsite.jp/news/2pPrwJBa" target="_blank" rel="noopener" className="underline">公式のお知らせ</a>）。</p></div></section>
 
         <TableOfContents areaName="祐天寺" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -376,7 +377,7 @@ export default function YutenjiPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• NATURAglam（月4回 5,280円）</li>
                   <li className="text-warm-700">• URBAN CLASSIC PILATES（月4回 8,580円）</li>
-                  <li className="text-warm-700">• GRACE（1回 2,000円〜）</li>
+                  <li className="text-warm-700">• GRACE（10回券 20,000円・1回あたり 2,000円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -398,7 +399,7 @@ export default function YutenjiPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• URBAN CLASSIC PILATES（予約不要30分）</li>
                   <li className="text-warm-700">• NATURAglam（7スタジオ相互利用）</li>
-                  <li className="text-warm-700">• GRACE（ドロップイン可）</li>
+                  <li className="text-warm-700">• GRACE（ドロップイン 3,000円）</li>
                 </ul>
               </div>
             </div>
@@ -465,7 +466,7 @@ export default function YutenjiPage() {
                   1回ずつ気軽に通えます。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• GRACE（料金はスタジオにご確認ください）</li>
+                  <li>• GRACE（ドロップイン 3,000円・3回券 7,500円）</li>
                   <li>• NATURAglam（持ち回数を超えた分は1回1,000円）</li>
                 </ul>
               </div>
