@@ -21,11 +21,11 @@ export const metadata = {
 const faqs = [
   {
     question: '幕張本郷でピラティス、いくらから始められる？',
-    answer: '幕張本郷エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Pilates Mee 幕張本郷店のセミパーソナル（最大3名）が月2回 11,000円・月4回 19,800円、V-pilates のマンツーマン40分が月4回 26,400円です（税込・2026年12月26日に各公式サイトで確認）。ラルーチェボディスタジオの月額は公式サイトで確認できませんでした。',
   },
   {
     question: '幕張本郷の駅近でおすすめのスタジオは？',
-    answer: '幕張本郷エリアでは幕張本郷駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '掲載3店はどれも幕張本郷駅の近くです。ラルーチェボディスタジオが徒歩2分、Pilates Mee と V-pilates が徒歩3分です。',
   },
   {
     question: '幕張本郷でマシンピラティスができるスタジオは？',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     question: '幕張本郷に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Pilates Mee 幕張本郷店の体験は0円です。V-pilates は通常 3,300円で、当日入会なら0円になります。ラルーチェは公式サイトからの体験予約で1回500円（2回まで・3ヶ月以上在籍の方が対象）です（2026年12月26日確認）。',
   },
   {
     question: '幕張本郷近隣のエリアは？',
@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス幕張本郷おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -84,6 +84,11 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">幕張本郷のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月26日に各公式ページで確認）</p><p>月額がいちばん低いのは Pilates Mee 幕張本郷店の<strong>セミパーソナル 月2回 11,000円・月4回 19,800円</strong>（最大3名）です。</p><p>マンツーマンの月4回は V-pilates が<strong>26,400円</strong>（40分）、Pilates Mee が39,600円です。</p><p>体験は Pilates Mee が0円、V-pilates が3,300円（当日入会なら0円）です。3店とも幕張本郷駅から徒歩3分以内です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+<tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 幕張本郷店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円・月4回 19,800円・通い放題 37,500円／パーソナル 月4回 39,600円</td><td className="px-4 py-3">マシン（最大3名・個別）</td><td className="px-4 py-3">徒歩3分／9:00〜21:15・不定休</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">V-pilates 幕張本郷店</td><td className="px-4 py-3">3,300円（当日入会なら0円）</td><td className="px-4 py-3">40分：月4回 26,400円・月8回 48,400円・通い放題 66,000円／60分：月4回 35,200円・月8回 66,000円</td><td className="px-4 py-3">マシン・完全個室の個別</td><td className="px-4 py-3">徒歩3分／9:00〜21:30</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ラルーチェボディスタジオ</td><td className="px-4 py-3">500円（公式サイトからの体験予約・2回まで・3ヶ月以上在籍の方が対象）</td><td className="px-4 py-3">公式サイトで金額を確認できず（要問合せ）</td><td className="px-4 py-3">マット・ヨガのグループ（予約制）</td><td className="px-4 py-3">徒歩2分／女性専用</td></tr>
+</tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">V-pilates と Pilates Mee は税込の金額です。出典：<a href="https://m-pilates.com/shop/chiba/makuharihongo/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 幕張本郷店</a>／<a href="https://v-fit-gym.com/pilates-makuhari/" target="_blank" rel="noopener noreferrer" className="underline">V-pilates 幕張本郷店</a>／<a href="https://www.laluce-body.com/" target="_blank" rel="noopener noreferrer" className="underline">ラルーチェ</a>。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p></div></section>
         <TableOfContents areaName="幕張本郷" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -124,52 +129,11 @@ export default function Page() {
         </section>
 
         {/* Price Market */}
-        <section className="py-16 bg-white" id="price-market">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              幕張本郷のピラティス料金相場【業界一般の目安】
-            </h2>
-            <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
-              <p className="text-warm-600 leading-relaxed mb-6">
-                幕張本郷エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
-              </p>
-              <div className="overflow-x-auto">
-                <table className="w-full text-sm border-collapse">
-                  <thead>
-                    <tr className="bg-warm-800 text-white">
-                      <th className="px-4 py-3 text-left">種別</th>
-                      <th className="px-4 py-3 text-left">料金相場の目安</th>
-                      <th className="px-4 py-3 text-left">特徴</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">体験レッスン</td>
-                      <td className="px-4 py-3">無料〜3,300円</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
-            </div>
-          </div>
-        </section>
+        <section className="py-16 bg-white" id="price-market"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">幕張本郷のピラティス料金（掲載店の公式料金）</h2>
+        <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">種別</th><th className="px-4 py-3 text-left whitespace-nowrap">掲載店の公式料金</th></tr></thead><tbody>
+<tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">セミパーソナル（最大3名）</td><td className="px-4 py-3">月2回 11,000円・月4回 19,800円（Pilates Mee）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">マンツーマン（月4回）</td><td className="px-4 py-3">26,400円（V-pilates 40分）・35,200円（同60分）・39,600円（Pilates Mee）</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">通い放題</td><td className="px-4 py-3">37,500円（Pilates Mee セミパーソナル）・66,000円（V-pilates 40分）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">体験</td><td className="px-4 py-3">0円〜3,300円</td></tr>
+</tbody></table></div>
+        <p className="text-warm-600 mt-4 text-sm leading-relaxed">2026年12月26日に各公式サイトで確認した税込の金額です。</p></div></section>
 
         {/* How to Choose */}
         <section className="py-16 bg-warm-50" id="how-to-choose">

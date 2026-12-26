@@ -113,17 +113,13 @@ const studios = [
     name: 'La pilates 広島店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp',
-    price: 'サブスク月1回 12,000円〜',
-    trial: '体験レッスン 3,000円',
+    price: '月1回 12,000円・月2回 22,000円・月4回 40,000円',
+    trial: '初回体験 3,000円',
     features: ['整体×マシンピラティス', '紙屋町西駅徒歩3分', '女性専用', '明るいスタジオ'],
     description: '広島市のマシンピラティスならLa pilates｜女性専用・整体×ピラティススタジオです。紙屋町西駅から徒歩3分です。La pilates広島店は、整体とマシンピラティスを融合させた、女性専用のスタジオです。身体の歪みを整えながらボディメイクです。明るいスタジオで楽しくレッスンです。',
     access: '紙屋町西駅から徒歩3分',
-    address: '広島県広島市（詳細は公式サイト参照）',
-    popularPlan: {
-      name: 'サブスクプラン',
-      description: '整体×マシンピラティスの組み合わせです。女性専用のため安心して通えます。',
-      price: 'サブスク月1回 12,000円〜、体験 3,000円',
-    },
+    address: '広島県広島市中区大手町1-1-28 河内ビル201',
+    popularPlan: { name: '月4回サブスク', description: '整体×マシンピラティスのマンツーマンです。都度払いは1回 14,000円、入会金は10,000円です。', price: '月4回 40,000円' },
     options: [
       'サブスクプラン（月1回〜）',
       '整体施術',
@@ -145,17 +141,13 @@ const studios = [
     name: 'Rintosull 広島八丁堀店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '要問合せ',
-    trial: '体験レッスン あり',
-    features: ['女性専用', '初心者歓迎', 'LAVAグループ', '八丁堀駅近く'],
+    price: '月4回 8,800円／通い放題 13,800円／全店通い放題 16,800円（運営管理費 月680円・税込）',
+    trial: '体験会 0円',
+    features: ['女性専用', '初心者歓迎', 'LAVAグループ', '八丁堀駅徒歩2分'],
     description: 'マシンピラティススタジオRintosull 広島八丁堀店です。Rintosullでは、運動やピラティスを初めて行う方向けのプログラムをご用意しています。インストラクターがしっかりサポートいたしますので、ご安心ください。美尻や美脚に必要な筋肉にアプローチです。初心者でも安心して通えるスタジオです。',
-    access: '八丁堀駅近く（詳細は公式サイト参照）',
+    access: '広電「八丁堀」徒歩2分',
     address: '広島県広島市中区堀川町4-11広島アサヒビール館8F',
-    popularPlan: {
-      name: 'グループレッスン',
-      description: '初心者向けプログラム充実です。美尻・美脚に特化したレッスンもあります。',
-      price: '要問合せ',
-    },
+    popularPlan: { name: '月4回プラン', description: '女性専用のグループレッスンです。運営管理費が月680円かかります。', price: '月4回 8,800円（税込）' },
     options: [
       'グループレッスン',
       'プライベートレッスン',
@@ -167,8 +159,8 @@ const studios = [
       purpose: ['初心者歓迎', '美尻・美脚', 'ボディメイク', '女性専用'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
-      closed: '詳細は公式サイト参照',
+      hours: '月〜金 9:00〜22:20 / 土祝 7:30〜19:30',
+      closed: '日曜・第4水曜',
       facilities: ['ロッカー', 'パウダールーム', 'Wi-Fi', '女性専用'],
     },
   },
@@ -204,31 +196,22 @@ const studios = [
   {
     name: 'juncus pilates & conditioning',
     image: '/images/studios/juncus-pilates-hiroshima.webp',
-    price: '要問合せ',
-    trial: '体験レッスン あり',
-    features: ['理学療法士監修', '本川町・幟町2店舗', '幅広いニーズ対応', '医療的視点'],
-    description: 'juncus pilates & conditioningは、広島市中区本川町と中区幟町にあるピラティススタジオです。理学療法士の資格を持つインストラクターが、幅広いニーズに合わせたレッスンを提供しています。医療的視点からの身体分析で、一人ひとりの身体に合わせた最適なプログラムを提案しています。2店舗展開で通いやすさも抜群です。',
-    access: '本川町・幟町（2店舗）',
-    address: '広島県広島市中区（本川町・幟町）',
-    popularPlan: {
-      name: '理学療法士監修プログラム',
-      description: '医療的視点からの身体分析です。幅広いニーズに対応しています。',
-      price: '要問合せ',
-    },
-    options: [
-      'グループレッスン',
-      'プライベートレッスン',
-      '理学療法士による身体分析',
-      '2店舗相互利用可',
-    ],
+    price: '1回 9,000円・2回券 17,000円・4回券 29,000円／グループ 3,300円',
+    trial: 'グループ初回 1,650円／初回限定の2回券 16,000円',
+    features: ['理学療法士監修', '広島駅徒歩10〜12分', '幅広いニーズ対応', '医療的視点'],
+    description: 'juncus pilates & conditioningは、広島市中区上幟町にあるピラティススタジオです。理学療法士の資格を持つインストラクターが、幅広いニーズに合わせたレッスンを提供しています。医療的視点からの身体分析で、一人ひとりの身体に合わせたプログラムを提案しています。',
+    access: '広島駅から徒歩10〜12分・広電「女学院前」徒歩5分',
+    address: '広島県広島市中区上幟町10-23 幟ビル102号',
+    popularPlan: { name: 'プライベートレッスン', description: 'マンツーマンのレッスンです。初めての方は初回限定の3回券 21,000円・4回券 26,000円も選べます。', price: '1回 9,000円' },
+    options: ['グループレッスン（3,300円）', 'セミプライベート（1人 4,500円）', '3回券（24,000円）', '理学療法士による身体分析'],
     userProfile: {
       ageRange: '30代〜60代が中心',
       purpose: ['リハビリ', '身体の不調改善', '理学療法士監修', 'ボディメイク'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
-      closed: '詳細は公式サイト参照',
-      facilities: ['理学療法士常駐', 'マシン完備', '2店舗展開'],
+      hours: '9:00〜20:00',
+      closed: '年末年始',
+      facilities: ['マシン完備'],
     },
   },
 ]
@@ -244,7 +227,7 @@ const faqs = [
   },
   {
     question: '広島のピラティススタジオの料金相場は？',
-    answer: '広島エリアのピラティススタジオの料金相場は、グループレッスンで月4回9,625円〜13,420円程度です。パーソナルレッスンや整体併用型はサブスク月1回12,000円〜です。CLUB PILATESやRintosullなど要問合せのスタジオもあるので、まずは体験レッスンで確認するのがおすすめです。',
+    answer: 'グループの月4回は Rintosull 8,800円、zen place のマット 9,625円、CLUB PILATES 13,090円、ピラティスK 13,420円です。マンツーマンは juncus が1回 9,000円、La pilates が月1回 12,000円・月2回 22,000円です（2026年12月26日・各公式サイトで確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -291,7 +274,7 @@ export default function HiroshimaAreaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス広島おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -312,6 +295,11 @@ export default function HiroshimaAreaPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">広島のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月26日に各公式ページで確認）</p><p>グループの月4回がいちばん低いのは Rintosull 広島八丁堀店の<strong>8,800円</strong>、次が zen place のマット<strong>9,625円</strong>です。</p><p>マシンの通い放題は Rintosull <strong>13,800円</strong>、ピラティスK 18,920円（1日2レッスンまで）、CLUB PILATES 37,290円です。</p><p>マンツーマンは juncus が1回 9,000円、La pilates が月2回 22,000円です。体験が0円なのは ピラティスK・Rintosull・CLUB PILATES の3店です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+<tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 広島八丁堀店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円・通い放題 13,800円（運営管理費 月680円）</td><td className="px-4 py-3">マシン・グループ・女性専用</td><td className="px-4 py-3">八丁堀 徒歩2分／日曜・第4水曜休み</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 広島</td><td className="px-4 py-3">マット 1,000円・マシン 3,000円（12月28日までの体験）</td><td className="px-4 py-3">マット 月4回 9,625円・フリー 14,960円／マシン 月4回 15,400円</td><td className="px-4 py-3">マット・マシン・個別・男女可</td><td className="px-4 py-3">立町・紙屋町東 徒歩2分</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 広島</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 13,090円・月8回 24,090円・通い放題 37,290円（入会金 5,500円・事務手数料 2,200円）</td><td className="px-4 py-3">マシン・グループ</td><td className="px-4 py-3">段原南2-3-23（段原ショッピングセンター 徒歩2分）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 広島店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円・月8回 16,170円・毎日2レッスン 18,920円（施設維持費 月825円）</td><td className="px-4 py-3">マシン・グループ・女性専用</td><td className="px-4 py-3">八丁堀 徒歩5分／新天地2-7</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">La pilates 広島店</td><td className="px-4 py-3">3,000円</td><td className="px-4 py-3">月1回 12,000円・月2回 22,000円・月4回 40,000円</td><td className="px-4 py-3">整体＋マシンの個別・女性専用</td><td className="px-4 py-3">紙屋町西 徒歩3分</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">juncus pilates & conditioning</td><td className="px-4 py-3">グループ初回 1,650円／初回限定2回券 16,000円</td><td className="px-4 py-3">1回 9,000円・4回券 29,000円／グループ 3,300円</td><td className="px-4 py-3">個別・グループ</td><td className="px-4 py-3">上幟町10-23（広島駅 徒歩10〜12分）</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">PILATES STUDIO MJ</td><td className="px-4 py-3">要問合せ</td><td className="px-4 py-3">要問合せ（公式ページで金額を確認できず）</td><td className="px-4 py-3">個別・完全予約制</td><td className="px-4 py-3">安佐南区</td></tr>
+</tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">CLUB PILATES の月額は公式に税の表記がありません。出典：<a href="https://rintosull.jp/shop/hiroshima/hiroshimahatchobori/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 広島八丁堀店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-hiroshima" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 広島</a>／<a href="https://clubpilates.co.jp/studio/hiroshima/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 広島</a>／<a href="https://pilates-k.jp/studio/hiroshima-ken/hiroshima" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 広島店</a>／<a href="https://la-pilates.jp/studio/hiroshima/" target="_blank" rel="noopener noreferrer" className="underline">La pilates 広島店</a>／<a href="https://juncus-p.jp/fee.html" target="_blank" rel="noopener noreferrer" className="underline">juncus</a>。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p></div></section>
         <TableOfContents areaName="広島" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -385,15 +373,15 @@ export default function HiroshimaAreaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">3,000円〜13,420円</td>
+                    <td className="px-4 py-3">8,800円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 12,000円〜</td>
+                    <td className="px-4 py-3">1回 9,000円〜</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円</td>
+                    <td className="px-4 py-3">0円〜3,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -489,6 +477,7 @@ export default function HiroshimaAreaPage() {
                   月額10,000円以下で通えるスタジオです。費用を抑えたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
+                  <li className="text-warm-700">• Rintosull 広島八丁堀店（月4回 8,800円）</li>
                   <li className="text-warm-700">• zen place pilates 広島（月4回 9,625円〜）</li>
                 </ul>
               </div>
@@ -586,6 +575,7 @@ export default function HiroshimaAreaPage() {
                   グループレッスンが中心です。手軽に始めたい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• Rintosull 広島八丁堀店（8,800円）</li>
                   <li>• zen place pilates 広島（9,625円〜）</li>
                 </ul>
               </div>
@@ -594,22 +584,22 @@ export default function HiroshimaAreaPage() {
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 10,000〜15,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  マシン完備の大手スタジオです。グループ・整体併用です。
+                  マシン完備の大手スタジオです。グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• La pilates 広島店（12,000円〜）</li>
+                  <li>• CLUB PILATES 広島店（13,090円）</li>
                   <li>• ピラティスK 広島店（13,420円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">要問合せ</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">パーソナル・要問合せ</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">各種</p>
                 <p className="text-sm text-warm-600 mb-4">
                   パーソナル・専門スタジオです。体験レッスンでご確認ください。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• CLUB PILATES 広島店</li>
-                  <li>• Rintosull 広島八丁堀店</li>
+                  <li>• La pilates 広島店（月1回 12,000円〜）</li>
+                  <li>• juncus pilates & conditioning（1回 9,000円）</li>
                   <li>• PILATES STUDIO MJ</li>
                 </ul>
               </div>
@@ -639,7 +629,7 @@ export default function HiroshimaAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  広島エリアの料金相場はグループで月4回9,625円〜13,420円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  広島エリアの料金相場はグループで月4回8,800円〜15,400円です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -718,7 +708,7 @@ export default function HiroshimaAreaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,000円です。<br />
+              初回限定の体験レッスン0円〜3,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

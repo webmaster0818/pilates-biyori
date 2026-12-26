@@ -21,19 +21,19 @@ export const metadata = {
 const faqs = [
   {
     question: '熱海でピラティス、いくらから始められる？',
-    answer: '熱海エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'SOLIC のグループレッスンが月会費 7,700円（受講回数の制限なし・入会金 5,500円）、マンツーマンが40分 8,000円・60分 10,000円です（公式は税別表記・2026年12月26日確認）。ルキナ熱海は月会費 17,600円〜24,200円、ビジター1回 5,500円です（2025年10月改訂の会員制度資料）。',
   },
   {
     question: '熱海の駅近でおすすめのスタジオは？',
-    answer: '熱海エリアでは熱海駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: 'ルキナ熱海が熱海駅から徒歩10分（熱海パールスターホテル3F）です。SOLIC は熱海市昭和町14-1にあります。',
   },
   {
     question: '熱海でマシンピラティスができるスタジオは？',
-    answer: 'はい、熱海にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'フィットネス ルキナ熱海にピラティスリフォーマーが2台あります（公式ページで2026年12月26日に確認）。',
   },
   {
     question: '熱海に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '掲載2店の公式サイトには、ピラティスの無料体験の記載は見当たりませんでした（2026年12月26日確認）。SOLIC は30分のカウンセリングが0円（要予約）、ルキナ熱海は施設内覧の予約ができます。',
   },
   {
     question: '熱海近隣のエリアは？',
@@ -60,13 +60,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス熱海おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              温泉リゾートの熱海です。ホテル内の会員制フィットネス（リフォーマー2台）と少人数プライベートスタジオが選択肢です。主要駅は熱海駅です。本ページでは熱海エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
+              温泉リゾートの熱海です。ホテル内の会員制フィットネス（リフォーマー2台）と、グループ・マンツーマンのコンディショニング施設が選択肢です。主要駅は熱海駅です。本ページでは熱海エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
             </p>
           </div>
         </section>
@@ -84,6 +84,11 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">熱海のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月26日に各公式ページで確認）</p><p>通いやすい金額なのは SOLIC のグループで、<strong>月会費 7,700円</strong>（最大12名・受講回数の制限なし）です。</p><p>マンツーマンは SOLIC の<strong>40分 8,000円・60分 10,000円</strong>です（公式は税別表記）。</p><p>リフォーマー（マシン）があるのはルキナ熱海で、2台あります。</p></div>
+        <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+<tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">SOLIC パーソナルコンディショニングセンター</td><td className="px-4 py-3">体験の記載なし（カウンセリング30分は0円・要予約）</td><td className="px-4 py-3">グループ：月会費 7,700円（入会金 5,500円）／マンツーマン：40分 8,000円・60分 10,000円（税別表記）</td><td className="px-4 py-3">グループ最大12名／個別</td><td className="px-4 py-3">熱海市昭和町14-1</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">フィットネス ルキナ熱海</td><td className="px-4 py-3">体験の記載なし（施設内覧の予約あり）</td><td className="px-4 py-3">月会費 17,600円〜24,200円・ビジター 5,500円/回（公式の会員制度資料 2025年10月1日改訂）</td><td className="px-4 py-3">リフォーマー2台・スタジオ・ジム</td><td className="px-4 py-3">熱海駅 徒歩10分／7:00〜22:00（最終受付 21:00）</td></tr>
+</tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">ルキナの会費は2025年10月改訂の資料の値で、今回は公式ページの本文で会費を確認できていません。ルキナは2027年1月12日12:00〜14日15:00が休業です。出典：<a href="https://solic.biz/personaltraining/grouplesson.html" target="_blank" rel="noopener noreferrer" className="underline">SOLIC グループレッスン</a>／<a href="https://pearlstar.jp/facility/fitness/" target="_blank" rel="noopener noreferrer" className="underline">ルキナ熱海（パールスターホテル）</a>。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p></div></section>
         <TableOfContents areaName="熱海" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -124,52 +129,11 @@ export default function Page() {
         </section>
 
         {/* Price Market */}
-        <section className="py-16 bg-white" id="price-market">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              熱海のピラティス料金相場【業界一般の目安】
-            </h2>
-            <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
-              <p className="text-warm-600 leading-relaxed mb-6">
-                熱海エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
-              </p>
-              <div className="overflow-x-auto">
-                <table className="w-full text-sm border-collapse">
-                  <thead>
-                    <tr className="bg-warm-800 text-white">
-                      <th className="px-4 py-3 text-left">種別</th>
-                      <th className="px-4 py-3 text-left">料金相場の目安</th>
-                      <th className="px-4 py-3 text-left">特徴</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">体験レッスン</td>
-                      <td className="px-4 py-3">無料〜3,300円</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
-            </div>
-          </div>
-        </section>
+        <section className="py-16 bg-white" id="price-market"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">熱海のピラティス料金（掲載店の公式料金）</h2>
+        <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">種別</th><th className="px-4 py-3 text-left whitespace-nowrap">掲載店の公式料金</th></tr></thead><tbody>
+<tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループ</td><td className="px-4 py-3">月会費 7,700円（SOLIC・税別表記）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">マンツーマン</td><td className="px-4 py-3">40分 8,000円・60分 10,000円（SOLIC・税別表記）</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">会員制フィットネス</td><td className="px-4 py-3">月会費 17,600円〜24,200円（ルキナ熱海・2025年10月改訂の資料）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ビジター</td><td className="px-4 py-3">1回 5,500円（ルキナ熱海・同資料）</td></tr>
+</tbody></table></div>
+        <p className="text-warm-600 mt-4 text-sm leading-relaxed">SOLIC は2026年12月26日に公式サイトで確認した金額です。</p></div></section>
 
         {/* How to Choose */}
         <section className="py-16 bg-warm-50" id="how-to-choose">
@@ -190,7 +154,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">熱海では熱海駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">掲載店は熱海駅から徒歩10分の店と昭和町の店です。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -232,7 +196,7 @@ export default function Page() {
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">熱海駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">ルキナ熱海は熱海駅から徒歩10分、SOLIC は昭和町14-1にあります。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 md:col-span-2 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>

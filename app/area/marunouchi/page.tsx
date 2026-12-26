@@ -203,7 +203,7 @@ export default function MarunouchiPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス丸の内おすすめ4選
               <br className="hidden md:block" />
@@ -226,10 +226,11 @@ export default function MarunouchiPage() {
         </section>
 
         <section className="bg-white pt-6"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="border border-warm-300 bg-warm-50 px-4 py-3 text-sm text-warm-800 leading-relaxed">🔀 このページは<strong>丸の内・東京駅（八重洲側）</strong>から通うスタジオの比較です。<strong>大手町駅</strong>を最寄りに探す方は、大手町駅からの徒歩分・月額・体験を早見表にした<Link href="/area/otemachi/" className="underline decoration-warm-400 hover:text-warm-900 font-medium">大手町のピラティス比較（大手町駅基準）</Link>が詳しいです。</p></div></section>
-        <section className="py-12 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">丸の内・東京駅から通える店の早見表（駅徒歩・体験・月額）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">「丸の内 ピラティス」で探す方向けに、東京駅から近い順に並べました。住所・徒歩分・体験料金・月額・営業時間は各スタジオの公式サイトの表記です（2026年11月9日確認・税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">最寄駅から</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額（代表的なプラン）</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 八重洲スタジオ（中央区日本橋2-3-21 八重洲セントラルビル6階）</td><td className="px-4 py-3">東京駅 八重洲北口 徒歩5分／日本橋駅 A7・B3出口 徒歩3分／大手町駅 B10出口 徒歩7分</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート／男女可</td><td className="px-4 py-3">初回体験キャンペーン マット1,000円・マシン3,000円（通常 3,300円〜・5,000円〜）／プライベート 9,900円</td><td className="px-4 py-3">GRADE 01：マットグループ 月4回 10,450円・リフォーマーグループ 月4回 15,400円（入会金 33,000円・体験当日の入会で0円）</td><td className="px-4 py-3">平日 7:30〜22:00・土日祝 8:00〜19:30（休館日は記載なし）</td></tr>
+        <section className="py-12 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">丸の内・東京駅から通える店の早見表（駅徒歩・体験・月額）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">「丸の内 ピラティス」で探す方向けに、東京駅から近い順に並べました。住所・徒歩分・体験料金・月額・営業時間は各スタジオの公式サイトの表記です（2026年12月26日確認・税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">最寄駅から</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額（代表的なプラン）</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 東京八重洲店（女性専用）</td><td className="px-4 py-3">日本橋駅 徒歩2分／東京駅 徒歩3分／大手町駅 徒歩5分</td><td className="px-4 py-3">マシングループ（50分）</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">月3回 13,280円・月4回 15,280円・平日デイ 19,280円・毎日1回 22,280円（施設利用料 月700円）</td><td className="px-4 py-3">7:30〜21:00（12月29日〜1月3日は休み）</td></tr>
+<tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 八重洲スタジオ（中央区日本橋2-3-21 八重洲セントラルビル6階）</td><td className="px-4 py-3">東京駅 八重洲北口 徒歩5分／日本橋駅 A7・B3出口 徒歩3分／大手町駅 B10出口 徒歩7分</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート／男女可</td><td className="px-4 py-3">初回体験キャンペーン マット1,000円・マシン3,000円（通常 3,300円〜・5,000円〜）／プライベート 9,900円</td><td className="px-4 py-3">GRADE 01：マットグループ 月4回 10,450円・リフォーマーグループ 月4回 15,400円（入会金 33,000円・体験当日の入会で0円）</td><td className="px-4 py-3">平日 7:30〜22:00・土日祝 8:00〜19:30（休館日は記載なし）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 築地店（中央区築地7-6-7 松田ビル302）</td><td className="px-4 py-3">築地駅 徒歩3分／新富町駅 徒歩7分</td><td className="px-4 py-3">マシン（最大3名のセミパーソナル・パーソナル）</td><td className="px-4 py-3">0円（約60分）</td><td className="px-4 py-3">セミパーソナル 月4回 19,800円（月2回 11,000円〜・通い放題 37,500円）／パーソナル 月4回 39,600円</td><td className="px-4 py-3">9:00〜21:15・不定休</td></tr>
-        </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">the SILK 東京八重洲店は<a href="#studios" className="underline">スタジオ紹介</a>をご覧ください。STUDIO IVY は公式の店舗一覧に東京駅・大手町・日本橋の店がなく（11月9日確認・中央区内は銀座新富町・人形町・勝どき）、表に含めていません。</p><p className="text-warm-500 leading-relaxed mt-2 text-xs">確認元（2026年11月9日）: <a href="https://www.zenplace.co.jp/studios/basipilates-yaesu" target="_blank" rel="noopener" className="underline">zen place pilates 八重洲スタジオ</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://m-pilates.com/shop/tokyo/tsukiji/" target="_blank" rel="noopener" className="underline">Pilates Mee 築地店</a></p></div></section>
+        </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">月4回で比べると、zen place のマットグループ 10,450円、the SILK 15,280円、zen place のリフォーマーグループ 15,400円、Pilates Mee のセミパーソナル 19,800円の順です。STUDIO IVY は公式の店舗一覧に東京駅・大手町・日本橋の店がなく（12月26日確認・中央区内は銀座新富町・人形町・勝どき）、表に含めていません。</p><p className="text-warm-500 leading-relaxed mt-2 text-xs">確認元（2026年12月26日）: <a href="https://www.zenplace.co.jp/studios/pilates-yaesu" target="_blank" rel="noopener" className="underline">zen place pilates 八重洲スタジオ</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://the-silk.co.jp/studios/tokyo/yaesu/" target="_blank" rel="noopener" className="underline">the SILK 東京八重洲店</a>／<a href="https://m-pilates.com/shop/tokyo/tsukiji/" target="_blank" rel="noopener" className="underline">Pilates Mee 築地店</a></p></div></section>
 
         <TableOfContents areaName="丸の内" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -305,11 +306,11 @@ export default function MarunouchiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">1回あたり3,750円〜14,190円（※Pilates Meeは37,500円の通い放題コースを月10回利用した場合・公式の算出）</td>
+                    <td className="px-4 py-3">10,450円〜19,800円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 15,000円〜37,500円</td>
+                    <td className="px-4 py-3">月2回 15,000円〜22,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -457,7 +458,7 @@ export default function MarunouchiPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">予算別の料金相場</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜13,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜13,500円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月3〜4回</p>
                 <p className="text-sm text-warm-600 mb-4">手軽に始めたい方に適しています。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
@@ -467,7 +468,7 @@ export default function MarunouchiPage() {
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 14,190〜15,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 15,000円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月2〜4回</p>
                 <p className="text-sm text-warm-600 mb-4">週1回ペースで着実に成果です。</p>
                 <ul className="text-sm text-warm-700 space-y-1">

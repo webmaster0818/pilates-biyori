@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ 1,000円・マシングループ 3,000円（12月28日までの体験）',
     features: ['鎌倉駅徒歩4分', '湘南最大マシン数', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。鎌倉駅西口から徒歩4分です。湘南エリア最大数のピラティスマシンを完備しています。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。ヨガレッスンも受講可能です。',
     access: 'JR横須賀線・湘南新宿ライン・江ノ島電鉄「鎌倉駅」西口 徒歩4分',
@@ -37,7 +37,9 @@ const studios = [
       price: '月額 16,940円（税込）',
     },
     options: [
-      '月4回プラン（10,450円〜）',
+      'マットグループ月4回（10,450円）',
+      'リフォーマーグループ月4回（15,400円）',
+      '設備運営管理費（月550円）',
       'マシングループ体験（3,000円）',
       'プライベートレッスン（体験 9,900円）',
       '体験当日入会で入会金無料',
@@ -47,7 +49,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '月〜金 7:30〜21:00 / 土日祝 7:30〜18:00',
+      hours: '平日 7:00〜20:00 / 土日祝 7:30〜16:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', 'マット', 'ロッカー'],
     },
@@ -56,7 +58,7 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 鎌倉店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 8,580円／通い放題 12,980円（税込月額）',
+    price: '月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込月額）',
     trial: '無料体験あり',
     features: ['鎌倉駅徒歩3分', '予約不要', '1回30分', 'サーキット形式'],
     description: '「30才からのピラティス×ボディメイク」をテーマにしたサーキット形式のスタジオです。鎌倉駅東口から徒歩3分です。予約不要・1回30分でインナーマッスルとアウターマッスルを効率的に鍛えます。通い放題でもリーズナブルな価格設定です。',
@@ -67,42 +69,28 @@ const studios = [
       description: '予約不要・1回30分のサーキット形式です。好きな時間に何度でも通えます。',
       price: '月額 12,980円（税込）',
     },
-    options: [
-      '週1回プラン',
-      '週2回プラン',
-      '通い放題プラン（12,980円）',
-      '無料体験あり',
-    ],
+    options: ['月4回プラン（8,580円）', '月8回プラン（10,780円）', '通い放題プラン（12,980円）', '施設利用料 2,200円（入会時）・4か月目から運営管理費 月480円'],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['ボディメイク', '体幹強化', '運動不足解消', 'ダイエット'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '平日 9:30〜21:30',
+      closed: '日曜',
       facilities: ['サーキットマシン', '更衣室', 'ロッカー'],
     },
   },
   {
     name: 'SUGATA 鎌倉',
     image: '/images/studios/sugata-kamakura.webp',
-    price: '1回 3,000円〜',
-    trial: '体験レッスン 2,000円',
+    price: '月額 LIFE 4 11,000円・LIFE STUDIO 14,000円・LIFE ALL 18,000円／1回 3,850円（税込）',
+    trial: '体験の予約あり（金額は公式サイトに記載なし）',
     features: ['鎌倉駅徒歩5分', 'ヨガ＆ピラティス', 'リフォーマーあり', 'SUP体験'],
     description: '鎌倉駅東口から徒歩5分です。ヨガとピラティスの両方が楽しめるスタジオです。マットピラティスのグループレッスンとリフォーマーピラティスのプライベートレッスンを提供しています。SUPなど湘南ならではのアウトドアプログラムも併設しています。',
     access: 'JR横須賀線「鎌倉駅」東口 徒歩約5分',
     address: '神奈川県鎌倉市御成町3-10 1F',
-    popularPlan: {
-      name: 'グループレッスン10回券',
-      description: 'ヨガ・マットピラティスのグループレッスンに使える10回券です。',
-      price: '10回券 24,300円（税込）',
-    },
-    options: [
-      'グループ1回券（3,000円）',
-      'グループ4回券（10,800円）',
-      'リフォーマープライベート（8,240円/回）',
-      '体験レッスン 2,000円',
-    ],
+    popularPlan: { name: 'LIFE 4', description: '月額プランです。1回だけの利用は3,850円、3回券は9,900円です。', price: '月額 11,000円（税込）' },
+    options: ['1回利用（3,850円）', '3回券（9,900円）', 'マシンのプライベート（1回 9,000円・4回 32,000円）'],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['姿勢改善', 'リフレッシュ', '健康維持', 'アウトドア'],
@@ -116,28 +104,20 @@ const studios = [
   {
     name: 'ピラティスアライアンス 鎌倉スタジオ',
     image: '/images/studios/pilates-alliance-kamakura.webp',
-    price: '1回 5,500円〜',
-    trial: '体験レッスン 6,600円',
+    price: 'プライベート50分 6,600円〜9,900円／グループ（最大3名）3,850円（1回・税込）',
+    trial: 'プライベート 5,500円〜・グループ 3,350円（通常料金から割引）',
     features: ['鎌倉駅徒歩3分', '国際認定資格', 'プライベート充実', '高品質'],
     description: '国際認定資格保持者によるプライベートセッションと少人数制グループレッスンを提供しています。鎌倉駅から徒歩3分です。リフォーマー・キャデラック・チェアなどマシン完備です。品質を重視した本格ピラティススタジオです。',
-    access: 'JR横須賀線「鎌倉駅」徒歩3分',
+    access: 'JR横須賀線「鎌倉駅」西口 徒歩3分',
     address: '神奈川県鎌倉市御成町9-34 Confort御成3F',
-    popularPlan: {
-      name: 'プライベートセッション',
-      description: '国際認定インストラクターによるマンツーマンレッスンです。',
-      price: '1回 5,500円〜（税込）',
-    },
-    options: [
-      'プライベートセッション（5,500円〜/回）',
-      'グループレッスン',
-      '体験レッスン 6,600円',
-    ],
+    popularPlan: { name: 'プライベートセッション', description: 'マンツーマン50分です。料金はインストラクターのランクで変わります。月会費はなく、入会金は11,000円です。', price: '1回 6,600円〜9,900円（税込）' },
+    options: ['デュエット（1人 5,500円〜6,600円）', 'グループ（最大3名・3,850円）', '入会金 11,000円・月会費なし'],
     userProfile: {
       ageRange: '30代〜60代が中心',
       purpose: ['姿勢改善', 'リハビリ', '体幹強化', 'パフォーマンス向上'],
     },
     basicInfo: {
-      hours: '9:00〜20:00',
+      hours: '平日 9:00〜21:00 / 土日祝 9:00〜17:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', 'マット', '更衣室'],
     },
@@ -145,22 +125,14 @@ const studios = [
   {
     name: 'ピラティススタジオ V8 鎌倉',
     image: '/images/studios/pilates-studio-v8-kamakura.webp',
-    price: 'プライベート（料金は公式サイト）',
-    trial: '体験レッスンあり',
+    price: '月2回 19,140円・月4回 36,520円・月8回 70,400円（60分・税込）',
+    trial: '体験 7,050円（3回券は19,800円）',
     features: ['鎌倉駅徒歩4分', '完全予約制', 'マンツーマン', '国際認定資格'],
     description: '鎌倉駅から徒歩4分の完全予約制プライベートピラティススタジオです。国際認定資格保有のインストラクターによるマンツーマンレッスンです。一人ひとりの体の状態に合わせたオーダーメイドプログラムを提供しています。',
     access: 'JR横須賀線「鎌倉駅」徒歩4分',
     address: '神奈川県鎌倉市御成町5-16 Link-A2',
-    popularPlan: {
-      name: 'プライベートレッスン',
-      description: '国際認定インストラクターによるマンツーマンの完全予約制レッスンです。',
-      price: '公式サイトでご確認ください',
-    },
-    options: [
-      'プライベートレッスン',
-      '体験レッスンあり',
-      '完全予約制',
-    ],
+    popularPlan: { name: '月4回プラン', description: '60分のマンツーマンです。1回あたり9,130円です。', price: '月4回 36,520円（税込）' },
+    options: ['月2回（19,140円）', '月8回（70,400円）', '入会金 10,000円（体験当日の入会は5,000円）'],
     userProfile: {
       ageRange: '30代〜60代が中心',
       purpose: ['姿勢改善', 'リハビリ', '体幹強化', '健康維持'],
@@ -184,7 +156,7 @@ const faqs = [
   },
   {
     question: '鎌倉のピラティスの料金相場は？',
-    answer: 'グループレッスンは月4回10,450円〜14,080円程度です。zen placeが月4回10,450円〜で最もリーズナブルです。URBAN CLASSICは通い放題12,980円（税込）です。プライベートは1回5,500円〜です。',
+    answer: 'グループの月4回は URBAN CLASSIC PILATES が 8,580円、zen place がマット 10,450円・マシン 15,400円です。マンツーマンはピラティスアライアンスが1回 6,600円〜、V8 が月4回 36,520円です（税込・2026年12月26日に各公式サイトで確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -204,11 +176,11 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'zen place鎌倉、SUGATA、ピラティスアライアンス、ピラティススタジオV8は男性も通えます。URBAN CLASSICは公式サイトでご確認ください。',
+    answer: 'zen place鎌倉、SUGATA、ピラティスアライアンス、ピラティススタジオV8は男性も通えます。URBAN CLASSICも公式サイトで男性の入会を案内しています。',
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'URBAN CLASSIC PILATESは無料体験があります。zen placeはグループ体験1,000円です。SUGATAは体験2,000円です。',
+    answer: 'URBAN CLASSIC PILATES 鎌倉店の体験が0円です。zen place は12月28日までの体験ならマットグループ 1,000円・マシングループ 3,000円、V8 は 7,050円です。SUGATA は公式サイトに体験の金額の記載がありません。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -231,7 +203,7 @@ export default function KamakuraPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス鎌倉おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -252,6 +224,11 @@ export default function KamakuraPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">鎌倉のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月26日に各公式ページで確認）</p><p>月額がいちばん低いのは URBAN CLASSIC PILATES の<strong>月4回 8,580円・通い放題 12,980円</strong>（予約不要・1回30分）です。</p><p>マットのグループは zen place が<strong>月4回 10,450円</strong>、マシン（リフォーマー）のグループは月4回 15,400円です。</p><p>マンツーマンはピラティスアライアンスが<strong>1回 6,600円〜</strong>、V8 が月4回 36,520円です。体験が0円なのは URBAN CLASSIC PILATES です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+<tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 鎌倉店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,580円・月8回 10,780円・通い放題 12,980円（入会時 2,200円・4か月目から月480円）</td><td className="px-4 py-3">サーキット30分・男女可</td><td className="px-4 py-3">東口 徒歩3分／平日 9:30〜21:30・日曜休み</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 鎌倉スタジオ</td><td className="px-4 py-3">マット 1,000円・マシン 3,000円（12月28日までの体験・通常 3,300円〜・5,000円〜）／プライベート 9,900円</td><td className="px-4 py-3">マット 月4回 10,450円・フリー 16,940円／マシン 月4回 15,400円／プライベート 月4回 38,280円（設備運営管理費 月550円）</td><td className="px-4 py-3">マット・マシン・個別</td><td className="px-4 py-3">西口 徒歩4分／平日 7:00〜20:00・土日祝 7:30〜16:00</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">SUGATA 鎌倉</td><td className="px-4 py-3">予約あり（金額の記載なし）</td><td className="px-4 py-3">月額 11,000円・14,000円・18,000円／1回 3,850円・3回券 9,900円／マシンの個別 1回 9,000円</td><td className="px-4 py-3">ヨガ・マット・マシンの個別</td><td className="px-4 py-3">御成町3-10</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスアライアンス 鎌倉スタジオ</td><td className="px-4 py-3">プライベート 5,500円〜・グループ 3,350円（通常から1,100円・500円引き）</td><td className="px-4 py-3">1回：プライベート50分 6,600円〜9,900円・グループ 3,850円（入会金 11,000円・月会費なし）</td><td className="px-4 py-3">個別・最大3名</td><td className="px-4 py-3">西口 徒歩3分／平日 9:00〜21:00・土日祝 9:00〜17:00</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオ V8 鎌倉</td><td className="px-4 py-3">7,050円</td><td className="px-4 py-3">月2回 19,140円・月4回 36,520円・月8回 70,400円（入会金 10,000円）</td><td className="px-4 py-3">個別60分</td><td className="px-4 py-3">徒歩4分／御成町5-16</td></tr>
+</tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">税込の金額です。ピラティスアライアンスの体験料金は、公式の「通常料金からの割引額」をもとに当サイトで計算しました。出典：<a href="https://urbanclassic.jp/pilates-studio/kamakura/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC PILATES 鎌倉店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-kamakura" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 鎌倉</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.sugata.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">SUGATA</a>／<a href="https://www.pilates-all.com/system" target="_blank" rel="noopener noreferrer" className="underline">ピラティスアライアンス</a>／<a href="https://pilates-studiov8.com/program" target="_blank" rel="noopener noreferrer" className="underline">V8</a>。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p></div></section>
         <TableOfContents areaName="鎌倉" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -326,21 +303,21 @@ export default function KamakuraPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">3,000円〜24,300円</td>
+                    <td className="px-4 py-3">8,580円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 5,500円〜</td>
+                    <td className="px-4 py-3">1回 6,600円〜9,900円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜6,600円</td>
+                    <td className="px-4 py-3">0円〜7,050円</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              鎌倉は海に近い開放的な雰囲気が魅力のエリアです。観光客向けの体験クラスからしっかり通える月額プランまで幅広く、リゾート感覚で通えるスタジオもあります。地元密着型スタジオは料金も良心的なのでご確認ください。近隣の藤沢エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              鎌倉は海に近い開放的な雰囲気が魅力のエリアです。観光客向けの体験クラスからしっかり通える月額プランまで幅広く、リゾート感覚で通えるスタジオもあります。近隣の藤沢エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
             </p>
           </div>
         </section>
@@ -499,13 +476,13 @@ export default function KamakuraPage() {
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜15,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜15,400円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   マシン専門スタジオです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• このページの掲載スタジオでは該当なし（各スタジオの料金は上の店舗カードを参照）</li>
+                  <li>• zen place（マシングループ 15,400円/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
@@ -515,7 +492,7 @@ export default function KamakuraPage() {
                   毎日通いたい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• このページの掲載スタジオでは該当なし（各スタジオの料金は上の店舗カードを参照）</li>
+                  <li>• zen place（マットグループ フリープラン 16,940円）</li>
                 </ul>
               </div>
             </div>
@@ -544,7 +521,7 @@ export default function KamakuraPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  鎌倉の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は8,580円〜10,450円（zen place pilates 鎌倉スタジオ（マット）・URBAN CLASSIC PILATES 鎌倉店・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  鎌倉の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は8,580円〜15,400円（URBAN CLASSIC PILATES 鎌倉店・zen place pilates 鎌倉スタジオ・2026年12月26日確認）です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -553,7 +530,7 @@ export default function KamakuraPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 鎌倉スタジオが「グループ体験 1,000円」、URBAN CLASSIC PILATES 鎌倉店が「無料体験あり」、SUGATA 鎌倉が「体験レッスン 2,000円」、ピラティスアライアンス 鎌倉スタジオが「体験レッスン 6,600円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、URBAN CLASSIC PILATES 鎌倉店が0円、zen place pilates 鎌倉スタジオがマットグループ 1,000円（12月28日までの体験）、ピラティスアライアンス 鎌倉スタジオがグループ 3,350円・プライベート 5,500円〜、V8 が 7,050円です。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -623,7 +600,7 @@ export default function KamakuraPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              掲載店の体験レッスンは0円〜7,050円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
