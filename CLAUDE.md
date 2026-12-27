@@ -2060,3 +2060,14 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - ⚠️ Mana の旧ページ /ryoukinn にはオープニング価格（パーソナル6,000円等）が残っている。現行は /menu。
 - ⚠️未掲載店（判断待ち）: pilates K ゆめタウン東広島店・ELEMENT 西条店・PILATES STUDIO HAKU 西条店・La pilates 東広島店（検索結果で確認しただけで、公式ページは未照合）。
 - 検証: 共有ロック取得後 next build 直接・precheck ✅ 612頁・表示テキスト差分は1頁のみ・計測リンク deploy html 前後一致（felmat 1,314・afb 1,056・もしも 504・A8 106・hatmiso 8）・functions/api 4本保全・/api/contact 400・Indexing 200。
+
+### 2026-12-27 12時の回: エリア12頁を公式照合（早見表の新設10頁・料金の訂正2頁）
+- 早見表＋料金の答えを新設（`id="quick-table"`・目次の前）: tamachi・asagaya・sasazuka・sakura-shinmachi・naha・nishijin・nakano-sakaue・toritsudaigaku・yokkaichi・kariya。訂正のみ: itami（スターピラティス・アヴニール）・isehara（Lilly 2026年11月改定）。`data/brands-aggregate.json` は該当行だけ頁の値に合わせた（/brands/element・pilates-k・rintosull の表示件数が変わる）。
+- 🚨公式値（12/27）: ELEMENT 月4 22,000・月8 40,000・通い放題 55,000・体験 3,300（旧 43,780／29,150／体験無料は誤り）。ピラティスミラー 月額 12,100（月6回）・体験0円。STUDIO IVY 月4 28,000（1回6,250円は月12回の場合）・体験 4,500。Rintosull は全店 月4 8,800／13,800／16,800＋運営管理費 680。ヒーレスト那覇の料金表は画像（月2 20,000／月4 40,000）で、旧「1回5,000円〜」は体験の通常料金だった。
+- 🚨STUDiO kuu（中野坂上）の 2,800円は**スタジオのレンタル1時間**の料金。レッスン料ではない。
+- 公式の店舗一覧に無い掲載店（カードは残し、近隣店舗を明記）: ELEMENT 中野坂上→中野店・桜新町→駒沢大学店、ピラティスK 桜新町、ピラティスミラー 都立大学→学芸大学、STUDIO IVY 都立大学→学芸大学店。掲載を続けるかは判断待ち。kariya は Pilates Mee が2件重複（件数変更のため未処理）。
+- 西新の頁は京都の「西陣」と取り違えた文（町家・烏丸御池・京都駅）が残っていたので福岡の内容に直した。
+- niigata は 12/22 に変更済み（10日ルール）のため未変更。1/1 以降: Studio Haru の料金（4回 33,000・体験 7,000）、ピラティスK の住所・営業時間、zen place の営業時間。
+- emovere の 25分 2回 8,000円は店舗の回答（9/25・10/1）。公式ページに無くても消さない。
+- Pilates AXE のグループ体験 1,000円は 12/29 まで。12/30 以降は通常 2,750円に差し替える。
+- 検証: precheck ✅ 612頁・表示テキスト差分は12頁＋/brands/3頁・計測リンク（deploy html の href）前後一致・functions/api 4本保全・本番 12:18 確認・/api/contact 400。
