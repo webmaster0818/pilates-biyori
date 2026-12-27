@@ -527,14 +527,14 @@ export default function NiigataAreaPage() {
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-bold text-warm-900 mb-2">パーソナル・個室</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">1回 9,000円〜</p>
+                <p className="text-3xl font-bold text-warm-800 mb-4">1回 8,500円〜</p>
                 <p className="text-sm text-warm-600 mb-4">
                   完全個室・パーソナルレッスンです。理学療法士監修の本格指導です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• ピラティススタジオDEP 新潟店</li>
                   <li>• Studio Haru（1回 9,000円・4回 33,000円）</li>
-                  <li>• マシンピラティス＆整体（初回5,500円）</li>
+                  <li>• マシンピラティス＆整体 PiT IN（女池・初回体験 6,000円）</li>
                 </ul>
               </div>
             </div>
