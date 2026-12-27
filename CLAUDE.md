@@ -2077,5 +2077,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - iidabashi: zen place の営業時間（平日 9:00〜21:00／土日祝 7:30〜17:00）、Repilates の「徒歩1分」を削除（公式に徒歩分の記載なし）。Dr.ピラティス・ルルトは一致。
 - 🚨hikarigaoka: ルネサンスの体験 1,100円は**フィットネス体験**の料金で、ピラティススクールの体験料ではない。スクールの案内ページは残っているが、公式のスクール一覧と料金表にピラティスが無い→「開講状況は店舗に確認」と明記。
 - isehara: ピースのチケット 1回 7,700／4回 29,800／8回 55,840円（公式トップは JS 描画＝curl では見えない）。IGNITE は一致、体験の告知は公式内で不一致のまま。
-- brands: ELEMENT の「無料体験 4店舗」は誤り（公式は 3,300円・当日入会で免除）→ aggregate の4行を直して表示なしに。pilates-k は店舗の無い桜新町の行を除き 75→74。**`trial` に当日入会の「無料」を書くと体験無料に数えられる→「免除」と書く。** 4行のエリア頁（komagome・ningyocho・yoga-komazawa・yoyogi）のカードは未変更。
+- brands: ELEMENT の「無料体験 4店舗」は誤り（公式は 3,300円・当日入会で免除）→ aggregate の4行を直して表示なしに。pilates-k は店舗の無い桜新町の行を除き 75→74。**`trial` に当日入会の「無料」を書くと体験無料に数えられる→「免除」と書く。** エリア頁のカードも同日 12:35 に訂正（下の節）。
 - 検証: precheck ✅ 612頁・表示テキスト差分は7頁のみ・計測リンク前後一致・functions/api 4本保全・/api/contact 400。
+
+### 2026-12-27 12時の回の最後: ELEMENT の体験表記と新潟 PiT IN（source 8e44ece9 ほか・本番 12:35〜）
+- komagome・ningyocho（`data/area-studios.ts`）・yoga-komazawa: ELEMENT の体験を「3,300円（当日入会で体験費用は免除）」に。yoyogi は元から一致。出典 element-gym.com/element-top/pilates/pilates-all/{komagome,ningyocho-pilates,komazawadaigaku,yoyogi}/。**駒込店は本文に金額が無く、頁内のキャンペーン画像（初回体験料 3,300円→当日入会で無料）で確認。**
+- 🔁 yoga-komazawa の早見表と FAQ に「2027年1月の体験は無料」（公式）を記載→**2/1 に外す**。
+- niigata: 「マシンピラティス＆整体」は PiT IN（女池5-9-19・pitin-niigata.com）。初回体験は公式 6,000円（旧 5,500円は Hot Pepper Beauty の一部に残る古い値）、1回券 8,500円。
