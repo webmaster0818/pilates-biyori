@@ -51,7 +51,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 9:00〜21:00 / 土日祝 7:30〜17:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'マット', 'ロッカー', '更衣室', 'Wi-Fi'],
     },
@@ -150,8 +150,8 @@ const studios = [
     image: '/images/studios/repilates.webp',
     price: '月3回 12,900円〜（公式表記・税表記なし）',
     trial: '体験レッスン 無料（期間限定キャンペーン・通常3,300円のグループ体験・50分・初回1回・公式の店舗ページ 2026年10月29日確認）',
-    features: ['女性専用', '飯田橋駅徒歩1分', '月3回12,900円〜', 'マシン専門'],
-    description: '女性専用マシンピラティス専門スタジオです。飯田橋駅東口から徒歩1分です。マシンを使ったグループレッスンで、月3回12,900円からです（公式表記・税表記なし）。月3回・4回・6回・8回・通い放題から選べます。',
+    features: ['女性専用', '飯田橋駅エリア', '月3回12,900円〜', 'マシン専門'],
+    description: '女性専用マシンピラティス専門スタジオです。スタジオは飯田橋駅がある新宿区下宮比町にあります。マシンを使ったグループレッスンで、月3回12,900円からです（公式表記・税表記なし）。月3回・4回・6回・8回・通い放題から選べます。',
     access: '「飯田橋駅」周辺（新宿区下宮比町。公式の店舗ページに徒歩分の記載なし）',
     address: '東京都新宿区下宮比町1-4 飯田橋御幸ビル B1F',
     popularPlan: {
@@ -252,7 +252,7 @@ export default function IidabashiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス飯田橋おすすめ6選<br className="hidden md:block" />
               飯田橋駅からの徒歩分・料金・体験レッスンを比較
@@ -602,7 +602,7 @@ export default function IidabashiPage() {
                   <h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  飯田橋は東西線・南北線・有楽町線・大江戸線・JRの5路線利用可能です。CLUB PILATESは神楽坂駅徒歩30秒、zen placeとRepilatesは飯田橋駅徒歩1分です。
+                  飯田橋は東西線・南北線・有楽町線・大江戸線・JRの5路線利用可能です。CLUB PILATESは神楽坂駅徒歩30秒、zen placeとURBAN CLASSIC PILATESは飯田橋駅徒歩1分です。
                 </p>
               </div>
             </div>

@@ -29,7 +29,7 @@ const studios = [
     features: ['音楽×マシン', '女性専用', 'バス停徒歩4分', '暗闇レッスン'],
     description: 'ピラティスK 新潟店は、新潟県新潟市にある女性専用マシンピラティススタジオです。バス停「女池北」より徒歩4分だから、平日は仕事帰りに、休日はお買い物ついでに最適です。店内はカジュアルかつスタイリッシュで、音楽にあわせたグループレッスンを楽しめます。お腹、お尻、二の腕、脚、背中の部位に特化したボディメイクプログラムが充実しています。',
     access: 'バス停「女池北」より徒歩4分',
-    address: '新潟県新潟市（詳細は公式サイト参照）',
+    address: '新潟県新潟市中央区上近江2丁目261-1',
     popularPlan: {
       name: 'マンスリー4メンバー',
       description: '暗闇×音楽×マシンピラティスの融合レッスンです。楽しく続けられると人気のプランです。',
@@ -46,8 +46,8 @@ const studios = [
       purpose: ['楽しく痩せたい', 'ストレス発散', 'ボディメイク', '仲間と運動'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
-      closed: '詳細は公式サイト参照',
+      hours: '火・金 10:00〜15:00、17:30〜22:00 / 水 10:00〜14:00、17:30〜22:00 / 木 17:30〜22:00 / 土祝 10:00〜18:30 / 日 10:00〜17:30',
+      closed: '毎週月曜',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi', '暗闇スタジオ', '女性専用'],
     },
   },
@@ -78,7 +78,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'ボディメイク', 'リハビリ'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照（早朝〜夜まで開催）',
+      hours: '平日 10:00〜19:25 / 土日祝 10:00〜16:25',
       closed: '不定休',
       facilities: ['ロッカー', 'パウダールーム', 'Wi-Fi', 'マシン完備', '男女共用'],
     },
@@ -86,30 +86,25 @@ const studios = [
   {
     name: 'Studio Haru',
     image: '/images/studios/studio-haru-niigata.webp',
-    price: '要問合せ',
-    trial: '体験レッスン あり',
+    price: 'パーソナル 1回 9,000円／4回チケット 33,000円',
+    trial: 'パーソナル体験（60分）7,000円',
     features: ['新潟市中央区', 'パーソナル専門', '元メディカルフィットネス勤務', '丁寧な指導'],
     description: '新潟市中央区のピラティス&パーソナルスタジオです。トレーナー養成大学卒業後、新潟市内の整形外科クリニック付属メディカルフィットネスに入職です。"Exercise is Medicine（運動は薬である）"を信念に、ドクターや理学療法士と連携しながらオリンピアンから運動初心者まで幅広い指導経験を持ちます。一人ひとりの身体の細かな部分を見つめなおす丁寧な指導を心掛けています。',
-    access: '新潟市中央区（詳細は公式サイト参照）',
-    address: '新潟県新潟市中央区（詳細は公式サイト参照）',
+    access: '新潟駅 徒歩10分・提携駐車場あり',
+    address: '新潟県新潟市中央区天明町1-24-1F',
     popularPlan: {
       name: 'パーソナルピラティス',
       description: 'メディカルフィットネス経験を活かした丁寧な指導です。一人ひとりに合わせたプログラムです。',
-      price: '要問合せ',
+      price: '1回（60分）9,000円',
     },
-    options: [
-      'パーソナルレッスン',
-      'グループレッスン',
-      'メディカルフィットネス経験者指導',
-      '初心者〜アスリート対応',
-    ],
+    options: ['4回チケット 33,000円（有効期限2か月）／8回チケット 60,000円（4か月）／16回チケット 120,000円（8か月）', 'ペアトレーニング 1人 5,000円', 'グループレッスン 1回 2,500円', '入会金 11,000円'],
     userProfile: {
       ageRange: '20代〜60代まで幅広い',
       purpose: ['丁寧な指導希望', 'リハビリ', 'ボディメイク', 'アスリート向け'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
-      closed: '詳細は公式サイト参照',
+      hours: '10:00〜22:00',
+      closed: '日曜・祝日',
       facilities: ['パーソナル空間', 'マシン完備', 'メディカル経験者指導'],
     },
   },
@@ -206,7 +201,7 @@ const faqs = [
   },
   {
     question: '新潟のピラティススタジオの料金相場は？',
-    answer: '新潟エリアのピラティススタジオの料金相場は、グループレッスンで月4回9,000円〜14,000円程度です。パーソナルレッスンは1回5,500円〜が相場です。zen place pilatesは月4回9,625円からとリーズナブルに通えます。',
+    answer: '新潟エリアのピラティススタジオの料金相場は、グループレッスンの月4回が9,625円〜15,400円です。パーソナルレッスンは、Studio Haruが1回9,000円、24/7ピラティスが月4回27,000円〜、DEPが月4回32,000円、zen placeが月4回33,880円です（2026年12月27日確認）。zen place pilatesは月4回9,625円からとリーズナブルに通えます。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -253,7 +248,7 @@ export default function NiigataAreaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス新潟おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -347,15 +342,15 @@ export default function NiigataAreaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,625円〜13,420円</td>
+                    <td className="px-4 py-3">9,625円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 9,625円〜13,420円</td>
+                    <td className="px-4 py-3">1回 9,000円〜／月4回 27,000円〜38,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円程度</td>
+                    <td className="px-4 py-3">0円〜7,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -532,13 +527,13 @@ export default function NiigataAreaPage() {
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-bold text-warm-900 mb-2">パーソナル・個室</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">要問合せ</p>
+                <p className="text-3xl font-bold text-warm-800 mb-4">1回 9,000円〜</p>
                 <p className="text-sm text-warm-600 mb-4">
                   完全個室・パーソナルレッスンです。理学療法士監修の本格指導です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• ピラティススタジオDEP 新潟店</li>
-                  <li>• Studio Haru</li>
+                  <li>• Studio Haru（1回 9,000円・4回 33,000円）</li>
                   <li>• マシンピラティス＆整体（初回5,500円）</li>
                 </ul>
               </div>
@@ -568,7 +563,7 @@ export default function NiigataAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  新潟エリアの料金相場はグループで月4回9,000円〜14,000円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  新潟エリアの料金相場はグループの月4回で9,625円〜15,400円です（掲載店の公式値・2026年12月27日確認）。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -647,7 +642,7 @@ export default function NiigataAreaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜5,500円です。<br />
+              掲載店の体験レッスンは0円〜7,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
