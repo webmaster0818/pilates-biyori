@@ -47,7 +47,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 10:00〜20:55 / 土日祝 10:00〜18:15',
       closed: '不定休',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', 'マット', 'ロッカー'],
     },
@@ -61,7 +61,7 @@ const studios = [
     features: ['笹塚駅徒歩1分', '世界最大級', '15種類の器具', '男性利用可'],
     description: '世界最大級のマシンピラティスブランドです。笹塚駅から徒歩1分、笹塚ショッピングモールTWENTY ONE 2Fに入居です。最大12名の少人数制で、リフォーマー・スプリングボード・TRX・チェアなど15種類のマシン・器具を完備しています。8つのプログラムと4段階のレベル分けです。',
     access: '京王線「笹塚駅」徒歩1分（笹塚ショッピングモール TWENTY ONE 2F）',
-    address: '東京都渋谷区笹塚1丁目 笹塚ショッピングモール TWENTY ONE 2F',
+    address: '東京都渋谷区笹塚1-48-14 笹塚ショッピングモール TWENTY ONE 2F',
     popularPlan: {
       name: 'グループ月4回プラン',
       description: '15種類の器具を使った本格グループレッスンです。4段階のレベル分けで安心です。',
@@ -73,7 +73,7 @@ const studios = [
       purpose: ['体幹強化', '姿勢改善', 'ボディメイク', 'パフォーマンス向上'],
     },
     basicInfo: {
-      hours: '月〜木 7:00-21:00 / 金 8:00-21:00 / 土 7:00-18:00 / 日 9:00-21:00',
+      hours: '月〜金 7:00〜21:00 / 土日 7:00〜18:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'スプリングボード', 'TRX', 'チェア', 'Bosu'],
     },
@@ -85,19 +85,14 @@ const studios = [
     trial: '体験レッスン 0円',
     features: ['女性専用', '笹塚駅徒歩4分', 'コナミ運営', '30分レッスン'],
     description: 'コナミスポーツが運営する女性専用マシンピラティススタジオです。笹塚駅から徒歩4分です。「もっと鏡が見たくなる」をコンセプトに、鏡を効果的に活用したレッスンです。30分の短時間レッスンで最大6名の少人数制です。月額12,100円で月6回まで利用可能です。',
-    access: '京王線「笹塚駅」徒歩4分',
-    address: '東京都渋谷区笹塚エリア（詳細は公式サイトでご確認ください）',
+    access: '京王線「笹塚駅」北口 徒歩4分',
+    address: '東京都渋谷区笹塚1-59-6 メティス笹塚ビル1F',
     popularPlan: {
       name: '月会費プラン（月6回）',
       description: '女性専用マシンピラティス月6回です。30分の短時間レッスンです。',
-      price: '月額 11,000円（税込）',
+      price: '月額 12,100円（税込）',
     },
-    options: [
-      '月会費プラン（11,000円/月6回）',
-      'プライベート30分（4,400円）',
-      'プライベート50分（6,600円）',
-      '入会金 11,000円',
-    ],
+    options: ['月会費プラン（12,100円・月6回まで）', '7回目以降 1回 1,100円', 'プライベート30分（4,400円）', 'プライベート50分（6,600円）', '入会金 11,000円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       genderRatio: '女性100%（女性専用）',
@@ -105,7 +100,7 @@ const studios = [
     },
     basicInfo: {
       hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      closed: '毎週火曜',
       facilities: ['リフォーマー', 'ミラー', 'フィッティングルーム（カーテン仕切り）', '荷物置きBOX（鍵なし）'],
     },
   },
@@ -114,22 +109,17 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '\/images\/studios\/element.webp',
     price: '月4回 22,000円〜',
-    trial: '体験レッスン 無料',
+    trial: '体験トレーニング 3,300円（税込）',
     features: ['通い放題あり', 'パーソナル指導', '5メニュー対応', 'ボディケアあり'],
-    description: '通い放題のパーソナルマシンピラティスジムです。笹塚駅から徒歩8分、Daiwa笹塚タワー内スポーツクラブA-1笹塚に入居です。マンツーマン指導を月額制でリーズナブルに提供しています。5つのメニューとボディケアも可能です。',
-    access: '京王線「笹塚駅」徒歩8分',
-    address: '東京都渋谷区笹塚1-50-1 Daiwa笹塚タワー スポーツクラブA-1笹塚',
+    description: '通い放題のプランもあるパーソナルマシンピラティスジムです。公式の店舗ページの表記は「ELEMENT 笹塚ピラティス専門店」で、笹塚駅から徒歩5分です。1回30分のマンツーマン指導を月額制で提供しています。',
+    access: '京王線「笹塚駅」徒歩5分',
+    address: '東京都渋谷区笹塚1-52-6 千葉ビル703号室',
     popularPlan: {
       name: '全日フルタイムプラン（通い放題）',
       description: 'マンツーマンのパーソナルマシンピラティス通い放題です。',
-      price: '月額 43,780円（税込）',
+      price: '月額 55,000円（税込）',
     },
-    options: [
-      '月4回フルタイム（22,000円）',
-      '月8回フルタイム（29,150円）',
-      '通い放題（43,780円）',
-      '初回無料体験あり',
-    ],
+    options: ['月4回フルタイム（22,000円）', '月8回フルタイム（40,000円）', '全日通い放題（55,000円）', '入会金 33,000円（体験後の入会は16,500円）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', 'ダイエット', '機能改善', '体幹強化'],
@@ -176,7 +166,7 @@ const faqs = [
   },
   {
     question: '笹塚のピラティスの料金相場は？',
-    answer: 'グループ月4回で10,450円〜13,090円程度です。ピラティスミラーは月額12,100円で月6回です。ELEMENTのパーソナルは月4回22,000円〜です。',
+    answer: 'グループ月4回で10,450円〜13,090円程度です。ピラティスミラーは月額12,100円で月6回です。ELEMENTのパーソナルは月4回22,000円〜、Pilates Meeのセミパーソナルは月4回19,800円です（各公式・2026年12月27日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -188,7 +178,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは無料イントロクラス、ELEMENTは初回無料体験があります。zen placeは初回のマットグループ体験が1,000円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは30分のイントロクラスが無料、ELEMENTの体験トレーニングは3,300円です。zen placeは初回のマットグループ体験が1,000円です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -200,7 +190,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'CLUB PILATESとELEMENTは無料体験があります。zen placeは初回のマットグループ体験が1,000円です。',
+    answer: 'CLUB PILATES・ピラティスミラー・Pilates Mee笹塚店の体験が0円です（各公式・2026年12月27日確認）。ELEMENTの体験トレーニングは3,300円です。zen placeは初回のマットグループ体験が1,000円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -223,7 +213,7 @@ export default function SasazukaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス笹塚おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -244,6 +234,15 @@ export default function SasazukaPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">笹塚のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスンは、<strong>zen place pilates の月4回10,450円から</strong>（マット・男女可）、ピラティスミラーの月額12,100円（30分・月6回まで・女性専用）、CLUB PILATES の月4回13,090円（男女可）が候補です。</p><p>セミパーソナルは Pilates Mee が月4回19,800円、30分のパーソナルは ELEMENT が<strong>月4回22,000円</strong>です。体験は CLUB PILATES・ピラティスミラー・Pilates Mee が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 笹塚</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">笹塚駅北口 徒歩5分／平日 10:00〜20:55・土日祝 10:00〜18:15</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 笹塚</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月額 12,100円（月6回まで・7回目以降は1回 1,100円・税込）</td><td className="px-4 py-3">30分・最大6名のマシン・18歳以上の女性専用</td><td className="px-4 py-3">笹塚駅北口 徒歩4分／火曜休み</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 笹塚店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">笹塚駅 徒歩1分／平日 7:00〜21:00・土日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee笹塚店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">マシン・最大3名のセミパーソナルとパーソナル・女性専用</td><td className="px-4 py-3">笹塚駅 徒歩1分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ELEMENT 笹塚</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">30分 月4回 22,000円／月8回 40,000円／全日通い放題 55,000円（税込）</td><td className="px-4 py-3">マシンのパーソナル・男女可</td><td className="px-4 py-3">笹塚駅 徒歩5分／10:00〜22:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金はピラティスミラー 11,000円、CLUB PILATES 5,500円（別に事務手数料 2,200円）、ELEMENT 33,000円（体験後の入会は16,500円）です。出典：<a href="https://www.zenplace.co.jp/studios/pilates-sasazuka" target="_blank" rel="noopener noreferrer" className="underline">zen place 笹塚</a>／<a href="https://www.konami.com/sportsclub/pilatesmirror/sasazuka/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスミラー 笹塚</a>／<a href="https://clubpilates.co.jp/studio/sasazuka/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 笹塚店</a>／<a href="https://m-pilates.com/shop/tokyo/sasazuka/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee笹塚店</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/sasazuka/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 笹塚</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="笹塚" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -318,15 +317,15 @@ export default function SasazukaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜22,000円</td>
+                    <td className="px-4 py-3">10,450円〜13,090円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 13,420円〜43,780円</td>
+                    <td className="px-4 py-3">月4回 22,000円（30分）〜39,600円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜2,200円</td>
+                    <td className="px-4 py-3">0円〜3,300円</td>
                   </tr>
                 </tbody>
               </table>
@@ -503,7 +502,7 @@ export default function SasazukaPage() {
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 16,000〜29,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 30,000円〜</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">
                   毎日通いたい方向けです。
@@ -538,7 +537,7 @@ export default function SasazukaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  笹塚の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜13,090円（zen place pilates 笹塚スタジオ（マット）・CLUB PILATES 笹塚店・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  笹塚の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜13,090円（zen place pilates 笹塚スタジオ（マット）・CLUB PILATES 笹塚店・2026年12月27日確認）です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -547,7 +546,7 @@ export default function SasazukaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 笹塚スタジオが「グループ体験 1,000円（初回・マットグループ）」、CLUB PILATES 笹塚店が「体験レッスン 無料（30分イントロクラス）」、ピラティスミラー 笹塚が「体験レッスン 0円」、ELEMENT 笹塚A1店が「体験レッスン 無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 笹塚スタジオが「グループ体験 1,000円（初回・マットグループ）」、CLUB PILATES 笹塚店が「体験レッスン 無料（30分イントロクラス）」、ピラティスミラー 笹塚が「体験レッスン 0円」、ELEMENT 笹塚A1店が「体験トレーニング 3,300円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -617,7 +616,7 @@ export default function SasazukaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              掲載店の体験レッスンは0円〜3,300円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

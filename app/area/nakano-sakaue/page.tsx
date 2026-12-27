@@ -32,7 +32,7 @@ const studios = [
     features: ['中野坂上駅徒歩2分', '世界最大級', '15種類の器具', '男性利用可'],
     description: 'クラブピラティス（CLUB PILATES）は世界最大級のマシンピラティスブランドです。中野坂上駅から徒歩2分です。最大12名の少人数制で、リフォーマー・スプリングボード・TRX・チェアなど15種類のマシン・器具を完備しています。8つのプログラムと4段階のレベル分けです。インストラクター全員が500時間以上の研修修了です。',
     access: '都営大江戸線・東京メトロ丸ノ内線「中野坂上駅」徒歩2分',
-    address: '東京都中野区中央2丁目（詳細は公式サイトでご確認ください）',
+    address: '東京都中野区中央2-9-1 サン・ロータスビル2階',
     popularPlan: {
       name: 'グループ月4回プラン',
       description: '15種類の器具を使った本格グループレッスンです。4段階のレベル分けで安心です。',
@@ -44,7 +44,7 @@ const studios = [
       purpose: ['体幹強化', '姿勢改善', 'ボディメイク', 'パフォーマンス向上'],
     },
     basicInfo: {
-      hours: '月〜木 7:00-21:00 / 金 8:00-21:00 / 土 7:00-18:00 / 日 9:00-21:00',
+      hours: '月・木 8:30〜21:00 / 火・水 7:30〜21:00 / 金 9:30〜21:00 / 土 7:30〜15:00 / 日 7:30〜18:30',
       closed: '不定休',
       facilities: ['リフォーマー', 'スプリングボード', 'TRX', 'チェア', 'Bosu'],
     },
@@ -53,29 +53,24 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 中野坂上店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '\/images\/studios\/urban-classic-pilates.webp',
-    price: '月額プランあり',
-    trial: '見学 無料',
+    price: '月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）',
+    trial: '体験会 0円',
     features: ['中野坂上駅徒歩1分', '予約不要', '30分サーキット', '自分のペース'],
     description: 'マシンピラティスとファンクショナルトレーニングを組み合わせた、30分のサーキット形式ボディメイクスタジオです。中野坂上駅出口2から徒歩1分です。予約不要で空いている時間に通えます。インストラクターがサポートしてくれるので初心者も安心です。',
     access: '東京メトロ丸ノ内線・都営大江戸線「中野坂上駅」出口2 徒歩1分',
     address: '東京都中野区中央2-1-7 ベルメゾン武蔵屋 2F',
     popularPlan: {
-      name: '月額プラン',
+      name: 'マンスリー4',
       description: '予約不要のサーキット形式マシンピラティスです。',
-      price: '公式サイトでご確認ください',
+      price: '月4回 8,580円（税込）',
     },
-    options: [
-      '月額プラン',
-      '見学 無料',
-      '予約不要',
-      'インストラクターサポートあり',
-    ],
+    options: ['マンスリー8 10,780円（月8回）', 'レギュラー 12,980円（通い放題・1日1回まで）', '施設利用料 2,200円（入会時）', '運営管理費 月480円（4か月目以降）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', 'ダイエット', '運動不足解消', '体幹強化'],
     },
     basicInfo: {
-      hours: '9:30〜21:30（土祝〜19:30）',
+      hours: '平日 9:30〜21:30 / 土祝 9:30〜19:30',
       closed: '日曜',
       facilities: ['リフォーマー', 'ファンクショナルトレーニング器具', '更衣室', 'ロッカー'],
     },
@@ -83,23 +78,18 @@ const studios = [
   {
     name: 'Yoga & Pilates STUDiO kuu',
     image: '\/images\/studios\/studio-kuu.webp',
-    price: '1回 2,800円〜',
-    trial: '体験レッスン 1,000円',
-    features: ['中野坂上駅すぐ', '少人数制', 'レベル別クラス', 'ヨガ&ピラティス'],
-    description: '中野坂上駅すぐのヨガ&ピラティス専門スタジオです。少人数制のアットホームな環境で、経験豊富なインストラクターが丁寧に指導しています。レベル別（初級・中級・上級）のプログラムで初心者から経験者まで対応しています。マットレンタル無料です。英語でのヨガクラスもあります。',
-    access: '都営大江戸線・東京メトロ丸ノ内線「中野坂上駅」徒歩すぐ',
+    price: 'レッスン料は担当インストラクターごとに異なる',
+    trial: '体験の有無は担当インストラクターにご確認ください',
+    features: ['中野坂上駅徒歩1分', 'レンタルスタジオ', 'ヨガ&ピラティス', 'マット貸し出しあり'],
+    description: '中野坂上駅から徒歩1分のレンタルスタジオです。ヨガやピラティスのレッスンは各インストラクターが自主開催しており、申し込みと料金の確認は担当インストラクターに直接行います。公式サイトにある2,800円からの料金は、スタジオを1時間借りる場合のもので、レッスン料ではありません。',
+    access: '東京メトロ丸ノ内線「中野坂上駅」3番出口 徒歩1分・都営大江戸線「中野坂上駅」徒歩5分',
     address: '東京都中野区本町2丁目（詳細は公式サイトでご確認ください）',
     popularPlan: {
-      name: '回数券プラン',
-      description: '少人数制のヨガ&ピラティスレッスンです。回数券でお得に通えます。',
-      price: '1回 2,800円〜',
+      name: 'インストラクター主催のレッスン',
+      description: '各インストラクターが自主開催するヨガ・ピラティスのレッスンです。',
+      price: '担当インストラクターにご確認ください',
     },
-    options: [
-      '1回レッスン（2,800円〜）',
-      '回数券あり',
-      '体験レッスン（1,000円）',
-      'マットレンタル無料',
-    ],
+    options: ['レッスンは担当インストラクターに直接申し込み', 'スタジオレンタル 1時間 2,800円〜（レッスン料ではありません）', 'マットの貸し出しあり'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['姿勢改善', '柔軟性向上', 'リフレッシュ', '体幹強化'],
@@ -118,7 +108,7 @@ const studios = [
     trial: 'グループ体験 1,000円',
     features: ['全国他店利用', '男性利用可', '2003年創業（公式）', '朝7時〜'],
     description: 'ピラティス専門の大手スタジオです。中野坂上エリアからもアクセス良好です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。運営元のzen placeは公式サイトで2003年創業・「20年以上、日本のピラティスをリードしてきました」と案内しています（2026年11月3日確認）。',
-    access: '中野坂上エリアからアクセス可能（詳細は公式サイトでご確認ください）',
+    access: '「中野駅」北口 徒歩8分',
     address: '東京都中野区新井2-1-19 中野パックマートビル3F',
     popularPlan: {
       name: 'フリープラン（マットグループ）',
@@ -136,7 +126,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 8:30〜21:30 / 土日祝 8:30〜18:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'マット', 'ロッカー', '更衣室'],
     },
@@ -146,22 +136,17 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '\/images\/studios\/element.webp',
     price: '月4回 22,000円〜',
-    trial: '体験レッスン 無料',
+    trial: '体験トレーニング 3,300円（税込）',
     features: ['通い放題あり', 'パーソナル指導', '5メニュー対応', 'ボディケアあり'],
-    description: '通い放題のパーソナルマシンピラティスジムです。マンツーマン指導を月額制でリーズナブルに提供しています。ワークアウト、シェイプアップ、機能改善、マシンピラティス、セミパーソナルの5メニューです。ボディケアも可能です。中野坂上エリアからアクセス良好です。',
-    access: '中野坂上エリアからアクセス可能（詳細は公式サイトでご確認ください）',
-    address: '東京都内（詳細は公式サイトでご確認ください）',
+    description: '通い放題のプランもあるパーソナルマシンピラティスジムです。公式の店舗一覧に中野坂上の店舗はなく、近隣では中野駅から徒歩10分の中野店が利用できます。1回30分のマンツーマン指導を月額制で提供しています。',
+    access: '近隣の中野店：「中野駅」徒歩10分（中野坂上に店舗はありません）',
+    address: '東京都中野区新井2-6-10 ラフィーヌ中野1F（中野店）',
     popularPlan: {
       name: '全日フルタイムプラン（通い放題）',
       description: 'マンツーマンのパーソナルマシンピラティス通い放題です。',
-      price: '月額 43,780円（税込）',
+      price: '月額 55,000円（税込）',
     },
-    options: [
-      '月4回フルタイム（22,000円）',
-      '月8回フルタイム（29,150円）',
-      '通い放題（43,780円）',
-      '初回無料体験あり',
-    ],
+    options: ['月4回フルタイム（22,000円）', '月8回フルタイム（40,000円）', '全日通い放題（55,000円）', '入会金 33,000円（体験後の入会は16,500円）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', 'ダイエット', '機能改善', '体幹強化'],
@@ -177,7 +162,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。中野坂上エリアのスタジオはほとんどが初心者歓迎です。CLUB PILATESは4段階のレベル分け、STUDiO kuuはレベル別クラスで初心者も安心です。',
+    answer: '問題ありません。中野坂上エリアのスタジオはほとんどが初心者歓迎です。CLUB PILATESは4段階のレベル分け、URBAN CLASSIC PILATESはインストラクターのサポートがあります。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -185,7 +170,7 @@ const faqs = [
   },
   {
     question: '中野坂上のピラティスの料金相場は？',
-    answer: 'グループ月4回で10,450円〜13,090円程度です。STUDiO kuuは1回2,800円〜の都度払いも可能です。ELEMENTのパーソナルは月4回22,000円〜です。',
+    answer: '月4回で8,580円〜13,090円です。30分サーキット形式のURBAN CLASSIC PILATESが8,580円、zen place 中野のマットグループが10,450円〜、CLUB PILATESが13,090円です。ELEMENT 中野店の30分パーソナルは月4回22,000円です（各公式・2026年12月27日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -197,15 +182,15 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは無料イントロクラス、ELEMENTは初回無料体験があります。STUDiO kuuは体験1,000円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESの30分イントロクラスとURBAN CLASSIC PILATESの体験会は0円、ELEMENTの体験トレーニングは3,300円です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
-    answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。STUDiO kuuはヨガもピラティスも両方受けられます。',
+    answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。STUDiO kuuでは各インストラクターがヨガとピラティスのレッスンを開催しています。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'CLUB PILATES、zen place、ELEMENT、STUDiO kuuは男性も通えます。URBAN CLASSIC PILATESも男性利用可能です。',
+    answer: 'CLUB PILATES、zen place、ELEMENTは男性も通えます。STUDiO kuuは担当インストラクターにご確認ください。URBAN CLASSIC PILATESも男性利用可能です。',
   },
   {
     question: '予約不要で通えるスタジオは？',
@@ -232,7 +217,7 @@ export default function NakanoSakauePage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス中野坂上おすすめ5選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -255,6 +240,15 @@ export default function NakanoSakauePage() {
         <AreaConclusion studios={studios} areaName="中野坂上" />
 
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">中野坂上のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>中野坂上駅から徒歩2分以内では、<strong>URBAN CLASSIC PILATES が月4回8,580円・通い放題12,980円</strong>（30分サーキット形式・税込）、CLUB PILATES が月4回13,090円・通い放題37,290円です。体験はどちらも0円です。</p><p>中野駅まで広げると、zen place pilates 中野が月4回10,450円から（マット）、30分パーソナルの ELEMENT 中野店が月4回22,000円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 中野坂上店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（1日1回まで・税込）。入会時の施設利用料 2,200円、4か月目以降は運営管理費 月480円</td><td className="px-4 py-3">30分サーキット形式・男女可</td><td className="px-4 py-3">中野坂上駅出口2 徒歩1分／平日 9:30〜21:30・土祝 9:30〜19:30、日曜休み</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 中野坂上店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">中野坂上駅 徒歩2分／曜日により 7:30〜21:00 の間（土 〜15:00・日 〜18:30）</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Yoga &amp; Pilates STUDiO kuu</td><td className="px-4 py-3">担当インストラクターに確認</td><td className="px-4 py-3">担当インストラクターに確認（公式の1時間 2,800円〜はスタジオのレンタル料金）</td><td className="px-4 py-3">レンタルスタジオ・インストラクターの自主開催</td><td className="px-4 py-3">丸ノ内線 中野坂上駅3番出口 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 中野（近隣）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">中野駅北口 徒歩8分／平日 8:30〜21:30・土日祝 8:30〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ELEMENT 中野店（近隣）</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">30分 月4回 22,000円／月8回 40,000円／全日通い放題 55,000円（税込）</td><td className="px-4 py-3">マシンのパーソナル・男女可</td><td className="px-4 py-3">中野駅 徒歩10分／10:00〜22:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://urbanclassic.jp/pilates-studio/nakanosakaue/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC PILATES 中野坂上店</a>／<a href="https://clubpilates.co.jp/studio/nakanosakaue/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 中野坂上店</a>／<a href="https://www.studio-kuu.com/" target="_blank" rel="noopener noreferrer" className="underline">STUDiO kuu</a>／<a href="https://www.zenplace.co.jp/studios/pilates-nakano" target="_blank" rel="noopener noreferrer" className="underline">zen place 中野</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/nakano-pilates/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 中野店</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="中野坂上" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -329,15 +323,15 @@ export default function NakanoSakauePage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">2,800円〜22,000円</td>
+                    <td className="px-4 py-3">8,580円〜13,090円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 43,780円〜</td>
+                    <td className="px-4 py-3">月4回 22,000円（30分・ELEMENT 中野店）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,000円</td>
+                    <td className="px-4 py-3">0円〜3,300円</td>
                   </tr>
                 </tbody>
               </table>
@@ -433,6 +427,7 @@ export default function NakanoSakauePage() {
                   月額2万円未満で通えるスタジオです（店舗カードの料金）。
                 </p>
                 <ul className="space-y-2 text-sm">
+                  <li className="text-warm-700">• URBAN CLASSIC PILATES 中野坂上店（月4回 8,580円）</li>
                   <li className="text-warm-700">• zen place pilates 中野スタジオ（月4回 10,450円〜）</li>
                   <li className="text-warm-700">• CLUB PILATES 中野坂上店（月4回 13,090円）</li>
                 </ul>
@@ -449,7 +444,7 @@ export default function NakanoSakauePage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">駅近アクセス</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  駅から徒歩2分以内です。
+                  中野坂上駅から徒歩2分以内です。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• URBAN CLASSIC PILATES 中野坂上店（東京メトロ丸ノ内線・都営大江戸線「中野坂上駅」出口2 徒歩1分）</li>
@@ -497,6 +492,7 @@ export default function NakanoSakauePage() {
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• URBAN CLASSIC PILATES（月4回 8,580円・通い放題 12,980円）</li>
                   <li>• zen place（10,450円〜/月4回）</li>
                 </ul>
               </div>
@@ -512,7 +508,7 @@ export default function NakanoSakauePage() {
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 16,000〜29,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 30,000円〜</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">
                   毎日通いたい方向けです。
@@ -547,7 +543,7 @@ export default function NakanoSakauePage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  中野坂上の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜13,090円（CLUB PILATES 中野坂上店・zen place pilates 中野スタジオ（マット）・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  中野坂上の掲載店のうち、公式サイトで料金を確認できた店舗の月4回は8,580円〜13,090円（URBAN CLASSIC PILATES 中野坂上店・zen place pilates 中野スタジオ（マット）・CLUB PILATES 中野坂上店・2026年12月27日確認）です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -556,7 +552,7 @@ export default function NakanoSakauePage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、CLUB PILATES 中野坂上店が「体験レッスン 無料（30分イントロクラス）」、URBAN CLASSIC PILATES 中野坂上店が「見学 無料」、Yoga & Pilates STUDiO kuuが「体験レッスン 1,000円」、zen place pilates 中野スタジオが「グループ体験 1,000円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、CLUB PILATES 中野坂上店が「体験レッスン 無料（30分イントロクラス）」、URBAN CLASSIC PILATES 中野坂上店が「体験会 0円」、ELEMENT 中野店が「体験トレーニング 3,300円」、zen place pilates 中野スタジオが「グループ体験 1,000円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -626,7 +622,7 @@ export default function NakanoSakauePage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              掲載店の体験レッスンは0円〜3,300円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

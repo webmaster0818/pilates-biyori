@@ -20,19 +20,19 @@ export const metadata = {
 const faqs = [
   {
     question: '刈谷でピラティス、いくらから始められる？',
-    answer: '刈谷エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '1回ごとに払う場合は、FRANKLIN METHOD STUDIO KARIYAのグループが1回3,520円〜です。月額では、Pilates Mee 刈谷店のセミパーソナルが月2回11,000円・月4回19,800円、Swan 刈谷店のパーソナルが月4回27,500円（45分）です（各公式・2026年12月27日確認）。',
   },
   {
     question: '刈谷の駅近でおすすめのスタジオは？',
-    answer: '刈谷エリアではJR刈谷駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '掲載店で刈谷駅に近いのは、徒歩3分のPilates Mee 刈谷店です。Swan 刈谷店は半城土中町、FRANKLIN METHOD STUDIO KARIYAは一ツ木町にあり、駅前の立地ではありません。',
   },
   {
     question: '刈谷でマシンピラティスができるスタジオは？',
-    answer: 'はい、刈谷にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'Pilates Mee 刈谷店（最大3名のセミパーソナルとパーソナル・女性専用）、Swan 刈谷店（パーソナル）、FRANKLIN METHOD STUDIO KARIYA（パーソナル・リフォーマーのセミパーソナル）で受けられます。',
   },
   {
     question: '刈谷に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Pilates Mee 刈谷店の体験レッスンが0円です。Swan 刈谷店の体験は5,500円です（各公式・2026年12月27日確認）。',
   },
   {
     question: '刈谷近隣のエリアは？',
@@ -59,7 +59,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス刈谷おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -83,6 +83,13 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">刈谷のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>1回ごとに払うなら、<strong>FRANKLIN METHOD STUDIO KARIYA のグループが1回3,520円から</strong>です。月額で通うなら、刈谷駅から徒歩3分の <strong>Pilates Mee 刈谷店のセミパーソナルが月2回11,000円・月4回19,800円</strong>（女性専用・税込）、パーソナルは Swan 刈谷店が月4回27,500円（45分）です。</p><p>体験は Pilates Mee 刈谷店が0円、Swan 刈谷店が5,500円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 刈谷店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">マシン・最大3名のセミパーソナルとパーソナル・女性専用</td><td className="px-4 py-3">刈谷駅 徒歩3分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオ Swan 刈谷店</td><td className="px-4 py-3">5,500円</td><td className="px-4 py-3">月4回 27,500円／月8回 44,880円／単発 8,800円</td><td className="px-4 py-3">マシンのパーソナル45分</td><td className="px-4 py-3">半城土中町1-2-5／9:00〜21:00（最終20:00）</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">FRANKLIN METHOD STUDIO KARIYA</td><td className="px-4 py-3">初回・体験は入会金と年会費が不要</td><td className="px-4 py-3">パーソナル 1回 7,700円・8,250円、セミパーソナル 1回 マット 4,950円・リフォーマー 5,775円、グループ 1回 マット 3,520円・MOTR 3,850円</td><td className="px-4 py-3">パーソナル・セミパーソナル・グループ</td><td className="px-4 py-3">一ツ木町8-11-13</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">FRANKLIN METHOD STUDIO KARIYA は回数券もあります（パーソナル3回券 21,450円〜、グループのマット3回券 8,250円）。出典：<a href="https://m-pilates.com/shop/aichi/kariya/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 刈谷店</a>／<a href="https://pilates-studio-swan.com/experience/" target="_blank" rel="noopener noreferrer" className="underline">Swan 体験・料金</a>／<a href="https://www.franklin-method-studio-kariya.com/menu" target="_blank" rel="noopener noreferrer" className="underline">FRANKLIN METHOD STUDIO KARIYA 料金</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="刈谷" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -125,46 +132,46 @@ export default function Page() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              刈谷のピラティス料金相場【業界一般の目安】
+              刈谷のピラティス料金（掲載店の公式値）
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                刈谷エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
+                刈谷の掲載店が公式サイトに載せている料金を、レッスンの形式ごとにまとめました（2026年12月27日確認）。
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
                     <tr className="bg-warm-800 text-white">
                       <th className="px-4 py-3 text-left">種別</th>
-                      <th className="px-4 py-3 text-left">料金相場の目安</th>
+                      <th className="px-4 py-3 text-left">料金</th>
                       <th className="px-4 py-3 text-left">特徴</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">グループレッスン（1回）</td>
+                      <td className="px-4 py-3">3,520円〜3,850円</td>
+                      <td className="px-4 py-3 text-warm-600">FRANKLIN METHOD STUDIO KARIYAの料金です。マットは定員10名、MOTRは定員6名です。</td>
                     </tr>
                     <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
+                      <td className="px-4 py-3 font-medium">セミパーソナル（月4回）</td>
+                      <td className="px-4 py-3">19,800円</td>
+                      <td className="px-4 py-3 text-warm-600">Pilates Mee 刈谷店の料金です。マシンを使い、最大3名で受けます。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
                       <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
+                      <td className="px-4 py-3">月4回 27,500円〜39,600円／1回 7,700円〜</td>
+                      <td className="px-4 py-3 text-warm-600">月4回はSwan 刈谷店（45分）とPilates Mee 刈谷店、1回ごとはFRANKLIN METHOD STUDIO KARIYAの料金です。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
                       <td className="px-4 py-3 font-medium">体験レッスン</td>
-                      <td className="px-4 py-3">無料〜3,300円</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
+                      <td className="px-4 py-3">0円〜5,500円</td>
+                      <td className="px-4 py-3 text-warm-600">Pilates Mee 刈谷店が0円、Swan 刈谷店が5,500円です。</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
+              <p className="text-warm-500 text-xs mt-4">※ 料金は変更される場合があります。申し込みの前に各スタジオの公式サイトをご確認ください。</p>
             </div>
           </div>
         </section>
@@ -188,7 +195,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">刈谷ではJR刈谷駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">刈谷駅から歩いて通うならPilates Mee 刈谷店（徒歩3分）が候補です。Swan 刈谷店とFRANKLIN METHOD STUDIO KARIYAは駅前の立地ではないため、交通手段も含めてお選びください。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -202,7 +209,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span>
                   <h3 className="text-lg font-bold text-warm-900">料金プランの内訳を確認</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。刈谷でも入会金無料キャンペーンを実施するスタジオがあるので、タイミングを見計らうのも有効です。</p>
+                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。入会金はSwan 刈谷店が11,000円、FRANKLIN METHOD STUDIO KARIYAが3,300円（別に年会費6,600円）です。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -226,7 +233,7 @@ export default function Page() {
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">主要駅</h3>
                   <p className="text-warm-700">JR刈谷駅</p>
-                  <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
+                  <p className="text-warm-500 text-xs mt-2">徒歩3分のPilates Mee 刈谷店が最寄りです。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">エリアの特徴</h3>
@@ -234,7 +241,7 @@ export default function Page() {
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">JR刈谷駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">刈谷駅から徒歩3分のPilates Mee 刈谷店は、仕事帰りにも通いやすい場所にあります。ほかの2店のアクセスは各スタジオの公式サイトでご確認ください。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>

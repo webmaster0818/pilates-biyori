@@ -48,23 +48,23 @@ const studios = [
   },
   {
     name: 'ピラティスアヴニール 伊丹店', rating: 4.6, reviewCount: 28,
-    price: 'パーソナル制（詳細は公式サイト）', trial: '体験レッスンあり', features: ['カスタマイズトレーニング','姿勢チェック','初心者〜上級者','丁寧な指導'],
+    price: 'パーソナル 30分 月2回 9,900円〜／60分 月2回 18,040円〜', trial: '体験レッスン（90分）2,980円', features: ['カスタマイズトレーニング','姿勢チェック','初心者〜上級者','丁寧な指導'],
     description: 'カウンセリング・姿勢チェック・姿勢分析を経て最適なトレーニングプランを立てるパーソナルピラティススタジオ',
-    access: '伊丹市内（詳細は公式サイトでご確認ください）', address: '兵庫県伊丹市（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: '人気プラン', description: 'カウンセリング・姿勢チェック・姿勢分析を経て最適なトレーニングプランを', price: 'パーソナル制（詳細は公式サイト）' },
-    options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
+    access: '阪急伊丹駅 南出口 徒歩3分', address: '兵庫県伊丹市西台2-5-11 松屋ビル2階',
+    popularPlan: { name: '人気プラン', description: 'カウンセリング・姿勢チェック・姿勢分析を経て最適なトレーニングプランを', price: '30分 月4回 19,360円／60分 月4回 35,200円' },
+    options: ['30分 月2回 9,900円／月4回 19,360円／月6回 25,350円', '60分 月2回 18,040円／月4回 35,200円／月6回 46,110円', '都度 30分 5,170円／60分 9,350円', '入会金 8,800円'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
+    basicInfo: { hours: '7:00〜23:00', closed: '年中無休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
   {
     name: 'STAR Pilates（スターピラティス）伊丹', rating: 4.5, reviewCount: 42,
-    price: '月額制（詳細は公式サイト）', trial: '体験レッスンあり', features: ['女性専用','リフォーマー専門','少人数制10名','初心者向け'],
+    price: '月2回 5,500円／月4回 8,800円（税込）', trial: '体験レッスン 550円（キャンペーン・予告なく終了する場合あり）', features: ['女性専用','リフォーマー専門','少人数制10名','初心者向け'],
     description: '女性専用のマシンピラティススタジオです。リフォーマーを使った10名ほどの少人数制グループレッスンで初心者向けプログラムが豊富',
-    access: '伊丹市内（詳細は公式サイトでご確認ください）', address: '兵庫県伊丹市（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: '人気プラン', description: '女性専用のマシンピラティススタジオです。リフォーマーを使った10名ほどの少', price: '月額制（詳細は公式サイト）' },
-    options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
+    access: '阪急伊丹駅 2F東通路から直結', address: '兵庫県伊丹市中央1丁目5-5 ボントンビル2F',
+    popularPlan: { name: '月4回メンバー', description: 'リフォーマーを使ったグループレッスンです。', price: '月4回 8,800円（税込）' },
+    options: ['月2回メンバー 5,500円（税込）', '月4回メンバー 8,800円（税込）', '追加 1回 2,200円（税込）', '登録料 5,500円（税込）'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
+    basicInfo: { hours: 'レッスン開始30分前〜終了30分後（電話受付 平日 10:00〜20:00 / 土日祝 10:00〜15:00）', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
   {
     name: 'Pilates Mee伊丹店',
@@ -121,7 +121,7 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。伊丹エリアのスタジオはほとんどが初心者歓迎です。体験レッスンから気軽に始められます。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷を調整しやすく、初心者におすすめです。' },
-  { question: '伊丹のピラティスの料金相場は？', answer: '本ページの掲載店の公式表記では、マシンのグループ月4回がRintosull イオンモール伊丹店で8,800円、最大3名のセミパーソナル月4回がPilates Mee 伊丹店で19,800円です。パーソナルはemovereの50分 2回15,200円〜（1回あたり7,600円〜）、ネコノビの単発セッション7,700円が目安です（いずれも税込・2026年10月31日確認、emovereは店舗回答）。' },
+  { question: '伊丹のピラティスの料金相場は？', answer: '本ページの掲載店の公式表記では、マシンのグループ月4回がRintosull イオンモール伊丹店とスターピラティス 阪急伊丹駅前スタジオで8,800円、最大3名のセミパーソナル月4回がPilates Mee 伊丹店で19,800円です。パーソナルはemovereの50分 2回15,200円〜（1回あたり7,600円〜）、ネコノビの単発セッション7,700円が目安です（いずれも税込・2026年10月31日確認、スターピラティスは2026年12月27日確認、emovereは店舗回答）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。大切なのは継続することです。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続が大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。靴下（滑り止め付き推奨）も用意しておくと安心です。' },
@@ -142,7 +142,7 @@ export default function ItamiPage() {
         { name: '伊丹', url: 'https://biyori-pilates.com/area/itami/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス伊丹おすすめ6選<br className="hidden md:block" />料金・体験レッスン・マシン対応を比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス伊丹おすすめ6選<br className="hidden md:block" />料金・体験レッスン・マシン対応を比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">伊丹</span></nav></div></section>
         <section className="bg-white pt-6"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="border border-warm-300 bg-warm-50 px-4 py-3 text-sm text-warm-800 leading-relaxed">🔀 このページは伊丹市全体（JR伊丹駅直結のRintosull イオンモール伊丹店・駐車場を含む）の比較です。<strong>阪急伊丹駅から歩けるスタジオ</strong>だけを料金つきで一覧にしたページは<Link href="/area/hankyu-itami/" className="underline decoration-warm-400 hover:text-warm-900 font-medium">阪急伊丹のピラティス</Link>です。</p></div></section>
         {/* 2026-10-31 自社カニバリ「マシンピラティス 伊丹」imp67（itami 42.6位／hankyu-itami 70.8位）: 主ページは本ページ。冒頭にマシンピラティスの答え（料金・体験・駅）。値は各公式ページ（10/31確認）と先方回答（emovere 2026-09-25・10-01）のみ */}

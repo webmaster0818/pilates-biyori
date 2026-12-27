@@ -185,10 +185,10 @@
     {
       "name": "ELEMENT 中野坂上（近隣エリア）",
       "price": "月4回 22,000円〜",
-      "trial": "体験レッスン 無料",
+      "trial": "体験トレーニング 3,300円（税込）",
       "officialUrl": "https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808",
-      "address": "東京都内（詳細は公式サイトでご確認ください）",
-      "access": "中野坂上エリアからアクセス可能（詳細は公式サイトでご確認ください）",
+      "address": "東京都中野区新井2-6-10 ラフィーヌ中野1F（中野店）",
+      "access": "近隣の中野店：「中野駅」徒歩10分（中野坂上に店舗はありません）",
       "areaSlug": "nakano-sakaue",
       "areaName": "中野坂上"
     },
@@ -224,11 +224,11 @@
     },
     {
       "name": "ELEMENT 桜新町（近隣）",
-      "price": "月4回 22,000円",
-      "trial": "体験レッスン 3,300円",
+      "price": "月4回 22,000円〜",
+      "trial": "体験トレーニング 3,300円（税込）",
       "officialUrl": "https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808",
-      "address": "東京都世田谷区（桜新町近隣）",
-      "access": "桜新町駅から近隣エリア",
+      "address": "東京都世田谷区野沢4-22-11 アトラス駒沢大学1F（駒沢大学店）",
+      "access": "近隣の駒沢大学店（桜新町に店舗はありません）",
       "areaSlug": "sakura-shinmachi",
       "areaName": "桜新町"
     },
@@ -245,10 +245,10 @@
     {
       "name": "ELEMENT 笹塚A1店",
       "price": "月4回 22,000円〜",
-      "trial": "体験レッスン 無料",
+      "trial": "体験トレーニング 3,300円（税込）",
       "officialUrl": "https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808",
-      "address": "東京都渋谷区笹塚1-50-1 Daiwa笹塚タワー スポーツクラブA-1笹塚",
-      "access": "京王線「笹塚駅」徒歩8分",
+      "address": "東京都渋谷区笹塚1-52-6 千葉ビル703号室",
+      "access": "京王線「笹塚駅」徒歩5分",
       "areaSlug": "sasazuka",
       "areaName": "笹塚"
     },
@@ -324,8 +324,8 @@
     },
     {
       "name": "ELEMENT（エレメント）田町・三田店",
-      "price": "通い放題 月額 43,780円（1回あたり2,750円〜）",
-      "trial": "体験レッスンあり",
+      "price": "月4回 22,000円〜／通い放題 月額 55,000円",
+      "trial": "体験トレーニング 3,300円（税込）",
       "officialUrl": "https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808",
       "address": "東京都港区三田3-3-2 2F",
       "access": "JR「田町駅」徒歩5分 / 都営三田線「三田駅」徒歩5分",
@@ -1017,7 +1017,7 @@
     {
       "name": "ピラティススタジオ ルキナ那覇新都心",
       "price": "要問い合わせ",
-      "trial": "体験レッスン 1,100円",
+      "trial": "体験料金は公式の店舗ページに記載なし（公式の予約ページでご確認ください）",
       "officialUrl": "https://t.felmat.net/fmcl?ak=Q113418.1.21564097.U1357808",
       "address": "沖縄県那覇市上之屋1-20-9 富士家オーシャンビル103",
       "access": "那覇新都心エリア",
@@ -1835,7 +1835,7 @@
     },
     {
       "name": "Pilates Mee 刈谷店",
-      "price": "セミパーソナル 月2回 11,000円〜 / 通い放題 37,500円",
+      "price": "セミパーソナル 月2回 11,000円〜 / 月4回 19,800円 / 通い放題 37,500円",
       "trial": "体験レッスン無料",
       "rating": 4.6,
       "officialUrl": "https://t.felmat.net/fmcl?ak=F10273P.1.9146255O.U1357808",
@@ -5019,11 +5019,11 @@
     },
     {
       "name": "ピラティスK 桜新町（近隣）",
-      "price": "月4回 11,220円〜",
-      "trial": "体験レッスンあり",
+      "price": "月4回 11,220円〜13,420円（店舗により異なる）",
+      "trial": "体験レッスン 0円",
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
       "address": "東京都世田谷区（桜新町近隣）",
-      "access": "桜新町駅から近隣エリア",
+      "access": "公式の店舗一覧に桜新町の店舗はありません",
       "areaSlug": "sakura-shinmachi",
       "areaName": "桜新町"
     },
@@ -5938,11 +5938,11 @@
     },
     {
       "name": "マシンピラティススタジオRintosull阿佐ヶ谷店",
-      "price": "詳細は公式サイト参照",
-      "trial": "体験レッスンあり",
+      "price": "月4回 8,800円〜",
+      "trial": "体験会 0円",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
       "address": "東京都杉並区阿佐谷南1-36-15 レオ第11ビル2F",
-      "access": "阿佐ヶ谷駅より徒歩圏内",
+      "access": "阿佐ヶ谷駅南口 徒歩3分",
       "areaSlug": "asagaya",
       "areaName": "阿佐ヶ谷"
     },
@@ -6231,7 +6231,7 @@
     {
       "name": "Rintosull（リントスル）那覇新都心店",
       "price": "月4回 8,800円〜",
-      "trial": "キャンペーンあり",
+      "trial": "無料体験会 0円（公式の店舗ページ・2026年12月27日確認）",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
       "address": "沖縄県那覇市おもろまち4-2-8 2F",
       "access": "ゆいレール「おもろまち駅」徒歩3分",
@@ -6260,11 +6260,11 @@
     },
     {
       "name": "Rintosull 西新店",
-      "price": "1回 2,200円〜",
-      "trial": "体験レッスン 0円",
+      "price": "月4回 8,800円〜",
+      "trial": "体験会 0円",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
       "address": "福岡県福岡市早良区西新5-9-20 てんぐ屋西新V 1F",
-      "access": "福岡市地下鉄空港線「西新駅」徒歩圏内",
+      "access": "福岡市地下鉄空港線「西新駅」1番出口 徒歩5分",
       "areaSlug": "nishijin",
       "areaName": "西新"
     },
@@ -6838,7 +6838,7 @@
       "price": "月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式店舗ページ・税表記なし）",
       "trial": "体験レッスン 無料（30分イントロクラス）",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5805739&p_id=4728&pc_id=12432&pl_id=82081",
-      "address": "東京都中野区中央2丁目（詳細は公式サイトでご確認ください）",
+      "address": "東京都中野区中央2-9-1 サン・ロータスビル2階",
       "access": "都営大江戸線・東京メトロ丸ノ内線「中野坂上駅」徒歩2分",
       "areaSlug": "nakano-sakaue",
       "areaName": "中野坂上"
@@ -6848,8 +6848,8 @@
       "price": "月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式店舗ページ・税表記なし）",
       "trial": "体験レッスン 無料",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5805739&p_id=4728&pc_id=12432&pl_id=62359",
-      "address": "福岡県福岡市早良区（西新エリア）",
-      "access": "福岡市地下鉄空港線「西新駅」徒歩圏内",
+      "address": "福岡県福岡市早良区西新5-1-17 2F",
+      "access": "福岡市地下鉄空港線「西新駅」徒歩4分・「藤崎駅」徒歩9分",
       "areaSlug": "nishijin",
       "areaName": "西新"
     },
@@ -6918,7 +6918,7 @@
       "price": "月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式店舗ページ・税表記なし）",
       "trial": "体験レッスン 無料（30分イントロクラス）",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5805739&p_id=4728&pc_id=12432&pl_id=75159",
-      "address": "東京都渋谷区笹塚1丁目 笹塚ショッピングモール TWENTY ONE 2F",
+      "address": "東京都渋谷区笹塚1-48-14 笹塚ショッピングモール TWENTY ONE 2F",
       "access": "京王線「笹塚駅」徒歩1分（笹塚ショッピングモール TWENTY ONE 2F）",
       "areaSlug": "sasazuka",
       "areaName": "笹塚"
@@ -7611,11 +7611,11 @@
     {
       "name": "luluto（ルルト）四日市店",
       "price": "月3回 29,700円〜",
-      "trial": "体験レッスンあり",
+      "trial": "体験レッスン（45分）1,000円（期間限定）",
       "rating": 4.8,
       "officialUrl": "https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808",
       "address": "三重県四日市市安島2丁目8-10 フォレストヤスジマ1F",
-      "access": "四日市市内（詳細は公式サイトでご確認ください）",
+      "access": "近鉄「近鉄四日市駅」徒歩9分・四日市あすなろう鉄道「あすなろう四日市駅」徒歩11分",
       "areaSlug": "yokkaichi",
       "areaName": "四日市"
     },

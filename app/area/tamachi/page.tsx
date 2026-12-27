@@ -47,7 +47,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', '仕事帰りのリフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 7:00〜21:30 / 土日祝 7:00〜18:00',
       closed: '月末不定休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi'],
     },
@@ -136,7 +136,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 7:30〜21:30 / 土日祝 7:30〜18:00',
       closed: '月末不定休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi'],
     },
@@ -144,8 +144,8 @@ const studios = [
   {
     name: 'ピラティススタジオB&B 田町店',
     image: '/images/studios/pilates-bb.webp',
-    price: 'パーソナル 1回 9,075円〜',
-    trial: '体験レッスン 5,000円',
+    price: 'パーソナル 月4回 39,600円〜／1回 10,725円〜',
+    trial: '体験レッスン（50分）5,500円',
     features: ['パーソナル専門', 'マシンピラティス', '田町駅徒歩4分', '口コミ高評価'],
     description: '2012年オープンのパーソナル専門マシンピラティススタジオです。Google口コミ500件以上で平均5.0という驚異的な評価です。キャデラック、リフォーマー、チェア、コアアラインなど豊富なマシンを完備し、一人ひとりに合わせたオーダーメイドレッスンを提供しています。',
     access: 'JR「田町駅」東口（芝浦口）徒歩4分',
@@ -153,13 +153,9 @@ const studios = [
     popularPlan: {
       name: 'パーソナルレッスン（月4回）',
       description: 'マンツーマンの完全オーダーメイドレッスンです。豊富なマシンを使い分けて効率的にボディメイクを目指せます。',
-      price: '月4回 36,300円（税込）〜',
+      price: '月4回 39,600円（税込・平日スタンダード）〜',
     },
-    options: [
-      'パーソナル月4回（36,300円〜）',
-      'パーソナル月8回（68,200円〜）',
-      'パーソナル単発（1回 9,075円〜）',
-    ],
+    options: ['平日スタンダード 月4回 39,600円／月6回 57,750円／月8回 74,800円', '全日プレミアム 月4回 44,000円／月6回 64,350円／月8回 83,600円', '1回 10,725円（平日）／12,705円（全日）・20回の回数券は1回あたり9,075円', '入会金 11,000円'],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['姿勢改善', 'リハビリ', 'ボディメイク', '腰痛・肩こり改善'],
@@ -174,22 +170,18 @@ const studios = [
     name: 'ELEMENT（エレメント）田町・三田店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
-    price: '通い放題 月額 43,780円（1回あたり2,750円〜）',
-    trial: '体験レッスンあり',
+    price: '月4回 22,000円〜／通い放題 月額 55,000円',
+    trial: '体験トレーニング 3,300円（税込）',
     features: ['パーソナル通い放題', 'マシンピラティス', '田町駅徒歩5分', '手ぶらで参加可能'],
-    description: '通い放題型のパーソナルマシンピラティスジムです。1回30分の短時間レッスンで忙しい方にも最適です。ウェア・タオル・ドリンク・プロテインすべて無料レンタルで手ぶらで通えます。月額定額制で通えば通うほどお得です。',
+    description: '通い放題のプランもあるパーソナルマシンピラティスジムです。1回30分の短時間レッスンで忙しい方にも適しています。ウェア・タオル・ドリンク・プロテインはすべて無料レンタルで、手ぶらで通えます。',
     access: 'JR「田町駅」徒歩5分 / 都営三田線「三田駅」徒歩5分',
     address: '東京都港区三田3-3-2 2F',
     popularPlan: {
-      name: '通い放題プラン',
+      name: '全日フルタイムプラン（通い放題）',
       description: 'パーソナルマシンピラティスに月何回でも通い放題です。1回30分の短時間集中レッスンです。',
-      price: '月額 43,780円（税込）',
+      price: '月額 55,000円（税込）',
     },
-    options: [
-      '通い放題プラン（月額 43,780円）',
-      '月8回プラン（月額 28,600円）',
-      '月4回プラン（月額 22,000円）',
-    ],
+    options: ['月4回フルタイム（22,000円）', '月8回フルタイム（40,000円）', '全日通い放題（55,000円）', '入会金 33,000円（体験後の入会は16,500円）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', '仕事帰りのトレーニング'],
@@ -204,28 +196,24 @@ const studios = [
     name: 'STUDIO IVY 三田店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月謝制 1回 6,250円〜',
-    trial: '体験レッスン 500円〜',
+    price: '月4回 28,000円〜（1回あたり6,250円〜は月12回の場合）',
+    trial: '体験レッスン 4,500円（通常8,800円）',
     features: ['パーソナル専門', 'マシンピラティス', '完全プライベート空間', '全国展開'],
-    description: '全国展開のパーソナルマシンピラティス専門スタジオです。完全プライベート空間でオーダーメイドのレッスンを提供しています。月謝制で1レッスン6,250円〜とパーソナルとしてはリーズナブルな価格設定です。初回体験500円からです。',
-    access: '都営三田線「三田駅」徒歩圏内 / JR「田町駅」徒歩圏内',
+    description: '全国展開のパーソナルマシンピラティス専門スタジオです。完全プライベート空間でオーダーメイドのレッスンを提供しています。月謝制で、1回あたり6,250円になるのは月12回（75,000円）の場合です。初回体験は4,500円です。',
+    access: '都営大江戸線「赤羽橋駅」徒歩5分',
     address: '東京都港区三田2-7-7 ザ・パームス三田302',
     popularPlan: {
       name: 'パーソナルレッスン（月4回）',
       description: '完全プライベート空間でのマンツーマンマシンピラティスです。オーダーメイドプログラムです。',
-      price: '月4回 25,000円（税込）〜',
+      price: '月4回 28,000円',
     },
-    options: [
-      '月4回プラン（25,000円〜）',
-      '月8回プラン（48,000円〜）',
-      '単発レッスン（1回 8,800円〜）',
-    ],
+    options: ['月2回 15,000円／月4回 28,000円', '月8回 52,000円／月12回 75,000円', '1回券 8,800円／4回券 32,000円／6回券 45,000円', '入会金 20,000円・事務手数料 3,300円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', 'パフォーマンス向上'],
     },
     basicInfo: {
-      hours: '10:00〜21:00',
+      hours: '8:00〜21:00',
       closed: '不定休',
       facilities: ['完全個室', 'ロッカー', '更衣室'],
     },
@@ -233,22 +221,18 @@ const studios = [
   {
     name: 'パーソナルピラティススタジオ hibi',
     image: '/images/studios/pilates-hibi-tamachi.webp',
-    price: 'パーソナル 1回 8,800円〜',
-    trial: '体験レッスンあり',
-    features: ['完全プライベート', 'パーソナル専門', '田町駅徒歩4分', 'アットホーム'],
-    description: '田町駅・三田駅から徒歩4分の小さなプライベートピラティススタジオです。完全マンツーマンで一人ひとりの身体に寄り添った丁寧な指導です。大手スタジオにはないアットホームな雰囲気が魅力です。',
-    access: 'JR「田町駅」徒歩4分 / 都営三田線「三田駅」徒歩4分',
-    address: '東京都港区芝5丁目（田町駅・三田駅徒歩4分）',
+    price: 'パーソナル 1回 50分 11,000円／80分 16,500円',
+    trial: '体験レッスン 50分 7,700円／80分 11,000円',
+    features: ['女性専用', '完全プライベート', 'パーソナル専門', '三田店・田町店の2店'],
+    description: '三田店と田町店がある女性専用のプライベートピラティススタジオです。三田店は三田駅から徒歩4分・田町駅から徒歩6分、田町店は田町駅から徒歩9分です。完全マンツーマンで一人ひとりの身体に寄り添った丁寧な指導です。',
+    access: '三田店：都営線「三田駅」徒歩4分・JR「田町駅」徒歩6分 / 田町店：JR「田町駅」徒歩9分',
+    address: '三田店：東京都港区芝4-18-3 JTM-26 72号室 / 田町店：東京都港区芝浦4-5-9 ザハーバーシバウラ302',
     popularPlan: {
-      name: 'パーソナルレッスン（月4回）',
+      name: 'パーソナルレッスン（50分）',
       description: '完全マンツーマンのプライベートレッスンです。身体の状態に合わせたオーダーメイドプログラムです。',
-      price: '月4回 35,200円（税込）〜',
+      price: '1回 11,000円',
     },
-    options: [
-      '月4回プラン（35,200円〜）',
-      '月2回プラン（17,600円〜）',
-      '単発レッスン（1回 8,800円〜）',
-    ],
+    options: ['50分 1回 11,000円', '80分 1回 16,500円', '入会金 11,000円（体験当日の入会は5,500円）'],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['姿勢改善', '腰痛・肩こり改善', '健康維持', 'リハビリ'],
@@ -263,38 +247,34 @@ const studios = [
     name: 'Rintosull（リントスル）品川店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: 'マシンピラティス 月4回 9,680円〜',
-    trial: '体験レッスンあり',
+    price: 'マシンピラティス 月4回 8,800円〜',
+    trial: '体験会 0円',
     features: ['女性専用', 'マシンピラティス', '品川駅徒歩2分', '2026年OPEN'],
-    description: 'LAVA運営の女性専用マシンピラティススタジオです。2026年2月にオープンした新しい店舗です。品川駅港南口から徒歩2分、田町からもJRで1駅とアクセス良好です。月4回9,680円〜とリーズナブルな価格設定です。',
+    description: 'LAVA運営の女性専用マシンピラティススタジオです。2026年2月にオープンした新しい店舗です。品川駅港南口から徒歩2分、田町からもJRで1駅とアクセス良好です。月額は月4回8,800円、2店舗通い放題13,800円、全店通い放題16,800円です。',
     access: 'JR「品川駅」港南口 徒歩2分（田町駅からJRで1駅）',
     address: '東京都港区港南2-6-10 三矢ビル 6F',
     popularPlan: {
       name: 'マシンピラティス月4回プラン',
       description: 'リフォーマーを使ったグループマシンピラティスです。女性専用のため安心して通えます。',
-      price: '月4回 9,680円（税込）〜',
+      price: '月4回 8,800円（税込）',
     },
-    options: [
-      'マシンピラティス月4回（9,680円〜）',
-      '2店舗通い放題（15,180円〜）',
-      'デイタイム通い放題（12,980円〜）',
-    ],
+    options: ['月4回 8,800円', '2店舗通い放題 13,800円', '全店通い放題 16,800円', '別途 運営管理費 月680円（税込）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       genderRatio: '女性100%（女性専用）',
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', 'ヨガとの併用'],
     },
     basicInfo: {
-      hours: '平日 9:00〜21:00 / 土日 9:00〜18:00',
-      closed: '毎週日曜',
+      hours: '月〜金 8:40〜22:20 / 土祝 7:00〜19:30',
+      closed: '毎週日曜・第4木曜',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', '女性専用'],
     },
   },
   {
     name: 'Stella Pilates style training',
     image: '/images/studios/stella-pilates-tamachi.webp',
-    price: 'セミパーソナル 1回 5,500円〜',
-    trial: '体験レッスンあり',
+    price: 'グループ 1回 4,400円〜／セミパーソナル 1回 5,500円〜／パーソナル 1回 9,900円〜',
+    trial: '体験レッスン 4,400円〜',
     features: ['マシン&マット', '三田駅徒歩5分', '年中無休', 'セミパーソナル'],
     description: '港区三田にあるピラティス専門スタジオです。マシンピラティス、セミパーソナル、マットピラティスなど多彩なプログラムを提供しています。産前産後プログラムにも対応しています。年中無休のため、予定に合わせて通うことができます。',
     access: '都営三田線「三田駅」徒歩5分 / JR「田町駅」徒歩5分',
@@ -304,11 +284,7 @@ const studios = [
       description: '少人数制のマシンピラティスレッスンです。パーソナルに近い丁寧な指導をリーズナブルに通えます。',
       price: '1回 5,500円（税込）〜',
     },
-    options: [
-      'マシンパーソナル（1回 8,800円〜）',
-      'マシンセミパーソナル（1回 5,500円〜）',
-      'マットグループ（1回 3,300円〜）',
-    ],
+    options: ['パーソナル（1回 9,900円〜）', 'セミパーソナル（1回 5,500円〜・Stella re.店）', 'グループ（1回 4,400円〜・Stella re.店）', '入会金 11,000円'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['姿勢改善', '産前産後ケア', 'ボディメイク', '健康維持'],
@@ -322,13 +298,13 @@ const studios = [
 ]
 
 const faqs = [
-  { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。田町・三田エリアのピラティススタジオのほとんどが初心者向けのレッスンを用意しています。CLUB PILATESは4段階のレベル分け、chocoZAPは動画ガイド付きなど、未経験でも安心して始められます。' },
+  { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。田町・三田エリアのピラティススタジオのほとんどが初心者向けのレッスンを用意しています。CLUB PILATESは4段階のレベル分けがあり、未経験でも始められます。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットピラティスは自重を使ったエクササイズで、マシンピラティスは専用マシン（リフォーマーなど）を使ったトレーニングです。マシンは負荷調整がしやすく初心者におすすめです。田町エリアではマシンピラティス専門スタジオが多数あります。' },
-  { question: '田町エリアのピラティススタジオの料金相場は？', answer: '田町エリアの料金相場は、グループレッスン月3〜4回で9,600円〜15,400円程度です。パーソナルは1回6,250円〜9,075円が相場です。chocoZAPなら月額3,278円でマシンピラティスが利用可能です。体験レッスンは無料〜5,000円程度です。' },
+  { question: '田町エリアのピラティススタジオの料金相場は？', answer: '掲載店の公式料金では、グループの月4回が10,450円（zen place）〜15,280円（the SILK）、品川駅のRintosullが8,800円です。パーソナルの月4回は、30分のELEMENTが22,000円、STUDIO IVYが28,000円、B&Bが39,600円からです。体験は0円〜7,700円です（2026年12月27日確認）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回に増やすと効果を実感しやすくなります。ELEMENTの通い放題プランなら毎日でも通えます。' },
-  { question: 'ピラティスで痩せますか？', answer: 'はい、インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。ワヤンリゾートヨガのホットピラティスなら発汗効果も加わります。最低2〜3ヶ月の継続が大切です。' },
+  { question: 'ピラティスで痩せますか？', answer: 'はい、インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。最低2〜3ヶ月の継続が大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。マットやタオルは、レンタルできる場合が一般的です。ELEMENTはウェア・タオル・ドリンクすべて無料レンタルです。the SILKもウォーターサーバー完備です。' },
-  { question: 'ピラティスとヨガの違いは何ですか？', answer: 'ピラティスは体幹を鍛えることに特化し、ヨガは柔軟性とリラックスを重視します。ワヤンリゾートヨガ田町店なら両方のレッスンが受けられます。' },
+  { question: 'ピラティスとヨガの違いは何ですか？', answer: 'ピラティスは体幹を鍛えることに特化し、ヨガは柔軟性とリラックスを重視します。目的に合わせてお選びください。' },
   { question: 'ピラティスで肩こりや腰痛は改善しますか？', answer: 'はい、姿勢改善に効果的で、肩こりや腰痛の根本原因を解消できます。B&B田町やhibiなどのパーソナルスタジオは、個別の悩みに合わせた指導が受けられます。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '効果が表れだすのは「2ヶ月を過ぎた頃」からです。最低2ヶ月は継続することをおすすめします。通い放題プランを活用して頻度を上げると、より早く実感できます。' },
   { question: 'パーソナルとグループ、どちらがおすすめですか？', answer: 'パーソナルは効果が出やすく、グループは料金が安く楽しく続けられます。B&BやSTUDIO IVYはパーソナル専門、CLUB PILATESやzen placeはグループが充実しています。まずは体験で試してみてください。' },
@@ -347,7 +323,7 @@ export default function TamachiPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス田町・三田おすすめ10選<br className="hidden md:block" />料金・体験レッスン・マシン対応を比較</h1>
           </div>
         </section>
@@ -356,6 +332,20 @@ export default function TamachiPage() {
             <nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">田町</span></nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">田町・三田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>田町駅・三田駅周辺のグループレッスン月4回は、<strong>zen place pilates の10,450円から</strong>（マット）、CLUB PILATES 田町店が14,190円、the SILK 田町店が15,280円です。品川駅まで1駅のRintosull 品川店は8,800円です。</p><p>パーソナルの月4回は、30分のELEMENTが<strong>22,000円</strong>、STUDIO IVY 三田店が28,000円、B&Bが39,600円からです。体験は the SILK・CLUB PILATES・Rintosull が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 三田</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">三田駅A3出口直結・田町駅 徒歩1分／平日 7:00〜21:30・土日祝 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 田町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">田町駅東口 徒歩5分／平日 7:30〜21:30・土日祝 7:30〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 田町店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">ライト3 13,280円／月4回 15,280円／フル 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">田町駅 徒歩4分・三田駅 徒歩8分／7:30〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 田町店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 14,190円／月8回 26,290円／通い放題 40,590円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">田町駅 徒歩6分／平日 7:00〜21:00・土日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ELEMENT 田町・三田店</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">30分 月4回 22,000円／月8回 40,000円／全日通い放題 55,000円（税込）</td><td className="px-4 py-3">マシンのパーソナル・男女可</td><td className="px-4 py-3">田町駅・三田駅 徒歩5分／10:00〜22:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 三田店</td><td className="px-4 py-3">4,500円（通常8,800円）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">赤羽橋駅 徒歩5分／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオB&amp;B 田町店</td><td className="px-4 py-3">50分 5,500円</td><td className="px-4 py-3">平日 月4回 39,600円／月8回 74,800円、全日 月4回 44,000円／月8回 83,600円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">田町駅 徒歩4分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">hibi（三田店・田町店）</td><td className="px-4 py-3">50分 7,700円</td><td className="px-4 py-3">1回 50分 11,000円／80分 16,500円</td><td className="px-4 py-3">パーソナル・女性専用</td><td className="px-4 py-3">三田店は三田駅 徒歩4分、田町店は田町駅 徒歩9分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Stella Pilates style training</td><td className="px-4 py-3">4,400円〜</td><td className="px-4 py-3">パーソナル 1回 9,900円〜／セミパーソナル 1回 5,500円〜</td><td className="px-4 py-3">パーソナル、Stella re.店でセミパーソナルとグループ</td><td className="px-4 py-3">三田駅 徒歩約5分／10:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 品川店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">品川駅港南口 徒歩2分／月〜金 8:40〜22:20・土祝 7:00〜19:30</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や事務手数料は別にかかる店があります。出典：<a href="https://www.zenplace.co.jp/studios/pilates-mita" target="_blank" rel="noopener noreferrer" className="underline">zen place 三田</a>／<a href="https://www.zenplace.co.jp/studios/pilates-tamachi" target="_blank" rel="noopener noreferrer" className="underline">zen place 田町</a>／<a href="https://the-silk.co.jp/studios/tokyo/tamachi/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 田町店</a>／<a href="https://clubpilates.co.jp/studio/tamachi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 田町店</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/tamachi-mita/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 田町・三田店</a>／<a href="https://www.pilates-ivy.jp/price" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 料金</a>／<a href="https://www.pilates-bb.com/menu-price/" target="_blank" rel="noopener noreferrer" className="underline">B&amp;B 料金</a>／<a href="https://pilateshibi.jp/price" target="_blank" rel="noopener noreferrer" className="underline">hibi 料金</a>／<a href="http://www.stella-pilates.jp/16146868510560" target="_blank" rel="noopener noreferrer" className="underline">Stella</a>／<a href="https://rintosull.jp/shop/tokyo/shinagawa/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 品川店</a>（いずれも2026年12月27日確認）</p></div></section>
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">本ページでは、田町・三田・芝浦・品川エリアでおすすめのピラティススタジオ10選をまとめました。JR山手線・京浜東北線「田町駅」や都営浅草線・三田線「三田駅」周辺のスタジオを中心に、オフィス街・港区エリアで通いやすいスタジオを厳選しています。</p>
@@ -399,15 +389,15 @@ export default function TamachiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">5,500円〜15,400円</td>
+                    <td className="px-4 py-3">10,450円〜15,280円（品川駅のRintosullは8,800円）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 2,750円〜43,780円</td>
+                    <td className="px-4 py-3">月4回 22,000円〜44,000円／1回 8,800円〜12,705円（50分前後）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜5,000円</td>
+                    <td className="px-4 py-3">0円〜7,700円（50分）</td>
                   </tr>
                 </tbody>
               </table>
@@ -496,11 +486,10 @@ export default function TamachiPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
-                <p className="text-warm-600 text-sm mb-4">月額3,000円台から通えるスタジオもあります。</p>
+                <p className="text-warm-600 text-sm mb-4">月4回のグループレッスンを料金の低い順に並べています。</p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• chocoZAP 芝五丁目（月額 3,278円）</li>
+                  <li className="text-warm-700">• Rintosull 品川（月4回 8,800円）</li>
                   <li className="text-warm-700">• zen place pilates（マット月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• Rintosull 品川（月4回 9,680円〜）</li>
                   <li className="text-warm-700">• the SILK 田町（ライト3 13,280円〜）</li>
                 </ul>
               </div>
@@ -510,7 +499,7 @@ export default function TamachiPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• B&B 田町（口コミ5.0・パーソナル専門）</li>
                   <li className="text-warm-700">• ELEMENT 田町・三田（通い放題パーソナル）</li>
-                  <li className="text-warm-700">• STUDIO IVY 三田（体験500円〜）</li>
+                  <li className="text-warm-700">• STUDIO IVY 三田（体験 4,500円）</li>
                   <li className="text-warm-700">• hibi（完全プライベート）</li>
                 </ul>
               </div>
@@ -519,9 +508,8 @@ export default function TamachiPage() {
                 <p className="text-warm-600 text-sm mb-4">田町駅・三田駅から徒歩すぐです。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place 三田（三田駅直結・田町駅徒歩1分）</li>
-                  <li className="text-warm-700">• ワヤンリゾートヨガ 田町（田町駅徒歩2分）</li>
-                  <li className="text-warm-700">• chocoZAP 芝五丁目（三田駅徒歩3分・24h）</li>
-                  <li className="text-warm-700">• hibi（田町駅徒歩4分）</li>
+                  <li className="text-warm-700">• the SILK 田町（田町駅徒歩4分）</li>
+                  <li className="text-warm-700">• hibi 三田店（三田駅徒歩4分）</li>
                 </ul>
               </div>
             </div>
@@ -532,11 +520,11 @@ export default function TamachiPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">おすすめの期間・頻度</h2>
             <div className="bg-white rounded-lg p-8 border border-warm-200">
               <h3 className="text-xl font-bold text-warm-900 mb-4">ピラティス初心者の方</h3>
-              <p className="text-warm-600 leading-relaxed mb-6">週1〜2回からスタートがおすすめです。継続期間は最低2〜3ヶ月です。chocoZAPなら24時間営業で自分のペースで気軽に始められます。</p>
+              <p className="text-warm-600 leading-relaxed mb-6">週1〜2回からスタートがおすすめです。継続期間は最低2〜3ヶ月です。</p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイクが目的の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">週2〜3回が目安です。3〜6ヶ月で目に見える変化が期待できます。ELEMENTの通い放題プランなら毎日30分の短時間レッスンも可能です。</p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">体型維持・健康管理が目的の方</h3>
-              <p className="text-warm-600 leading-relaxed">週1回のペースで継続がおすすめです。zen placeのマット月4回プラン（10,450円〜）やRintosullの月4回プラン（9,680円〜）が割安です。</p>
+              <p className="text-warm-600 leading-relaxed">週1回のペースで継続がおすすめです。zen placeのマット月4回プラン（10,450円〜）やRintosull 品川店の月4回プラン（8,800円）が割安です。</p>
             </div>
           </div>
         </section>
@@ -545,10 +533,10 @@ export default function TamachiPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">予算別の料金相場</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">お手軽</p>
                 <p className="text-sm text-warm-600 mb-4">料金重視で始めたい方におすすめです。</p>
-                <ul className="text-sm text-warm-700 space-y-1"><li>• chocoZAP（月額 3,278円）</li><li>• zen place マット（月4回 10,450円〜）</li><li>• Rintosull 品川（月4回 9,680円〜）</li></ul>
+                <ul className="text-sm text-warm-700 space-y-1"><li>• Rintosull 品川（月4回 8,800円）</li><li>• zen place マット（月4回 10,450円〜）</li></ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
@@ -561,7 +549,7 @@ export default function TamachiPage() {
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 25,000円〜/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
                 <p className="text-sm text-warm-600 mb-4">完全プライベートレッスンです。</p>
-                <ul className="text-sm text-warm-700 space-y-1"><li>• STUDIO IVY（月4回 25,000円〜）</li><li>• hibi（月4回 35,200円〜）</li><li>• B&B 田町（月4回 36,300円〜）</li><li>• ELEMENT（通い放題 43,780円）</li></ul>
+                <ul className="text-sm text-warm-700 space-y-1"><li>• STUDIO IVY（月4回 28,000円）</li><li>• B&B 田町（月4回 39,600円〜）</li><li>• ELEMENT（通い放題 55,000円）</li></ul>
               </div>
             </div>
           </div>
@@ -570,9 +558,9 @@ export default function TamachiPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">失敗しないスタジオの選び方</h2>
             <div className="space-y-8">
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、体幹強化など、目的によって最適なスタジオは変わります。ホットピラティスならワヤンリゾートヨガ、リハビリ目的ならB&Bのパーソナルがおすすめです。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">田町エリアの料金相場は月3〜4回で9,600円〜15,400円程度です。chocoZAPなら月額3,278円、パーソナル通い放題のELEMENTは月額43,780円と幅広い選択肢があります。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">the SILKやCLUB PILATESは無料体験、STUDIO IVYは500円〜、zen placeは1,000円〜と気軽に試せます。2〜3ヶ所比較するのがおすすめです。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、体幹強化など、目的によって最適なスタジオは変わります。マンツーマンで受けたい方はB&BやSTUDIO IVY、ELEMENT、グループで通いたい方はzen placeやthe SILK、CLUB PILATESが候補になります。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">田町駅・三田駅周辺のグループは月4回10,450円〜15,280円、パーソナル通い放題のELEMENTは月額55,000円です。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">the SILKやCLUB PILATESは無料体験、zen placeは1,000円〜、STUDIO IVYは4,500円で体験できます。2〜3ヶ所比較するのがおすすめです。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">田町はJR山手線・京浜東北線が利用でき、三田駅（都営三田線・浅草線）も隣接しています。品川・東京方面からもアクセス良好です。港区のオフィス街なので仕事帰りにも通いやすく、再開発が進む芝浦エリアは新しいスタジオも増えています。</p></div>
             </div>
           </div>
@@ -596,7 +584,7 @@ export default function TamachiPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">本ページでは、田町・三田・芝浦エリアのおすすめピラティススタジオ10選をご紹介しました。</p>
-            <p className="text-warm-600 leading-relaxed mb-6">田町はJR山手線・京浜東北線と都営三田線・浅草線が利用でき、港区のオフィス街として仕事帰りに通いやすいエリアです。zen placeが2店舗（三田・田町）あるほか、CLUB PILATESやthe SILKなどの大手チェーンも充実しています。B&BやSTUDIO IVY、hibiなどのパーソナル専門スタジオも豊富で、月額3,278円のchocoZAPから通い放題43,780円のELEMENTまで幅広い選択肢があります。</p>
+            <p className="text-warm-600 leading-relaxed mb-6">田町はJR山手線・京浜東北線と都営三田線・浅草線が利用でき、港区のオフィス街として仕事帰りに通いやすいエリアです。zen placeが2店舗（三田・田町）あるほか、CLUB PILATESやthe SILKなどの大手チェーンも充実しています。B&BやSTUDIO IVY、hibiなどのパーソナル専門スタジオも豊富で、月4回10,450円からのzen placeから通い放題55,000円のELEMENTまで幅広い選択肢があります。</p>
             <p className="text-warm-600 leading-relaxed mb-6">本ページの情報を、スタジオ選びにお役立てください。</p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
@@ -604,7 +592,7 @@ export default function TamachiPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜5,000円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">掲載店の体験レッスンは0円〜7,700円（50分）です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>

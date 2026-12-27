@@ -25,10 +25,10 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: '体験レッスン マット 1,000円／マシン 3,000円（キャンペーン）',
     features: ['マット&マシン', '都立大学駅近', '少人数制', '男性利用可'],
-    description: '全国150店舗以上展開の大手ピラティススタジオです。東急東横線都立大学駅から徒歩すぐの好立地です。マットピラティスからマシンピラティス（リフォーマー）まで幅広いレッスンに対応し、有資格エデュケーターが丁寧に指導しています。月4回10,450円〜とリーズナブルに始められます。',
-    access: '東急東横線「都立大学駅」徒歩すぐ',
+    description: '全国150店舗以上展開の大手ピラティススタジオです。東急東横線都立大学駅北口から徒歩3分です。マットピラティスからマシンピラティス（リフォーマー）まで幅広いレッスンに対応し、有資格エデュケーターが丁寧に指導しています。月4回10,450円〜で始められます。',
+    access: '東急東横線「都立大学駅」北口 徒歩3分',
     address: '東京都目黒区八雲1丁目4-11 都立大八雲マンション 201',
     popularPlan: {
       name: 'マットグループ（月4回）',
@@ -46,7 +46,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 7:00〜20:00 / 土日祝 7:00〜16:00',
       closed: '月末不定休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi'],
     },
@@ -84,22 +84,18 @@ const studios = [
     name: 'STUDIO IVY',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '1回 6,250円〜',
-    trial: '体験レッスンあり',
+    price: '月4回 28,000円〜（1回あたり6,250円〜は月12回の場合）',
+    trial: '体験レッスン 4,500円（学芸大学店）',
     features: ['パーソナル専門', '完全予約制', 'オーダーメイド指導', '短期集中可'],
-    description: 'パーソナルピラティス専門のスタジオです。一人ひとりの体の状態や目標に合わせたオーダーメイドのレッスンを提供しています。1回6,250円〜と都内のパーソナルピラティスとしてはリーズナブルです。完全予約制のプライベート空間で、集中してトレーニングに取り組めます。',
-    access: '都立大学エリア',
-    address: '東京都目黒区（都立大学エリア）',
+    description: 'パーソナルピラティス専門のスタジオです。一人ひとりの体の状態や目標に合わせたオーダーメイドのレッスンを提供しています。公式の店舗一覧に都立大学の店舗はなく、近隣では隣駅の学芸大学店が利用できます。1回あたり6,250円になるのは月12回（75,000円）の場合です。',
+    access: '近隣の学芸大学店（都立大学に店舗はありません）',
+    address: '東京都目黒区碑文谷6-1-22（学芸大学店）',
     popularPlan: {
-      name: 'パーソナルレッスン',
+      name: '月4回プラン',
       description: '完全マンツーマンのオーダーメイドレッスンです。体の状態に合わせた最適なプログラムです。',
-      price: '1回 6,250円〜',
+      price: '月4回 28,000円',
     },
-    options: [
-      '単発レッスン（1回 6,250円〜）',
-      '回数券（お得な割引あり）',
-      '短期集中コース',
-    ],
+    options: ['月2回 15,000円／月4回 28,000円', '月8回 52,000円／月12回 75,000円', '1回券 8,800円／4回券 32,000円／6回券 45,000円', '入会金 20,000円・事務手数料 3,300円'],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['姿勢改善', '腰痛・肩こり改善', 'ボディメイク', 'パフォーマンス向上'],
@@ -114,28 +110,24 @@ const studios = [
     name: 'ピラティスミラー',
     image: '/images/studios/pilates-mirror.webp',
     price: '月6回 12,100円',
-    trial: '体験レッスンあり',
-    features: ['コナミ運営', '月6回プラン', 'マシン完備', '大手の安心感'],
-    description: '大手フィットネスクラブ・コナミスポーツが運営するマシンピラティス専門スタジオです。月6回12,100円という通いやすい料金設定が魅力です。大手ならではの充実した設備と丁寧なサービスで、初心者から経験者まで幅広く対応しています。',
-    access: '都立大学エリア',
-    address: '東京都目黒区（都立大学エリア）',
+    trial: '体験レッスン 0円',
+    features: ['女性専用', 'コナミ運営', '月6回プラン', '30分レッスン'],
+    description: 'コナミスポーツが運営する女性専用のマシンピラティススタジオです。公式の店舗一覧に都立大学の店舗はなく、近隣では学芸大学駅から徒歩4分の学芸大学と、自由が丘駅から徒歩1分の自由が丘が利用できます。1回30分・最大6名で、月額12,100円で月6回まで受けられます。',
+    access: '近隣の学芸大学：東急東横線「学芸大学駅」西口 徒歩4分（都立大学に店舗はありません）',
+    address: '東京都目黒区中央町2-35-10（学芸大学）',
     popularPlan: {
       name: '月6回プラン',
       description: 'マシンピラティスのグループレッスンが月6回受けられる人気プランです。',
-      price: '月6回 11,000円（税込）',
+      price: '月額 12,100円（税込）',
     },
-    options: [
-      '月6回プラン（11,000円）',
-      'プライベートレッスン（30分 4,400円）',
-      '追加レッスン（1回 2,200円）',
-    ],
+    options: ['月会費プラン（12,100円・月6回まで）', '7回目以降 1回 1,100円', 'プライベートレッスン（30分 4,400円／50分 6,600円）', '入会金 11,000円'],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['健康維持', '運動不足解消', '姿勢改善', 'ダイエット'],
     },
     basicInfo: {
-      hours: '平日 10:00〜21:00 / 土日祝 10:00〜18:00',
-      closed: '施設に準ずる',
+      hours: 'レッスンスケジュールに準ずる',
+      closed: '毎週火曜（学芸大学）',
       facilities: ['マシン完備', 'フィッティングルーム（カーテン仕切り）', '荷物置きBOX（鍵なし）'],
     },
   },
@@ -167,7 +159,7 @@ const studios = [
 const faqs = [
   {
     question: '都立大学エリアでピラティスの相場はどれくらい？',
-    answer: 'グループレッスンは月4回10,450円〜11,000円、パーソナルは1回6,250円〜が相場です。ピラティスミラーは月6回12,100円と割安です。',
+    answer: '都立大学駅のスタジオでは、zen placeのマットグループが月4回10,450円〜、Pilates Meeのセミパーソナルが月4回19,800円、パーソナルが月4回39,600円です。隣の学芸大学駅まで広げると、ピラティスミラーが月額12,100円（30分・月6回まで）、STUDIO IVYのパーソナルが月4回28,000円です（各公式・2026年12月27日確認）。',
   },
   {
     question: '初心者でも大丈夫ですか？',
@@ -206,7 +198,7 @@ export default function ToritsudaigakuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス都立大学おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -227,6 +219,14 @@ export default function ToritsudaigakuPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">都立大学のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>都立大学駅から歩けるスタジオでは、<strong>zen place pilates 都立大学のマットグループが月4回10,450円から</strong>（男女可）、Pilates Mee都立大学店のセミパーソナルが月4回19,800円（女性専用）です。体験は Pilates Mee が0円、zen place が1,000円（マット）です。</p><p>ピラティスミラーと STUDIO IVY は、公式の店舗一覧に都立大学の店舗がなく、近隣の店舗は隣の学芸大学駅にあります。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 都立大学</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">都立大学駅北口 徒歩3分／平日 7:00〜20:00・土日祝 7:00〜16:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee都立大学店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">マシン・最大3名のセミパーソナルとパーソナル・女性専用</td><td className="px-4 py-3">都立大学駅 徒歩30秒／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスミラー 学芸大学（近隣）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月額 12,100円（月6回まで・7回目以降は1回 1,100円・税込）</td><td className="px-4 py-3">30分・最大6名のマシン・18歳以上の女性専用</td><td className="px-4 py-3">学芸大学駅西口 徒歩4分／火曜休み</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 学芸大学店（近隣）</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">目黒区碑文谷6-1-22</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">PILATES STUDIO noa 都立大は公式サイトを確認できなかったため、この表には載せていません（下のカードの料金は以前の確認値です）。出典：<a href="https://www.zenplace.co.jp/studios/pilates-toritsudai" target="_blank" rel="noopener noreferrer" className="underline">zen place 都立大学</a>／<a href="https://m-pilates.com/shop/tokyo/toritsudaigaku/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee都立大学店</a>／<a href="https://www.konami.com/sportsclub/pilatesmirror/gakugeidaigaku/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスミラー 学芸大学</a>／<a href="https://www.pilates-ivy.jp/price" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 料金</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="都立大学" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -296,15 +296,15 @@ export default function ToritsudaigakuPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">6,250円〜11,000円</td>
+                    <td className="px-4 py-3">10,450円〜11,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 6,250円〜11,000円</td>
+                    <td className="px-4 py-3">月4回 28,000円〜39,600円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜</td>
+                    <td className="px-4 py-3">0円〜4,500円</td>
                   </tr>
                 </tbody>
               </table>
@@ -401,7 +401,7 @@ export default function ToritsudaigakuPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place（マット月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• ピラティスミラー（月6回 12,100円）</li>
+                  <li className="text-warm-700">• ピラティスミラー 学芸大学（月6回まで 12,100円）</li>
                   <li className="text-warm-700">• noa（月4回 11,000円）</li>
                 </ul>
               </div>
@@ -411,7 +411,7 @@ export default function ToritsudaigakuPage() {
                   マンツーマン指導で効果的に通えます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• STUDIO IVY（1回 6,250円〜）</li>
+                  <li className="text-warm-700">• STUDIO IVY 学芸大学店（月4回 28,000円）</li>
                   <li className="text-warm-700">• ピラティスミラー（プライベート30分 4,400円）</li>
                   <li className="text-warm-700">• zen place（プライベート 9,900円〜）</li>
                 </ul>
@@ -462,7 +462,7 @@ export default function ToritsudaigakuPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">マット</p>
                 <p className="text-sm text-warm-600 mb-4">
                   マットピラティスでリーズナブルに通えます。
@@ -480,7 +480,7 @@ export default function ToritsudaigakuPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• noa（月4回 11,000円）</li>
-                  <li>• ピラティスミラー（月6回 12,100円）</li>
+                  <li>• ピラティスミラー 学芸大学（月6回まで 12,100円）</li>
                   <li>• zen place リフォーマー（15,400円〜）</li>
                 </ul>
               </div>
@@ -492,7 +492,7 @@ export default function ToritsudaigakuPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• ピラティスミラー（30分 4,400円）</li>
-                  <li>• STUDIO IVY（1回 6,250円〜）</li>
+                  <li>• STUDIO IVY 学芸大学店（月4回 28,000円）</li>
                 </ul>
               </div>
             </div>
@@ -521,7 +521,7 @@ export default function ToritsudaigakuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  都立大学エリアはマット月4回10,450円〜、マシン月4回11,000円〜、パーソナル1回6,250円〜と幅広い価格帯が揃っています。
+                  都立大学エリアはマット月4回10,450円〜、マシンのセミパーソナル月4回19,800円、パーソナル月4回39,600円（いずれもPilates Mee）です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -530,7 +530,7 @@ export default function ToritsudaigakuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  zen placeは体験1,000円で受けられます。まずは気軽に体験して、雰囲気やインストラクターとの相性をご確認ください。
+                  体験はPilates Meeが0円、zen placeのマットグループが1,000円です。まずは気軽に体験して、雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

@@ -56,29 +56,24 @@ const studios = [
   {
     name: '阿佐ヶ谷駅前まるはなピラティス',
     image: '/images/studios/maruhana-pilates-asagaya.webp',
-    price: '詳細は公式サイト参照',
-    trial: '体験レッスンあり',
+    price: 'パーソナル 月4回 31,500円（単発 9,000円）',
+    trial: '体験レッスン（50分）5,000円',
     features: ['マシン専門', 'パーソナル', '貸切プライベート空間', '駅徒歩2分'],
     description: 'JR阿佐ヶ谷駅より徒歩2分、東京メトロ丸ノ内線南阿佐ヶ谷駅より徒歩9分のマシン専門ピラティススタジオです。リフォーマーを使用したパーソナルトレーニングで効率的にダイエットができます。貸切のプライベート空間で初心者さんも安心の笑顔あふれるスタジオです。マシン専門なので、正しいフォームで効率的にエクササイズでき、一人ひとりに合わせた丁寧な指導が受けられます。',
     access: 'JR阿佐ヶ谷駅より徒歩2分、丸の内線南阿佐ヶ谷駅より徒歩9分',
     address: '東京都杉並区阿佐谷南2-21-10 ティラ201',
     popularPlan: {
-      name: 'パーソナルレッスン',
+      name: '月4回プラン（60分×4回）',
       description: 'リフォーマーを使用したマンツーマン指導',
-      price: '詳細は公式サイト参照',
+      price: '31,500円',
     },
-    options: [
-      '月4回プラン',
-      '月8回プラン',
-      'チケット制プラン',
-      '体験レッスンあり',
-    ],
+    options: ['単発 9,000円', '4回（有効期限1か月）31,500円', '4回（有効期限2か月）33,000円', '16回（有効期限4か月）120,000円', '入会金 10,000円（体験当日の契約で免除）'],
     userProfile: {
       ageRange: '20代〜60代が中心',
       purpose: ['ダイエット', 'ボディメイク', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
+      hours: '8:30〜17:00',
       closed: '祝日',
       facilities: ['リフォーマー', 'ロッカー', '更衣室', '貸切スペース'],
     },
@@ -87,61 +82,51 @@ const studios = [
     name: 'マシンピラティススタジオRintosull阿佐ヶ谷店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '詳細は公式サイト参照',
-    trial: '体験レッスンあり',
+    price: '月4回 8,800円〜',
+    trial: '体験会 0円',
     features: ['女性専用', 'LAVAグループ', 'マシン25台', '初心者歓迎'],
     description: 'LAVAから生まれたマシンピラティススタジオです。女性専用なので安心して通えます。ピラティスマシン25台くらいあるクラスで、設備が充実しています。初心者でも安心して通えるスタジオです。インストラクターが丁寧に指導してくれるので、運動経験がない方でも安心して始められます。予約も取りやすく、思い立った時に運動できる環境が整っています。',
-    access: '阿佐ヶ谷駅より徒歩圏内',
+    access: '阿佐ヶ谷駅南口 徒歩3分',
     address: '東京都杉並区阿佐谷南1-36-15 レオ第11ビル2F',
     popularPlan: {
-      name: 'マシングループレッスン',
+      name: '月4回プラン',
       description: '女性専用のマシンピラティスレッスン',
-      price: '詳細は公式サイト参照',
+      price: '月4回 8,800円（税込）',
     },
-    options: [
-      '月4回プラン',
-      '月8回プラン',
-      'フリープラン',
-      '体験レッスンあり',
-    ],
+    options: ['月4回 8,800円', '2店舗通い放題 13,800円', '全店通い放題 16,800円', '別途 運営管理費 月680円（税込）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       genderRatio: '女性専用',
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
-      closed: '不定休',
+      hours: '月〜金 8:50〜22:20 / 土祝 7:20〜19:40',
+      closed: '毎週日曜・第4木曜',
       facilities: ['ピラティスマシン25台', 'ロッカー', '更衣室'],
     },
   },
   {
     name: 'ASAGAYA GRAND PILATES',
     image: '/images/studios/asagaya-grand-pilates.webp',
-    price: '詳細は公式サイト参照',
-    trial: '体験レッスンあり',
+    price: '月4回 13,310円〜',
+    trial: '体験レッスン グループ 1,100円／プライベート 3,300円',
     features: ['マシンピラティス専門', '2026年1月フロント変更', '駅近', '設備充実'],
     description: 'マシンピラティス専門スタジオです。2026年1月からチェックイン、お支払い場所が変更となり、2階正面玄関左側のフロントで手続きを行うようになりました。これまでは岩盤浴専用フロントでしたが、ピラティスの手続きもこちらで行うようになり、より便利になりました。マシンピラティス専門なので、正しいフォームで効率的にエクササイズでき、初心者でも安心して通えます。',
-    access: '阿佐ヶ谷駅より徒歩圏内',
-    address: '東京都杉並区阿佐ヶ谷（詳細住所は公式サイト参照）',
+    access: '阿佐ヶ谷駅 徒歩5分・南阿佐ヶ谷駅 徒歩5分',
+    address: '東京都杉並区阿佐谷南1-36-4 三幸ビル2F',
     popularPlan: {
-      name: 'マシンピラティスレッスン',
-      description: 'マシンピラティス専門スタジオ',
-      price: '詳細は公式サイト参照',
+      name: '月4回プラン',
+      description: '最大8名のマシンピラティスのグループレッスンです。',
+      price: '月4回 13,310円',
     },
-    options: [
-      '月4回プラン',
-      '月8回プラン',
-      'フリープラン',
-      '体験レッスンあり',
-    ],
+    options: ['月8回 21,780円／フリー 32,670円', 'プライベート 月2回 18,150円／月4回 35,330円／都度 9,680円', '施設利用料 月550円', '入会金 11,000円・登録料 3,300円（体験当日の入会で免除）'],
     userProfile: {
       ageRange: '20代〜60代が中心',
       purpose: ['ボディメイク', '姿勢改善', '運動不足解消', 'リフレッシュ'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
-      closed: '不定休',
+      hours: '平日 9:30〜21:30 / 土日 8:00〜17:00',
+      closed: '毎週月曜',
       facilities: ['マシンピラティス専門', 'ロッカー', '更衣室', '岩盤浴併設'],
     },
   },
@@ -213,7 +198,7 @@ const faqs = [
   },
   {
     question: '阿佐ヶ谷のピラティススタジオの料金相場は？',
-    answer: '阿佐ヶ谷エリアのピラティススタジオの料金相場は、グループレッスンで月4回9,625円〜10,450円程度です。zen place pilates 阿佐ヶ谷はマットグループ月4回9,625円（グレード02）とリーズナブルです。パーソナルレッスンはスタジオにより異なります。',
+    answer: '阿佐ヶ谷エリアのピラティススタジオの料金相場は、グループレッスンの月4回で8,800円〜13,310円です。Rintosull阿佐ヶ谷店が8,800円、zen place pilates 阿佐ヶ谷のマットグループが9,625円（グレード02）、ASAGAYA GRAND PILATESが13,310円です。パーソナルの月4回は31,500円（まるはなピラティス）からです（各公式・2026年12月27日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -260,7 +245,7 @@ export default function AsagayaAreaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス阿佐ヶ谷おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -281,6 +266,16 @@ export default function AsagayaAreaPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">阿佐ヶ谷のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスンの月4回は、<strong>Rintosull阿佐ヶ谷店の8,800円</strong>（女性専用・税込）が掲載店で最も低く、zen place pilates 阿佐ヶ谷が9,625円から（男女可）、ASAGAYA GRAND PILATES が13,310円です。</p><p>パーソナルの月4回は、<strong>まるはなピラティスの31,500円</strong>から、最大3名のセミパーソナルは Pilates Mee が19,800円です。体験は Rintosull と Pilates Mee が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull阿佐ヶ谷店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">阿佐ヶ谷駅南口 徒歩3分／月〜金 8:50〜22:20・土祝 7:20〜19:40</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 阿佐ヶ谷</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 9,625円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">南阿佐ヶ谷駅 徒歩4分・阿佐ヶ谷駅 徒歩8分／平日 7:15〜21:35・土日祝 7:15〜20:55</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ASAGAYA GRAND PILATES</td><td className="px-4 py-3">グループ 1,100円／プライベート 3,300円</td><td className="px-4 py-3">月4回 13,310円／月8回 21,780円／フリー 32,670円。別に施設利用料 月550円</td><td className="px-4 py-3">マシンのグループ（最大8名）とプライベート</td><td className="px-4 py-3">阿佐ヶ谷駅・南阿佐ヶ谷駅 徒歩5分／平日 9:30〜21:30・土日 8:00〜17:00、月曜休み</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee阿佐ヶ谷店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">マシン・最大3名のセミパーソナルとパーソナル・女性専用</td><td className="px-4 py-3">阿佐ヶ谷駅 徒歩3分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">まるはなピラティス</td><td className="px-4 py-3">50分 5,000円</td><td className="px-4 py-3">月4回 31,500円／単発 9,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">阿佐ヶ谷駅 徒歩2分／8:30〜17:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 荻窪（近隣）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">荻窪駅 徒歩5分／平日 8:00〜20:55・土日祝 8:00〜19:40</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://rintosull.jp/shop/tokyo/asagaya/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull阿佐ヶ谷店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-asagaya" target="_blank" rel="noopener noreferrer" className="underline">zen place 阿佐ヶ谷</a>／<a href="https://grandpilates.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">ASAGAYA GRAND PILATES 料金</a>／<a href="https://m-pilates.com/shop/tokyo/asagaya/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee阿佐ヶ谷店</a>／<a href="https://maruhana-studio.com/" target="_blank" rel="noopener noreferrer" className="underline">まるはなピラティス</a>／<a href="https://www.zenplace.co.jp/studios/pilates-ogikubo" target="_blank" rel="noopener noreferrer" className="underline">zen place 荻窪</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="阿佐ヶ谷" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -354,15 +349,15 @@ export default function AsagayaAreaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,625円〜10,450円</td>
+                    <td className="px-4 py-3">8,800円〜13,310円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 9,625円〜10,450円</td>
+                    <td className="px-4 py-3">月4回 31,500円〜39,600円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜1,000円</td>
+                    <td className="px-4 py-3">0円〜5,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -455,9 +450,10 @@ export default function AsagayaAreaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額10,000円以下で通える格安スタジオです。グループレッスン中心で、費用を抑えたい方におすすめです。
+                  グループレッスンの月4回が8,800円〜10,450円のスタジオです。費用を抑えたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
+                  <li className="text-warm-700">• Rintosull阿佐ヶ谷店（月4回 8,800円）</li>
                   <li className="text-warm-700">• zen place pilates 阿佐ヶ谷（月4回 9,625円〜）</li>
                   <li className="text-warm-700">• zen place pilates 荻窪（月4回 10,450円〜）</li>
                 </ul>
@@ -578,7 +574,7 @@ export default function AsagayaAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  阿佐ヶ谷エリアの料金相場はグループで月4回9,625円〜10,450円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  阿佐ヶ谷エリアの掲載店のグループは月4回8,800円〜13,310円です（2026年12月27日 各公式）。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -660,7 +656,7 @@ export default function AsagayaAreaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン1,000円〜です。<br />
+              掲載店の体験レッスンは0円〜5,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

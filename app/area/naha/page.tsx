@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '月4回 8,800円〜',
-    trial: '無料体験会 0円（公式の店舗ページ・2026年11月12日確認）',
+    trial: '無料体験会 0円（公式の店舗ページ・2026年12月27日確認）',
     features: ['おもろまち駅徒歩3分', '女性専用', 'LAVA系列', '割安'],
     description: 'ホットヨガLAVA系列のマシンピラティススタジオです。おもろまち駅から徒歩3分です。女性専用でリフォーマーを使ったレッスンが月4回8,800円〜とリーズナブルです。初心者でも安心のサポート体制です。',
     access: 'ゆいレール「おもろまち駅」徒歩3分',
@@ -48,8 +48,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '月〜金 8:30〜22:20 / 土祝 8:00〜19:50',
+      closed: '毎週日曜・第4木曜',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'パウダールーム'],
     },
   },
@@ -89,15 +89,15 @@ const studios = [
     name: 'Pilates isM（ピラティスイズム）那覇店',
     image: '/images/studios/pilates-ism-naha.webp',
     price: '月2回 18,000円〜（税込）',
-    trial: '体験レッスン 通常5,000円→1,000円（沖縄県民限定・公式 2026年11月12日確認）',
+    trial: '体験レッスン 通常5,000円→1,000円（沖縄県民限定・公式 2026年12月27日確認）',
     features: ['韓国式', '完全パーソナル', '手ぶらで参加可能', 'オンラインあり'],
     description: '韓国式マシンピラティスの完全パーソナルレッスンです。一人ひとりの理想のボディラインに合わせたオーダーメイド指導しています。ウェア・タオル・水も完備で手ぶらで通えます。オンラインレッスンも無料で受け放題です。',
-    access: '那覇市泉崎エリア',
-    address: '沖縄県那覇市泉崎（詳細は公式サイトでご確認ください）',
+    access: 'ゆいレール「県庁前駅」徒歩2分・徒歩6分（2か所）',
+    address: '沖縄県那覇市久茂地1-2-1 Y’sビル4F／久茂地2-11-8',
     popularPlan: {
       name: 'パーソナルレッスン',
       description: '韓国式マシンピラティスの完全パーソナルレッスンです。',
-      price: '月2回 18,000円／月4回 30,000円／都度 15,000円（税込・公式 2026年11月12日確認）',
+      price: '月2回 18,000円／月4回 30,000円／月8回 57,000円／都度 15,000円（税込・公式 2026年12月27日確認）',
     },
     options: [
       '体験レッスン（通常5,000円→1,000円・沖縄県民限定）',
@@ -119,7 +119,7 @@ const studios = [
     name: 'ピラティスAXE（アクス）那覇新都心店',
     image: '/images/studios/pilates-axe.webp',
     price: '月4回 10,780円〜',
-    trial: 'グループ体験 1,000円（11月のキャンペーン・通常2,750円）／パーソナル体験 4,400円（税込・公式 2026年11月12日確認）',
+    trial: 'グループ体験 1,000円（12月29日までのキャンペーン・通常2,750円）／パーソナル体験 4,400円（税込・公式 2026年12月27日確認）',
     features: ['おもろまち駅徒歩8分', 'グループ＆パーソナル', 'ビジター利用可', '乗り換え割'],
     description: 'グループとパーソナルの両方を提供するマシンピラティススタジオです。おもろまち駅から徒歩8分です。グループスタジオとパーソナルスタジオを別棟で運営しています。1回ごとのビジター料金（グループ 4,180円・パーソナル 10,450円・税込）もあります（公式店舗ページ・2026年11月12日確認）。',
     access: 'ゆいレール「おもろまち駅」徒歩8分',
@@ -148,30 +148,25 @@ const studios = [
   {
     name: 'ヒーレストピラティス 那覇首里',
     image: '/images/studios/healest-pilates-naha.webp',
-    price: '1回 5,000円〜',
-    trial: 'ピラティス体験60分 5,000円→2,000円（毎月先着5名）／コース体験90分 4,000円（公式 2026年11月12日確認）',
+    price: '月2回 20,000円〜',
+    trial: 'ピラティス体験55分 5,000円→1,980円（毎月先着5名）／姿勢改善コース体験55分・ダイエットコース体験90分 12,000円→1,980円（公式 2026年12月27日確認）',
     features: ['理学療法士在籍', '完全個室', 'パーソナル専門', '駐車場あり'],
-    description: '理学療法士が在籍する完全個室のパーソナルマシンピラティススタジオです。儀保駅から徒歩7分です。1回5,000円〜でパーソナルレッスンが受けられます。30分コースもあります。店舗前に駐車場を完備しており、車でも通うことができます。',
+    description: '理学療法士が在籍する完全個室のパーソナルマシンピラティススタジオです。儀保駅から徒歩7分です。ピラティスコースは月2回20,000円、月3回30,000円、月4回40,000円です。無料駐車場が2台分あり、車でも通うことができます。',
     access: 'ゆいレール「儀保駅」徒歩7分',
-    address: '沖縄県那覇市首里久場川エリア（詳細は公式サイトでご確認ください）',
+    address: '沖縄県那覇市首里久場川町1-20 マンション春101号室',
     popularPlan: {
       name: 'パーソナルレッスン',
       description: '理学療法士によるマシンピラティスのパーソナルレッスンです。',
-      price: '1回 5,000円〜（税込）',
+      price: '月2回 20,000円〜',
     },
-    options: [
-      'パーソナルレッスン（1回 5,000円〜）',
-      '30分コースあり',
-      '回数券あり',
-      '駐車場完備',
-    ],
+    options: ['ピラティスコース 月2回 20,000円／月3回 30,000円／月4回 40,000円', '姿勢改善コース 月2回 24,000円／月3回 36,000円／月4回 48,000円', '入会金・事務手数料 0円', '無料駐車場 2台'],
     userProfile: {
       ageRange: '30代〜60代が中心',
       purpose: ['姿勢改善', '腰痛改善', 'リハビリ', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '月〜金 10:00〜21:00 / 土 〜19:00',
+      closed: '日曜・祝日',
       facilities: ['リフォーマー', 'マット', '完全個室', '駐車場'],
     },
   },
@@ -188,7 +183,7 @@ const faqs = [
   },
   {
     question: '那覇のピラティスの料金相場は？',
-    answer: 'グループ月4回で8,800円〜10,780円程度です。Rintosullが月4回8,800円〜で最もリーズナブルです。パーソナルは掲載店の公式値で1回5,000円（ヒーレストピラティスの最安）〜15,000円（Pilates isM の都度）です（2026年11月12日確認）。',
+    answer: 'グループ月4回で8,800円〜10,780円程度です。Rintosullが月4回8,800円〜で最もリーズナブルです。パーソナルの月2回は、ピラティスAXEが16,500円、Pilates isMが18,000円、ヒーレストピラティスが20,000円です（各公式・2026年12月27日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -235,7 +230,7 @@ export default function NahaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス那覇おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -256,6 +251,15 @@ export default function NahaPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">那覇のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスンの月4回は、<strong>Rintosull 那覇新都心店の8,800円</strong>（女性専用・税込）、ピラティスAXE 那覇新都心店の10,780円（グループは女性限定）です。どちらもおもろまち駅から歩けます。</p><p>パーソナルは<strong>月2回16,500円</strong>のピラティスAXE（男女とも対象）、18,000円の Pilates isM、20,000円のヒーレストピラティスが候補です。体験は Rintosull が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 那覇新都心店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">おもろまち駅 徒歩3分／月〜金 8:30〜22:20・土祝 8:00〜19:50</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスAXE 那覇新都心店</td><td className="px-4 py-3">グループ 1,000円（12月29日まで・通常2,750円）／パーソナル 4,400円</td><td className="px-4 py-3">グループ 月4回 10,780円／月8回 18,400円、パーソナル 月2回 16,500円／月4回 30,800円／月8回 52,800円（税込）</td><td className="px-4 py-3">グループ（女性限定）・パーソナル（男女）</td><td className="px-4 py-3">おもろまち駅 徒歩8分／月曜休み</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates isM 那覇店</td><td className="px-4 py-3">1,000円（沖縄県民限定・通常5,000円）</td><td className="px-4 py-3">月2回 18,000円／月4回 30,000円／月8回 57,000円／1回 15,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">県庁前駅 徒歩2分・6分（2か所）</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ヒーレストピラティス</td><td className="px-4 py-3">55分 1,980円（毎月先着5名・通常5,000円）</td><td className="px-4 py-3">月2回 20,000円／月3回 30,000円／月4回 40,000円</td><td className="px-4 py-3">マシンのパーソナル・個室</td><td className="px-4 py-3">儀保駅 徒歩7分・無料駐車場2台／月〜金 10:00〜21:00・土 〜19:00、日祝休み</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオ ルキナ那覇新都心</td><td className="px-4 py-3">公式の店舗ページに記載なし</td><td className="px-4 py-3">公式の店舗ページに記載なし</td><td className="px-4 py-3">マシン・コラーゲンスタジオ・女性専用</td><td className="px-4 py-3">おもろまち駅 車で5分／月曜休み</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://rintosull.jp/shop/okinawa/nahashintoshin/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 那覇新都心店</a>／<a href="https://pilatesaxe.jp/naha-shintoshin/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスAXE</a>／<a href="https://pilates-ism.com/naha/" target="_blank" rel="noopener noreferrer" className="underline">Pilates isM 那覇店</a>／<a href="https://healest-pilates.com/service/personal/" target="_blank" rel="noopener noreferrer" className="underline">ヒーレストピラティス 料金</a>／<a href="https://www.collagenstudio-lucina.jp/studio.html" target="_blank" rel="noopener noreferrer" className="underline">ルキナ 店舗一覧</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="那覇" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -330,15 +334,15 @@ export default function NahaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,800円〜</td>
+                    <td className="px-4 py-3">8,800円〜10,780円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 5,000円〜15,000円（掲載店の公式値）</td>
+                    <td className="px-4 py-3">月2回 16,500円〜20,000円／月4回 30,000円〜40,000円（掲載店の公式値）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">0円〜4,400円（掲載店の公式値・2026年11月12日確認）</td>
+                    <td className="px-4 py-3">0円〜4,400円（掲載店の公式値・2026年12月27日確認）</td>
                   </tr>
                 </tbody>
               </table>
@@ -359,7 +363,7 @@ export default function NahaPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">ゆいレール「おもろまち駅」からのアクセスを事前確認</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  那覇エリアのスタジオはおもろまち駅周辺に集中していますが、出口や改札によって徒歩時間が変わります。初回訪問時は余裕を持って10分前に到着できるよう、事前にルートをご確認ください。おもろまち駅は複数路線が乗り入れるため、利用路線によって最適な出口が異なります。
+                  那覇エリアのスタジオはおもろまち駅周辺に集中していますが、出口や改札によって徒歩時間が変わります。初回訪問時は余裕を持って10分前に到着できるよう、事前にルートをご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -549,7 +553,7 @@ export default function NahaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  那覇の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は8,800円（Rintosull那覇新都心店・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  那覇の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は8,800円（Rintosull 那覇新都心店）と10,780円（ピラティスAXE 那覇新都心店）です（2026年12月27日確認）。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -558,7 +562,7 @@ export default function NahaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、Rintosull 那覇新都心店が無料体験会 0円、ピラティスAXE 那覇新都心店がグループ1,000円（11月のキャンペーン）・パーソナル4,400円、Pilates isM 那覇店が1,000円（沖縄県民限定・通常5,000円）、ヒーレストピラティスが60分2,000円（毎月先着5名・通常5,000円）です（2026年11月12日 各公式）。ルキナ那覇新都心は公式の店舗ページに体験料金の記載がありません。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、Rintosull 那覇新都心店が無料体験会 0円、ピラティスAXE 那覇新都心店がグループ1,000円（12月29日までのキャンペーン・通常2,750円）・パーソナル4,400円、Pilates isM 那覇店が1,000円（沖縄県民限定・通常5,000円）、ヒーレストピラティスが55分1,980円（毎月先着5名・通常5,000円）です（2026年12月27日 各公式）。ルキナ那覇新都心は公式の店舗ページに体験料金の記載がありません。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -628,7 +632,7 @@ export default function NahaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              掲載店の体験レッスンは0円〜4,400円です（2026年11月12日 各公式。ルキナは公式の店舗ページに記載なし）。<br />
+              掲載店の体験レッスンは0円〜4,400円です（2026年12月27日 各公式。ルキナは公式の店舗ページに記載なし）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

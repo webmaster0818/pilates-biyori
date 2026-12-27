@@ -28,13 +28,13 @@ const studios = [
     officialUrl: 'https://mermake.co.jp/f-fukuoka-pilates/',
     image: '/images/studios/mermake.webp',
     price: '月謝制（50分）プライベート2 17,300円／プライベート4 33,000円／プライベート6 47,100円（税込）',
-    trial: '体験レッスン（50分）5,500円（税込・当日入会で無料）',
+    trial: '体験レッスン 7,700円（税込・当日入会で免除）',
     features: ['マットピラティス', '完全個室・パーソナル（マンツーマン）', '24時間営業', 'ウェア・タオル無料レンタル', '水素水飲み放題', '福岡市地下鉄空港線「西新駅」徒歩3分'],
     description: '完全個室のパーソナルジム＆マットピラティスを展開するメルメイクの西新店です。完全個室のマンツーマン指導、24時間営業、ウェア・タオル無料レンタル、セッション中の水素水飲み放題、管理栄養士監修の食事アドバイス付きです。ダイエット・ボディメイク・姿勢矯正（反り腰・巻き肩・猫背・骨盤矯正）に対応します。',
     access: '福岡市地下鉄空港線「西新駅」徒歩3分',
     address: '〒814-0002 福岡県福岡市早良区西新1丁目8-7 シルキーコート西新203号室',
     popularPlan: { name: 'プライベート4（月4回・50分）', description: '完全個室のパーソナルマットピラティスを月4回のペースで継続したい方向けの人気プランです。姿勢矯正・インナーマッスル強化を中心に一人ひとりに合わせて指導します。', price: '月額 33,000円（税込・1回あたり8,250円）' },
-    options: ['体験レッスン（50分）5,500円（当日入会で無料）', '月謝制プライベート2（月2回・50分）17,300円／プライベート6（月6回・50分）47,100円（税込）', '75分月謝制 プライベート2 22,800円／プライベート4 44,000円／プライベート6 63,600円（税込）', '単発（都度）1回50分 9,050円／75分 11,800円（税込）', '入会金・事務手数料 33,000円（カウンセリング時の入会で無料）', 'インストラクター指名料 550円（税込）'],
+    options: ['体験レッスン 7,700円（税込・当日入会で免除）', '月謝制プライベート2（月2回・50分）17,300円／プライベート6（月6回・50分）47,100円（税込）', '75分月謝制 プライベート2 22,800円／プライベート4 44,000円／プライベート6 63,600円（税込）', '単発（都度）1回50分 9,050円／75分 11,800円（税込）', '入会金・事務手数料 33,000円（カウンセリング時の入会で無料）', 'インストラクター指名料 550円（税込）'],
     userProfile: { ageRange: '男女・年代問わず利用可', genderRatio: '男女利用可', purpose: ['ダイエット・ボディメイク', '姿勢矯正（反り腰・巻き肩・猫背）', '骨盤矯正', 'マットピラティス'] },
     basicInfo: { hours: '24時間営業（電話受付 平日10:00〜19:00）', closed: '年中無休', facilities: ['マットピラティス', '完全個室', 'シャワー・更衣スペース', 'ウェア・タオル無料レンタル', '水素水'] },
   },
@@ -47,8 +47,8 @@ const studios = [
     trial: '体験レッスン 無料',
     features: ['世界最大級チェーン', 'グループ&プライベート', '体験無料', '初心者歓迎'],
     description: 'アメリカ発の世界最大級ピラティススタジオチェーンです。福岡市地下鉄空港線「西新駅」から徒歩圏内の好立地です。グループレッスンからプライベートレッスンまで幅広く対応し、レベル別のクラス分けで初心者から上級者まで満足できるプログラムを提供しています。無料体験レッスンを実施中です。',
-    access: '福岡市地下鉄空港線「西新駅」徒歩圏内',
-    address: '福岡県福岡市早良区（西新エリア）',
+    access: '福岡市地下鉄空港線「西新駅」徒歩4分・「藤崎駅」徒歩9分',
+    address: '福岡県福岡市早良区西新5-1-17 2F',
     popularPlan: { name: 'グループレッスン（月4回）', description: 'リフォーマーを使ったグループレッスンです。レベル別クラスで初心者も安心です。', price: '月4回 13,090円（税表記なし）' },
     options: ['月8回 24,090円', '通い放題 37,290円', '入会金 5,500円（税込）', '料金は公式の店舗ページ（2026年10月14日確認）'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', '体幹強化', 'ボディメイク', '健康維持'] },
@@ -57,38 +57,38 @@ const studios = [
   {
     name: 'ピラティススタジオ Live 西新店',
     image: '/images/studios/pilates-live-nishijin.webp',
-    price: '月4回 12,000円〜',
+    price: '月4回 8,800円〜',
     trial: '体験レッスンあり',
     features: ['最短30分', '少人数制', '初心者歓迎', '効率的'],
-    description: '最短30分からレッスンが受けられるピラティススタジオです。少人数制で一人ひとりに目が行き届く丁寧な指導が特徴です。初心者でも安心して始められる環境が整っています。福岡市早良区の文教エリア・西新に位置し、落ち着いた雰囲気の中でトレーニングに集中できます。',
-    access: '福岡市地下鉄空港線「西新駅」徒歩圏内',
-    address: '福岡県福岡市早良区（西新エリア）',
-    popularPlan: { name: '月4回プラン', description: '少人数制のグループレッスンです。最短30分から受講可能です。', price: '月4回 12,000円〜（税込）' },
-    options: ['30分レッスン', '60分レッスン', '月4回プラン', '月8回プラン'],
+    description: '30分からレッスンが受けられる少人数制のピラティススタジオです。月額は月2回4,840円、月4回8,800円（振替あり9,680円）、月8回13,200円で、60分の個別レッスンを1回ごとに受けることもできます。西新駅から徒歩5分です。',
+    access: '福岡市地下鉄空港線「西新駅」徒歩5分',
+    address: '福岡県福岡市早良区城西1丁目',
+    popularPlan: { name: '月4回プラン', description: '30分の少人数制グループレッスンです。振替なしのプランです。', price: '月4回 8,800円（振替なし）' },
+    options: ['月2回 4,840円', '月4回 8,800円（振替なし）／9,680円（振替あり）', '月8回 13,200円', '60分の個別レッスン 1回 8,800円', '入会金 4,000円'],
     userProfile: { ageRange: '20代〜40代が中心', purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '初心者向け'] },
-    basicInfo: { hours: '平日 10:00〜21:00 / 土日祝 9:00〜18:00', closed: '不定休', facilities: ['リフォーマー', 'マット', 'ロッカー', 'ウォーターサーバー'] },
+    basicInfo: { hours: '月〜金 7:45〜20:00 / 土 7:45〜18:00', closed: '不定休', facilities: ['リフォーマー', 'マット', 'ロッカー', 'ウォーターサーバー'] },
   },
   {
     name: 'Rintosull 西新店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '1回 2,200円〜',
-    trial: '体験レッスン 0円',
-    features: ['女性専用', 'マシンピラティス', '体験0円', '1回2,200円〜'],
-    description: '女性専用のマシンピラティススタジオです。体験レッスン0円で気軽にスタートでき、1回2,200円〜というリーズナブルな料金設定が魅力です。西新駅近くの好アクセスで、女性が安心して通える環境です。マシンピラティスを手頃な価格で始めたい方におすすめです。',
-    access: '福岡市地下鉄空港線「西新駅」徒歩圏内',
+    price: '月4回 8,800円〜',
+    trial: '体験会 0円',
+    features: ['女性専用', 'マシンピラティス', '体験0円', '月4回 8,800円'],
+    description: '女性専用のマシンピラティススタジオです。体験会は0円で、月額は月4回8,800円、2店舗通い放題13,800円、全店通い放題16,800円です。西新駅1番出口から徒歩5分です。',
+    access: '福岡市地下鉄空港線「西新駅」1番出口 徒歩5分',
     address: '福岡県福岡市早良区西新5-9-20 てんぐ屋西新V 1F',
-    popularPlan: { name: '都度払いプラン', description: '女性専用マシンピラティスです。1回2,200円〜の都度払いです。', price: '1回 2,200円〜（税込）' },
-    options: ['都度払い（1回 2,200円〜）', '月額プラン（お問い合わせ）', '体験レッスン 0円'],
+    popularPlan: { name: '月4回プラン', description: '女性専用マシンピラティスのグループレッスンです。', price: '月4回 8,800円（税込）' },
+    options: ['月4回 8,800円', '2店舗通い放題 13,800円', '全店通い放題 16,800円', '別途 運営管理費 月680円（税込）'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%（女性専用）', purpose: ['ボディメイク', '姿勢改善', 'ダイエット', '料金重視'] },
-    basicInfo: { hours: '平日 10:00〜22:00 / 土日祝 10:00〜19:00', closed: '不定休', facilities: ['リフォーマー', 'ロッカー', 'パウダールーム', '女性専用'] },
+    basicInfo: { hours: '月〜金 8:40〜22:20 / 土祝 7:10〜18:30', closed: '毎週日曜・第4木曜', facilities: ['リフォーマー', 'ロッカー', 'パウダールーム', '女性専用'] },
   },
 ]
 
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。西新エリアのピラティススタジオは初心者歓迎のスタジオがほとんどです。CLUB PILATESはレベル別クラス、ピラティススタジオ Liveは少人数制、Rintosullは体験0円と、いずれも始めやすい体制です。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンは専用マシン（リフォーマーなど）を使ったトレーニングです。マシンは負荷調整がしやすく初心者におすすめです。西新ではCLUB PILATESやRintosullでマシンピラティスが受けられます。' },
-  { question: '西新エリアの料金相場は？', answer: 'グループレッスン月4回で12,000円〜15,000円程度です。Rintosullは1回2,200円〜の都度払いも可能です。体験レッスンは無料〜500円が中心です。' },
+  { question: '西新エリアの料金相場は？', answer: 'グループレッスンの月4回で8,800円〜13,090円です。Rintosull 西新店とピラティススタジオ Live（30分・振替なし）が8,800円、CLUB PILATES 福岡西新店が13,090円です。パーソナルのメルメイクは月2回17,300円〜です（各公式・2026年12月27日確認）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。ピラティスは継続が大切です。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。最低2〜3ヶ月は継続することをおすすめします。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。マットやタオルは、スタジオでレンタルできる場合が一般的です。' },
@@ -112,7 +112,7 @@ export default function NishijinPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス西新おすすめ4選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -135,6 +135,14 @@ export default function NishijinPage() {
         <AreaConclusion studios={studios} areaName="西新" />
 
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">西新のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスンの月4回は、<strong>Rintosull 西新店（女性専用）とピラティススタジオ Live 西新店（30分・振替なし）の8,800円</strong>が掲載店で最も低く、CLUB PILATES 福岡西新店が13,090円です。</p><p>マンツーマンのメルメイク 西新店は月2回17,300円、月4回33,000円（50分・税込）です。体験は Rintosull と CLUB PILATES が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 西新店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">西新駅1番出口 徒歩5分／月〜金 8:40〜22:20・土祝 7:10〜18:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオ Live 西新店</td><td className="px-4 py-3">公式サイトで料金を確認できず</td><td className="px-4 py-3">月2回 4,840円／月4回 8,800円（振替あり 9,680円）／月8回 13,200円</td><td className="px-4 py-3">30分の少人数グループ、60分の個別レッスン</td><td className="px-4 py-3">西新駅 徒歩5分／月〜金 7:45〜20:00・土 7:45〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 福岡西新店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（税表記なし）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">西新駅 徒歩4分・藤崎駅 徒歩9分／平日 7:00〜21:00・土日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">メルメイク 西新店</td><td className="px-4 py-3">7,700円（当日入会で免除）</td><td className="px-4 py-3">50分 月2回 17,300円／月4回 33,000円／月6回 47,100円（税込）</td><td className="px-4 py-3">マットのパーソナル・個室</td><td className="px-4 py-3">西新駅 徒歩3分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://rintosull.jp/shop/fukuoka/nishijin/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 西新店</a>／<a href="https://www.pilateslive.jp/" target="_blank" rel="noopener noreferrer" className="underline">ピラティススタジオ Live</a>／<a href="https://clubpilates.co.jp/studio/fukuokanishijin/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 福岡西新店</a>／<a href="https://mermake.co.jp/f-fukuoka-pilates/" target="_blank" rel="noopener noreferrer" className="underline">メルメイク</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="西新" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -192,7 +200,7 @@ export default function NishijinPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">12,000円〜</td>
+                    <td className="px-4 py-3">8,800円〜13,090円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -200,13 +208,13 @@ export default function NishijinPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜500円</td>
+                    <td className="px-4 py-3">0円〜7,700円</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              西新は観光地としても人気のエリアですが、地元の方が日常的に通えるスタジオも増えています。町家を改装したスタジオなど西新ならではの趣ある空間でピラティスを楽しめるのが魅力です。料金は大阪と同程度か、やや抑えめの傾向です。近隣の烏丸御池エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              西新は福岡市早良区のエリアで、掲載店はいずれも地下鉄空港線の西新駅から徒歩3〜5分です。グループの月4回は8,800円〜13,090円ですが、Liveは30分、Rintosullは女性専用など条件が異なるため、時間と対象もあわせてご確認ください。
             </p>
           </div>
         </section>
@@ -221,13 +229,13 @@ export default function NishijinPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">福岡市地下鉄空港線「西新駅」からのアクセスを事前確認</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  西新エリアのスタジオは西新駅周辺に集中していますが、出口や改札によって徒歩時間が変わります。初回訪問時は余裕を持って10分前に到着できるよう、事前にルートをご確認ください。西新駅は複数路線が乗り入れるため、利用路線によって最適な出口が異なります。
+                  西新エリアのスタジオは西新駅周辺に集中していますが、出口や改札によって徒歩時間が変わります。初回訪問時は余裕を持って10分前に到着できるよう、事前にルートをご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
-                <h3 className="text-lg font-bold text-warm-900 mb-3">観光客と地元利用者で混雑時間が異なる</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-3">通う曜日と営業時間を確認</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  西新は観光地としても有名なため、観光客向けの体験プランと地元向けの月額プランが分かれているスタジオもあります。紅葉や桜のシーズンは周辺の混雑で移動に時間がかかることがあるため、余裕を持ったスケジュールで通うことをおすすめします。地元にお住まいの方は、平日昼間が比較的予約を取りやすい時間帯です。
+                  Rintosull 西新店は日曜と第4木曜が休みで、Liveの営業時間は月〜金が7:45〜20:00、土曜が7:45〜18:00です。CLUB PILATES 福岡西新店は土日も7:00〜18:00に営業しています。通いたい曜日と時間に営業しているかを先にご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -239,7 +247,7 @@ export default function NishijinPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">近隣エリアのスタジオもあわせて比較する</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  西新エリアだけでなく、近隣の<Link href="/area/karasuma-oike/" className="text-warm-700 underline hover:text-warm-900">烏丸御池</Link>、<Link href="/area/kitaoji/" className="text-warm-700 underline hover:text-warm-900">北大路</Link>、<Link href="/area/kyoto-station/" className="text-warm-700 underline hover:text-warm-900">京都駅</Link>エリアにもピラティススタジオがあります。通勤経路や生活圏に合わせて複数エリアのスタジオを比較すると、より自分に合ったスタジオが見つかる可能性が高まります。エリアをまたいで通い放題が使えるチェーン店もご検討ください。
+                  西新エリアだけでなく、近隣の<Link href="/area/tenjin/" className="text-warm-700 underline hover:text-warm-900">天神</Link>、<Link href="/area/ohorikoen/" className="text-warm-700 underline hover:text-warm-900">大濠公園</Link>、<Link href="/area/hakata/" className="text-warm-700 underline hover:text-warm-900">博多</Link>エリアにもピラティススタジオがあります。通勤経路や生活圏に合わせて複数エリアのスタジオを比較すると、より自分に合ったスタジオが見つかる可能性が高まります。エリアをまたいで通い放題が使えるチェーン店もご検討ください。
                 </p>
               </div>
             </div>
@@ -275,7 +283,7 @@ export default function NishijinPage() {
               </div>
               <div className="mt-6 p-4 bg-white rounded border border-warm-200">
                 <p className="text-sm text-warm-600">
-                  <strong>西新エリアの豆知識：</strong>西新は四季折々の風情が楽しめるエリアです。観光シーズンは周辺の混雑で移動に時間がかかることがあるため、時間に余裕を持って出発することをおすすめします。町家スタジオなど西新ならではの空間でピラティスを楽しめるのも魅力のひとつです。
+                  <strong>西新エリアの豆知識：</strong>掲載店はいずれも西新駅から徒歩3〜5分です。CLUB PILATES 福岡西新店は藤崎駅からも徒歩9分で通えます。
                 </p>
               </div>
             </div>
@@ -296,8 +304,8 @@ export default function NishijinPage() {
                   リーズナブルな料金で通えるスタジオです。体験レッスン無料・0円のスタジオもあります。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• Rintosull 西新店（1回2,200円〜）</li>
-                  <li className="text-warm-700">• ピラティススタジオ Live（月4回 12,000円〜）</li>
+                  <li className="text-warm-700">• Rintosull 西新店（月4回 8,800円）</li>
+                  <li className="text-warm-700">• ピラティススタジオ Live（30分・月4回 8,800円〜）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -377,12 +385,13 @@ export default function NishijinPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">都度払い</p>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  都度払いで気軽に通えるスタジオです。まずは試してみたい方におすすめです。
+                  グループレッスンを月4回受けられます。Liveは30分のレッスンです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• Rintosull（1回 2,200円〜）</li>
+                  <li>• Rintosull（月4回 8,800円）</li>
+                  <li>• ピラティススタジオ Live（月4回 8,800円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -393,7 +402,6 @@ export default function NishijinPage() {
                   マシン完備のスタジオです。グループレッスン中心で通いやすい価格帯です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• ピラティススタジオ Live</li>
                   <li>• CLUB PILATES</li>
                 </ul>
               </div>
@@ -433,7 +441,7 @@ export default function NishijinPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  西新エリアの料金相場は月4回で12,000円〜15,000円程度です。Rintosullのように1回2,200円〜の都度払いもあります。無理なく継続できる予算を決めることをおすすめします。
+                  西新エリアの掲載店のグループは月4回8,800円〜13,090円です（2026年12月27日 各公式）。無理なく継続できる予算を決めることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -494,7 +502,7 @@ export default function NishijinPage() {
               今回は西新エリアのおすすめピラティススタジオ4選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              世界最大級チェーンのCLUB PILATES、最短30分の少人数制ピラティススタジオ Live、女性専用で1回2,200円〜のRintosullと、それぞれ特徴が異なるスタジオが揃っています。
+              世界最大級チェーンのCLUB PILATES、最短30分の少人数制ピラティススタジオ Live、女性専用で月4回8,800円のRintosullと、それぞれ特徴が異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               西新は福岡市早良区の文教エリアで、西南学院大学にも近く落ち着いた環境です。地下鉄空港線でアクセスも良好です。
@@ -515,7 +523,7 @@ export default function NishijinPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜500円です。<br />
+              掲載店の体験レッスンは0円〜7,700円です（Liveは公式サイトで料金を確認できていません）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
