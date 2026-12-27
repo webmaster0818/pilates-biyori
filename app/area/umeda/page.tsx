@@ -28,10 +28,10 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
     features: ['マシン完備', '初心者歓迎', '梅田駅徒歩3分', 'エデュケーター養成'],
     description: '全国展開の大手ピラティススタジオです。梅田駅から徒歩3分の好立地です。マットピラティスからマシンピラティスまで豊富なレッスンメニューです。大阪最大のターミナル駅・梅田で、JR・阪急・阪神・地下鉄が利用可能です。キタの中心、オフィス・商業の一大拠点です。グランフロント、阪急百貨店、ヨドバシなどが近く、レッスン後のショッピングも楽しめます。経験豊富なエデュケーターが一人ひとりに合わせた丁寧な指導を提供します。',
-    access: '梅田駅から徒歩3分',
+    access: '「東梅田駅」「西梅田駅」徒歩1分 / 「梅田駅」「大阪梅田駅（阪神）」「大阪駅」「北新地駅」徒歩3分',
     address: '大阪府大阪市北区梅田1丁目12-17 梅田スクエアビル 10階',
     popularPlan: {
       name: 'マットグループ月4回',
@@ -49,7 +49,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リラックス', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 9:00〜22:00 / 土日祝 7:30〜16:30',
       closed: '不定休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi', 'ウォーターサーバー'],
     },
@@ -58,39 +58,34 @@ const studios = [
     name: 'ピラティスK 梅田',
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
-    price: '月4回 15,070円〜',
-    trial: '無料体験レッスン',
-    features: ['音楽×マシン', '女性専用', '暗闇レッスン', 'グループレッスン'],
-    description: '音楽に合わせて楽しくボディメイクを目指せます。女性専用スタジオのため安心して通えます。梅田駅から徒歩5分です。暗闇×音楽×マシンピラティスの融合レッスンが人気です。周りの目を気にせず集中できる環境で、楽しみながら理想のボディラインを手に入れられます。',
-    access: '梅田駅から徒歩5分',
-    address: '大阪府大阪市北区角田町8-1 梅田阪急ビルオフィスタワー 5F',
+    price: '月4回 13,420円／月8回 16,170円（税込）',
+    trial: '体験レッスン 0円',
+    features: ['音楽×マシン', '女性専用', '大阪梅田駅 徒歩1分', 'グループレッスン'],
+    description: '女性専用のマシンピラティススタジオです。音楽に合わせたグループレッスンで楽しくボディメイクを目指せます。梅田エリアには、NU茶屋町の梅田店（阪急「大阪梅田駅」徒歩1分）のほか、東梅田店と西梅田店があります。月4回の料金は3店とも13,420円です。',
+    access: '阪急「大阪梅田駅」茶屋町口 徒歩1分 / 御堂筋線「梅田駅」1号出口 徒歩4分',
+    address: '大阪府大阪市北区茶屋町10-12 NU茶屋町 7F',
     popularPlan: {
       name: 'マンスリー4メンバー',
-      description: '暗闇×音楽×マシンピラティスの融合レッスンです。楽しく続けられると人気のプランです。',
-      price: '月4回 15,070円（税込）',
+      description: 'リフォーマーを使ったマシンピラティスのグループレッスンを月4回受けられるプランです。',
+      price: '月4回 13,420円（税込）',
     },
-    options: [
-      '追加レッスンチケット（1回 4,400円）',
-      '通い放題プラン変更（月額 22,000円〜）',
-      'ウェア・タオルセット（月額 2,200円）',
-      'ドリンクサービス（月額 1,100円）',
-    ],
+    options: ['マンスリー8メンバー（月8回 16,170円）', 'マンスリープレミアムメンバー（18,920円）', '施設維持費 月825円', '初期費用 13,530円（入会時・キャンペーンあり）'],
     userProfile: {
       ageRange: '20代〜40代が中心（全体の85%）',
       genderRatio: '女性100%（女性専用）',
       purpose: ['楽しく痩せたい', 'ストレス発散', 'ボディメイク', '仲間と運動'],
     },
     basicInfo: {
-      hours: '平日 10:00〜22:00 / 土日祝 10:00〜20:00',
-      closed: '不定休',
-      facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi', '暗闇スタジオ', '女性専用'],
+      hours: '月・水・金 10:00-15:00／17:30-21:30 / 火・木 9:30-16:00／17:30-21:30 / 土・祝 9:30-20:00 / 日 10:00-19:00',
+      closed: '第一月曜日',
+      facilities: ['リフォーマー', '女性専用'],
     },
   },
   {
     name: 'Dr.ピラティス 梅田店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808',
     image: '/images/studios/dr-pilates.webp',
-    price: 'ライフメイクプラン 月会費21,980円＋1回3,500円（45分）〜／60分を月4回で40,380円（税込・公式の店舗ページ・2026年10月23日確認）',
+    price: 'ライフメイクプラン 月会費21,980円＋1回3,500円（45分）〜／60分を月4回で40,380円（税込・公式の店舗ページ・2026年12月27日確認）',
     trial: '体験トレーニング 無料（入会金も0円・公式の店舗ページ表示）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
     description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。梅田駅・JR大阪駅から徒歩3分です。',
@@ -105,14 +100,14 @@ const studios = [
     trial: '体験レッスン 無料',
     features: ['女性専用', 'マシンピラティス専門', 'グループ＋パーソナル'],
     description: '女性専用のマシンピラティス専門スタジオです。レベル別・部位別の豊富なグループプログラムとパーソナルレッスンを提供し、洗練された空間が特徴です。梅田駅から徒歩3分です（情報引用元: the SILK公式サイト the-silk.co.jp）。',
-    access: '梅田駅から徒歩3分',
+    access: '阪急「大阪梅田駅」徒歩3分 / 地下鉄「梅田駅」徒歩4分 / 「大阪駅」徒歩7分',
     address: '大阪府大阪市北区芝田1丁目4-14 芝田町ビル9階F・G室',
   },
   {
     name: 'DAYS PILATES 梅田店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=H16011O-W518522Z&p=E9887623',
     image: '/images/studios/days-pilates.webp',
-    price: '月3回 11,180円 / 月4回 12,060円 / 毎日最大2回 15,510円（税込・公式料金ページの割引後価格・2026年10月9日確認）',
+    price: '月3回 11,180円 / 月4回 12,060円 / 毎日最大2回 15,510円（税込・公式料金ページの割引後価格・2026年12月27日確認）',
     trial: '初回体験 無料（0円・通常5,500円）',
     features: ['女性専用', 'マシンピラティス（リフォーマー）', 'グループレッスン中心'],
     description: '女性専用のマシンピラティス（リフォーマー）グループレッスンスタジオです。リーズナブルな月額で通いやすいのが特徴です。東梅田駅から徒歩2分です。',
@@ -190,7 +185,7 @@ const faqs = [
   },
   {
     question: '梅田のピラティススタジオの料金相場は？',
-    answer: '梅田エリアのピラティススタジオの料金相場は、月4回で12,000円〜16,000円程度です。体験レッスンは掲載スタジオで無料〜2,980円です（ピラティスK・the SILK・DAYS PILATES・Dr.ピラティスは無料、zen placeはマットグループ1,000円、ピラティスアヴニールは90分2,980円）。プライベートレッスンは1回8,000円〜12,000円が相場となっています。完全個室マンツーマンのピラティスアヴニール（梅田中津店・福島店）は30分1回5,170円〜・60分1回9,350円〜です（税込）。',
+    answer: '梅田エリアのグループレッスン月4回は、zen placeのマットが10,450円、DAYS PILATESが12,060円、ピラティスKが13,420円、the SILKが14,370円です（2026年12月27日 各公式で確認）。体験レッスンは掲載スタジオで無料〜2,980円です（ピラティスK・the SILK・DAYS PILATES・Dr.ピラティスは無料、zen placeはマットグループ1,000円、ピラティスアヴニールは90分2,980円）。完全個室マンツーマンのピラティスアヴニール（梅田中津店・福島店）は30分1回5,170円〜・60分1回9,350円〜です（税込）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -237,7 +232,7 @@ export default function UmedaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス梅田おすすめ7選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -260,6 +255,18 @@ export default function UmedaPage() {
         <AreaConclusion studios={studios} areaName="梅田" />
 
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">梅田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>梅田のグループレッスン月4回は、<strong>zen place pilates のマット 10,450円</strong>、マシンでは<strong>DAYS PILATES の12,060円が最安</strong>です。ピラティスK が13,420円、the SILK が14,370円、zen place のマシンが15,400円です（税込）。</p><p>体験が0円なのは、DAYS PILATES・ピラティスK・the SILK・Dr.ピラティスです。マンツーマンはピラティスアヴニールの30分 月4回 19,360円から、Dr.ピラティスの60分 月4回 40,380円までです。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 梅田</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">東梅田駅・西梅田駅 徒歩1分、梅田駅・大阪駅 徒歩3分／平日 9:00〜22:00・土日祝 7:30〜16:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">DAYS PILATES 梅田店</td><td className="px-4 py-3">0円（通常5,500円）</td><td className="px-4 py-3">月3回 11,180円／月4回 12,060円／毎日最大2回 15,510円（税込・割引後）</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">東梅田駅 徒歩2分／平日 9:00〜20:30・土日 9:00〜19:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 梅田店（NU茶屋町）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">阪急大阪梅田駅 徒歩1分／月水金 10:00〜15:00・17:30〜21:30、火木 9:30〜16:00・17:30〜21:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 大阪梅田店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 12,280円／月4回 14,370円／毎日1回 19,980円（税込）</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">阪急大阪梅田駅 徒歩3分／7:30〜22:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dr.ピラティス 梅田店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月会費 21,980円＋1回 3,500円（45分）／4,600円（60分）。60分を月4回で 40,380円（税込）</td><td className="px-4 py-3">マンツーマン</td><td className="px-4 py-3">梅田駅・大阪駅 徒歩3分／9:00〜22:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスアヴニール 梅田中津店</td><td className="px-4 py-3">90分 2,980円</td><td className="px-4 py-3">30分 月2回 9,900円／月4回 19,360円、60分 月4回 35,200円（税込・Advanceトレーナーの場合）</td><td className="px-4 py-3">個室のマンツーマン・女性専用</td><td className="px-4 py-3">中津駅1番出口 徒歩6分／7:00〜23:00・年中無休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスアヴニール 福島店</td><td className="px-4 py-3">90分 2,980円</td><td className="px-4 py-3">30分 月2回 9,900円／月4回 19,360円、60分 月4回 35,200円（税込・Advanceトレーナーの場合）</td><td className="px-4 py-3">個室のマンツーマン</td><td className="px-4 py-3">新福島駅2番出口 徒歩1分／7:00〜23:00・年中無休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ピラティスK は東梅田店（東梅田駅 徒歩2分）と西梅田店（西梅田駅 徒歩2分）も同じ月額です。入会金や初期費用は別にかかる店があります。出典：<a href="https://www.zenplace.co.jp/studios/pilates-umeda" target="_blank" rel="noopener noreferrer" className="underline">zen place 梅田</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://dayspilates.com/price/" target="_blank" rel="noopener noreferrer" className="underline">DAYS PILATES 料金</a>／<a href="https://pilates-k.jp/studio/osaka/nuchayamachi" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 梅田店</a>／<a href="https://pilates-k.jp/studio/osaka/higashi-umeda" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 東梅田店</a>／<a href="https://pilates-k.jp/studio/osaka/nishi-umeda" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 西梅田店</a>／<a href="https://the-silk.co.jp/studios/osaka/umeda/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 大阪梅田店</a>／<a href="https://drpilates.drtraining.jp/location/umeda/" target="_blank" rel="noopener noreferrer" className="underline">Dr.ピラティス 梅田店</a>／<a href="https://pilates.avenir-training.com/stores-2-4/umedanakatsu/" target="_blank" rel="noopener noreferrer" className="underline">アヴニール 梅田中津店</a>／<a href="https://pilates.avenir-training.com/stores-2-4/fukushima/" target="_blank" rel="noopener noreferrer" className="underline">アヴニール 福島店</a></p>
+        </div></section>
         <TableOfContents areaName="梅田" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -401,15 +408,15 @@ export default function UmedaPage() {
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 12,000〜16,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜16,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  マシン完備の大手スタジオです。zen place pilates はグループ・プライベートを選べます。ピラティスK と the SILK 大阪梅田店はグループレッスンのみです（各公式サイト・2026年10月確認）。
+                  マシン完備の大手スタジオです。zen place pilates はグループ・プライベートを選べます。ピラティスK と the SILK 大阪梅田店はグループレッスンのみです（各公式サイト・2026年12月27日確認）。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• zen place pilates</li>
-                  <li>• ピラティスK</li>
-                  <li>• the SILK</li>
+                  <li>• zen place pilates（マシングループ 15,400円）</li>
+                  <li>• ピラティスK（13,420円）</li>
+                  <li>• the SILK（14,370円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
@@ -449,7 +456,7 @@ export default function UmedaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  梅田エリアの料金相場は月4回で12,000円〜16,000円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  梅田エリアのグループ月4回は、掲載店の公式料金で10,450円〜15,400円です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -487,18 +494,18 @@ export default function UmedaPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">グループレッスン（月4回）</h3>
-                  <p className="text-3xl font-bold text-warm-800 mb-2">10,450円〜15,070円</p>
-                  <p className="text-sm text-warm-600">zen place pilates梅田のマットグループ月4回10,450円〜が最安クラスです。ピラティスKは月4回15,070円〜です。</p>
+                  <p className="text-3xl font-bold text-warm-800 mb-2">10,450円〜15,400円</p>
+                  <p className="text-sm text-warm-600">zen place pilates梅田のマットグループ月4回10,450円〜が最安クラスです。ピラティスKは月4回13,420円、the SILKは14,370円です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">パーソナル・プライベートレッスン</h3>
-                  <p className="text-3xl font-bold text-warm-800 mb-2">8,000円〜12,000円/回</p>
-                  <p className="text-sm text-warm-600">梅田エリアのプライベートレッスン相場は1回8,000円〜12,000円程度です。zen placeはプライベートとグループの併用も可能で柔軟な利用ができます。ピラティスアヴニール（梅田中津店・福島店）は完全個室マンツーマンで、30分1回5,170円〜・60分1回9,350円〜です（税込・担当トレーナーのランクにより異なります）。</p>
+                  <p className="text-3xl font-bold text-warm-800 mb-2">5,170円（30分）〜</p>
+                  <p className="text-sm text-warm-600">zen placeのプライベートは月4回38,280円です。zen placeはプライベートとグループの併用も可能で柔軟な利用ができます。ピラティスアヴニール（梅田中津店・福島店）は完全個室マンツーマンで、30分1回5,170円〜・60分1回9,350円〜です（税込・担当トレーナーのランクにより異なります）。</p>
                 </div>
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
                 <h3 className="font-bold text-warm-900 mb-3">入会金・体験レッスン費用</h3>
-                <p className="text-sm text-warm-600">入会金は5,000円〜33,000円程度です。キャンペーン期間中の入会が割安です。体験レッスンは無料〜2,980円です。ピラティスK・the SILK・DAYS PILATES・Dr.ピラティスは無料で体験できます。複数スタジオを体験してから入会を決めるのがおすすめです。</p>
+                <p className="text-sm text-warm-600">入会金は5,000円〜33,000円程度です。キャンペーン期間中の入会が割安です。体験レッスンは0円〜3,000円です（プライベート体験を除く）。ピラティスK・the SILK・DAYS PILATES・Dr.ピラティスは無料で体験できます。複数スタジオを体験してから入会を決めるのがおすすめです。</p>
               </div>
             </div>
           </div>
@@ -629,7 +636,7 @@ export default function UmedaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              掲載スタジオの初回体験は無料〜2,980円です（2026年10月23日 各公式で確認）。<br />
+              掲載スタジオの初回体験は無料〜2,980円です（プライベート体験を除く・2026年12月27日 各公式で確認）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link 

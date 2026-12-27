@@ -2084,3 +2084,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - komagome・ningyocho（`data/area-studios.ts`）・yoga-komazawa: ELEMENT の体験を「3,300円（当日入会で体験費用は免除）」に。yoyogi は元から一致。出典 element-gym.com/element-top/pilates/pilates-all/{komagome,ningyocho-pilates,komazawadaigaku,yoyogi}/。**駒込店は本文に金額が無く、頁内のキャンペーン画像（初回体験料 3,300円→当日入会で無料）で確認。**
 - 🔁 yoga-komazawa の早見表と FAQ に「2027年1月の体験は無料」（公式）を記載→**2/1 に外す**。
 - niigata: 「マシンピラティス＆整体」は PiT IN（女池5-9-19・pitin-niigata.com）。初回体験は公式 6,000円（旧 5,500円は Hot Pepper Beauty の一部に残る古い値）、1回券 8,500円。
+
+### 2026-12-27 16時の回: 早見表の新設と公式値への訂正 8頁（kyoto・tsukuba・umeda・shonan・yokohama・honatsugi・shimokitazawa・sangenjaya）
+- h1 の下（目次の直前）に「料金の答え＋早見表」（`id="quick-table"`）を新設。値はすべて 12/27 に開いた公式ページのもの。カード・FAQ・相場表・予算別も合わせ、`data/brands-aggregate.json` は該当行だけ同じ値に更新（/brands/ の表示が変わったのは club-pilates・pilates-k・rintosull・wecle の4頁）。
+- 主な誤り: URBAN CLASSIC 9,680→8,580円、NATURAglam「1回1,073円〜」→月4回5,280円（税込）、Rintosull 三軒茶屋は 9,800円（他店より高い・男女共用）、WECLE の 9,680円は通い放題ではなく月4回、VIE「1回2,500円〜」→月4回13,860円、ピラティスK 梅田の住所は NU茶屋町7F。
+- 🚨下北沢に店舗が無い掲載店4件（ピラティスK・ELEMENT・URBAN CLASSIC・CALDO）は「下北沢に店舗なし」と明記して残した（削除は判断待ち）。`trial` に「無料」「0円」を書くと無料体験の数に入るので書かない。
+- 🔁期限つき: ReMore 体験3,000円・Dee のキャンペーンは 12/31 まで、ELEMENT 三軒茶屋「2027年1月は当日入会で0円」は 2/1 に外す、T-ÉLAN の月4回 33,000円はキャンペーン価格（終了日の記載なし）。

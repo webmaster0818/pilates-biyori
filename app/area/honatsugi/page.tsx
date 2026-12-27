@@ -38,11 +38,7 @@ const studios = [
       description: '女性専用マシンピラティス月4回です。部位別プログラムも選べます。',
       price: '月4回 13,420円（税込）',
     },
-    options: [
-      'マンスリー8メンバー（月8回 16,170円）',
-      '体験レッスン 0円',
-      '入会金 5,500円（キャンペーン時無料あり）',
-    ],
+    options: ['マンスリー8メンバー（月8回 16,170円）', 'マンスリープレミアムメンバー（毎日2レッスン 18,920円）', '施設維持費 月825円', '初期費用 13,530円（入会時・キャンペーンあり）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       genderRatio: '女性100%（女性専用）',
@@ -58,8 +54,8 @@ const studios = [
     name: 'Rintosull 本厚木店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '月4回 8,800円〜',
-    trial: '体験レッスン 無料（0円）',
+    price: '月4回 8,800円',
+    trial: '無料体験会 0円',
     features: ['LAVA系列', 'マシン専門', '本厚木駅徒歩1分', '割安'],
     description: 'ホットヨガLAVA系列の女性専用マシンピラティススタジオです。本厚木駅から徒歩1分です。月4回8,800円のリーズナブルな料金設定です。87%以上が初心者で未経験者も安心です。体験当日入会で入会金・登録金無料キャンペーンがあります。',
     access: '小田急小田原線「本厚木駅」徒歩1分',
@@ -69,20 +65,15 @@ const studios = [
       description: 'リフォーマーを使った本格マシンピラティスです。1回あたり2,200円と割安です。',
       price: '月4回 8,800円（税込）',
     },
-    options: [
-      '通い放題プラン',
-      'プレミアムフリーフルタイム（LAVA等系列店も利用可）',
-      '施設使用料 毎月2,500円',
-      '体験当日入会で入会金・登録金 無料',
-    ],
+    options: ['ライト・フルタイム（2店舗通い放題 13,800円）', 'プレミアム フリー・フルタイム（全店通い放題 16,800円）', '運営管理費 月680円', '入会時の施設使用料 2,500円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       genderRatio: '女性100%（女性専用）',
       purpose: ['ボディメイク', 'ダイエット', 'ヨガ&ピラティス両方', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '月〜金 8:15〜22:20 / 土・祝 7:30〜19:10',
+      closed: '毎週日曜・第4木曜',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'シャワー'],
     },
   },
@@ -90,37 +81,32 @@ const studios = [
     name: 'WECLE 本厚木店',
     officialUrl: 'https://px.a8.net/svt/ejp?a8mat=4BGO4M+4GR3NM+5WXK+5YJRM',
     image: '/images/studios/wecle-pilates.webp',
-    price: '月額 9,680円〜（通い放題）',
-    trial: '体験レッスンあり',
-    features: ['24時間営業', '予約不要', '通い放題', '本厚木駅徒歩1分'],
+    price: '月4回 9,680円／通い放題 12,980円／上位プラン 16,280円（税込・年契約会員の料金）',
+    trial: '無料体験会 0円',
+    features: ['24時間営業', '予約不要', '30分マシンピラティス', '本厚木駅徒歩1分'],
     description: '30分サーキット型マシンピラティスです。本厚木駅から徒歩1分、24時間営業です。予約不要・着替え不要の通い放題で、忙しい方でも気軽に通えます。セミパーソナル形式でトレーナーのサポートも受けられます。',
     access: '小田急小田原線「本厚木駅」徒歩1分',
     address: '神奈川県厚木市中町2-1-18 Trunk本厚木 6F',
     popularPlan: {
       name: 'ベーシックプラン（通い放題）',
       description: '30分サーキット型マシンピラティス通い放題です。予約不要で24時間利用可能です。',
-      price: '月額 9,680円〜（税込）',
+      price: '月額 12,980円（税込・年契約会員の料金）',
     },
-    options: [
-      'シンプルプラン',
-      'プログレスプラン',
-      'AI姿勢分析',
-      '着替え不要・手ぶらで参加可能',
-    ],
+    options: ['シンプルプラン（月4回）9,680円', 'プログレスプラン（通い放題）16,280円', '入会金 11,000円・事務手数料 5,500円', '店舗でプランが異なる場合あり（公式の料金ページ・2026年12月27日確認）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['運動不足解消', '姿勢改善', 'ダイエット', '体幹強化'],
     },
     basicInfo: {
       hours: '24時間営業（スタッフ：平日10:00-20:00 / 土日祝10:00-18:00）',
-      closed: '年中無休',
+      closed: '毎月第2水曜日',
       facilities: ['リフォーマーマシン', 'ロッカー', '更衣室'],
     },
   },
   {
     name: 'STUDIO SLOW',
     image: '/images/studios/studio-slow-honatsugi.webp',
-    price: 'プライベート 1回 8,000円〜',
+    price: 'プライベート月2回 20,900円／月4回 37,400円、グループ月4回 13,200円／通い放題 16,500円（税込）',
     trial: '体験レッスンあり',
     features: ['マスタートレーナー在籍', '少人数制', 'カフェ併設', 'ヨガも受講可'],
     description: '本厚木初のマシンピラティス・ヨガスタジオです。DK/Bodyネバダ州立大学公認のピラティスマスタートレーナーが3名在籍です。プライベートレッスン中心の少人数制です。1階にカフェ併設でレッスン前後にくつろげます。',
@@ -129,20 +115,15 @@ const studios = [
     popularPlan: {
       name: 'プライベートレッスン',
       description: 'マスタートレーナーによる完全パーソナルのマシンピラティスです。',
-      price: '1回 8,000円〜（税込）',
+      price: '月4回 37,400円（税込・1回あたり9,350円）',
     },
-    options: [
-      'セミプライベート（2名）',
-      'グループレッスン（マット・ヨガ・最大5名）',
-      'カフェ利用可',
-      '月額制プランあり',
-    ],
+    options: ['プライベート 月2回 20,900円／月3回 29,700円', 'グループ（ピラティス・ヨガ）月2回 7,700円／月3回 9,900円／月4回 13,200円／通い放題 16,500円', 'セミプライベート（2名）月2回 34,100円／月3回 49,500円／月4回 63,800円', '1階のカフェのドリンクが200円引き（会員）'],
     userProfile: {
       ageRange: '30代〜50代が中心',
       purpose: ['姿勢改善', '体幹強化', 'リハビリ', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '10:00〜21:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'マット', 'カフェスペース', '更衣室'],
     },
@@ -160,11 +141,11 @@ const faqs = [
   },
   {
     question: '本厚木のピラティスの料金相場は？',
-    answer: 'グループ月4回で8,800円〜13,420円程度です。Rintosullが月4回8,800円で最安級です。WECLEは通い放題9,680円〜です。アルモニは1回1,485円〜と格安です。',
+    answer: 'グループや通い放題の月額は、Rintosull 本厚木店が月4回8,800円、WECLE が月4回9,680円・通い放題12,980円、STUDIO SLOW のグループが月4回13,200円、ピラティスK が月4回13,420円です。マンツーマンは STUDIO SLOW の月2回20,900円・月4回37,400円です（税込・2026年12月27日 各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
-    answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。WECLEなら24時間・通い放題で好きなだけ通えます。',
+    answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。WECLEの通い放題プラン（月12,980円）なら24時間いつでも通えます。',
   },
   {
     question: 'ピラティスで痩せますか？',
@@ -172,11 +153,11 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKとRintosullは無料体験を実施しています。WECLEは着替え不要で手ぶらで参加可能です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスK・Rintosull・WECLEは体験が0円です。WECLEは着替え不要で手ぶらで参加可能です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
-    answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。アルモニやSTUDIO SLOWは両方楽しめます。',
+    answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。STUDIO SLOWはピラティスとヨガの両方を受けられます。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -207,7 +188,7 @@ export default function HonatsugiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス本厚木おすすめ4選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -230,6 +211,15 @@ export default function HonatsugiPage() {
         <AreaConclusion studios={studios} areaName="本厚木" />
 
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">本厚木のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>本厚木で月額が最も安いのは <strong>Rintosull 本厚木店の月4回 8,800円</strong>です。WECLE は月4回 9,680円、ピラティスK は月4回 13,420円です（税込）。回数を気にせず通うなら、WECLE の通い放題 12,980円が最安です。</p><p>体験が0円なのは、Rintosull・WECLE・ピラティスK の3店です。マンツーマンは STUDIO SLOW の月2回 20,900円・月4回 37,400円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 本厚木店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">本厚木駅 徒歩1分／月〜金 8:15〜22:20・土祝 7:30〜19:10・日曜と第4木曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">WECLE 本厚木店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 9,680円／通い放題 12,980円／上位プラン 16,280円（税込・年契約会員の料金）。入会金 11,000円・事務手数料 5,500円</td><td className="px-4 py-3">30分のマシン・予約不要・男女可</td><td className="px-4 py-3">本厚木駅東口 徒歩1分／24時間・第2水曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO SLOW</td><td className="px-4 py-3">公式サイトで確認</td><td className="px-4 py-3">グループ 月4回 13,200円／通い放題 16,500円、プライベート 月2回 20,900円／月4回 37,400円（税込）</td><td className="px-4 py-3">プライベート・少人数グループ・ヨガ</td><td className="px-4 py-3">本厚木駅 徒歩7分／10:00〜21:00・不定休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 厚木ガーデンシティ店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">本厚木駅東口 徒歩3分／火金 10:00〜15:00・17:00〜21:30、日 10:00〜17:30・月曜休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">WECLE は店舗でプランが異なる場合があると案内しています。出典：<a href="https://rintosull.jp/shop/kanagawa/honatsugi/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 本厚木店</a>／<a href="https://wecle.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">WECLE 料金</a>／<a href="https://wecle.jp/honatsugi/" target="_blank" rel="noopener noreferrer" className="underline">WECLE 本厚木店</a>／<a href="https://www.inside-atsugi.jp/studio" target="_blank" rel="noopener noreferrer" className="underline">STUDIO SLOW</a>／<a href="https://pilates-k.jp/studio/kanagawa/atsugi" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 厚木ガーデンシティ店</a></p>
+        </div></section>
         <TableOfContents areaName="本厚木" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -304,15 +294,15 @@ export default function HonatsugiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,000円〜13,420円</td>
+                    <td className="px-4 py-3">8,800円〜13,420円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,000円〜13,420円</td>
+                    <td className="px-4 py-3">月2回 20,900円／月4回 37,400円（1回 9,350円〜10,450円）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円程度</td>
+                    <td className="px-4 py-3">0円（ピラティスK・Rintosull・WECLE）</td>
                   </tr>
                 </tbody>
               </table>
@@ -408,8 +398,8 @@ export default function HonatsugiPage() {
                   月額1万円以下で通えるスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li>
-                  <li className="text-warm-700">• WECLE（通い放題 9,680円〜）</li>
+                  <li className="text-warm-700">• Rintosull（月4回 8,800円）</li>
+                  <li className="text-warm-700">• WECLE（月4回 9,680円・通い放題 12,980円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -418,7 +408,7 @@ export default function HonatsugiPage() {
                   マスタートレーナーに学びます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• STUDIO SLOW（プライベート 8,000円〜/回）</li>
+                  <li className="text-warm-700">• STUDIO SLOW（プライベート月2回 20,900円〜）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -474,28 +464,30 @@ export default function HonatsugiPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• Rintosull（8,800円/月4回）</li>
-                  <li>• WECLE（9,680円〜/通い放題）</li>
+                  <li>• WECLE（9,680円/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜16,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 12,980〜16,500円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回〜通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">
                   マシン専門スタジオです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• ピラティスK（13,420円〜）</li>
+                  <li>• WECLE（通い放題 12,980円）</li>
+                  <li>• STUDIO SLOW（グループ月4回 13,200円・通い放題 16,500円）</li>
+                  <li>• ピラティスK（月4回 13,420円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 8,000円〜/回</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 20,900円〜</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
                 <p className="text-sm text-warm-600 mb-4">
                   マスタートレーナー指導です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• STUDIO SLOW（8,000円〜/回）</li>
+                  <li>• STUDIO SLOW（月2回 20,900円・月4回 37,400円）</li>
                 </ul>
               </div>
             </div>
@@ -533,7 +525,7 @@ export default function HonatsugiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ピラティスKとRintosullは無料体験を実施しています（0円）。アルモニは1,100円で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
+                  ピラティスK・Rintosull・WECLEの3店は体験が0円です。体験レッスンで実際の雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -603,7 +595,7 @@ export default function HonatsugiPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜1,100円です。<br />
+              ピラティスK・Rintosull・WECLEは体験0円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

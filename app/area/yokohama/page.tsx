@@ -25,8 +25,8 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
-    trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-yokohamanisi', checkedAt: '2026-11-12' },
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）／2026-12-27公式確認',
+    trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-yokohamanisi', checkedAt: '2026-12-27' },
     features: ['マシン完備', '男性利用可', '横浜駅徒歩4分', '全国他店利用可'],
     description: '全国150以上のスタジオを展開する大手ピラティススタジオです。横浜駅西口から徒歩4分の好立地です。マットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式から選べます。Balanced Body製マシンを完備し、経験豊富なエデュケーターが一人ひとりに合わせた丁寧な指導を提供しています。男性も受講可能です。',
     access: '横浜市営地下鉄「横浜駅」9番出口 徒歩2分 / JR横浜駅西口 徒歩4分',
@@ -78,7 +78,7 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', 'ストレス解消'],
     },
     basicInfo: {
-      hours: '月・水・金 10:00-15:00/17:30-22:00、火・木 9:30-16:00/17:30-22:00、土 9:30-20:00、日 10:00-19:00',
+      hours: '月・水・金 10:00-15:00/17:30-22:00、火・木 9:30-16:00/17:30-22:00、土・祝 9:30-20:00、日 9:30-18:30',
       closed: '毎月第1月曜日',
       facilities: ['リフォーマーマシン', 'ロッカー', 'パウダールーム', 'ウォーターサーバー', 'レンタルウェア'],
     },
@@ -189,7 +189,7 @@ const studios = [
       description: '15種類の器具を使った本格グループレッスンです。初級〜上級まで多彩なクラスから選択可能です。',
       price: '月4回 13,090円（税表記なし）',
     },
-    options: ['月8回 24,090円', '通い放題 37,290円', '入会金 5,500円（税込）・事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年10月14日確認）'],
+    options: ['月8回 24,090円', '通い放題 37,290円', '入会金 5,500円（税込）・事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年12月27日確認）'],
     userProfile: {
       ageRange: '20代〜50代が中心（全体の75%）',
       purpose: ['体幹強化', '姿勢改善', 'ボディメイク', 'パフォーマンス向上'],
@@ -203,8 +203,8 @@ const studios = [
   {
     name: 'lafimo 横浜東口店',
     image: '/images/studios/lafimo-yokohama.webp',
-    price: '月4回 10,560円〜',
-    trial: '体験レッスン 500円',
+    price: 'デイ月4回 8,800円／月4回 10,560円／月8回 16,896円（税込）',
+    trial: '体験レッスンあり（料金は公式サイトでご確認ください）',
     features: ['少人数制', 'ホットヨガ併設', '横浜駅徒歩5分', 'SPA利用可'],
     description: '少人数制マシンピラティスとホットヨガの複合スタジオです。横浜駅きた東口から徒歩5分、横浜ベイクォーターから徒歩2分です。ピラティスとホットヨガの組み合わせプランが特徴で、SPA施設利用込みです。マンツーマンのライフスタイルカウンセリング付きで、運動だけでなく生活全体をサポートしています。タオル・ウェアレンタル・水素水サービス込みで手ぶらで通えます。',
     access: '横浜駅きた東口 徒歩5分 / 横浜ベイクォーター 徒歩2分',
@@ -214,18 +214,13 @@ const studios = [
       description: '少人数制マシンピラティス月4回+SPA施設利用です。タオル・水素水サービス込みです。',
       price: '月4回 10,560円（税込）',
     },
-    options: [
-      'ピラティス&SPA 月6回（14,256円）',
-      'ピラティス&SPA 月8回（16,896円）',
-      'ピラティス&ホットヨガ+SPA（11,660円）',
-      'プレミアムプラン 各4回（16,610円）',
-    ],
+    options: ['デイ（10:00〜18:00）月4回 8,800円', 'ピラティス&SPA 月6回 14,256円／月8回 16,896円', 'ピラティス&ホットヨガ+SPA（11,660円）', 'プレミアムプラン 各4回（16,610円）'],
     userProfile: {
       ageRange: '20代〜40代が中心（全体の80%）',
       purpose: ['ボディメイク', 'リラックス', 'ダイエット', '美容'],
     },
     basicInfo: {
-      hours: '平日 10:00〜22:00 / 土 9:00〜21:00 / 祝日 10:00〜21:00',
+      hours: '平日 10:00〜22:00 / 土日 9:00〜21:00 / 祝日 10:00〜21:00',
       closed: '毎月15日',
       facilities: ['マシンピラティス設備', 'ホットヨガスタジオ', 'SPA施設', 'タオルサービス', 'ウェアレンタル', '水素水サービス'],
     },
@@ -235,7 +230,7 @@ const studios = [
     officialUrl: 'https://px.a8.net/svt/ejp?a8mat=45E3Q1+1E0H4Y+5G1I+5YJRM',
     image: '/images/studios/pilates-gym-1to1.webp',
     price: '1回 6,600円〜（40分）',
-    trial: '体験レッスン 無料（20分+カウンセリング）',
+    trial: '体験レッスン 0円（通常5,500円）',
     features: ['女性専用', '完全個室', 'ハイブリッド型', '入会金無料'],
     description: '女性専用・完全個室のパーソナルジムです。JR横浜駅北西口から徒歩5分です。マシンピラティスとウェイトトレーニングを組み合わせた「ハイブリッド型」で、効率的なボディメイクを実現しています。朝7時から夜23時まで営業で、忙しい方にも最適です。レンタルウェア・シューズが無料で入会金も無料のため、始めやすい料金設定です。ダイエットコースではLINEでの栄養指導も提供しています。',
     access: 'JR横浜駅 北西口 徒歩5分 / 西口 徒歩6分',
@@ -267,11 +262,11 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808',
     image: '/images/studios/dr-pilates.webp',
     price: '月4回(45分) 29,700円〜 / 月4回(60分) 39,600円〜',
-    trial: '体験トレーニング 無料（入会金も0円・公式の店舗ページ表示・2026年10月23日確認）',
+    trial: '体験トレーニング 無料（入会金も0円・公式の店舗ページ・2026年12月27日確認）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
-    description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。横浜エリアです（詳細は公式サイト参照）。',
-    access: '横浜エリア（詳細は公式サイト参照）',
-    address: '神奈川県（詳細は公式サイト参照）',
+    description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。横浜駅きた西口から徒歩3分で、営業時間は9:00〜22:00です。月8回は45分57,600円、60分76,800円です。',
+    access: '「横浜駅」きた西口 徒歩3分',
+    address: '神奈川県横浜市神奈川区鶴屋町2-12-10 千菊ビル1F',
   },
   {
     name: 'the SILK 横浜パーソナル店',
@@ -351,7 +346,7 @@ const faqs = [
   },
   {
     question: '横浜のピラティススタジオの料金相場は？',
-    answer: '横浜エリアのピラティススタジオの料金相場は、グループレッスン月4回で9,600円〜15,300円程度です。体験レッスンは無料〜1,000円の店が多く、ルルト横浜店（1号店）とルルト横浜2号店の土日祝は5,000円です。プライベートレッスンは1回6,600円〜が相場となっています。',
+    answer: 'グループ月4回は、lafimo 横浜東口店が10,560円（10〜18時のデイプランは8,800円）、zen place のマットが10,450円、CLUB PILATES が13,090円、ピラティスK が13,420円、the SILK が15,280円です。マンツーマンの月4回は、Dr.ピラティスの45分29,700円〜ルルトの38,400円、都度払いは 1to1 の40分6,600円〜です。体験は0円〜5,000円です（2026年12月27日 各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -398,7 +393,7 @@ export default function YokohamaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス横浜おすすめ12選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -419,6 +414,22 @@ export default function YokohamaPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">横浜のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスン月4回は、<strong>lafimo 横浜東口店のデイプラン（10〜18時）8,800円が最安</strong>です。夜や土日も使えるプランでは、zen place のマット10,450円、lafimo 10,560円、CLUB PILATES 13,090円、ピラティスK 13,420円、the SILK 15,280円の順です。</p><p>マンツーマンの月4回は、Dr.ピラティスの45分 29,700円、Dee Pilates 33,600円、the SILK 横浜パーソナル店 37,400円、ルルト 38,400円です。体験が0円の店は、ピラティスK・the SILK・CLUB PILATES・1to1・Dr.ピラティス・Pilates Mee・Dee Pilates の7店です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">lafimo 横浜東口店</td><td className="px-4 py-3">公式サイトで確認</td><td className="px-4 py-3">デイ 月4回 8,800円／月4回 10,560円／月6回 14,256円／月8回 16,896円（税込）</td><td className="px-4 py-3">少人数のマシン・ホットヨガ併設</td><td className="px-4 py-3">きた東口 徒歩5分／平日 10:00〜22:00・土日 9:00〜21:00・毎月15日休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 横浜</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">横浜駅西口 徒歩4分／平日 8:00〜21:00・土日祝 8:00〜17:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 横浜店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式に税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">きた西口 徒歩5分／平日 7:00〜21:00（水曜 8:00〜）・土日 7:00〜18:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 横浜店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">西口 徒歩2分／平日 〜22:00・土祝 9:30〜20:00・日 9:30〜18:30・第1月曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 横浜店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼の通い放題 19,280円／通い放題 22,280円。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">西口 徒歩3分／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 横浜店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">3名までのセミパーソナル・個別・女性専用</td><td className="px-4 py-3">横浜駅 徒歩5分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティス&amp;ジム 1to1 横浜店</td><td className="px-4 py-3">0円（通常5,500円）</td><td className="px-4 py-3">40分 6,600円／60分 9,900円／80分 13,200円（税込）</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">北西口 徒歩5分／7:00〜23:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Dr.ピラティス 横浜店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">45分 月4回 29,700円／月8回 57,600円、60分 月4回 39,600円／月8回 76,800円</td><td className="px-4 py-3">マンツーマン</td><td className="px-4 py-3">きた西口 徒歩3分／9:00〜22:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dee Pilates 横浜店</td><td className="px-4 py-3">0円（60分）</td><td className="px-4 py-3">月1回 9,900円／月2回 18,800円／月4回 33,600円／月8回 52,800円（税込）</td><td className="px-4 py-3">50分のマンツーマン・男女可</td><td className="px-4 py-3">横浜駅 徒歩4分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 横浜パーソナル店</td><td className="px-4 py-3">2,000円（50分）</td><td className="px-4 py-3">月2回 22,000円／月3回 29,700円／月4回 37,400円（税込）</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">横浜駅 徒歩3分／10:00〜19:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ルルト 横浜店・横浜2号店</td><td className="px-4 py-3">横浜店 5,000円／2号店 平日 1,000円・土日祝 5,000円</td><td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円</td><td className="px-4 py-3">理学療法士監修のマンツーマン</td><td className="px-4 py-3">2号店は東口 徒歩3分／9:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や初期費用は別にかかる店があります。出典：<a href="https://lafimo.jp/yokohama_higashiguchi/" target="_blank" rel="noopener noreferrer" className="underline">lafimo 横浜東口店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-yokohamanisi" target="_blank" rel="noopener noreferrer" className="underline">zen place 横浜</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/yokohama/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 横浜店</a>／<a href="https://pilates-k.jp/studio/kanagawa/yokohama" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 横浜店</a>／<a href="https://the-silk.co.jp/studios/kanagawa/yokohamapersonal/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 横浜パーソナル店</a>／<a href="https://azure-collaboration.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">1to1 料金</a>／<a href="https://drpilates.drtraining.jp/location/yokohama/" target="_blank" rel="noopener noreferrer" className="underline">Dr.ピラティス 横浜店</a></p>
+        </div></section>
         <TableOfContents areaName="横浜" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -484,11 +495,11 @@ export default function YokohamaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額10,000円台で通える格安スタジオです。体験レッスン無料のスタジオも多数あります。費用を抑えたい方におすすめです。
+                  月額8,800円〜13,000円台で通えるスタジオです。体験レッスン無料のスタジオも多数あります。費用を抑えたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• lafimo 横浜東口店（月4回 10,560円〜）</li>
+                  <li className="text-warm-700">• lafimo 横浜東口店（デイ月4回 8,800円・月4回 10,560円）</li>
                   <li className="text-warm-700">• CLUB PILATES（月4回 13,090円）</li>
                 </ul>
               </div>
@@ -556,7 +567,7 @@ export default function YokohamaPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• zen place pilates（10,450円〜）</li>
-                  <li>• lafimo 横浜東口（10,560円〜）</li>
+                  <li>• lafimo 横浜東口（デイ 8,800円／10,560円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -608,7 +619,7 @@ export default function YokohamaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  横浜エリアの料金相場は月4回で9,600円〜15,300円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  横浜の掲載店のグループ月4回は8,800円（lafimo のデイプラン）〜15,400円（zen place のマシン）です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -646,18 +657,18 @@ export default function YokohamaPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">グループレッスン（月4回）</h3>
-                  <p className="text-3xl font-bold text-warm-800 mb-2">10,450円〜15,300円</p>
-                  <p className="text-sm text-warm-600">zen place pilatesのマット月4回10,450円〜が最安です。lafimoは月4回10,560円〜でSPA付きです。CLUB PILATESは月4回 13,090円、ピラティスKは月4回13,420円〜です。the SILKは月4回15,280円〜＋施設利用料700円です。</p>
+                  <p className="text-3xl font-bold text-warm-800 mb-2">8,800円〜15,400円</p>
+                  <p className="text-sm text-warm-600">月4回の最安はlafimoのデイプラン（10:00〜18:00）8,800円です。時間を選ばない月4回では、zen placeのマット10,450円、lafimoのピラティス&amp;SPA 10,560円、CLUB PILATES 13,090円、ピラティスK 13,420円＋施設維持費825円、the SILK 15,280円＋施設利用料700円の順です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">パーソナルレッスン</h3>
                   <p className="text-3xl font-bold text-warm-800 mb-2">6,600円〜/回</p>
-                  <p className="text-sm text-warm-600">ピラティス&ジム 1to1は40分1回6,600円〜と横浜エリア最安クラスです。ルルト横浜店は完全パーソナルで理学療法士監修のプログラムです。体験は期間限定5,000円（45分）です（公式の店舗ページ・2026年12月5日確認）。</p>
+                  <p className="text-sm text-warm-600">ピラティス&ジム 1to1は40分1回6,600円からの都度払いです。ルルト横浜店は完全パーソナルで理学療法士監修のプログラムです。体験は期間限定5,000円（45分）です（公式の店舗ページ・2026年12月27日確認）。</p>
                 </div>
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
                 <h3 className="font-bold text-warm-900 mb-3">入会金・体験レッスン費用</h3>
-                <p className="text-sm text-warm-600">入会金は5,000円〜22,000円程度です。キャンペーン期間中は無料になる場合が少なくありません。体験レッスンは無料〜1,000円の店が多く、ルルト横浜2号店の土日祝と横浜店〈1号店〉は5,000円です（公式の店舗ページ・2026年12月5日確認）。ピラティスKは体験無料、zen placeは1,000円〜です。横浜は駅周辺にスタジオが密集しているため、体験のはしごもしやすいエリアです。</p>
+                <p className="text-sm text-warm-600">入会金は5,000円〜22,000円程度です。キャンペーン期間中は無料になる場合が少なくありません。体験レッスンは無料〜1,000円の店が多く、ルルト横浜2号店の土日祝と横浜店〈1号店〉は5,000円です（公式の店舗ページ・2026年12月27日確認）。ピラティスKは体験無料、zen placeは1,000円〜です。横浜は駅周辺にスタジオが密集しているため、体験のはしごもしやすいエリアです。</p>
               </div>
             </div>
           </div>
