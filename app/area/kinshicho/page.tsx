@@ -28,28 +28,23 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
     features: ['マット&マシン完備', '初心者歓迎', '錦糸町駅南口徒歩4分', 'エデュケーター養成'],
     description: '全国展開の大手ピラティススタジオです。JR総武線錦糸町駅南口から徒歩4分の好立地です。マットグループからマシングループまで豊富なレッスンメニューです。墨田区の商業エリアに位置し、JR総武線・半蔵門線が利用可能です。スカイツリーも近く、レッスン後の散策も楽しめます。経験豊富なエデュケーターが一人ひとりに合わせた丁寧な指導を提供します。',
-    access: 'JR総武線錦糸町駅南口徒歩4分',
+    access: 'JR総武線「錦糸町駅」南口 徒歩4分 / 半蔵門線「錦糸町駅」2番出口 徒歩4分',
     address: '東京都墨田区江東橋4丁目25-8 オカバ錦糸町ビル 601',
     popularPlan: {
       name: 'マシングループ月4回',
       description: 'マット・マシンどちらも受講可能な人気プランです。錦糸町駅から徒歩4分の通いやすい立地です。',
       price: 'マシングループ月4回 15,400円（税込）',
     },
-    options: [
-      'プライベートレッスン追加（1回 9,900円〜）',
-      'ウェアレンタル（月額 2,200円）',
-      'タオルレンタル（月額 1,100円）',
-      'エデュケーター養成コース（別途）',
-    ],
+    options: ['マットグループ 月6回 14,520円／通い放題 16,940円', 'マシングループ 月8回 25,300円', 'プライベート 月4回 38,280円（体験 9,900円〜）', '入会金 33,000円（キャンペーンあり）'],
     userProfile: {
       ageRange: '20代〜40代が中心（全体の80%）',
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 8:00〜21:00 / 土日祝 8:00〜18:00',
       closed: '不定休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi', 'ウォーターサーバー'],
     },
@@ -60,29 +55,24 @@ const studios = [
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
     trial: '無料体験レッスン',
-    features: ['女性専用', 'マシンピラティス', '錦糸町駅北口徒歩4分', 'オリナス内'],
-    description: '女性専用のマシンピラティススタジオです。錦糸町駅北口から徒歩4分、オリナスモール内に位置しています。音楽に合わせた楽しいグループレッスンが人気です。墨田区の大型商業施設内なので、買い物や食事と合わせて通えるのが魅力です。',
-    access: '錦糸町駅北口徒歩4分（オリナス内）',
-    address: '東京都墨田区太平4-1-3 オリナスモール 2F',
+    features: ['女性専用', 'マシンピラティス', '錦糸町駅北口徒歩5分', 'オリナス内'],
+    description: '女性専用のマシンピラティススタジオです。JR錦糸町駅北口から徒歩5分、半蔵門線の4番出口から徒歩3分で、オリナス錦糸町の4階にあります。音楽に合わせた楽しいグループレッスンが人気です。商業施設内なので、買い物や食事と合わせて通えます。',
+    access: 'JR総武線「錦糸町駅」北口 徒歩5分 / 半蔵門線「錦糸町駅」4番出口 徒歩3分',
+    address: '東京都墨田区太平4-1-2 オリナス錦糸町 4F',
     popularPlan: {
       name: 'マンスリー4メンバー',
       description: '月4回のマシングループレッスンです。女性専用のため安心して通えます。オリナス内にあり、通いやすい立地です。',
       price: '月4回 13,420円（税込）',
     },
-    options: [
-      '追加レッスンチケット（1回 3,850円）',
-      '通い放題プラン変更（月額 16,170円〜）',
-      'ウェア・タオルセット（月額 2,200円）',
-      'ドリンクサービス（月額 1,100円）',
-    ],
+    options: ['マンスリー8メンバー（月8回 16,170円）', 'マンスリープレミアムメンバー（毎日2レッスン 18,920円）', '施設維持費 月825円', '初期費用 13,530円（入会時・キャンペーンあり）'],
     userProfile: {
       ageRange: '20代〜40代が中心（全体の85%）',
       genderRatio: '女性100%（女性専用）',
       purpose: ['ボディメイク', '楽しく痩せたい', 'ストレス発散', '姿勢改善'],
     },
     basicInfo: {
-      hours: '平日 10:00〜22:00 / 土日祝 10:00〜20:00',
-      closed: '不定休',
+      hours: '月・水・金 10:00-15:00／17:30-22:00、火・木 9:30-16:00／17:30-22:00、土・祝 9:30-20:00、日 10:00-19:00',
+      closed: '毎月第1月曜日',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi', '女性専用'],
     },
   },
@@ -90,8 +80,8 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 錦糸町',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 税込8,580円 / 通い放題 税込12,980円（公式の店舗ページ・2026年11月23日確認）',
-    trial: '無料体験あり（公式の店舗ページ・2026年11月24日確認）',
+    price: '月4回 税込8,580円 / 通い放題 税込12,980円（公式の店舗ページ・2026年12月27日確認）',
+    trial: '無料体験あり（公式の店舗ページ・2026年12月27日確認）',
     features: ['予約不要', '30分サーキット', '通い放題あり', '錦糸町駅近'],
     description: '予約不要で30分のサーキット形式ピラティスです。錦糸町駅から好アクセスです。忙しい方でも気軽に通える手軽さが人気です。月4回プランから通い放題まで選べる料金体系で、自分のペースに合わせて続けられます。',
     access: '東京メトロ半蔵門線・JR「錦糸町駅」徒歩1分',
@@ -101,18 +91,13 @@ const studios = [
       description: '予約不要・30分のサーキット形式です。何度でも通えるお得なプランです。',
       price: '通い放題 12,980円（税込）',
     },
-    options: [
-      'マンスリー4（税込8,580円）',
-      'マンスリー8（税込10,780円）',
-      'ウェアレンタル（月額 1,650円）',
-      'タオルレンタル（月額 880円）',
-    ],
+    options: ['マンスリー4（税込8,580円）', 'マンスリー8（税込10,780円）', '入会時の施設利用料 2,200円', '運営管理費 月480円（4か月目から）'],
     userProfile: {
       ageRange: '20代〜50代と幅広い',
       purpose: ['時短トレーニング', '体力維持', 'ダイエット', '運動習慣づくり'],
     },
     basicInfo: {
-      hours: '平日 9:30〜21:00 / 土祝 9:30〜19:30（平日13:00〜14:00はマシンのメンテナンスと消毒のため利用不可・公式の店舗ページ 2026年11月24日確認）',
+      hours: '平日 9:30〜21:00 / 土祝 9:30〜19:30（平日13:00〜14:00はマシンのメンテナンスと消毒のため利用不可・公式の店舗ページ 2026年12月27日確認）',
       closed: '日曜日',
       facilities: ['ロッカー', '更衣室', 'Wi-Fi'],
     },
@@ -122,7 +107,7 @@ const studios = [
     officialUrl: 'https://px.a8.net/svt/ejp?a8mat=45E3Q1+1E0H4Y+5G1I+5YJRM',
     image: '/images/studios/pilates-gym-1to1.webp',
     price: '都度払い 40分 6,600円〜（税込）',
-    trial: '体験レッスン 無料（カウンセリング＋20分・通常5,500円・2026年11月1日 公式で確認）',
+    trial: '体験レッスン 無料（通常5,500円・2026年12月27日 公式で確認）',
     features: ['女性専用', '完全個室', 'パーソナル', '錦糸町駅近'],
     description: '女性専用の完全個室パーソナルピラティスです。錦糸町駅から好アクセスです。一人ひとりの目的や体の状態に合わせたオーダーメイドレッスンで、効率よく理想の体を目指せます。プライベート空間で集中してトレーニングできるのが魅力です。',
     access: 'JR総武線・半蔵門線 錦糸町駅 北口 徒歩6分',
@@ -183,29 +168,25 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp',
     price: '月1回 12,000円〜',
-    trial: '体験レッスンあり',
-    features: ['女性専用', 'パーソナル', '骨膜セラピー', '錦糸町駅近'],
-    description: '女性専用パーソナルピラティスです。骨膜セラピーを併用した独自のアプローチが特徴です。錦糸町エリアでは珍しい施術とトレーニングの融合スタイルで、体の根本的な改善を目指します。墨田区で本格的なボディケアをお探しの方におすすめです。',
-    access: '錦糸町駅から徒歩6分',
-    address: '東京都墨田区太平3丁目',
+    trial: '体験 3,000円',
+    features: ['女性専用', 'パーソナル', '整体×マシンピラティス', '錦糸町駅北口 徒歩5分'],
+    description: '女性専用のプライベートピラティススタジオです。整体とマシンピラティスを組み合わせたレッスンが特徴です。JR錦糸町駅の北口から徒歩5分です。',
+    access: 'JR「錦糸町駅」北口 徒歩5分',
+    address: '東京都墨田区錦糸2-13-2 TYビル3F',
     popularPlan: {
       name: 'パーソナル月2回',
-      description: '骨膜セラピー併用のパーソナルレッスンです。女性専用のため安心して通えます。',
+      description: '整体を組み合わせたパーソナルレッスンです。女性専用のため安心して通えます。',
       price: '月2回 22,000円（税込）〜',
     },
-    options: [
-      '骨膜セラピー単体（1回 8,800円）',
-      '月4回プラン（40,000円）',
-      'ペアレッスン（1回 16,000円）',
-    ],
+    options: ['月1回 12,000円', '月4回 40,000円', '体験 3,000円'],
     userProfile: {
       ageRange: '30代〜60代が中心',
       genderRatio: '女性100%（女性専用）',
       purpose: ['体の不調改善', '骨膜セラピー', '姿勢改善', 'リラクゼーション'],
     },
     basicInfo: {
-      hours: '平日 10:00〜20:00 / 土日祝 10:00〜18:00',
-      closed: '月曜',
+      hours: '9:00〜21:00（最終受付20:00）',
+      closed: '年末年始',
       facilities: ['完全個室', 'ロッカー', 'パウダールーム', '女性専用'],
     },
   },
@@ -213,28 +194,24 @@ const studios = [
     name: 'STUDIO IVY 錦糸町',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月2回 15,000円〜（1回あたり6,250円）',
-    trial: '体験レッスンあり',
-    features: ['完全個室', 'パーソナル', '割安', '錦糸町駅近'],
-    description: '完全個室のパーソナルピラティススタジオです。錦糸町駅から好アクセスです。1回あたり6,250円からとパーソナルとしてはリーズナブルな料金設定です。プライベート空間で周りを気にせず集中してトレーニングできます。',
-    access: '錦糸町駅から徒歩4分',
-    address: '東京都墨田区江東橋4丁目',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円',
+    trial: '初回体験 4,500円（通常8,800円）',
+    features: ['完全個室', 'パーソナル', '男性も利用可', '錦糸町駅 徒歩7分'],
+    description: '完全個室のパーソナルピラティススタジオです。錦糸町駅から徒歩7分で、男性も利用できます。月2回15,000円からで、1回あたり6,250円になるのは月12回（75,000円）です。',
+    access: '「錦糸町駅」徒歩7分',
+    address: '東京都墨田区太平4-13-5 ロイヤルハイツ錦糸町301',
     popularPlan: {
       name: '月4回プラン',
-      description: '完全個室パーソナルです。1回あたり6,250円の割安プランです。',
-      price: '月4回 25,000円（税込）',
+      description: '完全個室のマンツーマンです。1回あたり7,000円です。',
+      price: '月4回 28,000円',
     },
-    options: [
-      '月2回プラン（15,000円）',
-      '月8回プラン（44,000円）',
-      'ストレッチオプション（+1,100円）',
-    ],
+    options: ['月2回 15,000円', '月8回 52,000円／月12回 75,000円', '入会金 20,000円・事務手数料 3,300円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', '体幹強化'],
     },
     basicInfo: {
-      hours: '平日 8:00〜22:00 / 土日祝 8:00〜20:00',
+      hours: '8:00〜21:00',
       closed: '不定休',
       facilities: ['完全個室', 'ロッカー', '更衣室', 'Wi-Fi'],
     },
@@ -244,27 +221,23 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
     price: '月4回 22,000円 / 通い放題 55,000円',
-    trial: '体験レッスンあり',
-    features: ['マンツーマン', '30分集中', '通い放題あり', '錦糸町駅近'],
+    trial: '体験 3,300円（カウンセリング＋体験トレーニング）',
+    features: ['マンツーマン', '30分集中', '通い放題あり', '錦糸町駅 徒歩10分'],
     description: 'マンツーマン30分の集中型パーソナルピラティスです。錦糸町駅から好アクセスです。短時間で効率的にトレーニングしたい方に最適です。通い放題プランもあり、本格的に体を変えたい方にもおすすめです。墨田区エリアで高品質なパーソナル指導を受けられます。',
-    access: '錦糸町駅から徒歩3分',
-    address: '東京都墨田区江東橋3丁目',
+    access: '「錦糸町駅」徒歩10分',
+    address: '東京都墨田区横川3丁目5-3 エアリアル錦糸町101',
     popularPlan: {
       name: 'マンツーマン月4回',
       description: '30分集中のマンツーマンレッスンです。短時間で効率的にトレーニングです。',
       price: '月4回 22,000円（税込）',
     },
-    options: [
-      '月8回プラン（40,000円）',
-      '通い放題プラン（55,000円）',
-      'ストレッチ追加（+550円）',
-    ],
+    options: ['月8回プラン（40,000円）', '通い放題プラン（55,000円）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['短時間で効率的に', 'ボディメイク', '体幹強化', 'ダイエット'],
     },
     basicInfo: {
-      hours: '平日 10:00〜22:00 / 土日祝 10:00〜20:00',
+      hours: '10:00〜22:00',
       closed: '不定休',
       facilities: ['ロッカー', '更衣室', 'ウォーターサーバー', 'Wi-Fi'],
     },
@@ -419,30 +392,25 @@ const studios = [
   {
     name: 'CALDO 錦糸町',
     image: '/images/studios/caldo.webp',
-    price: '月4回 8,250円〜',
+    price: 'マンスリー4（月4回・ホットヨガ）9,790円／マシンピラティス付き 15,950円〜（税込）',
     trial: '体験レッスンあり',
-    features: ['ホットヨガ&ピラティス', 'リーズナブル', '錦糸町駅近', '大型施設'],
-    description: 'ホットヨガとピラティスが楽しめる大型スタジオです。錦糸町駅から好アクセスです。月4回8,250円からとリーズナブルな料金設定が魅力です。温かい環境でのトレーニングで、デトックス効果も期待できます。墨田区エリアで手軽にピラティスを始めたい方におすすめです。',
-    access: '錦糸町駅から徒歩3分',
-    address: '東京都墨田区江東橋3丁目',
+    features: ['ホットヨガ＋マシンピラティス', '錦糸町駅南口 徒歩1分', 'レンタル付きプラン'],
+    description: 'ホットヨガとマシンピラティスを受けられるスタジオです。錦糸町駅南口から徒歩1分です。月4回9,790円のプランはホットヨガだけで、マシンピラティスを1日1本受けられるのはプレミアム（15,950円）とプラチナ（19,800円）です。',
+    access: 'JR総武線「錦糸町駅」南口 徒歩1分 / 半蔵門線「錦糸町駅」1番出口 徒歩1分',
+    address: '東京都墨田区江東橋3-13-1 KS15ビル7F',
     popularPlan: {
-      name: '月4回プラン',
-      description: 'ホットヨガ＆ピラティスの両方を楽しめるお得なプランです。',
-      price: '月4回 8,250円（税込）〜',
+      name: 'プレミアム',
+      description: 'ホットヨガとマシンピラティスを1日1本ずつ受けられるプランです。タオルセット・ウェア上下・水素水が付きます。',
+      price: '月会費 15,950円',
     },
-    options: [
-      '通い放題プラン（13,750円）',
-      'タオルセット（月額 1,650円）',
-      '水素水オプション（月額 1,080円）',
-      '契約ロッカー（月額 1,650円）',
-    ],
+    options: ['デイタイム（平日18:00まで・ホットヨガ）11,000円', 'フルタイム（ホットヨガ）12,980円', 'プラチナ（全店利用・マシンピラティス付き）19,800円', '営業管理費 月980円（利用開始の翌月から）'],
     userProfile: {
       ageRange: '20代〜50代と幅広い',
       purpose: ['ホットヨガも楽しみたい', 'デトックス', 'ダイエット', 'リフレッシュ'],
     },
     basicInfo: {
-      hours: '平日 10:00〜22:30 / 土日祝 10:00〜20:00',
-      closed: '不定休',
+      hours: '平日 10:00〜22:30 / 土日祝 8:30〜19:30',
+      closed: '毎週金曜日',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'ホットスタジオ', 'Wi-Fi'],
     },
   },
@@ -488,7 +456,7 @@ const faqs = [
   },
   {
     question: '錦糸町のピラティススタジオの料金相場は？',
-    answer: '錦糸町エリアのピラティススタジオの料金相場は、グループレッスンで月4回8,000円〜15,000円程度です。パーソナルレッスンは1回6,000円〜11,000円が相場です。セルフマシン型なら月6回8,980円から利用できるスタジオもあります。',
+    answer: 'グループの月4回は、URBAN CLASSIC PILATES が8,580円、zen place のマットが10,450円、ピラティスK が13,420円、zen place のマシンが15,400円です。マンツーマンの月4回は、ELEMENT（30分）22,000円、STUDIO IVY 28,000円、La pilates 40,000円で、1to1 は40分6,600円の都度払いです（2026年12月27日 各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -535,7 +503,7 @@ export default function KinshichoPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス錦糸町おすすめ15選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -558,6 +526,19 @@ export default function KinshichoPage() {
         <AreaConclusion studios={studios} areaName="錦糸町" />
 
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">錦糸町のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>公式ページで確認できた8店のうち、グループの月4回は <strong>URBAN CLASSIC PILATES 錦糸町の8,580円が最安</strong>です。zen place のマットが10,450円、ピラティスK が13,420円です（税込）。</p><p>体験が無料なのは、URBAN CLASSIC・ピラティスK・1to1 の3店です。マンツーマンは、1to1 の40分 6,600円（都度払い）、ELEMENT の30分 月4回 22,000円、STUDIO IVY の月2回 15,000円から選べます。</p></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 錦糸町</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）。4か月目から運営管理費 月480円</td><td className="px-4 py-3">30分のマシン・予約不要・男女可</td><td className="px-4 py-3">錦糸町駅 徒歩1分／平日 9:30〜21:00・土祝 9:30〜19:30・日曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CALDO 錦糸町</td><td className="px-4 py-3">公式サイトで確認</td><td className="px-4 py-3">ホットヨガ 月4回 9,790円、マシンピラティス付き 15,950円／19,800円。別に営業管理費 月980円</td><td className="px-4 py-3">ホットヨガ＋マシン</td><td className="px-4 py-3">南口 徒歩1分／平日 10:00〜22:30・土日祝 8:30〜19:30・金曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 錦糸町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">南口 徒歩4分／平日 8:00〜21:00・土日祝 8:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK オリナス錦糸町店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">JR北口 徒歩5分・半蔵門線4番出口 徒歩3分／平日 〜22:00・土祝 9:30〜20:00・日 10:00〜19:00・第1月曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティス&amp;ジム 1to1 錦糸町</td><td className="px-4 py-3">0円（通常5,500円）</td><td className="px-4 py-3">40分 6,600円／60分 9,900円／80分 13,200円（税込・都度払い）</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">北口 徒歩6分／7:00〜23:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ELEMENT 錦糸町</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込）</td><td className="px-4 py-3">30分のマンツーマン</td><td className="px-4 py-3">徒歩10分／10:00〜22:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 錦糸町</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円</td><td className="px-4 py-3">完全個室のマンツーマン・男女可</td><td className="px-4 py-3">徒歩7分／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">La pilates 錦糸町</td><td className="px-4 py-3">3,000円</td><td className="px-4 py-3">月1回 12,000円／月2回 22,000円／月4回 40,000円（税込）</td><td className="px-4 py-3">整体＋マシンのマンツーマン・女性専用</td><td className="px-4 py-3">北口 徒歩5分／9:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">表は、この日に公式ページで料金を確認できた店だけです。ほかの掲載店の料金は、各店の公式サイトでご確認ください。出典：<a href="https://urbanclassic.jp/pilates-studio/kinshicho/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC PILATES 錦糸町</a>／<a href="https://www.hotyoga-caldo.com/kinshicho/" target="_blank" rel="noopener noreferrer" className="underline">CALDO 錦糸町</a>／<a href="https://www.zenplace.co.jp/studios/pilates-kinshicho" target="_blank" rel="noopener noreferrer" className="underline">zen place 錦糸町</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://pilates-k.jp/studio/tokyo/olinas-kinshicho" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK オリナス錦糸町店</a>／<a href="https://azure-collaboration.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">1to1 料金</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/kinshicho/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 錦糸町</a>／<a href="https://www.pilates-ivy.jp/studio/kinshicho" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 錦糸町</a>／<a href="https://la-pilates.jp/studio/kinshicho/" target="_blank" rel="noopener noreferrer" className="underline">La pilates 錦糸町</a></p>
+        </div></section>
         <TableOfContents areaName="錦糸町" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -632,11 +613,11 @@ export default function KinshichoPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">6,600円〜19,800円</td>
+                    <td className="px-4 py-3">8,580円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 6,250円〜55,000円</td>
+                    <td className="px-4 py-3">1回 5,500円（30分）〜12,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -736,7 +717,7 @@ export default function KinshichoPage() {
                   月額10,000円以下で通える格安スタジオです。セルフマシンや30分完結型など、費用を抑えたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• CALDO 錦糸町（月4回 8,250円〜）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC PILATES 錦糸町（月4回 8,580円）</li>
                   <li className="text-warm-700">• OLUTANA ピラティス 菊川（月4回 8,800円〜）</li>
                   <li className="text-warm-700">• SEPILA 錦糸町（月6回 8,980円）</li>
                 </ul>
@@ -758,8 +739,8 @@ export default function KinshichoPage() {
                   錦糸町駅から徒歩5分以内です。JR総武線・半蔵門線を利用でき、仕事帰りや休日にも通いやすい環境です。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• ELEMENT 錦糸町（駅徒歩3分）</li>
-                  <li className="text-warm-700">• CALDO 錦糸町（駅徒歩3分）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC PILATES 錦糸町（駅徒歩1分）</li>
+                  <li className="text-warm-700">• CALDO 錦糸町（駅徒歩1分）</li>
                   <li className="text-warm-700">• zen place pilates 錦糸町（駅徒歩4分）</li>
                 </ul>
               </div>
@@ -804,7 +785,7 @@ export default function KinshichoPage() {
                   グループレッスン・セルフマシン中心です。手軽に始めたい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• CALDO 錦糸町（8,250円〜）</li>
+                  <li>• URBAN CLASSIC PILATES（月4回 8,580円）</li>
                   <li>• OLUTANA 菊川（8,800円〜）</li>
                   <li>• SEPILA 錦糸町（8,980円）</li>
                 </ul>
@@ -859,7 +840,7 @@ export default function KinshichoPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  錦糸町エリアの料金相場はグループで月4回8,000円〜15,000円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  錦糸町エリアの料金相場はグループの月4回で8,580円〜15,400円です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -868,7 +849,7 @@ export default function KinshichoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。多くのスタジオが無料〜1,000円程度で体験レッスンを提供しているので、体験レッスンをご利用ください。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。ピラティスK・URBAN CLASSIC PILATES・1to1は体験が無料、zen placeのマットは1,000円なので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -938,7 +919,7 @@ export default function KinshichoPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜1,000円です。<br />
+              体験は、ピラティスK・URBAN CLASSIC PILATES・1to1が無料です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
