@@ -13,30 +13,34 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/higashi-hiroshima/' },
   title: 'ピラティス東広島おすすめスタジオ｜料金プランの比較',
-  description: '東広島（広島県）のおすすめピラティススタジオを比較しています。JR西条駅周辺の料金相場、マシン・パーソナル・女性専用の特徴、体験レッスン情報をまとめて掲載しています。',
+  description: '東広島市のピラティススタジオ3店（A8Pilates・SteadyGo・Mana Pilates Studio）を比較しています。1回1,500円〜8,800円の料金、体験1,000円〜4,800円、所在地と営業時間を2026年12月27日に各公式サイトで確認して掲載しています。',
   keywords: 'ピラティス,東広島,広島県,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '東広島でピラティス、いくらから始められる？',
-    answer: '東広島エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '掲載している3店では、Mana Pilates Studioのグループレッスンが1回3,000円、4回券10,000円です。SteadyGoは、八本松と豊栄の地域センターで1回1,500円からのグループ教室を開いています。1対1のレッスンは、A8Pilatesが1回7,000円、Mana Pilates Studioが1回8,000円、SteadyGoが1回8,800円です（2026年12月27日 各公式サイトで確認。いずれも公式の料金表に税込・税抜の記載はありません）。',
   },
   {
     question: '東広島の駅近でおすすめのスタジオは？',
-    answer: '東広島エリアではJR西条駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: 'JR西条駅からの所要時間は、公式サイトの案内でMana Pilates Studioが徒歩3分、A8Pilatesが徒歩4分です。SteadyGoは西条町寺家にあり、JR寺家駅から徒歩30分・タクシーで5分のため、車での来店に向いています。',
   },
   {
     question: '東広島でマシンピラティスができるスタジオは？',
-    answer: 'はい、東広島にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: '掲載している3店のいずれでも受けられます。A8Pilatesはリフォーマーとキャデラックなど、SteadyGoはリフォーマー・チェア・キャデラック、Mana Pilates Studioはパーソナルレッスンでリフォーマー・タワー・チェアを使います。',
   },
   {
-    question: '東広島に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    question: '東広島のスタジオの体験レッスンはいくら？',
+    answer: 'Mana Pilates Studioはグループ1,500円・パーソナル4,800円、A8Pilatesは4,000円（50分）、SteadyGoはパーソナル4,000円（税込・60分）・グループ2,000円（4名以上は1,000円）です。A8Pilatesの初回体験は、当面の間は平日のみの受付です（2026年12月27日 各公式サイトで確認）。',
   },
   {
-    question: '東広島近隣のエリアは？',
-    answer: '東広島周辺の都道府県内には他にもピラティススタジオがあります。本ページ下部の「関連エリア」セクションから近隣エリアの情報もご覧いただけます。複数エリアを比較して、ご自身に合うスタジオをお探しください。',
+    question: '男性も通える東広島のスタジオは？',
+    answer: 'SteadyGoとMana Pilates Studioは、男女とも利用できると公式サイトで案内しています。A8Pilatesは、2026年12月27日に確認した料金・店舗案内のページに性別の条件の記載がないため、予約時にご確認ください。',
+  },
+  {
+    question: '車で通える東広島のスタジオは？',
+    answer: 'SteadyGoはスタジオ前に4台分、Mana Pilates Studioは向かいに1台分、A8Pilatesは店舗から徒歩3分の場所に1台分の駐車場があります（2026年12月27日 各公式サイトで確認）。',
   },
 ]
 
@@ -59,13 +63,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス東広島おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              広島県中央部、広島大学のある学術都市、酒蔵通りで有名です。主要駅はJR西条駅です。本ページでは東広島エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
+              東広島市は広島県の中央部にあり、広島大学や西条の酒蔵通りで知られています。本ページでは、市内のピラティススタジオ3店について、2026年12月27日に各公式サイトで確認した料金・体験・所在地・営業時間をまとめました。
             </p>
           </div>
         </section>
@@ -125,46 +129,46 @@ export default function Page() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              東広島のピラティス料金相場【業界一般の目安】
+              東広島のピラティス料金相場【掲載3店の公式料金】
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                東広島エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
+                掲載している3店の公式料金を、レッスンの形式別にまとめました（2026年12月27日確認）。3店とも都度払いまたは回数券で受けられます。<strong>最新の料金は各スタジオの公式サイトでご確認ください。</strong>
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
                     <tr className="bg-warm-800 text-white">
                       <th className="px-4 py-3 text-left">種別</th>
-                      <th className="px-4 py-3 text-left">料金相場の目安</th>
+                      <th className="px-4 py-3 text-left">公式料金</th>
                       <th className="px-4 py-3 text-left">特徴</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">グループレッスン（1回）</td>
+                      <td className="px-4 py-3">1,500円〜3,500円</td>
+                      <td className="px-4 py-3 text-warm-600">Mana Pilates Studio 3,000円（4回券は1回あたり2,500円）／SteadyGo 地域センターの教室1,500円〜、グループピラティス2〜5名で1名2,000〜3,500円</td>
                     </tr>
                     <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
+                      <td className="px-4 py-3 font-medium">パーソナルレッスン（1回）</td>
+                      <td className="px-4 py-3">7,000円〜8,800円</td>
+                      <td className="px-4 py-3 text-warm-600">A8Pilates 7,000円（50分）／Mana Pilates Studio 8,000円（60分）／SteadyGo 8,800円（60分）</td>
                     </tr>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">ペア・セミプライベート（1回・1名あたり）</td>
+                      <td className="px-4 py-3">3,500円〜4,000円</td>
+                      <td className="px-4 py-3 text-warm-600">Mana Pilates Studio 3,500円（2〜5名）／A8Pilates 4,000円（2名）</td>
                     </tr>
-                    <tr className="border-b border-warm-200">
+                    <tr className="border-b border-warm-200 bg-warm-50">
                       <td className="px-4 py-3 font-medium">体験レッスン</td>
-                      <td className="px-4 py-3">無料〜3,300円</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
+                      <td className="px-4 py-3">1,000円〜4,800円</td>
+                      <td className="px-4 py-3 text-warm-600">Mana Pilates Studio グループ1,500円・パーソナル4,800円／A8Pilates 4,000円／SteadyGo パーソナル4,000円・グループ2,000円（4名以上は1,000円）</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
+              <p className="text-warm-500 text-xs mt-4">※ 上記は掲載3店の公式料金です。SteadyGoの初回体験（税込）を除き、公式サイトに税込・税抜の記載はありません。</p>
             </div>
           </div>
         </section>
@@ -181,14 +185,14 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span>
                   <h3 className="text-lg font-bold text-warm-900">目的を明確にする</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。東広島エリアにもマシン専門・女性専用・パーソナル特化など特徴の異なるスタジオがあるので、目的を整理してから選ぶのがおすすめです。</p>
+                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。掲載している3店では、1対1を中心とするA8PilatesとSteadyGo、少人数のグループも選べるMana Pilates Studioに分かれます。目的を整理してから選ぶのがおすすめです。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">東広島ではJR西条駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">掲載している3店のうち2店はJR西条駅から徒歩圏内、SteadyGoは西条町寺家にあります。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -202,7 +206,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span>
                   <h3 className="text-lg font-bold text-warm-900">料金プランの内訳を確認</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。東広島でも入会金無料キャンペーンを実施するスタジオがあるので、タイミングを見計らうのも有効です。</p>
+                <p className="text-warm-600 leading-relaxed">1回あたりの料金だけでなく、回数券の有効期限やキャンセル料も含めて比較することをおすすめします。たとえば、Mana Pilates Studioの4回券は2か月、SteadyGoの3回券Aは2か月が有効期限です。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -226,19 +230,19 @@ export default function Page() {
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">主要駅</h3>
                   <p className="text-warm-700">JR西条駅</p>
-                  <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
+                  <p className="text-warm-500 text-xs mt-2">掲載3店のうち2店が、この駅から徒歩圏内です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">エリアの特徴</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">広島県中央部、広島大学のある学術都市、酒蔵通りで有名です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">広島県の中央部にあり、広島大学や西条の酒蔵通りで知られています。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">JR西条駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">JR西条駅からMana Pilates Studioまで徒歩3分、A8Pilatesまで徒歩4分です。SteadyGoはJR寺家駅から徒歩30分、タクシーで5分です。詳しい道順は各スタジオの公式サイトでご確認ください。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">駐車場は、SteadyGoがスタジオ前に4台分、Mana Pilates Studioが向かいに1台分、A8Pilatesが店舗から徒歩3分の場所に1台分あります。A8Pilatesは、大型車の場合は予約時の連絡を案内しています。</p>
                 </div>
               </div>
             </div>
@@ -276,7 +280,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              今回は東広島（広島県）のおすすめピラティススタジオをご紹介しました。東広島エリアにはマシンピラティス専門・パーソナル・女性専用など、特徴の異なる選択肢があります。
+              東広島市のピラティススタジオ3店をご紹介しました。1対1で受けたい方はA8PilatesとSteadyGo、少人数のグループから始めたい方はMana Pilates Studioが候補になります。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               料金や設備はスタジオによって異なります。気になるスタジオがあれば、まずは公式サイトで最新情報を確認し、体験レッスンへの参加をご検討ください。
