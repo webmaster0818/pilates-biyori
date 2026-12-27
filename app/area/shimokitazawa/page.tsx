@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/shimokitazawa/' },
-  title: '下北沢のピラティス11社を比較｜無料体験1社・月額最安4,800円〜',
+  title: '下北沢のピラティス11社を比較｜無料体験3社・月額最安5,280円〜',
   description: '下北沢エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,下北沢,東京,世田谷区,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -301,7 +301,7 @@ export default function ShimokitazawaPage() {
 
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">下北沢のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>下北沢で月額が最も安いのは <strong>NATURAglam 下北沢の月4回 5,280円（税込）</strong>で、マットのグループです。マシンのグループはピラティスミラーの月6回 12,100円、zen place の月4回 15,400円です。</p><p>体験が0円なのは、ピラティスミラー・Pilates Studio Muni・Dr.ピラティスの3店です。マンツーマンの月4回は、STUDIO IVY 28,000円、Dr.ピラティス 45分 29,700円、T-ÉLAN 33,000円（キャンペーン価格・通常38,000円）、Muni 33,200円です。</p></div>
-          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">NATURAglam 下北沢</td><td className="px-4 py-3">1,000円</td><td className="px-4 py-3">月4回 5,280円／月8回 8,580円（税込）</td><td className="px-4 py-3">ヨガ・マットのグループ・女性専用</td><td className="px-4 py-3">東口 徒歩1分</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 下北沢</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月6回 12,100円（追加 1回 1,100円）、プライベート 30分 4,400円／50分 6,600円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">東口 徒歩1分／金曜休</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 下北沢</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">西口改札北側 徒歩1分／7:00〜20:55</td></tr>

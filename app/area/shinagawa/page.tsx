@@ -24,8 +24,8 @@ const studios = [
     name: 'Rintosull 品川店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '月4回 8,800円〜',
-    trial: '体験レッスン 無料',
+    price: '月4回 8,800円',
+    trial: '無料体験会 0円',
     features: ['女性専用', '2026年2月OPEN', '品川駅徒歩2分', 'マシンピラティス'],
     description: '2026年2月にオープンしたばかりの女性専用マシンピラティススタジオです。品川駅港南口から徒歩2分の好アクセスです。月4回8,800円からという品川エリアでは圧倒的な費用対効果です。初心者が87%以上で安心して始められます。',
     access: 'JR・京急「品川駅」港南口 徒歩2分',
@@ -35,19 +35,15 @@ const studios = [
       description: '月4回のマシンピラティスグループレッスンです。女性専用で初心者も安心です。',
       price: '月4回 8,800円（税込）',
     },
-    options: [
-      'マシンピラティス月4回（8,800円）',
-      '2店舗通い放題（13,800円）',
-      '体験レッスン無料',
-    ],
+    options: ['ライト・フルタイム（2店舗通い放題 13,800円）', 'プレミアム フリー・フルタイム（全店通い放題 16,800円）', '運営管理費 月680円', '入会時の施設使用料 2,500円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       genderRatio: '女性100%（女性専用）',
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', '運動習慣づくり'],
     },
     basicInfo: {
-      hours: 'お問い合わせください',
-      closed: '毎週日曜日',
+      hours: '月〜金 8:40〜22:20 / 土・祝 7:00〜19:30',
+      closed: '毎週日曜・第4木曜',
       facilities: ['ロッカー', 'マシン完備', '女性専用'],
     },
   },
@@ -56,10 +52,10 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: '体験レッスン 1,000円〜',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
     features: ['マット&マシン', '五反田駅徒歩5分', '男性利用可', '朝7:30から'],
     description: '全国100店舗以上展開の大手ピラティススタジオです。五反田駅東口から徒歩圏内、品川からも山手線で1駅です。マットグループ、マシングループ、プライベートレッスンに対応しています。朝7:30から夜20:55まで営業しています。',
-    access: 'JR山手線「五反田駅」東口 徒歩圏内 / 品川駅から山手線で1駅',
+    access: 'JR山手線・東急池上線「五反田駅」東口 徒歩5分 / 品川駅から山手線で2駅',
     address: '東京都品川区東五反田1-22-6 五反田さくらビル4F',
     popularPlan: {
       name: 'マットグループ（月4回）',
@@ -87,7 +83,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: '体験レッスン 1,000円〜',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
     features: ['マット&マシン', '大井町駅徒歩3分', '男性利用可', '初心者歓迎'],
     description: 'zen placeの大井町スタジオです。大井町駅C出口から徒歩3分です。JR京浜東北線、東急大井町線、りんかい線の3路線が利用可能です。マットグループからプライベートまで幅広く対応しています。',
     access: 'JR京浜東北線・東急大井町線・りんかい線「大井町駅」C出口 徒歩3分',
@@ -108,7 +104,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 7:00〜21:10 / 土日祝 7:00〜16:00',
       closed: '月末不定休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi'],
     },
@@ -118,29 +114,29 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 9,625円〜',
-    trial: '体験レッスン 1,000円〜',
-    features: ['マット&マシン', '五反田駅徒歩5分', '男性利用可', '初心者歓迎'],
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    features: ['マット&マシン', '五反田駅徒歩4分', '男性利用可', '初心者歓迎'],
     description: 'zen placeの五反田エリア2店舗目です（西口側）。五反田駅西口・都営浅草線A5出口から徒歩5分です。東口店と合わせて品川区内に複数店舗展開しています。',
-    access: 'JR山手線「五反田駅」西口 / 都営浅草線「五反田駅」A5出口 徒歩5分',
+    access: 'JR山手線・東急池上線「五反田駅」西口 徒歩4分',
     address: '東京都品川区西五反田1-25-1 KANOビル5F',
   },
   {
     name: 'the SILK 田町店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808',
     image: '/images/studios/the-silk.webp',
-    price: 'ライト3 13,280円〜（別途施設利用料 月700円・税込）',
+    price: '月3回 13,280円／月4回 15,280円（別途施設利用料 月700円・税込）',
     trial: '体験レッスン 無料',
-    features: ['女性専用', 'マシンピラティス専門', '田町駅徒歩6分', '品川から1駅'],
+    features: ['女性専用', 'マシンピラティス専門', '田町駅徒歩4分', 'グループ専門'],
     description: '女性専用マシンピラティス専門スタジオです。田町駅芝浦口から徒歩6分、品川からJR京浜東北線で1駅です。無料体験レッスンを実施中です。音楽に合わせた独自プログラムで楽しくトレーニングです。',
-    access: 'JR「田町駅」芝浦口 徒歩6分 / 品川からJR京浜東北線で1駅',
+    access: 'JR「田町駅」徒歩4分 / 都営「三田駅」徒歩8分',
     address: '東京都港区芝浦3丁目13−12 PhilPark 田町 Shibaura5F',
   },
   {
     name: 'STUDIO IVY 三田店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '1回 6,500円〜',
-    trial: '体験レッスン 500円〜',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円',
+    trial: '初回体験 4,500円（通常8,800円）',
     features: ['パーソナル専門', 'マシンピラティス', '赤羽橋駅徒歩5分', '品川近隣'],
     description: '全国展開のパーソナルマシンピラティス専門スタジオです。赤羽橋駅から徒歩5分です。品川からも都営浅草線でアクセス可能です。初回体験500円からとリーズナブルです。',
     access: '都営大江戸線「赤羽橋駅」徒歩5分',
@@ -159,7 +155,7 @@ const faqs = [
   },
   {
     question: '品川エリアの料金相場は？',
-    answer: 'グループレッスン月4回で8,800円〜15,400円程度です。パーソナルは1回6,500円〜10,000円です。体験は無料〜1,000円が中心です。',
+    answer: 'グループの月4回は、Rintosull 品川店が8,800円、zen place のマットが9,625円（五反田西口）〜10,450円、the SILK 田町店が15,280円です。マンツーマンは STUDIO IVY 三田店の月2回15,000円・月4回28,000円です。体験は、Rintosull と the SILK が無料です（2026年12月27日 各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -206,7 +202,7 @@ export default function ShinagawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス品川おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -227,6 +223,17 @@ export default function ShinagawaPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">品川のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>品川駅から歩けるのは <strong>Rintosull 品川店（港南口 徒歩2分）で、月4回 8,800円</strong>です。近くの駅まで広げると、zen place 五反田西口のマットが月4回 9,625円、zen place 大井町・五反田東口のマットが10,450円、the SILK 田町店が15,280円です（税込）。</p><p>体験が無料なのは、Rintosull と the SILK の2店です。マンツーマンは STUDIO IVY 三田店の月2回 15,000円・月4回 28,000円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 品川店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円、入会時の施設使用料 2,500円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">品川駅港南口 徒歩2分／月〜金 8:40〜22:20・土祝 7:00〜19:30・日曜と第4木曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 五反田西口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">五反田駅西口 徒歩4分／平日 10:00〜22:00・土日祝 9:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 五反田東口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">五反田駅東口 徒歩5分／平日 7:30〜20:55・土日祝 7:00〜19:40</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 大井町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">大井町駅C出口 徒歩3分／平日 7:00〜21:10・土日祝 7:00〜16:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 田町店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼の通い放題 19,280円／通い放題 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">田町駅 徒歩4分／7:30〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 三田店</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円</td><td className="px-4 py-3">個室のマンツーマン</td><td className="px-4 py-3">赤羽橋駅 徒歩5分／8:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や初期費用は別にかかる店があります。出典：<a href="https://rintosull.jp/shop/tokyo/shinagawa/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 品川店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-gotanda" target="_blank" rel="noopener noreferrer" className="underline">zen place 五反田西口</a>／<a href="https://www.zenplace.co.jp/studios/pilates-gotandahigashi" target="_blank" rel="noopener noreferrer" className="underline">zen place 五反田東口</a>／<a href="https://www.zenplace.co.jp/studios/pilates-oimachi" target="_blank" rel="noopener noreferrer" className="underline">zen place 大井町</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://the-silk.co.jp/studios/tokyo/tamachi/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 田町店</a>／<a href="https://www.pilates-ivy.jp/studio/mita" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 三田店</a></p>
+        </div></section>
         <TableOfContents areaName="品川" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -300,15 +307,15 @@ export default function ShinagawaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,625円〜12,980円</td>
+                    <td className="px-4 py-3">8,800円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 6,500円〜</td>
+                    <td className="px-4 py-3">月4回 28,000円〜38,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,000円</td>
+                    <td className="px-4 py-3">無料〜4,500円（zen place のプライベート体験を除く）</td>
                   </tr>
                 </tbody>
               </table>
@@ -415,8 +422,8 @@ export default function ShinagawaPage() {
                   マンツーマン指導で効率よく取り組めます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• STUDIO IVY 三田（体験500円〜）</li>
-                  <li className="text-warm-700">• zen place（プライベート1回 9,900円〜）</li>
+                  <li className="text-warm-700">• STUDIO IVY 三田（月2回 15,000円・体験 4,500円）</li>
+                  <li className="text-warm-700">• zen place（プライベート月4回 33,880円〜）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -483,7 +490,7 @@ export default function ShinagawaPage() {
                   マシン完備の充実レッスンです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• the SILK（ライト3 13,280円〜）</li>
+                  <li>• the SILK 田町店（月3回 13,280円・月4回 15,280円）</li>
                   <li>• Rintosull 通い放題（13,800円）</li>
                   <li>• zen place リフォーマー（15,400円〜）</li>
                 </ul>
@@ -495,8 +502,8 @@ export default function ShinagawaPage() {
                   プライベートレッスンです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• STUDIO IVY（1回 6,500円〜）</li>
-                  <li>• zen place（プライベート 9,900円〜）</li>
+                  <li>• STUDIO IVY 三田（月4回 28,000円）</li>
+                  <li>• zen place（プライベート月4回 33,880円〜）</li>
                 </ul>
               </div>
             </div>
@@ -534,7 +541,7 @@ export default function ShinagawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  無料〜1,000円で体験できるスタジオが多いので、体験レッスンをご利用ください。
+                  Rintosull と the SILK は体験が無料、zen place のマットは1,000円なので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -604,7 +611,7 @@ export default function ShinagawaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜1,000円です。<br />
+              Rintosull 品川店と the SILK 田町店は体験が無料です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

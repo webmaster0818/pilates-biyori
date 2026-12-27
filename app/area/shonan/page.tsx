@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/shonan/' },
-  title: '湘南のピラティス7社を比較｜無料体験3社・月額最安8,800円〜',
+  title: '湘南のピラティス7社を比較｜無料体験4社・月額最安8,800円〜',
   description: '湘南エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,湘南,辻堂,藤沢,神奈川,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -291,7 +291,7 @@ export default function ShonanPage() {
 
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">湘南・辻堂のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスン月4回は、<strong>Rintosull 辻堂店の8,800円が最安</strong>です。zen place 藤沢のマットが10,450円、TSUTAYA Conditioning PILATES が13,200円、VIE PILATES STUDIO が13,860円、CLUB PILATES 辻堂店が14,190円です。</p><p>体験が0円なのは、Rintosull・CLUB PILATES・TSUTAYA Conditioning PILATES・Pilates Mee の4店です。マンツーマンは RINNE の月4回 34,800円（最初の3ヶ月 29,800円）、3名までのセミパーソナルは Pilates Mee の月4回 19,800円からです。</p></div>
-          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 辻堂店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">辻堂駅北口 徒歩3分／月〜金 8:45〜22:20・土祝 7:30〜19:30・日曜と第4木曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 藤沢</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">藤沢駅南口 徒歩2分／平日 7:30〜21:05・土日祝 7:30〜20:25</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">TSUTAYA Conditioning PILATES 湘南T-SITE店</td><td className="px-4 py-3">0円（1人1回）</td><td className="px-4 py-3">月4回 13,200円／月8回 19,800円（税込）</td><td className="px-4 py-3">マシンの少人数制・女性専用</td><td className="px-4 py-3">藤沢駅北口からバス約15分／8:00〜21:00・年末年始休</td></tr>

@@ -29,13 +29,13 @@ const studios = [
     features: ['世界最大級', '烏丸御池駅徒歩1分', '15種類の器具', '男性利用可'],
     description: '世界最大級のマシンピラティスブランドです。烏丸御池駅から徒歩1分です。最大12名の少人数制グループレッスンで、リフォーマー・スプリングボード・TRX・チェアなど15種類のマシン・器具を完備しています。8つのプログラムと4段階のレベル分けです。',
     access: '京都市営地下鉄烏丸線・東西線「烏丸御池駅」徒歩1分',
-    address: '京都府京都市中京区烏丸御池エリア（詳細は公式サイトでご確認ください）',
+    address: '京都府京都市中京区烏丸通姉小路下る場之町599番地 CUBE OIKE 地下1階',
     popularPlan: {
       name: 'グループ月4回プラン',
       description: '15種類の器具を使った本格グループレッスンです。4段階のレベル分けで安心です。',
       price: '月4回 11,990円（税表記なし）',
     },
-    options: ['月8回 17,490円', '通い放題 29,590円', '入会金 5,500円（税込）', '料金は公式の店舗ページ（2026年10月14日確認）'],
+    options: ['月8回 17,490円', '通い放題 29,590円', '入会金 5,500円（税込）', '料金は公式の店舗ページ（2026年12月27日確認）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['体幹強化', '姿勢改善', 'ボディメイク', 'パフォーマンス向上'],
@@ -51,28 +51,23 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
     features: ['京都市内', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。京都市内に位置し、烏丸御池エリアからもアクセス可能です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。男性も歓迎です。',
-    access: '京都市営地下鉄「烏丸御池駅」周辺',
+    access: '地下鉄烏丸線「四条駅」12番出口・阪急「烏丸駅」 徒歩1分',
     address: '京都府京都市下京区四条通富小路西入立売東町14 イシズミ本社ビル 9階',
     popularPlan: {
       name: 'フリープラン（マットグループ）',
       description: 'マットグループレッスン通い放題です。全国店舗で他店利用可能です。',
       price: '月額 16,940円（税込）',
     },
-    options: [
-      '月4回プラン（10,450円〜）',
-      'マシングループ体験（3,000円）',
-      'プライベートレッスン（体験 9,900円）',
-      '体験当日入会で入会金無料',
-    ],
+    options: ['マットグループ 月4回 10,450円／月6回 14,520円', 'マシングループ 月4回 15,400円／月8回 25,300円', 'プライベート 月4回 38,280円（体験 9,900円〜）', '入会金 33,000円（キャンペーンあり）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 7:00〜22:00 / 土日祝 7:10〜18:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'マット', 'ロッカー', '更衣室'],
     },
@@ -81,7 +76,7 @@ const studios = [
     name: 'ルルト 烏丸御池店', officialUrl: 'https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808',
     image: '/images/studios/luluto.webp',
     price: '月3回 29,700円〜',
-    trial: '公式の店舗一覧で体験受付停止中と表示（公式サイトでご確認ください）',
+    trial: '新規の受付を停止中（定員満了・公式の店舗ページ 2026年12月27日確認）',
     features: ['理学療法士監修', '男性も可（公式FAQ）', '烏丸御池徒歩3分', '月3回 29,700円〜'],
     description: '理学療法士が監修するマンツーマンのマシンピラティススタジオです（公式FAQでは男性も利用可）。烏丸御池駅から徒歩3分です。烏丸御池店は公式の店舗一覧で体験受付停止中と表示されています（公式サイトでご確認ください）。',
     access: '京都市営地下鉄「烏丸御池駅」徒歩3分',
@@ -111,12 +106,12 @@ const studios = [
     name: 'STUDIO IVY 烏丸御池店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月2回 15,000円〜',
-    trial: '体験レッスン 4,500円',
-    features: ['完全パーソナル', '烏丸御池徒歩4分', 'マシン完備', '月謝制'],
-    description: '完全プライベートのマシンピラティス専門スタジオです。烏丸御池駅から徒歩4分です。一人ひとりの目的・体力に合わせたオーダーメイドプログラムです。月謝制で1レッスン6,250円〜です。リフォーマー・キャデラック・チェア完備です。',
-    access: '京都市営地下鉄「烏丸御池駅」徒歩4分',
-    address: '京都府京都市中京区烏丸御池エリア（詳細は公式サイトでご確認ください）',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円',
+    trial: '初回体験 4,500円（通常8,800円）',
+    features: ['完全パーソナル', '烏丸御池徒歩2分', 'マシン完備', '月謝制'],
+    description: '完全プライベートのマシンピラティス専門スタジオです。烏丸御池駅から徒歩2分です。一人ひとりの目的・体力に合わせたオーダーメイドプログラムです。月謝制で1レッスン6,250円〜です。リフォーマー・キャデラック・チェア完備です。',
+    access: '京都市営地下鉄「烏丸御池駅」徒歩2分',
+    address: '京都府京都市中京区三条通烏丸東入梅忠町20-1 烏丸アネックスII 716',
     popularPlan: {
       name: 'STANDARD月4回コース',
       description: '完全パーソナルのマシンピラティスです。1回あたり7,000円です。',
@@ -142,31 +137,26 @@ const studios = [
     name: 'Rintosull 京都四条烏丸店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '月4回 8,800円〜',
-    trial: '体験レッスン 無料',
+    price: '月4回 8,800円',
+    trial: '無料体験会 0円',
     features: ['LAVA系列', '女性専用', '四条烏丸エリア', '割安'],
     description: 'ホットヨガLAVA系列の女性専用マシンピラティススタジオです。四条烏丸エリアに位置し、烏丸御池からもアクセス可能です。月4回8,800円のリーズナブルな料金です。87%以上が初心者で未経験者も安心です。',
-    access: '京都市営地下鉄「四条駅」/ 阪急「烏丸駅」周辺',
+    access: '阪急京都線「烏丸駅」15番出口 徒歩2分 / 地下鉄烏丸線「四条駅」1番出口 徒歩5分',
     address: '京都府京都市下京区四条通堺町西入立売中之町94 四条KSビル2F',
     popularPlan: {
       name: 'マシンピラティス月4回プラン',
       description: 'リフォーマーを使った本格マシンピラティスです。1回あたり2,200円と割安です。',
       price: '月4回 8,800円（税込）',
     },
-    options: [
-      '通い放題プラン',
-      'プレミアムフリーフルタイム（LAVA等全店利用可）',
-      '施設使用料あり',
-      '無料体験・入会キャンペーンあり',
-    ],
+    options: ['ライト・フルタイム（2店舗通い放題 13,800円）', 'プレミアム フリー・フルタイム（全店通い放題 16,800円）', '運営管理費 月680円', '入会時の施設使用料 2,500円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       genderRatio: '女性100%（女性専用）',
       purpose: ['ボディメイク', 'ダイエット', 'ヨガ&ピラティス両方', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '月〜金 8:50〜22:20 / 土・祝 7:20〜19:35',
+      closed: '毎週日曜・第4木曜',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'シャワー'],
     },
   },
@@ -183,7 +173,7 @@ const faqs = [
   },
   {
     question: '烏丸御池エリアの料金相場は？',
-    answer: 'グループ月4回で8,800円〜14,190円です。Rintosullが月4回8,800円で最安です。パーソナルはSTUDIO IVYが月2回15,000円〜です。',
+    answer: 'グループの月4回は、Rintosull が8,800円、zen place のマットが10,450円、CLUB PILATES 烏丸御池店が11,990円です。マンツーマンの月4回は、STUDIO IVY が28,000円、ルルトが38,400円です（2026年12月27日 各公式で確認。ルルトは新規の受付を停止中）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -195,7 +185,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESとRintosullは無料体験を実施しています。ルルト烏丸御池店は公式の店舗一覧で体験受付停止中と表示されています（公式サイトでご確認ください）。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESとRintosullは無料体験を実施しています。ルルト烏丸御池店は、定員満了のため新規の受付を停止しています（公式の店舗ページ・2026年12月27日確認）。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -230,7 +220,7 @@ export default function KarasumaOikePage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス烏丸御池おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -251,6 +241,16 @@ export default function KarasumaOikePage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">烏丸御池のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>烏丸御池駅から徒歩1分の <strong>CLUB PILATES 烏丸御池店は月4回 11,990円</strong>です。隣の四条・烏丸駅まで広げると、Rintosull の月4回 8,800円が最安で、zen place のマットが10,450円です。</p><p>体験が無料なのは、CLUB PILATES と Rintosull の2店です。マンツーマンは STUDIO IVY の月2回 15,000円・月4回 28,000円です。ルルト 烏丸御池店は新規の受付を停止中です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 烏丸御池店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 11,990円／月8回 17,490円／通い放題 29,590円（公式に税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">烏丸御池駅 徒歩1分／平日 7:00〜21:00・土日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 烏丸御池店</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円</td><td className="px-4 py-3">個室のマンツーマン・男女可</td><td className="px-4 py-3">烏丸御池駅 徒歩2分／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ルルト 烏丸御池店</td><td className="px-4 py-3">新規受付停止中</td><td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円</td><td className="px-4 py-3">理学療法士監修のマンツーマン</td><td className="px-4 py-3">烏丸御池駅5番出口 徒歩3分／9:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 京都四条烏丸店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">阪急烏丸駅15番出口 徒歩2分／月〜金 8:50〜22:20・土祝 7:20〜19:35・日曜と第4木曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">四条駅12番出口・烏丸駅 徒歩1分／平日 7:00〜22:00・土日祝 7:10〜18:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や初期費用は別にかかる店があります。出典：<a href="https://clubpilates.co.jp/studio/karasumaoike/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 烏丸御池店</a>／<a href="https://www.pilates-ivy.jp/studio/karasumaoike" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 烏丸御池店</a>／<a href="https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_karasumaoike/" target="_blank" rel="noopener noreferrer" className="underline">ルルト 烏丸御池店</a>／<a href="https://rintosull.jp/shop/kyoto/kyotoshijo/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 京都四条烏丸店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-kyoto" target="_blank" rel="noopener noreferrer" className="underline">zen place 京都</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a></p>
+        </div></section>
         <TableOfContents areaName="烏丸御池" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -324,11 +324,11 @@ export default function KarasumaOikePage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,800円〜38,400円</td>
+                    <td className="px-4 py-3">8,800円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,800円〜28,000円</td>
+                    <td className="px-4 py-3">月4回 28,000円〜38,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -428,7 +428,7 @@ export default function KarasumaOikePage() {
                   月額1万円以下のスタジオもあります。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li>
+                  <li className="text-warm-700">• Rintosull（月4回 8,800円）</li>
                   <li className="text-warm-700">• zen place（月4回 10,450円〜）</li>
                 </ul>
               </div>
@@ -450,7 +450,7 @@ export default function KarasumaOikePage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• CLUB PILATES（駅 徒歩1分）</li>
                   <li className="text-warm-700">• ルルト（駅 徒歩3分）</li>
-                  <li className="text-warm-700">• STUDIO IVY（駅 徒歩4分）</li>
+                  <li className="text-warm-700">• STUDIO IVY（駅 徒歩2分）</li>
                 </ul>
               </div>
             </div>
@@ -500,7 +500,7 @@ export default function KarasumaOikePage() {
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 14,000〜15,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 11,990〜16,940円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   大手マシン専門です。
@@ -547,7 +547,7 @@ export default function KarasumaOikePage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  烏丸御池の料金相場はグループ月4回で8,800円〜14,190円です。パーソナルは月2回15,000円〜です。
+                  烏丸御池のグループ月4回は8,800円〜15,400円です。パーソナルは月2回15,000円〜です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -556,7 +556,7 @@ export default function KarasumaOikePage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  CLUB PILATESとRintosullは無料体験を実施しています。ルルト烏丸御池店は公式の店舗一覧で体験受付停止中と表示されています（公式サイトでご確認ください）。
+                  CLUB PILATESとRintosullは無料体験を実施しています。ルルト烏丸御池店は、定員満了のため新規の受付を停止しています（公式の店舗ページ・2026年12月27日確認）。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

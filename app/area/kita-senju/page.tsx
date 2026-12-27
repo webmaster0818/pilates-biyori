@@ -25,11 +25,11 @@ const studios = [
     name: 'the SILK 北千住店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808',
     image: '/images/studios/the-silk.webp',
-    price: '月3回 13,280円〜（別途施設利用料 月700円・税込）',
+    price: '月3回 13,280円／月4回 15,280円（別途施設利用料 月700円・税込）',
     trial: '体験レッスン 無料',
-    features: ['女性専用', '北千住駅近', '手ぶらで体験可能', '朝7:30〜夜22:00'],
+    features: ['女性専用', '北千住駅 徒歩6分', '手ぶらで体験可能', '朝7:30から'],
     description: '女性専用マシンピラティススタジオです。北千住駅の近くです。音楽のリズムに合わせた独自のレッスンスタイルで初心者でも楽しく続けられます。手ぶらで体験可能です（ウェア・タオル無料貸出）。体験者の約8割がピラティス未経験者です。',
-    access: 'JR常磐線・東京メトロ各線・東武スカイツリーライン・つくばエクスプレス「北千住駅」周辺',
+    access: 'JR常磐線「北千住駅」徒歩6分',
     address: '東京都足立区千住3丁目1-14 柏光ビル 4F',
     popularPlan: {
       name: 'Standard4（月4回）',
@@ -48,7 +48,7 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', 'リフレッシュ'],
     },
     basicInfo: {
-      hours: '7:30〜22:00',
+      hours: '7:30〜21:00',
       closed: '年末年始',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'パウダールーム', 'ウォーターサーバー'],
     },
@@ -58,28 +58,23 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
     features: ['北千住駅近', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。北千住駅の近くです。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。オンラインレッスンにも対応しています。男性も歓迎です。',
-    access: 'JR常磐線・東京メトロ各線・東武スカイツリーライン・つくばエクスプレス「北千住駅」周辺',
+    access: 'JR・東武線「北千住駅」西口 徒歩7分 / 日比谷線・千代田線「北千住駅」1番出口 徒歩4分',
     address: '東京都足立区千住1丁目21-7 龍ビル 2階',
     popularPlan: {
       name: 'フリープラン（マットグループ）',
       description: 'マットグループレッスン通い放題です。全国店舗で他店利用可能です。',
       price: '月額 16,940円（税込）',
     },
-    options: [
-      '月4回プラン（10,450円〜）',
-      'マシングループ体験（3,000円）',
-      'プライベートレッスン（体験 9,900円）',
-      'オンラインレッスン対応',
-    ],
+    options: ['マットグループ 月4回 10,450円／月6回 14,520円', 'マシングループ 月4回 15,400円／月8回 25,300円', 'プライベート 月4回 38,280円（体験 9,900円〜）', '入会金 33,000円（キャンペーンあり）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
+      hours: '平日 8:00〜21:00 / 土日祝 8:00〜18:00',
       closed: '不定休',
       facilities: ['リフォーマー', 'マット', 'ロッカー', '更衣室'],
     },
@@ -88,7 +83,7 @@ const studios = [
     name: 'Pilates Mee 北千住店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=F10273P.1.9146255O.U1357808',
     image: '/images/studios/pilates-mee.webp',
-    price: '1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出',
+    price: 'セミパーソナル月4回 19,800円 / パーソナル月4回 39,600円（税込）',
     priceList: ['体験レッスン無料', 'セミパーソナル：月2回 11,000円／月4回 19,800円／通い放題 37,500円（税込）', 'パーソナル：月2回 22,000円／月4回 39,600円／月8回 70,400円（税込）'],
     trial: '体験レッスン無料',
     features: ['女性専用', 'マシンピラティス専門', '最大3名セミパーソナル＋完全パーソナル'],
@@ -115,29 +110,24 @@ const studios = [
     name: 'ELEMENT 北千住店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
-    price: '月額 5,500円〜',
-    trial: '体験レッスンあり',
-    features: ['パーソナル最安級', '月額5,500円〜', 'マシンピラティス', '初心者歓迎'],
-    description: '月5,000円台からパーソナルマシンピラティスが受けられる最安級スタジオです。マンツーマンレッスンで一人ひとりの体の状態に合わせた効果的なプログラムを提供しています。初心者でも安心の丁寧な指導です。',
-    access: '「北千住駅」周辺',
-    address: '東京都足立区北千住エリア（詳細は公式サイトでご確認ください）',
+    price: '月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込）',
+    trial: '体験 3,300円（カウンセリング＋体験トレーニング）',
+    features: ['マンツーマン30分', '月4回 22,000円', 'マシンピラティス', '北千住駅 徒歩3分'],
+    description: '30分のマンツーマンで受けるマシンピラティススタジオです。北千住駅から徒歩3分です。月4回22,000円（1回あたり5,500円）、月8回40,000円、通い放題55,000円です。男性も利用できます。',
+    access: '「北千住駅」徒歩3分',
+    address: '東京都足立区千住2丁目25 西やよい共同ビル 2階',
     popularPlan: {
       name: 'パーソナル月額プラン',
-      description: 'マンツーマンのマシンピラティスです。月5,500円〜の最安級です。',
-      price: '月額 5,500円〜（税込）',
+      description: '30分のマンツーマンのマシンピラティスです。1回あたり5,500円です。',
+      price: '月4回 22,000円（税込）',
     },
-    options: [
-      'パーソナルレッスン',
-      '月額制',
-      '初回体験あり',
-      '初心者歓迎',
-    ],
+    options: ['月4回ミックス（30分3回＋50分1回）25,500円', '月8回 40,000円', '通い放題 55,000円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '10:00〜22:00',
       closed: '不定休',
       facilities: ['リフォーマー', '更衣室', 'ロッカー'],
     },
@@ -184,7 +174,7 @@ const faqs = [
   },
   {
     question: '北千住のピラティスの料金相場は？',
-    answer: 'セミパーソナルのPilates Meeは1回あたり3,750円（※37,500円の通い放題コースを月10回利用した場合・公式の算出）と格安です。当サイト掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（the SILK 北千住店・zen place pilates 北千住スタジオ（マット）・2026年10月確認）です。パーソナルはELEMENTが月額5,500円〜で最安級です。',
+    answer: 'グループの月4回は、zen place のマットが10,450円、the SILK が15,280円です。セミパーソナルは Pilates Mee の月4回19,800円です。マンツーマンの月4回は、ELEMENT（30分）が22,000円、24/7ピラティスが27,000円です（税込・2026年12月27日 各公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -204,11 +194,11 @@ const faqs = [
   },
   {
     question: '一番安いスタジオは？',
-    answer: 'Pilates Meeは1回あたり3,750円（※37,500円の通い放題コースを月10回利用した場合・公式の算出）のセミパーソナルです。ELEMENTは月額5,500円〜のパーソナルです。北千住は料金を抑えられるスタジオが揃っています。',
+    answer: '月会費が最も低いのは zen place のマット月4回10,450円です。1回あたりで見ると、Pilates Mee のセミパーソナル通い放題（月37,500円）は、月10回通うと1回3,750円です（公式の算出）。マンツーマンは ELEMENT の30分・月4回22,000円（1回5,500円）が掲載店の中で最安です。',
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILKは手ぶらで無料体験可能です。zen placeはグループ体験1,000円です。',
+    answer: 'the SILK・Pilates Mee・24/7ピラティスは体験が無料です。zen placeはマット1,000円・マシン3,000円、ELEMENTは3,300円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -231,7 +221,7 @@ export default function KitaSenjuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス北千住おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -252,6 +242,16 @@ export default function KitaSenjuPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">北千住のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>北千住で月額が最も安いのは <strong>zen place 北千住のマット月4回 10,450円</strong>です。マシンのグループは the SILK の月3回 13,280円・月4回 15,280円、zen place の月4回 15,400円です（税込）。</p><p>体験が無料なのは、the SILK・Pilates Mee・24/7ピラティスの3店です。マンツーマンの月4回は、ELEMENT（30分）22,000円、24/7ピラティス 27,000円、Pilates Mee 39,600円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 北千住</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">地下鉄1番出口 徒歩4分・JR西口 徒歩7分／平日 8:00〜21:00・土日祝 8:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 北千住店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼の通い放題 19,280円／通い放題 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">北千住駅 徒歩6分／7:30〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 北千住店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">3名までのセミパーソナル・個別・女性専用</td><td className="px-4 py-3">北千住駅 徒歩3分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ELEMENT 北千住店</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込）</td><td className="px-4 py-3">30分のマンツーマン・男女可</td><td className="px-4 py-3">北千住駅 徒歩3分／10:00〜22:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">24/7ピラティス 北千住店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月2回 14,500円／月4回 27,000円／月8回 52,000円（税込・入会金不要）</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">公式サイトで確認</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や初期費用は別にかかる店があります。出典：<a href="https://www.zenplace.co.jp/studios/pilates-kitasenjyu" target="_blank" rel="noopener noreferrer" className="underline">zen place 北千住</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://the-silk.co.jp/studios/tokyo/kitasenju/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 北千住店</a>／<a href="https://m-pilates.com/shop/tokyo/kitasenju/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 北千住店</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/kitasenju/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 北千住店</a>／<a href="https://247-sports.jp/pilates/" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 料金</a></p>
+        </div></section>
         <TableOfContents areaName="北千住" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -326,15 +326,15 @@ export default function KitaSenjuPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">1回あたり3,750円〜16,940円（※Pilates Meeは37,500円の通い放題コースを月10回利用した場合・公式の算出）</td>
+                    <td className="px-4 py-3">10,450円〜15,400円（セミパーソナルの Pilates Mee は 19,800円）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 5,500円〜</td>
+                    <td className="px-4 py-3">月4回 22,000円（30分）〜39,600円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,000円</td>
+                    <td className="px-4 py-3">無料〜3,300円（プライベート体験を除く）</td>
                   </tr>
                 </tbody>
               </table>
@@ -427,11 +427,11 @@ export default function KitaSenjuPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出のスタジオもあります。
+                  月4回10,450円から通えます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• Pilates Mee（1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出）</li>
-                  <li className="text-warm-700">• ELEMENT（月額 5,500円〜）</li>
+                  <li className="text-warm-700">• zen place（マット月4回 10,450円）</li>
+                  <li className="text-warm-700">• the SILK（月3回 13,280円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -441,7 +441,7 @@ export default function KitaSenjuPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• the SILK（月3回 13,280円〜）</li>
-                  <li className="text-warm-700">• Pilates Mee（1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出）</li>
+                  <li className="text-warm-700">• Pilates Mee（セミパーソナル月4回 19,800円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -450,7 +450,7 @@ export default function KitaSenjuPage() {
                   マンツーマン指導で効率よく取り組めます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• ELEMENT（月額 5,500円〜）</li>
+                  <li className="text-warm-700">• ELEMENT（30分・月4回 22,000円）</li>
                 </ul>
               </div>
             </div>
@@ -488,14 +488,14 @@ export default function KitaSenjuPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜6,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 19,800〜22,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">セミパーソナル・月額</p>
                 <p className="text-sm text-warm-600 mb-4">
                   割安な料金設定です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• Pilates Mee（1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出）</li>
-                  <li>• ELEMENT（5,500円〜/月額）</li>
+                  <li>• Pilates Mee（セミパーソナル月4回 19,800円）</li>
+                  <li>• ELEMENT（30分マンツーマン月4回 22,000円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -546,7 +546,7 @@ export default function KitaSenjuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  北千住はセミパーソナル1回あたり3,750円（※37,500円の通い放題コースを月10回利用した場合・公式の算出）です。掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（the SILK 北千住店・zen place pilates 北千住スタジオ（マット）・2026年10月確認）です。
+                  北千住のグループ月4回は、zen place のマット10,450円〜マシン15,400円です。セミパーソナルは月4回19,800円、マンツーマンは月4回22,000円からです（2026年12月27日 各公式で確認）。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -555,7 +555,7 @@ export default function KitaSenjuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは無料体験を実施しています。zen placeは1,000円で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
+                  the SILK・Pilates Mee・24/7ピラティスは体験が無料です。zen placeのマットは1,000円で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -625,7 +625,7 @@ export default function KitaSenjuPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜1,000円です。<br />
+              the SILK・Pilates Mee・24/7ピラティスは体験が無料です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

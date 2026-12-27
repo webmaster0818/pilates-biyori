@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/honatsugi/' },
-  title: '本厚木のピラティス4社を比較｜無料体験2社・月額最安8,800円〜',
+  title: '本厚木のピラティス4社を比較｜無料体験3社・月額最安8,800円〜',
   description: '本厚木エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,本厚木,厚木,神奈川,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -212,7 +212,7 @@ export default function HonatsugiPage() {
 
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">本厚木のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>本厚木で月額が最も安いのは <strong>Rintosull 本厚木店の月4回 8,800円</strong>です。WECLE は月4回 9,680円、ピラティスK は月4回 13,420円です（税込）。回数を気にせず通うなら、WECLE の通い放題 12,980円が最安です。</p><p>体験が0円なのは、Rintosull・WECLE・ピラティスK の3店です。マンツーマンは STUDIO SLOW の月2回 20,900円・月4回 37,400円です。</p></div>
-          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 本厚木店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">本厚木駅 徒歩1分／月〜金 8:15〜22:20・土祝 7:30〜19:10・日曜と第4木曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">WECLE 本厚木店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 9,680円／通い放題 12,980円／上位プラン 16,280円（税込・年契約会員の料金）。入会金 11,000円・事務手数料 5,500円</td><td className="px-4 py-3">30分のマシン・予約不要・男女可</td><td className="px-4 py-3">本厚木駅東口 徒歩1分／24時間・第2水曜休</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO SLOW</td><td className="px-4 py-3">公式サイトで確認</td><td className="px-4 py-3">グループ 月4回 13,200円／通い放題 16,500円、プライベート 月2回 20,900円／月4回 37,400円（税込）</td><td className="px-4 py-3">プライベート・少人数グループ・ヨガ</td><td className="px-4 py-3">本厚木駅 徒歩7分／10:00〜21:00・不定休</td></tr>

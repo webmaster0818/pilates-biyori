@@ -2091,3 +2091,5 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 🚨下北沢に店舗が無い掲載店4件（ピラティスK・ELEMENT・URBAN CLASSIC・CALDO）は「下北沢に店舗なし」と明記して残した（削除は判断待ち）。`trial` に「無料」「0円」を書くと無料体験の数に入るので書かない。
 - 🔁期限つき: ReMore 体験3,000円・Dee のキャンペーンは 12/31 まで、ELEMENT 三軒茶屋「2027年1月は当日入会で0円」は 2/1 に外す、T-ÉLAN の月4回 33,000円はキャンペーン価格（終了日の記載なし）。
 - 続き（kinshicho）: 8店を公式値へ訂正し早見表を新設（IVY 月4回 25,000→28,000円・徒歩7分、CALDO 8,250→9,790円でホットヨガのみ、ELEMENT は横川3-5-3・徒歩10分、La pilates は錦糸2-13-2）。🚨残り7店（KASANE〔robots 拒否〕・B&B・SOU+・OLUTANA・SEPILA・My Machine Pilates・24/7）は公式ページを確認できず、カードの値は未照合のまま。
+- 続き2（kashiwa・kita-senju・omiya・karasuma-oike・sakae・nagoya-station・shinagawa）: 早見表を新設し公式値へ訂正（ELEMENT 北千住「月額5,500円」→月4回22,000円、IVY 三田「1回6,500円・体験500円」→月2回15,000円・体験4,500円、the SILK はパーソナルなし、IVY 烏丸御池は徒歩2分、ルルト烏丸御池は新規受付停止中）。柏の SHIP・24/7 の店舗別の場所と時間は未確認。題名の数字は shimokitazawa・shonan・honatsugi・kashiwa を実数に、kinshicho は数字を外して15社に訂正。
+- 見送り（未照合の店がある）: asakusa（YARD・MAKOTO）、shizuoka（KASANE・MAEDA・8810・Light・Soma）、shimbashi（CREA）、gifu（LIFEMAKE・n・Rintosull 各務原 404）。

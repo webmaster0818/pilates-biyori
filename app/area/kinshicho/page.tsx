@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/kinshicho/' },
-  title: '錦糸町のピラティス16社を比較｜無料体験2社・月額最安6,600円〜',
+  title: '錦糸町のピラティス15社を比較｜無料体験・月額',
   description: '錦糸町エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,錦糸町,東京,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -527,7 +527,7 @@ export default function KinshichoPage() {
 
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">錦糸町のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>公式ページで確認できた8店のうち、グループの月4回は <strong>URBAN CLASSIC PILATES 錦糸町の8,580円が最安</strong>です。zen place のマットが10,450円、ピラティスK が13,420円です（税込）。</p><p>体験が無料なのは、URBAN CLASSIC・ピラティスK・1to1 の3店です。マンツーマンは、1to1 の40分 6,600円（都度払い）、ELEMENT の30分 月4回 22,000円、STUDIO IVY の月2回 15,000円から選べます。</p></div>
-          <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 錦糸町</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）。4か月目から運営管理費 月480円</td><td className="px-4 py-3">30分のマシン・予約不要・男女可</td><td className="px-4 py-3">錦糸町駅 徒歩1分／平日 9:30〜21:00・土祝 9:30〜19:30・日曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CALDO 錦糸町</td><td className="px-4 py-3">公式サイトで確認</td><td className="px-4 py-3">ホットヨガ 月4回 9,790円、マシンピラティス付き 15,950円／19,800円。別に営業管理費 月980円</td><td className="px-4 py-3">ホットヨガ＋マシン</td><td className="px-4 py-3">南口 徒歩1分／平日 10:00〜22:30・土日祝 8:30〜19:30・金曜休</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 錦糸町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">南口 徒歩4分／平日 8:00〜21:00・土日祝 8:00〜18:00</td></tr>
