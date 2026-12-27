@@ -2052,3 +2052,11 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - ⚠️ `trial` は「無料」だけでなく「0円」も体験無料として数えられる（熱海 SOLIC の「カウンセリング0円」で体験無料100%と出た→「無償の…」と書いて回避）。
 - 🔁 期限つき: zen の初回体験 12/28 まで（kamakura・hiroshima・marunouchi）、the SILK 八重洲の年末年始休み 1/3 まで（marunouchi）、Nag 星が丘の土日の営業時間は 2027/1/3 から 19:00 まで（kakuozan）、ルキナ熱海の休業 1/12〜14（atami）、BREST 相模大野のモニター体験500円は先着20名、REVEARTH の体験0円・スターの550円はキャンペーン（hankyu-itami）。
 - 未確認: ELEMENT 久我山（公式の店舗一覧に無い）・Flow 鹿児島（公式不明）・PILATES STUDIO MJ と POLARIS（公式本文を読めず）・ルキナ熱海の会費（2025/10改訂資料のまま）。
+
+### 2026-12-27 ①朝ルーチン: 東広島エリア頁 3店を公式と照合（source 94f07cdc / deploy 9ce259439a・本番 09:32 反映）
+- 選定: sitemap lastmod 10/16＝最古群のアルファベット順（demachiyanagi は移転済み1店のみのため飛ばした）。次は higashi-osaka。
+- 公式（12/27 生HTML）: A8Pilates a8pilates.com/menu・/about・/news/290（体験4,000円・パーソナル7,000円・ペア8,000円・平日9〜20時/土日9〜17時・不定休・初回体験は当面平日のみ）、SteadyGo steadygo-hiroshima.com・/access/・/machinepilates/・/higashihiroshima-pilates/（体験4,000円税込・8,800円・3回券22,000/24,000円・金曜は12時まで・寺家駅徒歩30分・駐車場4台・男女可）、Mana mana-pilates-studio.com/menu・/access・/faq（グループ3,000円・パーソナル8,000円・西条駅徒歩3分・高屋会場あり・男女可）。
+- 🚨変更: 3店とも「料金・体験は公式参照」だった欄を公式値に。「スタジオはいずれも駅から徒歩圏内」「女性専用の選択肢」「入会金無料キャンペーン」（掲載3店に当てはまらない）と「業界一般の目安」の相場を、掲載3店の公式値に差し替え。FAQ 5→6問・description・公式リンク追加（計測リンクではない）・sitemap 12-27（title 不変）。
+- ⚠️ Mana の旧ページ /ryoukinn にはオープニング価格（パーソナル6,000円等）が残っている。現行は /menu。
+- ⚠️未掲載店（判断待ち）: pilates K ゆめタウン東広島店・ELEMENT 西条店・PILATES STUDIO HAKU 西条店・La pilates 東広島店（検索結果で確認しただけで、公式ページは未照合）。
+- 検証: 共有ロック取得後 next build 直接・precheck ✅ 612頁・表示テキスト差分は1頁のみ・計測リンク deploy html 前後一致（felmat 1,314・afb 1,056・もしも 504・A8 106・hatmiso 8）・functions/api 4本保全・/api/contact 400・Indexing 200。
