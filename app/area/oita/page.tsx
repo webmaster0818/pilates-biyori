@@ -78,16 +78,16 @@ const studios = [
   {
     name: 'seuse（セウス）',
     image: '/images/studios/seuse-oita.webp',
-    price: '要問合せ',
-    trial: '体験レッスンあり',
-    features: ['多職種スタッフ', 'ピラティス&ヨガ', '管理栄養士在籍', 'トータルサポート'],
-    description: 'トレーナー・治療家・理学療法士・管理栄養士が在籍する総合ピラティス&ヨガスタジオです。多角的なサポート体制で身体の悩みをトータルケアです。',
-    access: '大分市内',
-    address: '大分県大分市（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: 'ピラティスレッスン', description: '多職種スタッフによるトータルサポートしています。', price: '要問合せ（公式サイト参照）' },
-    options: ['ピラティスレッスン', 'ヨガレッスン', '栄養指導', '体験レッスンあり'],
-    userProfile: { ageRange: '20代〜50代が中心', purpose: ['健康維持', '姿勢改善', 'ボディメイク', 'リフレッシュ'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', 'ヨガスタジオ', '更衣室'] },
+    price: '公式サイトを確認できず、料金は不明（12/28時点）',
+    trial: '公式で確認できない（12/28時点）',
+    features: ['公式情報を確認中'],
+    description: '2026年12月28日に店名と市名で探しましたが、公式サイトを見つけられませんでした。料金・体験・営業時間・設備は、公式の情報では確認できていません。行く前に、営業しているかどうかも含めて店舗に直接ご確認ください。',
+    access: '大分県大分市（公式で確認できない）',
+    address: '大分県大分市（詳しい住所は公式で確認できない）',
+    popularPlan: { name: '確認できない', description: '公式の料金表を確認できていません。', price: '公式サイトを確認できず、料金は不明（12/28時点）' },
+    options: ['公式の料金表は確認できない（12/28時点）'],
+    userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'] },
+    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: [] },
   },
   {
     name: '24/7ピラティス 大分店',
@@ -124,12 +124,12 @@ const faqs = [
   { question: '大分でピラティス初心者におすすめのスタジオは？', answer: 'pilates Kトキハ大分店は会員の多くが初心者で、無料体験もあります。Kyoumo Pilatesは丁寧なカウンセリングから始まるので未経験者も安心です。' },
   { question: '大分のピラティスの料金相場は？', answer: 'グループレッスンはpilates Kの月4回13,420円〜が目安です。パーソナルレッスンはReed Greenの1回8,000円〜です。地元スタジオは要問合せとしている場合が大半です。' },
   { question: 'マシンピラティスとマットピラティスの違いは？', answer: 'マシンピラティスはリフォーマー等の専用マシンを使い負荷調整しやすく初心者にもおすすめです。マットピラティスは自重中心のエクササイズです。' },
-  { question: '男性が通えるスタジオはありますか？', answer: 'Reed Green、Ciieliante、seuseは男性も受講可能です。pilates Kは女性専用です。' },
+  { question: '男性が通えるスタジオはありますか？', answer: 'Reed Green、Ciielianteは男性も受講可能です。pilates Kは女性専用です。' },
   { question: '理学療法士がいるスタジオは？', answer: 'Reed Greenはトレーナー全員が理学療法士です。Ciielianteも理学療法士が運営しています。身体の専門家による指導を受けたい方におすすめです。' },
   { question: '体験レッスンは何を持っていけばいい？', answer: '動きやすい服装、飲み物、フェイスタオル、滑り止め付き靴下があれば可能です。pilates Kは無料体験を実施中です。' },
   { question: 'どのくらいの頻度で通えばいい？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。最低2〜3ヶ月の継続が大切です。' },
   { question: '大分駅から近いスタジオは？', answer: 'Reed Greenは大分駅から徒歩9分です。pilates Kはトキハ大分内で大分駅から徒歩圏内です。' },
-  { question: '栄養指導も受けられるスタジオは？', answer: 'Ciielianteは分子栄養学を取り入れた指導、seuseは管理栄養士が在籍しています。ピラティスと栄養の両面からサポートを受けられます。' },
+  { question: '栄養指導も受けられるスタジオは？', answer: 'Ciielianteは分子栄養学を取り入れた指導をしています。seuseは公式サイトを確認できませんでした（12月28日時点）。' },
   { question: 'ピラティスはどのくらいで効果が出る？', answer: '個人差はありますが、2ヶ月を過ぎた頃から効果を実感される方が多くなっています。姿勢改善は比較的早く、ボディメイクは3〜6ヶ月が目安です。' },
 ]
 
@@ -146,7 +146,7 @@ export default function OitaPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス大分おすすめ6選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1>
           </div>
         </section>
@@ -236,7 +236,7 @@ export default function OitaPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイク</h3><p className="text-warm-600 text-sm mb-4">部位別プログラムで効率的に通えます。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• pilates K（部位別プログラム充実）</li></ul></div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">姿勢・痛み改善</h3><p className="text-warm-600 text-sm mb-4">医療系資格者による専門指導しています。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• Reed Green（理学療法士全員在籍）</li><li className="text-warm-700">• Ciieliante（理学療法士運営）</li></ul></div>
-              <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">トータルケア</h3><p className="text-warm-600 text-sm mb-4">栄養指導も受けたい方におすすめです。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• Ciieliante（分子栄養学）</li><li className="text-warm-700">• seuse（管理栄養士在籍）</li></ul></div>
+              <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">トータルケア</h3><p className="text-warm-600 text-sm mb-4">栄養指導も受けたい方におすすめです。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• Ciieliante（分子栄養学）</li></ul></div>
             </div>
           </div>
         </section>
@@ -249,7 +249,7 @@ export default function OitaPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center"><h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜15,000円</h3><p className="text-3xl font-bold text-warm-800 mb-4">月4回</p><p className="text-sm text-warm-600 mb-4">グループレッスンです。</p><ul className="text-sm text-warm-700 space-y-1"><li>• pilates K（13,420円〜/月4回）</li></ul></div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50"><div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div><h3 className="text-lg font-bold text-warm-900 mb-2">1回 8,000円〜</h3><p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p><p className="text-sm text-warm-600 mb-4">専門家による個別指導しています。</p><ul className="text-sm text-warm-700 space-y-1"><li>• Reed Green（1回 8,000円〜）</li></ul></div>
-              <div className="border-2 border-warm-300 rounded-lg p-6 text-center"><h3 className="text-lg font-bold text-warm-900 mb-2">要問合せ</h3><p className="text-3xl font-bold text-warm-800 mb-4">地域密着型</p><p className="text-sm text-warm-600 mb-4">アットホームです。</p><ul className="text-sm text-warm-700 space-y-1"><li>• Kyoumo Pilates</li><li>• Ciieliante</li><li>• seuse</li></ul></div>
+              <div className="border-2 border-warm-300 rounded-lg p-6 text-center"><h3 className="text-lg font-bold text-warm-900 mb-2">要問合せ</h3><p className="text-3xl font-bold text-warm-800 mb-4">地域密着型</p><p className="text-sm text-warm-600 mb-4">アットホームです。</p><ul className="text-sm text-warm-700 space-y-1"><li>• Kyoumo Pilates</li><li>• Ciieliante</li><li>• seuse（公式を確認できない）</li></ul></div>
             </div>
           </div>
         </section>

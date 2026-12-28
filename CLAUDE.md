@@ -2109,3 +2109,6 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 記事: diet-effect は出典の無い数字（基礎代謝+100〜200kcal・期間別−kg など）と `<EffectTimeline />` を外し、メタ解析（Wang 2021・Front Physiol）と厚労省の計算式に差し替え。title/h1 の「3ヶ月で-5kg」は判断待ちで未変更。ninshinchu は日本臨床スポーツ医学会の基準（2019）に合わせ、開始時期を「16週以降」→「原則12週以降」に訂正。20-exercises は34種目の順番の一覧を追加（「メリーゴーランド」→ブーメラン）。
 - brands-aggregate: 三軒茶屋の URBAN CLASSIC・ピラティスK は公式の店舗一覧に無い（行は残し、近隣店である旨と公式値に訂正）。外すかは判断待ち。
 - 🔁 トトヤセ西田辺の入会金無料は「今月末まで」表記＝1月に再確認。Habit の体験0円は期間限定（終了日なし）。
+- 2回目（同日 12:24〜）: 白金高輪・中央林間・二条・大分・広尾も訂正。公式が見つかった店＝Premium（premium-yoga-pilates.com・店名は Premium Machine Pilates／グループは白金1-14-4）、SOU PILATES（sou-pilates.com・高輪台と京都烏丸は同じ料金、東銀座だけ別）、Lucio（lucio-pilates.com・料金は店舗ごとに違う）、cocowa（pilates-cocowa.com・本文は JS 描画、一宮は九品町のエコ建築考房で開催日のみ）。公式が見つからない＝パーソナルマシンピラティス 一宮・BALANS・seuse（カードに「公式で確認できない（12/28時点）」と表示・掲載は残す）。
+- 🔁 STUDIO IVY 武蔵小杉の初回体験「無料」は 12/1〜1/31 のキャンペーン → 2/1 に 4,500円へ戻す（/area/musashikosugi/ と brands-aggregate.json）。
+- `pilates-mirror.webp`（36頁で使用）を 12/28 の公式トップで撮り直し。キャンペーンの丸バッジ（時期で変わる）が入らない範囲を 16:10 で切り抜いた。

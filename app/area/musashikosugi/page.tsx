@@ -83,9 +83,9 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）',
-    trial: '体験レッスン 4,500円',
+    trial: '初回体験 無料（1月31日まで・通常 4,500円）',
     features: ['完全パーソナル', 'オーダーメイド', '完全プライベート空間', '月2回〜'],
-    description: '完全パーソナルのマシンピラティススタジオ「STUDIO IVY」武蔵小杉店です。完全プライベート空間で、一人ひとりの体の状態や目標に合わせたオーダーメイドのレッスンを提供しています。月2回15,000円〜で本格的なパーソナルピラティスが受けられます。体験レッスンは4,500円で、カウンセリング付きの充実した内容です。結果にこだわりたい方におすすめです。',
+    description: '完全パーソナルのマシンピラティススタジオ「STUDIO IVY」武蔵小杉店です。完全プライベート空間で、一人ひとりの体の状態や目標に合わせたオーダーメイドのレッスンを提供しています。月2回15,000円〜で本格的なパーソナルピラティスが受けられます。初回体験（50分）は通常4,500円で、2027年1月31日までのキャンペーン中は無料です。結果にこだわりたい方におすすめです。',
     access: '東急東横線・目黒線、横須賀線、南武線「武蔵小杉駅」徒歩5分',
     address: '神奈川県川崎市中原区新丸子町755-4 パフィン775 102',
     popularPlan: {
@@ -97,7 +97,7 @@ const studios = [
       '月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）',
       '完全プライベート空間',
       'オーダーメイドプログラム',
-      '体験レッスン 4,500円',
+      '初回体験 無料（1月31日まで・通常 4,500円）',
       '男性も受講可（公式の店舗ページ）',
     ],
     userProfile: {
@@ -113,32 +113,16 @@ const studios = [
   {
     name: 'Lucio 武蔵小杉店',
     image: '/images/studios/lucio-musashikosugi.webp',
-    price: '公式サイトでご確認ください',
-    trial: '体験レッスンあり',
-    features: ['パーソナルマシンピラティス', 'ジム併設', '駅近', '施設がきれい'],
-    description: 'パーソナルマシンピラティスとジムが一体になった「Lucio」武蔵小杉店です。駅近の好立地で、きれいな施設環境が魅力です。スケジュールも柔軟に対応してくれるため、忙しい方でも無理なく通えます。ピラティスとジムトレーニングを組み合わせた総合的なボディメイクが可能です。',
-    access: 'JR武蔵小杉駅周辺',
-    address: '神奈川県川崎市中原区武蔵小杉エリア（詳細は公式サイトでご確認ください）',
-    popularPlan: {
-      name: 'パーソナルマシンピラティス',
-      description: 'マシンピラティスとジムを組み合わせた総合ボディメイクです。',
-      price: '公式サイトでご確認ください',
-    },
-    options: [
-      'パーソナルマシンピラティス',
-      'ジムトレーニング',
-      'スケジュール柔軟対応',
-      '体験レッスンあり',
-    ],
-    userProfile: {
-      ageRange: '20代〜40代が中心',
-      purpose: ['ボディメイク', '体幹強化', 'ダイエット', '筋力アップ'],
-    },
-    basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
-      facilities: ['リフォーマーマシン', 'ジムエリア', '更衣室', 'ロッカー'],
-    },
+    price: '月2回 14,300円／月4回 26,400円／月8回 48,400円（税込）',
+    trial: '体験レッスン 1,100円（45分・公式で「今だけ」の価格）',
+    features: ['個室のマンツーマン', '駅徒歩3分', '月額と回数券', 'ペアレッスンあり'],
+    description: 'マシンピラティスの個人レッスンのスタジオです。公式の店舗ページでは駅から徒歩3分です。月4回は26,400円で、体験は1,100円です（税込・公式・2026年12月28日確認）。公式のFAQでは、男性は武蔵小杉店の担当トレーナーが対応できると案内されています。',
+    access: '「武蔵小杉駅」徒歩3分',
+    address: '神奈川県川崎市中原区新丸子東3-946-17 ル・メゾンA号室',
+    popularPlan: { name: '月4回コース', description: '1回45分のマンツーマンレッスンです。', price: '月4回 26,400円（税込）' },
+    options: ['月2回 14,300円／月4回 26,400円／月8回 48,400円（税込）', '回数券 4回 28,600円／8回 52,800円／16回 96,800円（税込）', '入会金 11,000円（体験当日の入会で0円）'],
+    userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'] },
+    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['リフォーマー'] },
   },
 ]
 
@@ -161,11 +145,11 @@ const faqs = [
   },
   {
     question: 'ピラティスで痩せますか？',
-    answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。Lucioではジムトレーニングも併用できるため、より効率的なダイエットが可能です。2〜3ヶ月の継続で効果を実感される方が多くなっています。',
+    answer: '過体重・肥満の成人を対象にした研究のまとめでは、ピラティスで体重が平均2.4kg減りました。標準体重の人に同じ結果が当てはまるとは言えないため、体重を落とすなら食事の見直しも合わせてください。',
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは体験0円です（30分）。zen place pilatesはグループ体験1,000円、STUDIO IVYは体験4,500円で本格的な内容を体験できます。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは体験0円です（30分）。zen place pilatesはグループ体験1,000円、STUDIO IVYの初回体験は1月31日まで無料（通常4,500円）です。Lucioは1,100円（45分）です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -220,13 +204,14 @@ export default function MusashikosugiPage() {
           { label: '場所', text: '川崎市中原区新丸子東3-1100-12（武蔵小杉駅 中央2出口 徒歩1分）。月〜金 7:00〜21:00、土 7:00〜18:00、日 7:30〜18:00。' },
         ]} note={<>CLUB PILATES 武蔵小杉店の公式店舗ページの表記です（2026年12月28日確認）。zen place pilates・STUDIO IVY の料金は、下の<a href="#quick-table" className="underline">早見表</a>をご覧ください。出典: <a href="https://clubpilates.co.jp/studio/musashikosugi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 武蔵小杉店 公式店舗ページ</a></>} />
 
-        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">武蔵小杉のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>武蔵小杉駅から徒歩1分の <strong>CLUB PILATES 武蔵小杉店は月4回 14,190円</strong>（公式に税表記なし）で、体験は無料です。</p><p>マットのグループなら zen place pilates 武蔵小杉の月4回 10,450円（税込）が、下の3店で一番低い月額です。マンツーマンは STUDIO IVY 武蔵小杉店が月2回 15,000円・月4回 28,000円（税込）です。</p></div>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">武蔵小杉のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>武蔵小杉駅から徒歩1分の <strong>CLUB PILATES 武蔵小杉店は月4回 14,190円</strong>（公式に税表記なし）で、体験は無料です。</p><p>マットのグループなら zen place pilates 武蔵小杉の月4回 10,450円（税込）が、下の4店の月4回で一番低い料金です。マンツーマンは、Lucio 武蔵小杉店が月4回 26,400円、STUDIO IVY 武蔵小杉店が月4回 28,000円です（税込）。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 武蔵小杉店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 14,190円／月8回 26,290円／通い放題 40,590円。入会金 5,500円（以上は税表記なし）・事務手数料 2,200円（税込）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">武蔵小杉駅 中央2出口 徒歩1分／月〜金 7:00〜21:00・土 7:00〜18:00・日 7:30〜18:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 武蔵小杉</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">南武線 北口 徒歩1分・東急線 中央口1 徒歩4分／平日 10:00〜21:00・土日祝 9:30〜17:00</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 武蔵小杉店</td><td className="px-4 py-3">4,500円（50分）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン・男女可</td><td className="px-4 py-3">武蔵小杉駅 徒歩5分（新丸子町755-4）／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 武蔵小杉店</td><td className="px-4 py-3">0円（50分・1月31日まで・通常 4,500円）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン・男女可</td><td className="px-4 py-3">武蔵小杉駅 徒歩5分（新丸子町755-4）／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Lucio 武蔵小杉店</td><td className="px-4 py-3">1,100円（45分・公式で「今だけ」の価格）</td><td className="px-4 py-3">月2回 14,300円／月4回 26,400円／月8回 48,400円（税込）。入会金 11,000円（体験当日の入会で0円）</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">武蔵小杉駅 徒歩3分（新丸子東3-946-17）</td></tr>
           </tbody></table></div>
-          <p className="text-xs text-warm-500 mt-3 leading-relaxed">STUDIO IVY は月額のほかに入会金がかかります。Lucio 武蔵小杉店は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://clubpilates.co.jp/studio/musashikosugi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 武蔵小杉店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-musashikosugi" target="_blank" rel="noopener noreferrer" className="underline">zen place 武蔵小杉</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.pilates-ivy.jp/studio/musashikosugi" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 武蔵小杉店</a>／<a href="https://www.pilates-ivy.jp/price" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 料金</a></p>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">STUDIO IVY は月額のほかに入会金がかかります。出典：<a href="https://lucio-pilates.com/musashikosugi/" target="_blank" rel="noopener noreferrer" className="underline">Lucio 武蔵小杉店</a>／<a href="https://clubpilates.co.jp/studio/musashikosugi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 武蔵小杉店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-musashikosugi" target="_blank" rel="noopener noreferrer" className="underline">zen place 武蔵小杉</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.pilates-ivy.jp/studio/musashikosugi" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 武蔵小杉店</a>／<a href="https://www.pilates-ivy.jp/price" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 料金</a></p>
         </div></section>
 
         <TableOfContents areaName="武蔵小杉" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
@@ -311,7 +296,7 @@ export default function MusashikosugiPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜4,500円</td>
+                    <td className="px-4 py-3">0円〜3,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -412,7 +397,7 @@ export default function MusashikosugiPage() {
                 <p className="text-warm-600 text-sm mb-4">マンツーマンで丁寧な指導です。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• STUDIO IVY（完全パーソナル）</li>
-                  <li className="text-warm-700">• Lucio（パーソナルマシンピラティス&ジム）</li>
+                  <li className="text-warm-700">• Lucio（月4回 26,400円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -495,7 +480,7 @@ export default function MusashikosugiPage() {
                   <h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ダイエット、姿勢改善、体幹強化など、目的によって最適なスタジオは変わります。総合的なボディメイクならLucio、オーダーメイドの指導ならSTUDIO IVY、料金重視ならzen place pilatesがおすすめです。
+                  ダイエット、姿勢改善、体幹強化など、目的によって最適なスタジオは変わります。マンツーマンならLucioやSTUDIO IVY、料金重視ならzen place pilatesがおすすめです。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -559,7 +544,7 @@ export default function MusashikosugiPage() {
               今回は武蔵小杉エリアのおすすめピラティススタジオ4選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              武蔵小杉はJR・東急の複数路線が利用可能で、渋谷・品川方面からのアクセスも抜群の人気エリアです。駅徒歩1分のzen place pilates（月4回10,450円〜・150店舗他店利用）、世界最大級チェーンのCLUB PILATES（体験0円・15種類の器具）、完全パーソナルのSTUDIO IVY（月2回15,000円〜）、ジム併設のLucio（駅近・スケジュール柔軟対応）と、それぞれ特徴の異なるスタジオが揃っています。
+              武蔵小杉はJR・東急の複数路線が利用可能で、渋谷・品川方面からのアクセスも抜群の人気エリアです。駅徒歩1分のzen place pilates（月4回10,450円〜・150店舗他店利用）、世界最大級チェーンのCLUB PILATES（体験0円・15種類の器具）、完全パーソナルのSTUDIO IVY（月2回15,000円〜）、マンツーマンのLucio（月4回26,400円）と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               まずは無料体験ができるCLUB PILATESから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。

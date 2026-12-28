@@ -116,32 +116,16 @@ const studios = [
   },
   {
     name: 'SOU PILATES STUDIO（ソウピラティス）',
-    price: '要問い合わせ',
-    trial: '体験レッスンあり',
-    features: ['烏丸エリア', 'マシン専門', 'アライメント重視', 'パーソナル対応'],
-    description: '京都烏丸エリアのマシンピラティス専門スタジオです。体のアライメント（姿勢の並び）を整えることに重点を置いたレッスンで、健康な体づくりを目指します。一人ひとりに合わせたきめ細やかな指導です。',
-    access: '地下鉄烏丸線「四条駅」徒歩圏内',
-    address: '京都府京都市中京区小伊山町535 ムタコタチビル（4F/5F/6F）',
-    popularPlan: {
-      name: 'マシンパーソナルレッスン',
-      description: 'アライメントを重視したマシンピラティスパーソナルレッスンです。',
-      price: '詳細は公式サイトでご確認ください',
-    },
-    options: [
-      '体験レッスン',
-      'パーソナルレッスン',
-      'グループレッスン',
-      'アライメント改善プログラム',
-    ],
-    userProfile: {
-      ageRange: '30代〜50代が中心',
-      purpose: ['姿勢改善', '体幹強化', 'アライメント改善', '健康維持'],
-    },
-    basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
-      facilities: ['リフォーマー', 'キャデラック', 'チェア', '更衣室'],
-    },
+    price: '月1回 11,000円／月2回 20,900円／月4回 37,400円（税込）',
+    trial: '体験レッスン 5,500円（約90分）',
+    features: ['マンツーマン', 'マシンピラティス', '四条駅・烏丸駅徒歩5分', '男性歓迎'],
+    description: '京都烏丸のマシンピラティス専門のマンツーマンのスタジオです。公式の店名は「SOU PILATES STUDIO 京都烏丸」です。都度払いは1回11,000円、月4回は37,400円です（税込・公式・2026年12月28日確認）。',
+    access: '地下鉄烏丸線「四条駅」徒歩5分 / 阪急京都線「烏丸駅」徒歩5分',
+    address: '京都府京都市中京区室町通蛸薬師上ル鯉山町535 室蛸ビル6F',
+    popularPlan: { name: '月額制プラン（月4回）', description: 'マンツーマンのマシンピラティスです。1回55分です。', price: '月4回 37,400円（税込）' },
+    options: ['月1回 11,000円／月2回 20,900円／月3回 29,700円／月4回 37,400円（税込）', '都度払い 11,000円（55分・税込）', '5回チケット 52,250円／10回チケット 99,000円（税込）', '入会金 11,000円（体験当日の入会で無料）'],
+    userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'] },
+    basicInfo: { hours: '8:00〜21:00', closed: '年末年始', facilities: ['リフォーマー', 'キャデラック', 'チェア'] },
   },
   {
     name: 'Pilates MUSE 京都四条大宮',
@@ -228,7 +212,7 @@ const faqs = [
   },
   {
     question: '体験レッスンの料金は？',
-    answer: 'Rintosullは0円、zen placeはグループ体験1,000円〜です。STUDIO IVYやSOU PILATESも体験レッスンを実施しています。まずは無料体験から試すのがおすすめです。',
+    answer: 'Rintosullは0円、zen placeはグループ体験1,000円〜です。STUDIO IVYも体験レッスンを実施しています。SOU PILATES 京都烏丸の体験は5,500円（約90分）です。まずは無料体験から試すのがおすすめです。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -263,7 +247,7 @@ export default function NijoPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス二条おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較

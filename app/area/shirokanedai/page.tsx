@@ -53,42 +53,30 @@ const studios = [
   {
     name: 'Premium Yoga&Pilates 白金高輪駅前店',
     image: '/images/studios/premium-yoga-shirokanedai.webp',
-    price: 'お問い合わせください',
-    trial: '体験レッスン 5,500円',
-    features: ['ヨガ&ピラティス', '少人数制', '白金高輪駅前', 'マシン&マット'],
-    description: '少人数制のヨガ・ピラティススタジオです。白金高輪駅前の好立地です。マシンとマット両方のピラティスに対応しています。プライベートレッスンとグループレッスンの両方を提供しています。上品で落ち着いた空間でトレーニングできます。',
-    access: '南北線・三田線「白金高輪駅」駅前',
-    address: '東京都港区白金（白金高輪駅前）',
-    popularPlan: {
-      name: 'マシンピラティス',
-      description: '少人数制のマシンピラティスレッスンです。',
-      price: 'お問い合わせください',
-    },
-    options: [
-      'グループレッスン',
-      'プライベートレッスン',
-      '体験レッスン（5,500円）',
-      '入会金（11,000円）',
-    ],
-    userProfile: {
-      ageRange: '30代〜50代が中心',
-      purpose: ['姿勢改善', '柔軟性向上', 'リラックス', '健康維持'],
-    },
-    basicInfo: {
-      hours: 'お問い合わせください',
-      closed: '不定休',
-      facilities: ['リフォーマー', 'マット', 'ロッカー'],
-    },
+    price: '月2回 22,110円／月4回 40,150円／月8回 77,550円（税込）',
+    trial: '体験レッスン 5,500円（50分）',
+    features: ['完全個室のマンツーマン', '白金高輪駅徒歩1分', '男性可', 'ウェア・タオル無料'],
+    description: '白金高輪駅から徒歩1分の、完全個室のマンツーマンのマシンピラティスです。公式の店名は「Premium Machine Pilates 白金高輪駅前店」です。年末年始は12月29日〜1月3日が休業です（公式・2026年12月28日確認）。',
+    access: '南北線・三田線「白金高輪駅」徒歩1分',
+    address: '東京都港区高輪1-2-16 フラットウェル高輪 3F-C・7F-C',
+    popularPlan: { name: '月会費コース（月4回）', description: '完全個室のマンツーマンレッスンです。1回50分です。', price: '月4回 40,150円（税込）' },
+    options: ['月2回 22,110円／月3回 31,570円／月4回 40,150円（税込）', '月6回 58,750円／月8回 77,550円（税込）', 'チケット 1回 12,650円／4回 44,550円／8回 86,350円（税込）', '入会金 11,000円（体験当日の入会で0円・6ヶ月の継続が条件）'],
+    userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'] },
+    basicInfo: { hours: '月〜土 9:00〜21:00 / 日祝 9:00〜20:00', closed: 'なし（年末年始は休業あり）', facilities: ['リフォーマー', 'キャデラック', 'チェア', 'タワー'] },
   },
   {
     name: 'SOU PILATES STUDIO 高輪台店',
     image: '/images/studios/sou-pilates-takanawadai.webp',
-    price: 'お問い合わせください',
-    trial: '体験レッスン 5,500円',
-    features: ['パーソナル専門', 'マシンピラティス', '高輪台駅近', '国際ライセンス'],
-    description: 'マシンピラティス専門のパーソナルスタジオです。高輪台駅から徒歩圏内、白金高輪からもアクセス可能です。国際ライセンス保持のインストラクターが一人ひとりに合わせた丁寧な指導です。入会金11,000円、年会費はありません。',
-    access: '都営浅草線「高輪台駅」徒歩圏内 / 南北線「白金高輪駅」徒歩圏内',
-    address: '東京都港区白金台（高輪台・白金高輪エリア）',
+    price: '月1回 11,000円／月2回 20,900円／月4回 37,400円（税込）',
+    trial: '体験レッスン 5,500円（約90分）',
+    features: ['マンツーマン', 'マシンピラティス', '高輪台駅徒歩1分', '男性歓迎'],
+    description: 'マシンピラティス専門のマンツーマンのスタジオです。都営浅草線の高輪台駅から徒歩1分です。都度払いは1回11,000円、月4回は37,400円です（税込・公式・2026年12月28日確認）。',
+    access: '都営浅草線「高輪台駅」A2出口 徒歩1分',
+    address: '東京都港区白金台2-26-10 グリーンオーク高輪台8F',
+    popularPlan: { name: '月額制プラン（月4回）', description: 'マンツーマンのマシンピラティスです。1回55分です。', price: '月4回 37,400円（税込）' },
+    options: ['月1回 11,000円／月2回 20,900円／月3回 29,700円／月4回 37,400円（税込）', '都度払い 11,000円（55分・税込）', '5回チケット 52,250円／10回チケット 99,000円（税込）', '入会金 11,000円（体験当日の入会で無料）'],
+    userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'] },
+    basicInfo: { hours: '平日 9:00〜21:00 / 土日 9:00〜19:00', closed: 'なし（不定休）', facilities: ['リフォーマー', 'キャデラック', 'チェア'] },
   },
   {
     name: 'zen place pilates 高輪',
@@ -115,7 +103,7 @@ const faqs = [
   },
   {
     question: '白金高輪エリアの料金相場は？',
-    answer: 'グループの月4回は、Habit Pilates 白金高輪店（マシン）が18,000円、zen place 高輪がマット10,450円・マシン15,400円です。パーソナルは、Habit が1回8,980円、zen place が月4回38,280円です（税込・各公式・2026年12月28日確認）。',
+    answer: 'グループの月4回は、Habit Pilates 白金高輪店（マシン）が18,000円、zen place 高輪がマット10,450円・マシン15,400円です。パーソナルは、Habit が1回8,980円、zen place が月4回38,280円、SOU PILATES 高輪台が月4回37,400円、Premium Machine Pilates 白金高輪駅前店が月4回40,150円です（税込・各公式・2026年12月28日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -187,8 +175,10 @@ export default function ShirokanedaiPage() {
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Habit Pilates studio 白金高輪店</td><td className="px-4 py-3">0円（期間限定・通常 1,980円）</td><td className="px-4 py-3">月2回 9,800円／月4回 18,000円／デイタイム通い放題 24,980円／通い放題 29,800円／1回 5,500円（税込）</td><td className="px-4 py-3">マシンのグループ（最大5名）。パーソナル 8,980円</td><td className="px-4 py-3">白金高輪駅 徒歩5分（三田5-11-14）／月〜土 9:00〜21:00・日祝 9:00〜18:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 高輪</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">泉岳寺駅A2出口 徒歩4分・高輪ゲートウェイ駅 徒歩6分／平日 10:00〜21:10・土日祝 9:30〜18:10</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Premium Machine Pilates 白金高輪駅前店</td><td className="px-4 py-3">5,500円（50分）</td><td className="px-4 py-3">月2回 22,110円／月3回 31,570円／月4回 40,150円／月8回 77,550円、1回 12,650円（税込）。入会金 11,000円</td><td className="px-4 py-3">マシンのマンツーマン・完全個室・男性可</td><td className="px-4 py-3">白金高輪駅 徒歩1分（高輪1-2-16）／月〜土 9:00〜21:00・日祝 9:00〜20:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">SOU PILATES STUDIO 高輪台</td><td className="px-4 py-3">5,500円（約90分）</td><td className="px-4 py-3">月1回 11,000円／月2回 20,900円／月4回 37,400円、都度 11,000円（55分・税込）。入会金 11,000円</td><td className="px-4 py-3">マシンのマンツーマン・男性歓迎</td><td className="px-4 py-3">高輪台駅 徒歩1分（白金台2-26-10）／平日 9:00〜21:00・土日 9:00〜19:00</td></tr>
           </tbody></table></div>
-          <p className="text-xs text-warm-500 mt-3 leading-relaxed">Habit の入会金は30,000円で、体験当日の入会で0円になるキャンペーン中です。Premium Yoga&amp;Pilates と SOU PILATES STUDIO は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://www.habit-pilates.com/studio/shirokanetakanawa" target="_blank" rel="noopener noreferrer" className="underline">Habit Pilates 白金高輪店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-takanawa" target="_blank" rel="noopener noreferrer" className="underline">zen place 高輪</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a></p>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">Habit の入会金は30,000円で、体験当日の入会で0円になるキャンペーン中です。Premium は、体験当日の入会で入会金が0円になる特典があります（6ヶ月の継続が条件）。出典：<a href="https://www.premium-yoga-pilates.com/machine/shirokanetakanawaekimae" target="_blank" rel="noopener noreferrer" className="underline">Premium Machine Pilates 白金高輪駅前店</a>／<a href="https://sou-pilates.com/personal-price/" target="_blank" rel="noopener noreferrer" className="underline">SOU PILATES STUDIO 料金</a>／<a href="https://www.habit-pilates.com/studio/shirokanetakanawa" target="_blank" rel="noopener noreferrer" className="underline">Habit Pilates 白金高輪店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-takanawa" target="_blank" rel="noopener noreferrer" className="underline">zen place 高輪</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a></p>
         </div></section>
 
         <TableOfContents areaName="白金高輪" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
@@ -374,7 +364,8 @@ export default function ShirokanedaiPage() {
                   マンツーマン指導で効率よく取り組めます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• SOU PILATES（国際ライセンス）</li>
+                  <li className="text-warm-700">• SOU PILATES 高輪台（月4回 37,400円）</li>
+                  <li className="text-warm-700">• Premium Machine Pilates（月4回 40,150円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -384,7 +375,7 @@ export default function ShirokanedaiPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• Habit Pilates（白金高輪駅 徒歩5分）</li>
-                  <li className="text-warm-700">• Premium Yoga&Pilates（駅前）</li>
+                  <li className="text-warm-700">• Premium Machine Pilates 白金高輪駅前店（徒歩1分）</li>
                 </ul>
               </div>
             </div>

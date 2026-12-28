@@ -47,27 +47,16 @@ const studios = [
   },
   {
     name: 'Lucio 中央林間店',
-    price: 'パーソナルレッスン（公式サイトで確認）',
-    trial: '体験レッスンあり',
-    features: ['完全個室パーソナル', '2026年1月OPEN', '駅徒歩2分', 'オーダーメイド'],
-    description: '2026年1月オープンの完全個室パーソナルマシンピラティスです。週1回45分で結果を出すプログラムです。運動初心者向けです。',
-    access: '東急田園都市線・小田急江ノ島線「中央林間駅」から徒歩2分',
+    price: '月2回 16,500円／月4回 30,800円／月8回 57,200円（税込）',
+    trial: '体験レッスン 500円（45分・公式で「今だけ」の価格）',
+    features: ['個室のマンツーマン', '駅徒歩2分', '月額と回数券', 'ペアレッスンあり'],
+    description: 'マシンピラティスの個人レッスンのスタジオです。公式の店舗ページでは駅から徒歩2分です。月4回は30,800円で、体験は500円です（税込・公式・2026年12月28日確認）。',
+    access: '東急田園都市線・小田急江ノ島線「中央林間駅」徒歩2分',
     address: '神奈川県大和市中央林間3-11-12 東総ビル202',
-    popularPlan: {
-      name: '完全個室パーソナルプラン',
-      description: '2026年1月オープンの完全個室パーソナルマシンピラティスです。週1回45分で結果を出すプログラムです。運動初心者向けです。',
-      price: 'パーソナルレッスン（公式サイトで確認）',
-    },
-    options: ['完全個室パーソナル', '2026年1月OPEN', '駅徒歩2分', 'オーダーメイド', '体験レッスンあり'],
-    userProfile: {
-      ageRange: '20代〜50代が中心',
-      purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'],
-    },
-    basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
-      facilities: ['リフォーマー', '更衣室', 'ロッカー'],
-    },
+    popularPlan: { name: '月4回コース', description: '1回45分のマンツーマンレッスンです。', price: '月4回 30,800円（税込）' },
+    options: ['月2回 16,500円／月4回 30,800円／月8回 57,200円（税込）', '回数券 4回 33,000円／8回 61,600円／16回 114,400円（税込）', '入会金 11,000円（体験当日の入会で0円）'],
+    userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'] },
+    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['リフォーマー'] },
   },
   {
     name: 'INSIGHT ピラティス＆トレーニング 中央林間',
@@ -125,9 +114,9 @@ const faqs = [
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。最低2〜3ヶ月は継続することをおすすめします。' },
   { question: 'ピラティスで痩せますか？', answer: 'はい、インナーマッスルを鍛えて基礎代謝が上がり、太りにくい体質に変わります。2〜3ヶ月の継続で効果を実感される方が多くなっています。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。Rintosull 中央林間店は体験無料キャンペーン実施中です。' },
-  { question: '男性でも通えるスタジオはありますか？', answer: 'Lucio 中央林間店、INSIGHT ピラティス＆トレーニング 中央林間は男性も利用可能です。' },
+  { question: '男性でも通えるスタジオはありますか？', answer: 'INSIGHT ピラティス＆トレーニング 中央林間は男性も利用可能です。Lucio 中央林間店は、公式のFAQで男性の対応店に挙がっていないため、予約の前にご確認ください。' },
   { question: '中央林間駅からのアクセスは？', answer: '中央林間駅は東急田園都市線・小田急江ノ島線が利用でき、渋谷まで田園都市線で約40分です。各スタジオとも駅から徒歩圏内でアクセス良好です。' },
-  { question: 'パーソナルレッスンを受けたいのですが？', answer: 'Lucio 中央林間店がパーソナルレッスンに対応しています。' },
+  { question: 'パーソナルレッスンを受けたいのですが？', answer: 'Lucio 中央林間店がマンツーマンのマシンピラティスです。月4回は30,800円、体験は500円（45分）です（税込・公式・2026年12月28日確認）。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '個人差はありますが、2ヶ月を過ぎた頃から変化を実感される方が多くなっています。週1〜2回で最低2〜3ヶ月の継続がおすすめです。' },
 ]
 
@@ -142,7 +131,7 @@ export default function ChuoRinkanPage() {
         { name: '中央林間', url: 'https://biyori-pilates.com/area/chuo-rinkan/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス中央林間おすすめ4選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス中央林間おすすめ4選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">中央林間</span></nav></div></section>
         <TableOfContents areaName="中央林間" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
         <section className="py-12 bg-white">
@@ -175,7 +164,7 @@ export default function ChuoRinkanPage() {
 
         <section className="py-16 bg-white" id="kodawari"><div className="max-w-6xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">目的別おすすめスタジオ</h2><div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3><p className="text-warm-600 text-sm mb-4">リーズナブルに始めたい方におすすめです。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• Rintosull 中央林間店（月4回 8,800円〜）</li></ul></div>
-          <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">パーソナル重視</h3><p className="text-warm-600 text-sm mb-4">マンツーマンで丁寧な指導です。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• Lucio 中央林間店</li></ul></div>
+          <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">パーソナル重視</h3><p className="text-warm-600 text-sm mb-4">マンツーマンで丁寧な指導です。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• Lucio 中央林間店（月4回 30,800円）</li></ul></div>
           <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">女性専用・安心</h3><p className="text-warm-600 text-sm mb-4">女性だけの空間で安心して通えます。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• Rintosull 中央林間店</li></ul></div>
         </div></div></section>
 

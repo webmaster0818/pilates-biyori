@@ -86,16 +86,16 @@ const studios = [
   {
     name: 'Habit Pilates studio 広尾店',
     image: '/images/studios/habit-pilates.webp',
-    price: '月2回 9,800円〜',
-    trial: '体験レッスンあり',
+    price: '月2回 9,800円／月4回 18,000円／通い放題 29,800円（税込）',
+    trial: '体験レッスン 0円（期間限定・通常 1,980円）',
     features: ['最大5名少人数制', '広尾駅徒歩2分', 'セミパーソナル', '手ぶらで参加可能'],
-    description: '1クラス最大5名の少人数制マシンピラティススタジオです。広尾駅から徒歩2分です。セミパーソナルならではの丁寧なレッスンで、1レッスン3,200円〜と割安です。レンタルウェア・ロッカールーム完備で手ぶらで通えます。',
+    description: '1クラス最大5名の少人数制マシンピラティススタジオです。広尾駅から徒歩2分です。セミパーソナルならではの丁寧なレッスンで、月4回は18,000円、都度払いは1回5,500円です（税込・公式・2026年12月28日確認）。レンタルウェア・ロッカールーム完備で手ぶらで通えます。',
     access: '東京メトロ日比谷線「広尾駅」徒歩2分',
     address: '東京都渋谷区広尾5-16-3 小安ビル 4F',
     popularPlan: {
       name: '月4回プラン',
       description: '最大5名の少人数制マシンピラティスです。セミパーソナルで丁寧な指導です。',
-      price: '月4回 14,800円（税込）',
+      price: '月4回 18,000円（税込）',
     },
     options: [
       '月2回プラン（9,800円）',
@@ -108,8 +108,8 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', '運動不足解消', 'ダイエット'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 8:00〜18:00',
-      closed: '不定休',
+      hours: '月〜土 9:00〜21:00 / 日祝 9:00〜18:00',
+      closed: 'なし',
       facilities: ['リフォーマーマシン', 'レンタルウェア', 'ロッカー', '更衣室'],
     },
   },
@@ -246,7 +246,7 @@ export default function HirooPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス広尾おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -520,7 +520,7 @@ export default function HirooPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• the SILK（13,280円〜）</li>
-                  <li>• Habit Pilates（14,800円/月4回）</li>
+                  <li>• Habit Pilates（18,000円/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
