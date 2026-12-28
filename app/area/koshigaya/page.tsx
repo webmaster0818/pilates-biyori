@@ -175,7 +175,7 @@ const faqs = [
   },
   {
     question: '越谷のピラティスの料金相場は？',
-    answer: 'グループレッスンはSOELUが月額7,678円〜です。Fun Vieは1回2,750円〜です。パーソナルはTomomi Pilates StudioやM-Neutralで個別料金設定です。',
+    answer: 'Pilates Mee Life 越谷店の5人制少人数は月2回 8,800円・月4回 14,800円・通い放題 24,600円です（税込・公式・2026年12月28日確認）。グループレッスンはSOELUが月額7,678円〜です。Fun Vieは1回2,750円〜です。パーソナルはTomomi Pilates StudioやM-Neutralで個別料金設定です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -199,7 +199,7 @@ const faqs = [
   },
   {
     question: '駅近のスタジオはどこですか？',
-    answer: 'Tomomi Pilates Studioは新越谷駅徒歩1分、Fun Vieは大袋駅徒歩1分、M-Neutralは越谷駅徒歩5分です。',
+    answer: 'Tomomi Pilates Studioは新越谷駅徒歩1分、Fun Vieは大袋駅徒歩1分、Pilates Mee Life 越谷店は越谷駅徒歩3分、M-Neutralは越谷駅徒歩5分です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -222,7 +222,7 @@ export default function KoshigayaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス越谷おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -242,6 +242,13 @@ export default function KoshigayaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">越谷のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>越谷で公式の料金を確認できたのは <strong>Pilates Mee Life 越谷店で、最大5名の少人数制が月2回 8,800円・月4回 14,800円</strong>（税込）です。通い放題は 24,600円（税込）です。</p><p>越谷駅から徒歩3分の女性専用スタジオで、初回の体験は0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee Life 越谷店</td><td className="px-4 py-3">0円（初回）</td><td className="px-4 py-3">月2回 8,800円／月4回 14,800円／月8回 22,000円／通い放題 24,600円（税込）</td><td className="px-4 py-3">最大5名の少人数制マシン・女性専用</td><td className="px-4 py-3">越谷駅 東口 徒歩3分／9:00〜21:15・不定休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">SOELU・Fun Vie・Tomomi Pilates Studio・M-Neutral は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://m-pilates.com/shop/saitama/koshigaya/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee Life 越谷店</a></p>
+        </div></section>
 
         <TableOfContents areaName="越谷" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -324,7 +331,7 @@ export default function KoshigayaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料（Pilates Mee Life越谷店・2026年10月25日公式確認）。他のスタジオの体験料金は各公式サイトでご確認ください</td>
+                    <td className="px-4 py-3">無料（Pilates Mee Life越谷店・2026年12月28日公式確認）。他のスタジオの体験料金は各公式サイトでご確認ください</td>
                   </tr>
                 </tbody>
               </table>

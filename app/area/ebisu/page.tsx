@@ -142,7 +142,7 @@ const studios = [
     name: 'the SILK 恵比寿店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808',
     image: '/images/studios/the-silk.webp',
-    price: 'パーソナル体験 2,000円〜',
+    price: 'パーソナル 月2回 22,000円〜（税込）',
     trial: '初回体験 2,000円（期間限定・50分パーソナル・税込／公式の店舗ページ・2026年10月24日確認）',
     features: ['女性専用', 'パーソナル特化', '恵比寿駅徒歩5分', 'おしゃれ空間'],
     description: '女性専用マシンピラティススタジオthe SILKのパーソナル特化型恵比寿店です。恵比寿駅西口から徒歩5分です。1対1のプライベートレッスンでしっかり指導しています。初回50分の体験レッスンが期間限定2,000円（税込）です。パウダールーム完備で手ぶらで通えます。',
@@ -151,7 +151,7 @@ const studios = [
     popularPlan: {
       name: 'パーソナルレッスン',
       description: '1対1の完全プライベートマシンピラティスです。',
-      price: '要確認（初回体験 2,000円）',
+      price: '月2回 22,000円／月3回 29,700円／月4回 37,400円（税込）',
     },
     options: [
       '初回体験50分 2,000円（期間限定・税込）',
@@ -174,7 +174,7 @@ const studios = [
     name: 'Pilates Mee 恵比寿店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=F10273P.1.9146255O.U1357808',
     image: '/images/studios/pilates-mee.webp',
-    price: '1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出',
+    price: 'セミパーソナル月4回 19,800円 / パーソナル月4回 39,600円（税込）',
     priceList: ['体験レッスン無料', 'セミパーソナル：月2回 11,000円／月4回 19,800円／通い放題 37,500円（税込）', 'パーソナル：月2回 22,000円／月4回 39,600円／月8回 70,400円（税込）'],
     trial: '体験レッスン無料',
     features: ['女性専用', 'マシンピラティス専門', '最大3名セミパーソナル＋完全パーソナル'],
@@ -184,7 +184,7 @@ const studios = [
     popularPlan: {
       name: '定額制プラン',
       description: 'セミパーソナルのマシンピラティスです。通い放題で1回あたり3,750円（※37,500円の通い放題コースを月10回利用した場合・公式の算出）の驚き費用対効果です。',
-      price: '定額制（詳細は公式サイト参照）',
+      price: '月4回 19,800円／通い放題 37,500円（税込）',
     },
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -313,7 +313,7 @@ const faqs = [
   },
   {
     question: '恵比寿のピラティススタジオの料金相場は？',
-    answer: '恵比寿エリアの料金相場は、グループレッスン月4回で9,600円〜14,200円程度です。Pilates Meeは定額制で1回あたり3,750円（※37,500円の通い放題コースを月10回利用した場合・公式の算出）と割安です。パーソナルは月4回29,700円〜が相場です。',
+    answer: 'グループの月4回は、zen place pilates 恵比寿のマットが10,450円、the SILK 広尾店のマシンが15,280円です（税込・各公式の料金ページ・2026年12月28日確認）。Pilates Meeは定額制で1回あたり3,750円（※37,500円の通い放題コースを月10回利用した場合・公式の算出）と割安です。パーソナルは月4回29,700円〜が相場です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -360,7 +360,7 @@ export default function EbisuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス恵比寿おすすめ10選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -380,6 +380,16 @@ export default function EbisuPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">恵比寿のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、恵比寿でグループの月額が一番低いのは、西口から徒歩5分の <strong>zen place pilates 恵比寿で、マットが月4回 10,450円</strong>（税込）です。</p><p>マシンのグループは the SILK 広尾店の月3回 13,280円・月4回 15,280円（税込）で、体験は0円です。マンツーマンは the SILK 恵比寿店の月2回 22,000円（税込）が目安です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 恵比寿</td><td className="px-4 py-3">マット 3,300円／マシン 5,000円（通常・税込）。キャンペーン価格は公式の店舗ページで確認</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">恵比寿駅 西口 徒歩5分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 広尾店</td><td className="px-4 py-3">0円（グループ）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼 19,280円／毎日1回 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">広尾駅 徒歩4分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 恵比寿店</td><td className="px-4 py-3">0円（初回）</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナル、パーソナル・女性専用</td><td className="px-4 py-3">恵比寿駅 徒歩5分／9:00〜21:15・不定休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 恵比寿店</td><td className="px-4 py-3">料金は公式の店舗ページで確認</td><td className="px-4 py-3">月2回 22,000円／月3回 29,700円／月4回 37,400円／月6回 56,100円（税込）</td><td className="px-4 py-3">パーソナル専門・女性専用</td><td className="px-4 py-3">恵比寿駅 西口 徒歩5分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">BDC PILATES・ルルト・CLUB PILATES・ピラティスミラー・Dr.ピラティス・Dee Pilates の料金は12月28日の確認に含めていないため、表に入れていません（下の各店の欄をご覧ください）。出典：<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.zenplace.co.jp/studios" target="_blank" rel="noopener noreferrer" className="underline">zen place スタジオ一覧</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://m-pilates.com/shop/tokyo/ebisu/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 恵比寿店</a></p>
+        </div></section>
 
         <TableOfContents areaName="恵比寿" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -454,7 +464,7 @@ export default function EbisuPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">2,000円〜15,280円</td>
+                    <td className="px-4 py-3">10,450円〜15,280円（zen place・the SILK 広尾店）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -681,7 +691,7 @@ export default function EbisuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  恵比寿エリアの料金相場はグループ月4回で9,600円〜14,200円です。入会金やレンタル料もご確認ください。
+                  恵比寿エリアのグループの月4回は、zen place のマットが10,450円、the SILK 広尾店のマシンが15,280円です（税込）。入会金やレンタル料もご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

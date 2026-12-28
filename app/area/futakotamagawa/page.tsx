@@ -52,9 +52,9 @@ const studios = [
     price: '月額 10,450円〜',
     trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-futako', checkedAt: '2026-11-12' },
-    features: ['マシン完備', '男性利用可', '二子玉川駅徒歩4分', '全国他店利用可'],
-    description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。二子玉川駅から徒歩4分です。1Fの開放的なスタジオでマットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
-    access: '東急田園都市線・大井町線「二子玉川駅」徒歩4分',
+    features: ['マシン完備', '男性利用可', '二子玉川駅徒歩6分', '全国他店利用可'],
+    description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。二子玉川駅西口から徒歩6分です。1Fの開放的なスタジオでマットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
+    access: '東急田園都市線「二子玉川駅」西口 徒歩6分',
     address: '東京都世田谷区玉川3-20-10 メリス玉川Part2 1F',
     popularPlan: {
       name: 'マットグループ月4回',
@@ -219,7 +219,7 @@ const faqs = [
   },
   {
     question: '二子玉川のピラティススタジオの料金相場は？',
-    answer: 'グループ月4回で10,450円〜16,280円程度です。ピラティスミラーは月6回12,100円で割安です。パーソナルは月2回19,800円〜が相場です。',
+    answer: 'グループ月4回で10,450円〜16,280円程度です。ピラティスミラーは月6回12,100円で割安です。パーソナルは the SILK が月2回 22,000円、zen place が月4回 38,280円です（税込・各公式の料金ページ・2026年12月28日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -266,7 +266,7 @@ export default function FutakotamagawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス二子玉川おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -288,6 +288,14 @@ export default function FutakotamagawaPage() {
         </section>
         <AreaConclusion studios={studios} areaName="二子玉川" />
 
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">二子玉川のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、二子玉川でグループの月額が一番低いのは、西口から徒歩6分の <strong>zen place pilates 二子玉川で、マットが月4回 10,450円</strong>（税込）です。</p><p>マシンのグループは the SILK 二子玉川店の月3回 13,280円・月4回 15,280円（税込）で、グループの体験は0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 二子玉川</td><td className="px-4 py-3">マット 3,300円／マシン 5,000円（通常・税込）。キャンペーン価格は公式の店舗ページで確認</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">二子玉川駅 西口 徒歩6分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 二子玉川店</td><td className="px-4 py-3">0円（グループ）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼 19,280円／毎日1回 22,280円（税込）。別に施設利用料 月700円。パーソナル 月2回 22,000円／月4回 37,400円</td><td className="px-4 py-3">マシンのグループ、パーソナル・女性専用</td><td className="px-4 py-3">二子玉川駅 西口 徒歩5分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">BREST・BDC PILATES・ピラティスミラー・CORE METHOD PILATES の料金は12月28日の確認に含めていないため、表に入れていません（下の各店の欄をご覧ください）。出典：<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.zenplace.co.jp/studios" target="_blank" rel="noopener noreferrer" className="underline">zen place スタジオ一覧</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a></p>
+        </div></section>
 
         <TableOfContents areaName="二子玉川" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -489,7 +497,7 @@ export default function FutakotamagawaPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• BDC PILATES（徒歩2分）</li>
-                  <li className="text-warm-700">• zen place pilates（徒歩4分）</li>
+                  <li className="text-warm-700">• zen place pilates（徒歩6分）</li>
                 </ul>
               </div>
             </div>
