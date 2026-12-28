@@ -17,8 +17,8 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/ebina/' },
-  title: '海老名のピラティススタジオおすすめ4選｜無料体験・料金で比較',
-  description: '海老名のピラティススタジオ4社の料金・無料体験・マシン対応を比較しています。初心者向けの選び方、駅近スタジオ、体験レッスン当日の流れまでわかります。',
+  title: '海老名のピラティススタジオおすすめ5選｜無料体験・料金で比較',
+  description: '海老名のピラティススタジオ5社の料金・無料体験・マシン対応を比較しています。初心者向けの選び方、駅近スタジオ、体験レッスン当日の流れまでわかります。',
   keywords: 'ピラティス,海老名,神奈川,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
@@ -144,6 +144,47 @@ const studios = [
       facilities: ['スタジオ', 'ジム', 'プール', 'サウナ', 'ロッカー'],
     },
   },
+  {
+    // 2026-12-28 掲載依頼（相互リンクの提案あり・店舗からの返信 12/28）。値は店舗の連絡と公式 https://well-pilates.jp/location/ebina/ （2026-12-28 確認）
+    name: 'WELL PILATES（ウェルピラティス）海老名店',
+    officialUrl: 'https://well-pilates.jp/location/ebina/',
+    trialSource: { url: 'https://well-pilates.jp/location/ebina/', checkedAt: '2026-12-28' },
+    image: '/images/studios/well-pilates-ebina.webp',
+    price: '月4回 39,920円（税込・キャンペーン価格 36,520円は適用条件あり）',
+    priceList: [
+      '体験レッスン（50分）：11,000円 → キャンペーン価格 980円',
+      'レギュラー 月4回：39,920円 → キャンペーン価格 36,520円',
+      'プレミアム 月6回：59,880円 → キャンペーン価格 54,200円',
+      'ライト 月2回（4ヶ月目から）：19,960円 → キャンペーン価格 18,720円',
+      '入会金・事務手数料：22,000円 → 体験当日に入会すると0円',
+      'キャンペーン価格は適用条件があり、定員に達し次第終了する場合があります（2026年12月28日時点の公式表示・税込）',
+    ],
+    trial: '体験レッスン50分 980円（キャンペーン価格・通常11,000円・税込）',
+    features: ['マンツーマン', 'マシンピラティス', '2026年12月8日オープン', 'JR海老名駅徒歩5分', '男女利用可'],
+    description: '2026年12月8日にオープンした、マンツーマン専門のマシンピラティススタジオです。専用マシンのリフォーマーを使い、一人ひとりの姿勢や体の状態に合わせてレッスン内容を組み立てます。レッスン中に写真と動画を撮影し、自分の動きや姿勢を確認できます。自宅で行うピラティスやストレッチの動画も用意されています。',
+    access: 'JR相模線「海老名駅」徒歩5分／小田急小田原線・相鉄本線「海老名駅」徒歩7分',
+    address: '〒243-0437 神奈川県海老名市泉1-3-23 デュオステージ海老名Ⅱ1102',
+    popularPlan: {
+      name: 'レギュラー（月4回）',
+      description: '公式サイトで「当スタジオ一番のオススメ」と案内されているプランです。入会から4ヶ月は、このプランが勧められています。',
+      price: '月4回 39,920円（税込・キャンペーン価格 36,520円は適用条件あり）',
+    },
+    options: [
+      '毎週の受講が難しい人向けに月3回プランあり',
+      '体験レッスンに満足できなかった場合は体験料を全額返金（初回の退店までに申し出）',
+      '支払いはクレジットカードのみ',
+    ],
+    userProfile: {
+      genderRatio: '男女利用可',
+      purpose: ['姿勢改善', '肩こり・腰痛のケア', 'ボディメイク', '産後の運動'],
+    },
+    basicInfo: {
+      hours: '月曜日〜日曜日 8:00〜22:00（詳細はLINEまたは店頭で確認）',
+      closed: '公式サイトに定休日の記載なし',
+      closedVerified: true,
+      facilities: ['リフォーマー'],
+    },
+  },
 ]
 
 const faqs = [
@@ -153,15 +194,15 @@ const faqs = [
   },
   {
     question: '海老名のピラティスの料金相場はどのくらいですか？',
-    answer: 'グループ月4回で8,580円〜10,450円程度です。URBAN CLASSIC PILATESが月4回8,580円〜で最もリーズナブルです。パーソナルはRINNEが月4回34,800円（1回8,700円・税込・公式 11/27）、Mellunaが1回8,800円〜です。',
+    answer: 'グループ月4回で8,580円〜10,450円程度です。URBAN CLASSIC PILATESが月4回8,580円〜で最もリーズナブルです。パーソナルはRINNEが月4回34,800円（1回8,700円・税込・公式 11/27）、Mellunaが1回8,800円〜、WELL PILATESが月4回39,920円（1回9,980円・税込・公式 12/28。キャンペーン価格は36,520円で適用条件あり）です。',
   },
   {
     question: '海老名駅から近いスタジオはどこですか？',
-    answer: 'URBAN CLASSIC PILATES海老名店が徒歩5分です。ルネサンスが徒歩7分です。Mellunaは徒歩10分です。RINNEは海老名駅からバスで5分（駐車場3台）です。',
+    answer: 'URBAN CLASSIC PILATES海老名店が小田急線・相鉄線の海老名駅から徒歩5分、WELL PILATES海老名店がJR相模線の海老名駅から徒歩5分（小田急線・相鉄線からは徒歩7分）です。ルネサンスが徒歩7分です。Mellunaは徒歩10分です。RINNEは海老名駅からバスで5分（駐車場3台）です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'URBAN CLASSIC PILATES、ルネサンスは男性も利用可能です。Melluna Pilatesは女性専用です。',
+    answer: 'URBAN CLASSIC PILATES、ルネサンス、WELL PILATESは男性も利用可能です。Melluna Pilatesは女性専用です。',
   },
   {
     question: '子連れで通えるスタジオはありますか？',
@@ -204,9 +245,9 @@ export default function EbinaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス海老名おすすめ4選<br className="hidden md:block" />
+              ピラティス海老名おすすめ5選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
             </h1>
           </div>
@@ -232,7 +273,7 @@ export default function EbinaPage() {
         {/* Introduction */}
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-600 leading-relaxed mb-8">本ページでは、海老名エリアでおすすめのピラティススタジオ4選をまとめました。</p>
+            <p className="text-warm-600 leading-relaxed mb-8">本ページでは、海老名エリアでおすすめのピラティススタジオ5選をまとめました。</p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
               <ul className="space-y-2 text-warm-700">
@@ -253,7 +294,7 @@ export default function EbinaPage() {
         {/* Studios List */}
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">海老名のおすすめピラティススタジオ4選</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">海老名のおすすめピラティススタジオ5選</h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
                 <StudioCard key={index} studio={studio} index={index} />
@@ -281,11 +322,11 @@ export default function EbinaPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,700円前後〜8,800円</td>
+                    <td className="px-4 py-3">1回 8,700円前後〜9,980円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,000円</td>
+                    <td className="px-4 py-3">無料〜8,800円</td>
                   </tr>
                 </tbody>
               </table>
@@ -311,7 +352,7 @@ export default function EbinaPage() {
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">新規オープンスタジオのキャンペーンを活用</h3>
-                <p className="text-warm-600 leading-relaxed">Melluna PilatesやRINNEなど、海老名エリアには新規オープンのスタジオが増えています。新規オープン時は入会金無料や体験レッスン割引などのキャンペーンを実施していることが多いので、タイミングを見逃さないようにすることをおすすめします。</p>
+                <p className="text-warm-600 leading-relaxed">Melluna PilatesやWELL PILATESなど、海老名エリアには新規オープンのスタジオが増えています。新規オープン時は入会金無料や体験レッスン割引などのキャンペーンを実施していることが多いので、タイミングを見逃さないようにすることをおすすめします。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">近隣エリアも視野に入れて比較検討</h3>
@@ -381,6 +422,7 @@ export default function EbinaPage() {
                 <p className="text-warm-600 text-sm mb-4">手軽に通えるスタジオです。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• URBAN CLASSIC（徒歩5分・予約不要）</li>
+                  <li className="text-warm-700">• WELL PILATES（JR海老名駅から徒歩5分）</li>
                 </ul>
               </div>
             </div>
@@ -426,12 +468,13 @@ export default function EbinaPage() {
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 8,700〜9,000円/回</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 8,700〜10,000円/回</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
                 <p className="text-sm text-warm-600 mb-4">マンツーマン指導で確実に効果です。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• RINNE（月4回 34,800円＝8,700円/回）</li>
                   <li>• Melluna（8,800円〜/回）</li>
+                  <li>• WELL PILATES（月4回 39,920円＝9,980円/回）</li>
                 </ul>
               </div>
             </div>
@@ -512,7 +555,7 @@ export default function EbinaPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜1,000円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">体験レッスンは無料〜8,800円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>
