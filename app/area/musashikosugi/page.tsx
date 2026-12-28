@@ -29,7 +29,7 @@ const studios = [
     trial: 'グループ体験 1,000円',
     features: ['駅徒歩1分', '全国150店舗他店利用', '男性利用可', 'マット&マシン対応'],
     description: '全国150店舗以上を展開するzen place pilatesの武蔵小杉店です。JR武蔵小杉駅北口から徒歩1分の好立地です。マットピラティスとマシンピラティスの両方に対応し、グループレッスンからプライベートレッスンまで幅広く提供しています。月4回10,450円〜のリーズナブルな料金設定で、全国の系列店を他店利用できるのも大きな魅力です。男性も利用可能です。',
-    access: 'JR武蔵小杉駅北口徒歩1分',
+    access: 'JR南武線「武蔵小杉駅」北口 徒歩1分 / 東急線「武蔵小杉駅」中央口1 徒歩4分',
     address: '神奈川県川崎市中原区小杉町1丁目403-9 武蔵小杉STMビル 7階',
     popularPlan: {
       name: 'マットグループ月4回',
@@ -47,8 +47,8 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'ボディメイク', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '平日 10:00〜21:00 / 土日祝 9:30〜17:00',
+      closed: '公式サイトでご確認ください',
       facilities: ['リフォーマー', 'マットスペース', '更衣室', 'ロッカー'],
     },
   },
@@ -67,7 +67,7 @@ const studios = [
       description: '最大12名の少人数制です。15種類の器具を使った本格グループレッスンです。4段階のレベル分けで初心者も安心です。',
       price: '月4回 14,190円（税表記なし）',
     },
-    options: ['月8回 26,290円', '通い放題 40,590円', '入会金 5,500円（税表記なし）・入会時の事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年11月9日確認）'],
+    options: ['月8回 26,290円', '通い放題 40,590円', '入会金 5,500円（税表記なし）・入会時の事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年12月28日確認）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['体幹強化', '姿勢改善', 'ボディメイク', 'ダイエット'],
@@ -82,30 +82,31 @@ const studios = [
     name: 'STUDIO IVY 武蔵小杉店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月2回 15,000円〜',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）',
     trial: '体験レッスン 4,500円',
     features: ['完全パーソナル', 'オーダーメイド', '完全プライベート空間', '月2回〜'],
     description: '完全パーソナルのマシンピラティススタジオ「STUDIO IVY」武蔵小杉店です。完全プライベート空間で、一人ひとりの体の状態や目標に合わせたオーダーメイドのレッスンを提供しています。月2回15,000円〜で本格的なパーソナルピラティスが受けられます。体験レッスンは4,500円で、カウンセリング付きの充実した内容です。結果にこだわりたい方におすすめです。',
-    access: 'JR武蔵小杉駅周辺',
-    address: '神奈川県川崎市中原区武蔵小杉エリア（詳細は公式サイトでご確認ください）',
+    access: '東急東横線・目黒線、横須賀線、南武線「武蔵小杉駅」徒歩5分',
+    address: '神奈川県川崎市中原区新丸子町755-4 パフィン775 102',
     popularPlan: {
       name: 'パーソナルレッスン月2回プラン',
       description: '完全プライベート空間でのオーダーメイドマシンピラティスです。',
-      price: '月2回 15,000円〜（税込）',
+      price: '月2回 15,000円（税込）',
     },
     options: [
-      'パーソナルレッスン（月2回 15,000円〜）',
+      '月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）',
       '完全プライベート空間',
       'オーダーメイドプログラム',
       '体験レッスン 4,500円',
+      '男性も受講可（公式の店舗ページ）',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['姿勢改善', 'ボディメイク', '体幹強化', 'リハビリ'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '8:00〜21:00',
+      closed: '公式に記載なし',
       facilities: ['リフォーマーマシン', '完全個室', '更衣室'],
     },
   },
@@ -148,11 +149,11 @@ const faqs = [
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
-    answer: 'マットピラティスは自重を使ったエクササイズ、マシンピラティスはリフォーマーなどの専用マシンを使用します。マシンはバネの力で負荷を調整できるため初心者にもおすすめです。武蔵小杉エリアの5スタジオはすべてマシンピラティスに対応しています。',
+    answer: 'マットピラティスは自重を使ったエクササイズ、マシンピラティスはリフォーマーなどの専用マシンを使用します。マシンはバネの力で負荷を調整できるため初心者にもおすすめです。掲載している4スタジオは、いずれもマシンピラティスに対応しています。',
   },
   {
     question: '武蔵小杉のピラティスの料金相場は？',
-    answer: 'zen place pilatesは月4回10,450円〜、CLUB PILATESは月4回 14,190円、STUDIO IVYはパーソナルで月2回15,000円〜です。目的と頻度に合わせてお選びください。',
+    answer: 'グループの月4回は、zen place pilates のマットが10,450円・マシンが15,400円（税込）、CLUB PILATES のマシンが14,190円（税表記なし）です。マンツーマンの STUDIO IVY は、月2回 15,000円・月4回 28,000円（税込）です（各公式・2026年12月28日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -190,7 +191,7 @@ export default function MusashikosugiPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス武蔵小杉おすすめ4選
               <br className="hidden md:block" />
@@ -217,7 +218,16 @@ export default function MusashikosugiPage() {
           { label: '入会時', text: '入会金 5,500円（税表記なし）と事務手数料 2,200円（税込）がかかります。' },
           { label: '体験', text: '30分の体験レッスンは無料です。' },
           { label: '場所', text: '川崎市中原区新丸子東3-1100-12（武蔵小杉駅 中央2出口 徒歩1分）。月〜金 7:00〜21:00、土 7:00〜18:00、日 7:30〜18:00。' },
-        ]} note={<>CLUB PILATES 武蔵小杉店の公式店舗ページの表記です（2026年11月9日確認）。ほかの3スタジオ（zen place pilates・STUDIO IVY・Lucio）の料金は<a href="#studios" className="underline">スタジオ紹介</a>をご覧ください。出典: <a href="https://clubpilates.co.jp/studio/musashikosugi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 武蔵小杉店 公式店舗ページ</a></>} />
+        ]} note={<>CLUB PILATES 武蔵小杉店の公式店舗ページの表記です（2026年12月28日確認）。zen place pilates・STUDIO IVY の料金は、下の<a href="#quick-table" className="underline">早見表</a>をご覧ください。出典: <a href="https://clubpilates.co.jp/studio/musashikosugi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 武蔵小杉店 公式店舗ページ</a></>} />
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">武蔵小杉のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>武蔵小杉駅から徒歩1分の <strong>CLUB PILATES 武蔵小杉店は月4回 14,190円</strong>（公式に税表記なし）で、体験は無料です。</p><p>マットのグループなら zen place pilates 武蔵小杉の月4回 10,450円（税込）が、下の3店で一番低い月額です。マンツーマンは STUDIO IVY 武蔵小杉店が月2回 15,000円・月4回 28,000円（税込）です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 武蔵小杉店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 14,190円／月8回 26,290円／通い放題 40,590円。入会金 5,500円（以上は税表記なし）・事務手数料 2,200円（税込）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">武蔵小杉駅 中央2出口 徒歩1分／月〜金 7:00〜21:00・土 7:00〜18:00・日 7:30〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 武蔵小杉</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">南武線 北口 徒歩1分・東急線 中央口1 徒歩4分／平日 10:00〜21:00・土日祝 9:30〜17:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 武蔵小杉店</td><td className="px-4 py-3">4,500円（50分）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン・男女可</td><td className="px-4 py-3">武蔵小杉駅 徒歩5分（新丸子町755-4）／8:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">STUDIO IVY は月額のほかに入会金がかかります。Lucio 武蔵小杉店は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://clubpilates.co.jp/studio/musashikosugi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 武蔵小杉店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-musashikosugi" target="_blank" rel="noopener noreferrer" className="underline">zen place 武蔵小杉</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.pilates-ivy.jp/studio/musashikosugi" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 武蔵小杉店</a>／<a href="https://www.pilates-ivy.jp/price" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 料金</a></p>
+        </div></section>
 
         <TableOfContents areaName="武蔵小杉" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -293,11 +303,11 @@ export default function MusashikosugiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜15,000円</td>
+                    <td className="px-4 py-3">マット 10,450円／マシン 14,190円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 15,000円〜</td>
+                    <td className="px-4 py-3">月2回 15,000円・月4回 28,000円〜38,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>

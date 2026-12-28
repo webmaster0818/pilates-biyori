@@ -731,11 +731,11 @@
     },
     {
       "name": "URBAN CLASSIC PILATES 三軒茶屋（近隣）",
-      "price": "月4回 9,680円",
-      "trial": "体験レッスンあり",
+      "price": "月4回 8,580円〜",
+      "trial": "体験料は通う店舗のページでご確認ください",
       "officialUrl": "https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808",
-      "address": "東京都世田谷区（三軒茶屋近隣）",
-      "access": "三軒茶屋駅から近隣エリア",
+      "address": "東京都世田谷区経堂1-26-12 MSビル経堂 3F（経堂店）",
+      "access": "公式の店舗一覧に三軒茶屋の店舗はありません（世田谷区は経堂店・明大前店）",
       "areaSlug": "sangenjaya",
       "areaName": "三軒茶屋"
     },
@@ -3820,7 +3820,7 @@
       "trial": "グループ体験 1,000円",
       "officialUrl": "https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808",
       "address": "神奈川県川崎市中原区小杉町1丁目403-9 武蔵小杉STMビル 7階",
-      "access": "JR武蔵小杉駅北口徒歩1分",
+      "access": "JR南武線「武蔵小杉駅」北口 徒歩1分 / 東急線「武蔵小杉駅」中央口1 徒歩4分",
       "areaSlug": "musashikosugi",
       "areaName": "武蔵小杉"
     },
@@ -4676,13 +4676,13 @@
       "areaName": "茨木"
     },
     {
-      "name": "ピラティスK イオンモール木曽川店",
+      "name": "ピラティスK 木曽川店",
       "price": "月4回 11,220円〜",
       "trial": "体験レッスン 無料",
       "rating": 4.6,
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "愛知県一宮市木曽川町 イオンモール木曽川3F",
-      "access": "名鉄「黒田駅」徒歩3分（イオンモール木曽川3F）",
+      "address": "愛知県一宮市木曽川町里小牧字清水52 平和堂木曽川2階",
+      "access": "バス停「中起」徒歩3分（平和堂木曽川2階・無料駐車場あり）",
       "areaSlug": "ichinomiya",
       "areaName": "一宮"
     },
@@ -5029,11 +5029,11 @@
     },
     {
       "name": "ピラティスK 三軒茶屋（近隣）",
-      "price": "月4回 11,220円〜",
-      "trial": "体験レッスンあり",
+      "price": "月4回 11,220円〜13,420円（店舗により異なる）",
+      "trial": "体験料は通う店舗のページでご確認ください",
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
       "address": "東京都世田谷区（三軒茶屋近隣）",
-      "access": "三軒茶屋駅から近隣エリア",
+      "access": "公式の店舗一覧に三軒茶屋の店舗はありません",
       "areaSlug": "sangenjaya",
       "areaName": "三軒茶屋"
     },
@@ -7812,7 +7812,7 @@
     {
       "name": "ピラティス&ジム 1to1 一宮店",
       "price": "都度払い 40分 6,600円〜（税込）",
-      "trial": "体験レッスン 無料（カウンセリング＋20分・通常5,500円・2026年11月1日 公式で確認）",
+      "trial": "体験レッスン 無料（カウンセリング＋20分・通常5,500円・2026年12月28日 公式で確認）",
       "officialUrl": "https://px.a8.net/svt/ejp?a8mat=45E3Q1+1E0H4Y+5G1I+5YJRM",
       "address": "愛知県一宮市栄4-1-5 aaaビル6F Bフロア",
       "access": "JR尾張一宮駅・名鉄一宮駅 徒歩1分",
@@ -8420,11 +8420,11 @@
     },
     {
       "name": "STUDIO IVY 後楽園店",
-      "price": "月2回 15,000円〜",
+      "price": "月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）",
       "trial": "体験レッスン 4,500円",
       "officialUrl": "https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623",
-      "address": "東京都文京区（詳細は公式サイトでご確認ください）",
-      "access": "後楽園駅周辺（詳細は公式サイトでご確認ください）",
+      "address": "東京都文京区本郷1-21-1 TEC本郷EAST101",
+      "access": "都営三田線「水道橋駅」徒歩2分 / 東京メトロ丸ノ内線「後楽園駅」徒歩7分",
       "areaSlug": "korakuen",
       "areaName": "後楽園"
     },
@@ -8480,11 +8480,11 @@
     },
     {
       "name": "STUDIO IVY 武蔵小杉店",
-      "price": "月2回 15,000円〜",
+      "price": "月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）",
       "trial": "体験レッスン 4,500円",
       "officialUrl": "https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623",
-      "address": "神奈川県川崎市中原区武蔵小杉エリア（詳細は公式サイトでご確認ください）",
-      "access": "JR武蔵小杉駅周辺",
+      "address": "神奈川県川崎市中原区新丸子町755-4 パフィン775 102",
+      "access": "東急東横線・目黒線、横須賀線、南武線「武蔵小杉駅」徒歩5分",
       "areaSlug": "musashikosugi",
       "areaName": "武蔵小杉"
     },

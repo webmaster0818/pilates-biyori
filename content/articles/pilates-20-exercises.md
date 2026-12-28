@@ -1,6 +1,6 @@
 ---
 title: "ピラティス代表エクササイズ20選【2026年最新】ジョセフ・ピラティスのオリジナルから現代版まで"
-description: "ピラティスの代表エクササイズ20種を網羅します。ジョセフ・ピラティスが考案したオリジナル34本のうち最重要20本、難易度別の解説、各エクササイズの効果と注意点を詳しくご案内します。"
+description: "ピラティスの代表エクササイズ20種を網羅します。原典の34種目を順番どおりに並べた一覧表と、代表的な20種目の動き・ねらい・やり方の記事を難易度別にまとめています。"
 slug: "pilates-20-exercises"
 category: "exercise"
 tags:
@@ -8,7 +8,7 @@ tags:
   - "実技解説"
   - "オリジナル34"
 publishedAt: "2026-05-11"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-28"
 author: "編集部"
 keywords:
   - "ピラティス エクササイズ"
@@ -34,9 +34,52 @@ relatedArticles:
 
 # ピラティス代表エクササイズ20選
 
-ジョセフ・ピラティスは自身の集大成として、**34本のマットエクササイズ**を1945年の著書『Return to Life Through Contrology』に記しました。現代ピラティスは、これらをベースに数百種類に拡張されていますが、**核となる重要エクササイズは限定**されています。
+ジョセフ・ピラティスは自身の集大成として、**34本のマットエクササイズ**を1945年の著書『Return to Life Through Contrology』に記しました。このページでは、34種目を順番どおりに並べた一覧表と、代表的な20種目の動きを難易度別にまとめています。
 
-本記事では、ピラティス代表エクササイズ20本を、難易度別・効果別に解説します。どの種目も共通して、表層ではなく深層のインナーマッスルを使うのが要です（下図）。
+## マットエクササイズ34種目の一覧（原典の順番）
+
+| 順番 | 種目 | 英語名 | やり方 |
+|---|---|---|---|
+| 1 | ハンドレッド | The Hundred | [やり方](/articles/pilates-hundred-method/) |
+| 2 | ロールアップ | Roll Up | [やり方](/articles/pilates-roll-up-method/) |
+| 3 | ロールオーバー | Roll Over | [やり方](/articles/pilates-roll-over-method/) |
+| 4 | シングルレッグサークル | One Leg Circle | [やり方](/articles/pilates-single-leg-circle-method/) |
+| 5 | ローリングライクアボール | Rolling Like a Ball | [やり方](/articles/pilates-rolling-like-a-ball-method/) |
+| 6 | シングルレッグストレッチ | Single Leg Stretch | [やり方](/articles/pilates-single-leg-stretch-method/) |
+| 7 | ダブルレッグストレッチ | Double Leg Stretch | [やり方](/articles/pilates-double-leg-stretch-method/) |
+| 8 | スパインストレッチフォワード | Spine Stretch Forward | [やり方](/articles/pilates-spine-stretch-method/) |
+| 9 | オープンレッグロッカー | Open Leg Rocker | — |
+| 10 | コークスクリュー | Corkscrew | [やり方](/articles/pilates-corkscrew-method/) |
+| 11 | ソウ | Saw | [やり方](/articles/pilates-saw-method/) |
+| 12 | スワン（スワンダイブ） | Swan / Swan Dive | [やり方](/articles/pilates-swan-dive-method/) |
+| 13 | シングルレッグキック | One Leg Kick | [やり方](/articles/pilates-single-leg-kick-method/) |
+| 14 | ダブルレッグキック | Double Leg Kick | — |
+| 15 | ネックプル | Neck Pull | [やり方](/articles/pilates-neck-pull-method/) |
+| 16 | シザーズ | Scissors | [やり方](/articles/pilates-scissors-method/) |
+| 17 | バイシクル | Bicycle | [やり方](/articles/pilates-bicycle-method/) |
+| 18 | ショルダーブリッジ | Shoulder Bridge | [やり方](/articles/pilates-shoulder-bridge-method/) |
+| 19 | スパインツイスト | Spine Twist | — |
+| 20 | ジャックナイフ | Jack Knife | [やり方](/articles/pilates-jackknife-method/) |
+| 21 | サイドキック | Side Kick | [やり方](/articles/pilates-side-kick-method/) |
+| 22 | ティーザー | Teaser | [やり方](/articles/pilates-teaser-method/) |
+| 23 | ヒップツイスト | Hip Twist | [やり方](/articles/pilates-hip-twist-method/) |
+| 24 | スイミング | Swimming | [やり方](/articles/pilates-swimming-method/) |
+| 25 | レッグプルフロント | Leg Pull Front | [やり方](/articles/pilates-leg-pull-front-method/) |
+| 26 | レッグプルバック | Leg Pull Back | [やり方](/articles/pilates-leg-pull-back-method/) |
+| 27 | サイドキックニーリング | Kneeling Side Kick | — |
+| 28 | サイドベンド | Side Bend | [やり方](/articles/pilates-side-bend-method/) |
+| 29 | ブーメラン | Boomerang | [やり方](/articles/pilates-boomerang-method/) |
+| 30 | シール | Seal | [やり方](/articles/pilates-seal-method/) |
+| 31 | クラブ | Crab | [やり方](/articles/pilates-crab-method/) |
+| 32 | ロッキング | Rocking | [やり方](/articles/pilates-rocking-method/) |
+| 33 | コントロールバランス | Control Balance | [やり方](/articles/pilates-control-balance-method/) |
+| 34 | プッシュアップ | Push Up | [やり方](/articles/pilates-push-up-method/) |
+
+順番と英語名の出典：[Pilates Anytime「The 34 Pilates Mat Exercises」](https://www.pilatesanytime.com/blog/mat/the-34-pilates-mat-exercises-)（2026年12月28日確認）。種目名の日本語表記は、スタジオや団体によって違うことがあります。
+
+## 代表的な20種目
+
+ここからは、代表的な20種目を難易度別にご紹介します。キャットアンドカウは34種目に含まれませんが、準備運動としてよく使われるため加えています。レベルと期間は当サイトの目安です。どの種目も、お腹の深い筋肉で体を支えながら動きます（下図）。
 
 <InnerMuscleDiagram />
 
@@ -94,9 +137,9 @@ relatedArticles:
 
 **効果**: 背骨の柔軟性、ウォームアップ
 
-## 中級レベル（3〜6ヶ月）
-
 → [キャットアンドカウのやり方](/articles/pilates-cat-cow-method/)
+
+## 中級レベル（3〜6ヶ月）
 
 ### 8. スパインストレッチフォワード（Spine Stretch Forward）
 
@@ -202,35 +245,25 @@ V字バランスから両脚で円を描きます。
 → [コークスクリューのやり方](/articles/pilates-corkscrew-method/)
 
 
-### 20. メリーゴーランド（Boomerang）
+### 20. ブーメラン（Boomerang）
 
 長座→寝た姿勢→ティーザーへの連続動作です。複数のエクササイズの組み合わせです。
 
-**効果**: 流れと統合力の最高峰
+**効果**: 流れるような連続動作、全身のコントロール
 
-## ジョセフ・ピラティスの「順序」
+→ [ブーメランのやり方](/articles/pilates-boomerang-method/)
 
-ジョセフは34本のエクササイズを**特定の順序**で行うことを推奨しました。代表的な順序：
+## 種目を行う順番
 
-1. ハンドレッド（ウォームアップ）
-2. ロールアップ
-3. ロールオーバー
-4. シングルレッグサークル
-5. ローリングライクアボール
-6. シングルレッグストレッチ
-7. ダブルレッグストレッチ
-8. スパインストレッチフォワード
-…
-
-クラシカルピラティスでは、この順序を忠実に守ります。詳細は[クラシカル vs コンテンポラリー](/articles/pilates-classical-vs-contemporary/)をご参照ください。
+34種目には決まった順番があり、クラシカルピラティスでは、この順番に沿って行います（上の一覧表）。流派の違いは[クラシカル vs コンテンポラリー](/articles/pilates-classical-vs-contemporary/)をご参照ください。
 
 ## 自宅 vs スタジオでの実践
 
 | 項目 | 自宅 | スタジオ |
 |------|------|---------|
-| 初級10本 | できる | より正確に学べる |
-| 中級14本 | 一人だと難しい | 推奨 |
-| 上級6本 | 危険 | 必須 |
+| 初級7種目 | できる | より正確に学べる |
+| 中級7種目 | 一人だと難しい | 推奨 |
+| 上級6種目 | 一人では避ける | 指導者のもとで行う |
 
 [自宅ピラティス](/articles/pilates-beginner-home/)・[スタジオ選び](/articles/pilates-beginner-studio/)もご参照ください。
 
@@ -249,14 +282,15 @@ V字バランスから両脚で円を描きます。
 
 上記初級10分 + 中級7本（順序通り）
 
-## オリジナル34本のうち、この記事に載せていない種目
+## 上の20種目に入れていない種目
 
-この記事は代表的な20本を扱っています。オリジナル34本には、ここに載せていない種目もあります。いずれも**上級寄り**で、順序としては上の20本のあとに位置づけられます。個別のやり方は各記事にまとめました。
+34種目のうち、次の種目は上の解説に入れていません。やり方は個別の記事にまとめています。
 
-| 種目 | どの種目の発展形か | 記事 |
+| 種目 | 先に練習しておきたい種目 | 記事 |
 | --- | --- | --- |
 | ネックプル | ロールアップ | [ネックプルのやり方](/articles/pilates-neck-pull-method/) |
-| ヒップサークル（プレップ） | シングルレッグサークル | [ヒップサークル（プレップ）のやり方](/articles/pilates-hip-circles-prep-method/) |
+| ショルダーブリッジ | — | [ショルダーブリッジのやり方](/articles/pilates-shoulder-bridge-method/) |
+| サイドキック | — | [サイドキックのやり方](/articles/pilates-side-kick-method/) |
 | スイミング | スワン | [スイミングのやり方](/articles/pilates-swimming-method/) |
 | レッグプルフロント | 支持姿勢（プランク） | [レッグプルフロントのやり方](/articles/pilates-leg-pull-front-method/) |
 | レッグプルバック | ショルダーブリッジ | [レッグプルバックのやり方](/articles/pilates-leg-pull-back-method/) |
@@ -266,14 +300,15 @@ V字バランスから両脚で円を描きます。
 | ロッキング | スワンダイブ | [ロッキングのやり方](/articles/pilates-rocking-method/) |
 | コントロールバランス | ジャックナイフ | [コントロールバランスのやり方](/articles/pilates-control-balance-method/) |
 | プッシュアップ | ロールアップ＋支持姿勢 | [プッシュアップのやり方](/articles/pilates-push-up-method/) |
-| ブーメラン | ロールオーバー＋ティーザー | [ブーメランのやり方](/articles/pilates-boomerang-method/) |
+
+オープンレッグロッカー・ダブルレッグキック・スパインツイスト・サイドキックニーリングは、個別の記事がまだありません。このほか、脚で円を描く練習として[ヒップサークル（プレップ）](/articles/pilates-hip-circles-prep-method/)の記事もあります。
 
 **発展形の種目は、元になる種目ができてから**行ってください。順番を飛ばすと、崩れた形のまま負荷だけが上がります。
 
 ## まとめ
 
-ピラティスの34本オリジナルエクササイズは、すべてが連動した「**ひとつのトレーニングシステム**」です。1本だけやっても効果は限定的です。**順序通り、段階的に積み上げる**ことで、ピラティスの真価が発揮されます。
+- 原典のマットエクササイズは34種目で、決まった順番があります
+- 初めての方は、初級の7種目から始め、できるようになってから中級・上級へ進みます
+- 上級の種目は首や腰に負担がかかりやすいため、指導者のもとで行ってください
 
-まずは初級7本を3ヶ月続け、中級・上級へと進んでいってください。
-
-[新宿のおすすめスタジオ](/area/shinjuku/)・[渋谷のおすすめスタジオ](/area/shibuya/)では、これら20本をベースとした体系的なカリキュラムで学べます。
+痛みやしびれがある方、治療中の方は、始める前に医師に相談してください。近くのスタジオは[エリア別の一覧](/area/)から探せます。[新宿](/area/shinjuku/)・[渋谷](/area/shibuya/)のページもご覧ください。

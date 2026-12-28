@@ -21,19 +21,19 @@ export const metadata = {
 const faqs = [
   {
     question: '西田辺でピラティス、いくらから始められる？',
-    answer: '西田辺駅周辺の3店では、NOA yoga & pilates studio の月4回会員10,000円、Pilates Mee 西田辺店のセミパーソナル月2回11,000円（税込）、トトヤセ 西田辺店の月2回19,800円（税込・キャンペーン料金）からです。体験は Pilates Mee が0円、トトヤセが1,000円（当日入会で無料）、NOA が3回分3,500円です（各公式・2026年11月13日確認）。',
+    answer: '西田辺駅周辺の3店では、NOA yoga & pilates studio の月4回会員10,000円、Pilates Mee 西田辺店のセミパーソナル月2回11,000円（税込）、トトヤセ 西田辺店の月2回19,800円（税込・キャンペーン料金）からです。体験は Pilates Mee が0円、トトヤセが1,000円（当日入会で無料）、NOA が3回分3,500円です（各公式・2026年12月28日確認）。',
   },
   {
     question: '西田辺の駅近でおすすめのスタジオは？',
-    answer: '西田辺エリアでは西田辺駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '西田辺駅から一番近いのはトトヤセ 西田辺店（徒歩1分）です。Pilates Mee 西田辺店は徒歩2分、NOA yoga & pilates studio は3番出口から徒歩5分です（各公式・2026年12月28日確認）。',
   },
   {
     question: '西田辺でマシンピラティスができるスタジオは？',
-    answer: 'はい、西田辺にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'マシンピラティスを受けられるのは、Pilates Mee 西田辺店（最大3名のセミパーソナル・パーソナル）と、トトヤセ 西田辺店（整体と組み合わせたマンツーマン）です。NOA yoga & pilates studio は、ヨガとピラティスのグループレッスンが中心です。',
   },
   {
     question: '西田辺に体験レッスン無料スタジオはある？',
-    answer: 'Pilates Mee 西田辺店の体験レッスンは0円です。トトヤセ 西田辺店は初回体験1,000円（通常10,000円・当日入会で無料）、NOA yoga & pilates studio は初回体験チケット3回分3,500円です（各公式・2026年11月13日確認）。',
+    answer: 'Pilates Mee 西田辺店の体験レッスンは0円です。トトヤセ 西田辺店は初回体験1,000円（通常10,000円・当日入会で無料）、NOA yoga & pilates studio は初回体験チケット3回分3,500円です（各公式・2026年12月28日確認）。',
   },
   {
     question: '西田辺近隣のエリアは？',
@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス西田辺おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -70,7 +70,7 @@ export default function Page() {
             </p>
           </div>
         </section>
-        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">西田辺駅の早見表｜駅徒歩・月額・体験（公式 2026年11月13日確認）</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">トトヤセ 西田辺店（女性専用）</td><td className="px-4 py-3">御堂筋線 西田辺駅 徒歩1分</td><td className="px-4 py-3">整体×マシンピラティス・完全個室マンツーマン</td><td className="px-4 py-3">月2回 19,800円（税込・永久割引キャンペーン料金／通常22,000円）</td><td className="px-4 py-3">通常10,000円→1,000円（骨格診断付き・当日入会で無料・全店舗先着5名）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 西田辺店（女性専用）</td><td className="px-4 py-3">西田辺駅 徒歩2分</td><td className="px-4 py-3">マシン・最大3名のセミパーソナル／パーソナル</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円（税込）</td><td className="px-4 py-3">0円</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">NOA yoga &amp; pilates studio（男女可）</td><td className="px-4 py-3">西田辺駅3番出口 徒歩5分</td><td className="px-4 py-3">ヨガ・ピラティスのグループ</td><td className="px-4 py-3">月4回会員 10,000円（通い放題 13,000円）</td><td className="px-4 py-3">初回体験チケット 3回分 3,500円（2週間有効）</td></tr></tbody></table></div><p className="text-xs text-warm-500 mt-2 leading-relaxed">営業時間は トトヤセ 月〜土 8:00〜22:00・日祝 10:00〜20:00（不定休）、Pilates Mee 9:00〜21:15（不定休）。NOA の料金に税表記はありません。出典：<a href="https://www.totoyase.com/nishitanabe/" className="underline" rel="nofollow noopener" target="_blank">トトヤセ 西田辺店</a>／<a href="https://m-pilates.com/shop/osaka/nishitanabe/" className="underline" rel="nofollow noopener" target="_blank">Pilates Mee 西田辺店</a>／<a href="https://noayoga.jp/plan.html" className="underline" rel="nofollow noopener" target="_blank">NOA プランと料金</a>（いずれも公式・2026年11月13日確認）</p></div></section>
+        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">西田辺駅の早見表｜駅徒歩・月額・体験（公式 2026年12月28日確認）</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">トトヤセ 西田辺店（女性専用）</td><td className="px-4 py-3">御堂筋線 西田辺駅 徒歩1分</td><td className="px-4 py-3">整体×マシンピラティス・完全個室マンツーマン</td><td className="px-4 py-3">月2回 19,800円（税込・永久割引キャンペーン料金／通常22,000円）</td><td className="px-4 py-3">通常10,000円→1,000円（骨格診断付き・当日入会で無料・全店舗先着5名）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 西田辺店（女性専用）</td><td className="px-4 py-3">西田辺駅 徒歩2分</td><td className="px-4 py-3">マシン・最大3名のセミパーソナル／パーソナル</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円（税込）</td><td className="px-4 py-3">0円</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">NOA yoga &amp; pilates studio（男女可）</td><td className="px-4 py-3">西田辺駅3番出口 徒歩5分</td><td className="px-4 py-3">ヨガ・ピラティスのグループ</td><td className="px-4 py-3">月4回会員 10,000円（通い放題 13,000円）</td><td className="px-4 py-3">初回体験チケット 3回分 3,500円（2週間有効）</td></tr></tbody></table></div><p className="text-xs text-warm-500 mt-2 leading-relaxed">営業時間は トトヤセ 月〜土 8:00〜22:00・日祝 10:00〜20:00（不定休）、Pilates Mee 9:00〜21:15（不定休）。NOA の料金に税表記はありません。出典：<a href="https://www.totoyase.com/nishitanabe/" className="underline" rel="nofollow noopener" target="_blank">トトヤセ 西田辺店</a>／<a href="https://m-pilates.com/shop/osaka/nishitanabe/" className="underline" rel="nofollow noopener" target="_blank">Pilates Mee 西田辺店</a>／<a href="https://noayoga.jp/plan.html" className="underline" rel="nofollow noopener" target="_blank">NOA プランと料金</a>（いずれも公式・2026年12月28日確認）</p></div></section>
 
 
         {/* Breadcrumbs */}
@@ -129,46 +129,46 @@ export default function Page() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              西田辺のピラティス料金相場【業界一般の目安】
+              西田辺のピラティス料金相場（掲載3店の公式料金）
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                西田辺エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
+                掲載3店の公式料金を、レッスンの形式ごとに並べました（2026年12月28日確認）。
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
                     <tr className="bg-warm-800 text-white">
                       <th className="px-4 py-3 text-left">種別</th>
-                      <th className="px-4 py-3 text-left">料金相場の目安</th>
+                      <th className="px-4 py-3 text-left">料金</th>
                       <th className="px-4 py-3 text-left">特徴</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">グループ（月4回）</td>
+                      <td className="px-4 py-3">10,000円（NOA・税表記なし）</td>
+                      <td className="px-4 py-3 text-warm-600">ヨガとピラティスのグループです。通い放題は13,000円です。</td>
                     </tr>
                     <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
+                      <td className="px-4 py-3 font-medium">マシンのセミパーソナル（月4回）</td>
+                      <td className="px-4 py-3">19,800円（Pilates Mee・税込）</td>
+                      <td className="px-4 py-3 text-warm-600">最大3名です。月2回は11,000円、通い放題は37,500円です。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">マンツーマン（月4回）</td>
+                      <td className="px-4 py-3">35,200円（トトヤセ）〜39,600円（Pilates Mee）</td>
+                      <td className="px-4 py-3 text-warm-600">税込です。トトヤセは永久割引キャンペーンの料金で、通常は39,800円です。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
                       <td className="px-4 py-3 font-medium">体験レッスン</td>
                       <td className="px-4 py-3">0円〜3,500円（3回分）</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
+                      <td className="px-4 py-3 text-warm-600">Pilates Mee が0円、トトヤセが1,000円、NOA が3回分 3,500円です。</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
+              <p className="text-warm-500 text-xs mt-4">※ トトヤセの入会金は33,000円で、今月中の入会なら無料と案内されています（2026年12月28日確認）。</p>
             </div>
           </div>
         </section>
