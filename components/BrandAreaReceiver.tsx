@@ -378,7 +378,6 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
                   {store.closed && <tr className="border-b border-warm-100"><th className="px-4 py-3 text-left text-warm-500 font-medium">定休日</th><td className="px-4 py-3 text-warm-800">{store.closed}</td></tr>}
                   {pilot && <tr className="border-b border-warm-100"><th className="px-4 py-3 text-left text-warm-500 font-medium">電話番号</th><td className="px-4 py-3 text-warm-800">{pilot.telephone}（公式の店舗ページの表記）</td></tr>}
                   {store.studioType && <tr className="border-b border-warm-100"><th className="px-4 py-3 text-left text-warm-500 font-medium">種別</th><td className="px-4 py-3 text-warm-800">{store.studioType}</td></tr>}
-                  {store.rating && <tr><th className="px-4 py-3 text-left text-warm-500 font-medium">評価</th><td className="px-4 py-3 text-warm-800">★{store.rating.toFixed(1)}（当サイト掲載時点）</td></tr>}
                 </tbody>
               </table>
             </div>

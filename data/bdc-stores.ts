@@ -63,7 +63,6 @@ export const bdcStores: BdcStore[] = [
       "入会金 11,000円・事務手数料 2,200円・施設維持費 月770円（税込）",
     ],
     trial: "グループ体験 4,070円（税込）→12月28日（月）までのキャンペーンで1,100円（税込・限定15名）／プライベート体験 11,000円（税込・60分）",
-    rating: 4.7,
     areaSlug: "futakotamagawa",
     areaLabel: "二子玉川",
     nearby: [
@@ -105,7 +104,6 @@ export const bdcStores: BdcStore[] = [
     access: "JR恵比寿駅東口 徒歩3分（公式表記）",
     price: "月4回 16,280円（税込）",
     trial: "グループ体験 4,070円（税込）→12月28日（月）までのキャンペーンで1,100円（税込・限定15名）／プライベート体験 60分 11,000円（税込）",
-    rating: 4.7,
     areaSlug: "ebisu",
     areaLabel: "恵比寿",
     nearby: [
@@ -157,7 +155,6 @@ export const bdcStores: BdcStore[] = [
     access: "表参道駅 徒歩2分（公式表記）",
     price: "月4回 16,280円（税込）",
     trial: "グループ体験 4,070円（税込）→12月28日（月）までのキャンペーンで1,100円（税込・限定15名）",
-    rating: 4.8,
     areaSlug: "omotesando",
     areaLabel: "表参道",
     nearby: [

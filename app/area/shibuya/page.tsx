@@ -84,15 +84,15 @@ const studios = [
     name: 'ELEMENT 渋谷',
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp', reviewCount: 85, /* ※GoogleMaps未確認 */
-    price: '月4回 22,000円', trial: '体験レッスンあり',
-    features: ['マンツーマン30分', '月4回22,000円', '短時間集中', '効率重視'],
-    description: 'マンツーマン30分の短時間集中型ピラティススタジオです。忙しい方でも効率よくトレーニングできます。月4回22,000円で、パーソナルならではの丁寧な指導が受けられます。',
-    access: '渋谷駅 徒歩圏内',
-    address: '東京都渋谷区（渋谷駅徒歩圏内）',
-    popularPlan: { name: '月4回プラン', description: 'マンツーマン30分の短時間集中パーソナルです。', price: '月4回 22,000円（税込）' },
-    options: ['月4回プラン（22,000円）', '月8回プラン', '体験レッスン'],
+    price: '月4回 25,300円（税込）', trial: '新規の体験・入会の受付は終了（2027年1月末で閉店）',
+    features: ['マンツーマン30分', '2027年1月末で閉店', '新規受付終了'],
+    description: 'マンツーマン30分のマシンピラティススタジオです。公式サイトの店舗ページで、2027年1月末をもって閉店すること、新規の体験・入会の受付を終了したことが案内されています（2026年12月28日確認）。公式サイトは近くの店舗として、池尻大橋・中目黒店、恵比寿・目黒店、経堂店を案内しています。',
+    access: 'JR渋谷駅 ハチ公口から徒歩3分',
+    address: '東京都渋谷区宇田川町16-4 TIP.X TOKYO渋谷店内',
+    popularPlan: { name: '料金プラン（新規受付は終了）', description: '1回30分のマンツーマンレッスンです。', price: '月4回 25,300円（税込）' },
+    options: ['月4回フルタイムプラン 25,300円（税込）', '月8回フルタイムプラン 43,300円（税込）', '全日通い放題プラン 58,300円（税込）'],
     userProfile: { ageRange: '30代〜40代が中心', purpose: ['ボディメイク', '運動不足解消', '体幹強化', '姿勢改善'] },
-    basicInfo: { hours: '平日 10:00〜22:00 / 土日祝 10:00〜20:00', closed: '不定休', facilities: ['パーソナルスペース', 'リフォーマーマシン', 'ロッカー', '更衣室'] },
+    basicInfo: { hours: '月 12:00〜22:00／火 10:00〜19:00／水・木 14:00〜22:00／土 15:30〜21:30／日祝 13:30〜19:30（公式の営業時間表）' },
   },
   {
     name: 'YUZU 渋谷',
@@ -255,12 +255,12 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。渋谷エリアのスタジオはレベル別クラスがあり初心者も安心です。Rintosullはスクリーン指導で初心者に特におすすめです。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンは専用リフォーマーを使ったトレーニングです。マシンは初心者でもフォームが安定しやすくおすすめです。渋谷エリアはマシン専門スタジオが豊富です。' },
-  { question: '渋谷エリアの料金相場は？', answer: 'グループ月4回で8,800円〜15,280円が相場です。Rintosullは8,800円〜で最安クラス、zen placeは10,450円〜です。パーソナルはSTUDIO IVYの月2回15,000円〜、ELEMENTの月4回22,000円です。' },
-  { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回から始めることをおすすめします。慣れたら週2〜3回に増やすとより効果的です。ELEMENTの30分レッスンであれば、忙しい方も週2回は続けることができます。' },
+  { question: '渋谷エリアの料金相場は？', answer: 'グループ月4回で8,800円〜15,280円が相場です。Rintosullは8,800円〜で最安クラス、zen placeは10,450円〜です。パーソナルはSTUDIO IVYの月2回15,000円〜です。' },
+  { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回から始めることをおすすめします。慣れたら週2〜3回に増やすとより効果的です。' },
   { question: 'ピラティスで痩せますか？', answer: 'はい、インナーマッスルが鍛えられ基礎代謝が上がり太りにくい体質づくりにつながります。最低2〜3ヶ月は継続することをおすすめします。CALDOのホット環境なら発汗効果も期待できます。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。ウェアレンタルを用意しているスタジオもあります。' },
   { question: 'ピラティスとヨガの違いは？', answer: 'ピラティスは体幹強化・姿勢改善が中心、ヨガは柔軟性とリラックスが中心です。NATURAglam渋谷なら両方受けられます。' },
-  { question: '男性でも通えるスタジオはありますか？', answer: 'zen place pilates渋谷、ELEMENT渋谷は男性も利用可能です。Rintosull 渋谷店（LAVA渋谷店内）も公式の店舗ページで「男女共用」と案内されています。the SILK、ピラティスK、YUZU、NATURAglam は女性専用です。' },
+  { question: '男性でも通えるスタジオはありますか？', answer: 'zen place pilates渋谷は男性も利用可能です。Rintosull 渋谷店（LAVA渋谷店内）も公式の店舗ページで「男女共用」と案内されています。the SILK、ピラティスK、YUZU、NATURAglam は女性専用です。' },
   { question: 'どのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。週2回なら1ヶ月半ほどで変化を感じる方もいます。パーソナルレッスンの方が、より早く効果を実感しやすくなります。' },
   { question: '無料体験ができるスタジオはありますか？', answer: 'zen placeやthe SILKなどが体験レッスンを用意しています。まずは体験レッスンへの参加をおすすめします。' },
 ]
@@ -280,11 +280,16 @@ export default function ShibuyaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月02日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス渋谷おすすめ13選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
             </h1>
+            <div className="mt-6 bg-white border border-warm-300 rounded-lg p-5" id="store-notice">
+              <p className="font-bold text-warm-900 text-sm mb-2">ELEMENT 渋谷店の閉店について</p>
+              <p className="text-warm-700 text-sm leading-relaxed">ELEMENT 渋谷店は、2027年1月末をもって閉店します。新規の体験・入会の受付は、すでに終了しています。公式サイトは近くの店舗として、池尻大橋・中目黒店、恵比寿・目黒店、経堂店を案内しています。</p>
+              <p className="text-warm-500 text-xs mt-3">出典：<a href="https://element-gym.com/element-top/pilates/pilates-all/shibuya/" target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-800">ELEMENT公式サイト 渋谷店</a>（2026年12月28日確認）</p>
+            </div>
           </div>
         </section>
 
@@ -394,7 +399,6 @@ export default function ShibuyaPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• <a href="#studio-8" className="text-warm-800 underline underline-offset-2 hover:text-warm-600">STUDIO IVY</a>（完全個室・月2回15,000円〜）</li>
-                  <li className="text-warm-700">• <a href="#studio-2" className="text-warm-800 underline underline-offset-2 hover:text-warm-600">ELEMENT</a>（30分集中・月4回22,000円）</li>
                 </ul>
               </div>
             </div>
@@ -418,7 +422,7 @@ export default function ShibuyaPage() {
               </p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">健康管理目的の方</h3>
               <p className="text-warm-600 leading-relaxed">
-                週1回のペースで無理なく継続することをおすすめします。ELEMENTの30分レッスンであれば、忙しい方でも続けることができます。
+                週1回のペースで無理なく継続することをおすすめします。
               </p>
             </div>
           </div>
@@ -461,7 +465,7 @@ export default function ShibuyaPage() {
                   マンツーマン指導で効率よく取り組めます。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• <a href="#studio-2" className="text-warm-800 underline underline-offset-2 hover:text-warm-600">ELEMENT</a>（月4回 22,000円）</li>
+                  <li>• <a href="#studio-8" className="text-warm-800 underline underline-offset-2 hover:text-warm-600">STUDIO IVY</a>（月2回15,000円〜）</li>
                 </ul>
               </div>
             </div>
@@ -481,7 +485,7 @@ export default function ShibuyaPage() {
                   <h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ダイエット、姿勢改善、体幹強化など目的に応じてお選びください。ボディメイク重視ならピラティスK、楽しさ重視ならthe SILKがおすすめです。パーソナルで集中したいならSTUDIO IVYやELEMENTをご検討ください。
+                  ダイエット、姿勢改善、体幹強化など目的に応じてお選びください。ボディメイク重視ならピラティスK、楽しさ重視ならthe SILKがおすすめです。パーソナルで集中したいならSTUDIO IVYをご検討ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -490,7 +494,7 @@ export default function ShibuyaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  渋谷エリアのグループ月4回は8,800円〜15,280円が相場です。パーソナルはSTUDIO IVYの月2回15,000円〜、ELEMENTの月4回22,000円です。体験レッスンを活用して、無理なく続けられる価格帯を見つけることをおすすめします。
+                  渋谷エリアのグループ月4回は8,800円〜15,280円が相場です。パーソナルはSTUDIO IVYの月2回15,000円〜です。体験レッスンを活用して、無理なく続けられる価格帯を見つけることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -534,7 +538,7 @@ export default function ShibuyaPage() {
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">パーソナルレッスン</h3>
                   <p className="text-3xl font-bold text-warm-800 mb-2">15,000円〜22,000円</p>
-                  <p className="text-sm text-warm-600">STUDIO IVYは月2回15,000円〜、ELEMENTは30分集中型で月4回22,000円です。目的に応じてお選びください。</p>
+                  <p className="text-sm text-warm-600">STUDIO IVYは月2回15,000円〜です。目的に応じてお選びください。</p>
                 </div>
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
@@ -573,7 +577,7 @@ export default function ShibuyaPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">グループとパーソナルの使い分け</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  渋谷エリアはグループ専門（ピラティスK、Rintosull）からパーソナル専門（STUDIO IVY、ELEMENT）まで選択肢が豊富です。初心者はまずグループレッスンで基礎を身につけ、慣れてきたらパーソナルで弱点を集中的に改善するのが効率的です。zen placeは両方に対応しているので、併用したい方におすすめです。
+                  渋谷エリアはグループ専門（ピラティスK、Rintosull）からパーソナル専門（STUDIO IVY）まで選択肢が豊富です。初心者はまずグループレッスンで基礎を身につけ、慣れてきたらパーソナルで弱点を集中的に改善するのが効率的です。zen placeは両方に対応しているので、併用したい方におすすめです。
                 </p>
               </div>
             </div>
@@ -652,7 +656,7 @@ export default function ShibuyaPage() {
               今回は渋谷のおすすめピラティススタジオ13選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              渋谷はJR山手線・東急東横線・東京メトロ銀座線・半蔵門線など複数路線が乗り入れる東京を代表するターミナル駅です。若者の街として知られる渋谷区には、MIYASHITA PARK正面のzen place pilates、音楽×マシンのthe SILK、月4回8,800円〜のRintosull、完全個室のSTUDIO IVY、30分集中のELEMENTなど、個性豊かなスタジオが揃っています。
+              渋谷はJR山手線・東急東横線・東京メトロ銀座線・半蔵門線など複数路線が乗り入れる東京を代表するターミナル駅です。若者の街として知られる渋谷区には、MIYASHITA PARK正面のzen place pilates、音楽×マシンのthe SILK、月4回8,800円〜のRintosull、完全個室のSTUDIO IVYなど、個性豊かなスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               グループレッスンからパーソナルまで、女性専用から男性利用可まで、幅広い選択肢があるのが渋谷エリアの魅力です。本ページの情報を、スタジオ選びにお役立てください。

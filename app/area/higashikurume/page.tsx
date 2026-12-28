@@ -21,7 +21,7 @@ export const metadata = {
 const faqs = [
   {
     question: '東久留米でピラティス、いくらから始められる？',
-    answer: '東久留米エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '掲載している2店の月4回プランは、Lucina 東久留米店のマシンピラティス単体が10,835円（税込）、CLUB PILATES 東久留米が11,990円です。Lucinaにはホットヨガとマシンピラティスを組み合わせられる月4回10,950円（税込）のプランもあります（2026年12月28日 各公式サイトで確認）。',
   },
   {
     question: '東久留米の駅近でおすすめのスタジオは？',
@@ -32,8 +32,12 @@ const faqs = [
     answer: 'はい、東久留米にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
   },
   {
-    question: '東久留米に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    question: '東久留米の体験レッスンはいくら？',
+    answer: 'CLUB PILATES 東久留米は30分の体験レッスンが無料です。Lucina 東久留米店の体験は、ホットヨガ・マシンピラティスとも通常1,100円（税込）です（2026年12月28日 各公式サイトで確認）。',
+  },
+  {
+    question: 'Lucina 東久留米店はいつまで営業しますか？',
+    answer: '公式サイトの2026年12月23日付のお知らせでは、ビルの賃貸借契約の満了に伴い、現在の店舗での営業を2027年2月末日で終了するとしています。2月末日までは通常どおり営業し、3月以降の案内は決まり次第掲載される予定です。',
   },
   {
     question: '東久留米近隣のエリアは？',
@@ -60,14 +64,19 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス東久留米おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              西武池袋線の東久留米は緑の多い住宅エリアです。駅北口徒歩1分にコラーゲンスタジオ併設型と大手マシンピラティスが並びます。主要駅は東久留米駅です。本ページでは東久留米エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
+              西武池袋線の東久留米は緑の多い住宅エリアです。駅北口から徒歩2分以内に、ホットヨガ併設のLucina（ルキナ）とCLUB PILATESがあります。主要駅は東久留米駅です。本ページでは東久留米エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
             </p>
+            <div className="mt-6 bg-white border border-warm-300 rounded-lg p-5" id="store-notice">
+              <p className="font-bold text-warm-900 text-sm mb-2">Lucina（ルキナ）東久留米店の営業終了について</p>
+              <p className="text-warm-700 text-sm leading-relaxed">Lucina 東久留米店は、ビルの賃貸借契約の満了に伴い、現在の店舗での営業を2027年2月末日で終了します。2月末日までは通常どおり営業し、3月以降の案内は決まり次第、公式サイトに掲載されます。体験・入会を検討中の方には、店頭で説明するとしています。</p>
+              <p className="text-warm-500 text-xs mt-3">出典：<a href="https://www.collagenstudio-lucina.jp/media/2026/12/23/2420" target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-800">ルキナ公式サイト（2026年12月23日付のお知らせ）</a>（2026年12月28日確認）</p>
+            </div>
           </div>
         </section>
 

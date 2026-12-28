@@ -21,19 +21,23 @@ export const metadata = {
 const faqs = [
   {
     question: '京都八幡でピラティス、いくらから始められる？',
-    answer: '京都八幡エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'ルキナ京都八幡店のマシンピラティスは、単体で月3回8,910円、月4回10,780円です（2027年3月分からは月3回9,800円、月4回11,900円）。樟葉駅前のpilates K くずはモール店は月4回11,220円、pilates yoga studio Laksmiは月3回6,300円・月6回11,000円です（いずれも税込・2026年12月28日 各公式サイトで確認）。',
   },
   {
     question: '京都八幡の駅近でおすすめのスタジオは？',
-    answer: '京都八幡エリアでは石清水八幡宮駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '駅から歩いて通えるのは、隣の樟葉駅の周辺にある2店です。pilates K くずはモール店は樟葉駅から徒歩4分、pilates yoga studio Laksmiはくずはモールから徒歩2分です。ルキナ京都八幡店は、樟葉駅から京阪バスで約10分の「松里」バス停で下車してすぐで、樟葉駅から無料送迎バスも運行しています。',
   },
   {
     question: '京都八幡でマシンピラティスができるスタジオは？',
     answer: 'はい、京都八幡にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
   },
   {
-    question: '京都八幡に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    question: '京都八幡の体験レッスンはいくら？',
+    answer: 'pilates K くずはモール店は0円、ルキナ京都八幡店は500円（天然温泉の当日無料チケット付き）、pilates yoga studio Laksmiは2,400円（税込）です（2026年12月28日 各公式サイトで確認）。',
+  },
+  {
+    question: 'ルキナ京都八幡店の値上げはいつからですか？',
+    answer: '2027年3月分の月会費からです。マシンピラティス単体は月3回8,910円→9,800円、月4回10,780円→11,900円、ホットヨガ会員の併用は月2回4,180円→4,600円、月3回5,940円→6,600円、月4回7,480円→8,300円になります（税込）。3月分の口座振替日は2月27日です（2026年12月28日 公式のお知らせで確認）。',
   },
   {
     question: '京都八幡近隣のエリアは？',
@@ -60,14 +64,19 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス京都八幡おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              京都府八幡市は石清水八幡宮の門前町です。温泉併設の大型スタジオ（駐車場185台）が核で、隣駅・樟葉駅前の専門スタジオも徒歩圏の選択肢です。主要駅は石清水八幡宮駅です。本ページでは京都八幡エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
+              京都府八幡市は石清水八幡宮の門前町です。市内には温浴施設に併設されたルキナ京都八幡店（駐車場185台）があり、隣の樟葉駅の周辺（大阪府枚方市）にもピラティススタジオがあります。本ページでは京都八幡エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
             </p>
+            <div className="mt-6 bg-white border border-warm-300 rounded-lg p-5" id="store-notice">
+              <p className="font-bold text-warm-900 text-sm mb-2">ルキナ京都八幡店の月会費改定について</p>
+              <p className="text-warm-700 text-sm leading-relaxed">ルキナ京都八幡店は、2027年3月分から月会費を値上げします。マシンピラティス単体は月4回10,780円が11,900円に、月3回8,910円が9,800円になり、月6回15,000円のプランが新設されます。ホットヨガ会員の併用は、月4回7,480円が8,300円になります（いずれも税込）。3月分から会員種別を変更する場合の手続きは、2027年2月9日までです。</p>
+              <p className="text-warm-500 text-xs mt-3">出典：<a href="https://www.collagenstudio-lucina.jp/dcms_media/other/%E4%BC%9A%E8%B2%BB%E6%94%B9%E5%AE%9A%E6%A1%88%E5%86%85%E6%96%87.pdf" target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-800">ルキナ京都八幡店「月会費改定のお知らせ」（PDF）</a>、<a href="https://www.collagenstudio-lucina.jp/studio/kyoto_yawata/kyotoyawata_price.html" target="_blank" rel="noopener noreferrer" className="underline decoration-warm-300 hover:text-warm-800">料金プラン</a>（2026年12月28日確認）</p>
+            </div>
           </div>
         </section>
 
@@ -98,7 +107,7 @@ export default function Page() {
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>京都八幡でピラティススタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>体験レッスンが受けられるスタジオを知りたい</span></li>
-                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>石清水八幡宮駅付近で通いやすいスタジオを探している</span></li>
+                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>石清水八幡宮駅・樟葉駅の周辺で通いやすいスタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li>
               </ul>
             </div>
@@ -183,14 +192,14 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span>
                   <h3 className="text-lg font-bold text-warm-900">目的を明確にする</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。京都八幡エリアにもマシン専門・女性専用・パーソナル特化など特徴の異なるスタジオがあるので、目的を整理してから選ぶのがおすすめです。</p>
+                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。掲載している3店はいずれも女性専用で、ホットヨガ併設のルキナ、マシン専門のpilates K、ヨガとピラティスを組み合わせたLaksmiと特徴が異なります。目的を整理してから選ぶのがおすすめです。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">京都八幡では石清水八幡宮駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">京都八幡では、市内のルキナ京都八幡店へは車か送迎バス・路線バス、樟葉駅周辺の2店へは電車での通い方が中心になります。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -228,15 +237,15 @@ export default function Page() {
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">主要駅</h3>
                   <p className="text-warm-700">石清水八幡宮駅</p>
-                  <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
+                  <p className="text-warm-500 text-xs mt-2">掲載している3店の最寄り駅は、いずれも隣の樟葉駅です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">石清水八幡宮駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">pilates K くずはモール店は樟葉駅から徒歩4分、pilates yoga studio Laksmiはくずはモールから徒歩2分です。ルキナ京都八幡店へは、樟葉駅から京阪バス30番「松井山手駅行」で約10分、または無料送迎バスを利用できます。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 md:col-span-2 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">ルキナ京都八幡店は185台分の駐車場があります。pilates yoga studio Laksmiには駐車場がなく、公式サイトは近隣のコインパーキングを案内しています。</p>
                 </div>
               </div>
             </div>
@@ -274,7 +283,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              今回は京都八幡（京都府）のおすすめピラティススタジオをご紹介しました。京都八幡エリアにはマシンピラティス専門・パーソナル・女性専用など、特徴の異なる選択肢があります。
+              今回は京都八幡（京都府）のおすすめピラティススタジオをご紹介しました。ホットヨガと併用したい方はルキナ京都八幡店、マシンピラティスに絞りたい方はpilates K くずはモール店、ヨガと組み合わせたい方はpilates yoga studio Laksmiが候補になります。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               料金や設備はスタジオによって異なります。気になるスタジオがあれば、まずは公式サイトで最新情報を確認し、体験レッスンへの参加をご検討ください。
