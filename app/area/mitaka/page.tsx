@@ -27,17 +27,17 @@ const studios = [
     trial: '体験レッスン 0円',
     features: ['コナミスポーツ運営', '天井ミラー', '30分レッスン', '少人数制'],
     description: 'コナミスポーツが運営するマシンピラティススタジオです。天井に設置されたミラーで自分のフォームをリアルタイムに確認しながらレッスンできるのが特徴です。1レッスン30分の効率的なプログラムのため、忙しい方でも通うことができます。少人数制で一人ひとりに目が行き届く丁寧な指導です。月6回12,100円のリーズナブルな料金設定も魅力です。',
-    access: 'JR中央線「三鷹駅」周辺',
-    address: '東京都三鷹市エリア（詳細は公式サイトでご確認ください）',
+    access: 'JR中央線「三鷹駅」南口 徒歩8分',
+    address: '東京都三鷹市上連雀4-1-25 ZOOM三鷹（店舗B）',
     popularPlan: {
       name: '月6回プラン',
       description: '天井ミラー付きのスタジオで少人数制マシンピラティスです。30分の効率的なレッスンです。',
-      price: '11,000円/月（税込）',
+      price: '12,100円/月（税込）',
     },
     options: [
-      '月6回プラン（11,000円/月）',
+      '月6回プラン（12,100円/月）・入会金 11,000円',
       '30分レッスン',
-      '体験レッスン 2,200円',
+      '体験レッスン 0円（1人1回まで）',
       '少人数制グループレッスン',
     ],
     userProfile: {
@@ -45,29 +45,29 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'ボディメイク', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '公式のレッスンスケジュールでご確認ください',
+      closed: '水曜日',
       facilities: ['リフォーマーマシン', '天井ミラー', 'フィッティングルーム（カーテン仕切り）', '荷物置きBOX（鍵なし）'],
     },
   },
   {
     name: 'YUZU 三鷹店',
     image: '/images/studios/yuzu-pilates.webp',
-    price: 'パーソナルレッスン（詳細は公式サイト参照）',
-    trial: '体験レッスンあり',
+    price: '月4回 31,200円／月6回 43,200円（税込）',
+    trial: '体験 500円',
     features: ['パーソナルマシンピラティス', 'リフォーマー完備', 'キャデラック・チェア・バレル', '豊富なマシン'],
     description: 'パーソナルマシンピラティス専門スタジオです。リフォーマー、キャデラック、チェア、バレルなど豊富なマシンを完備し、一人ひとりの体の状態や目的に合わせた幅広いエクササイズが可能です。マンツーマン指導で正しいフォームを丁寧に教えてもらえるため、効率的に体を変えたい方におすすめです。',
-    access: 'JR中央線「三鷹駅」周辺',
+    access: '三鷹駅 徒歩3分',
     address: '東京都三鷹市エリア（詳細は公式サイトでご確認ください）',
     popularPlan: {
       name: 'パーソナルレッスン',
       description: 'リフォーマー・キャデラック・チェア・バレルなど豊富なマシンを使ったマンツーマン指導しています。',
-      price: '詳細は公式サイト参照',
+      price: '月4回 31,200円（1回 7,800円・税込）',
     },
     options: [
       'パーソナルマシンピラティス',
       'リフォーマー・キャデラック・チェア・バレル完備',
-      '体験レッスンあり',
+      '体験 500円・入会金 22,000円（体験当日の入会はクーポンで0円）',
       '一人ひとりに合わせたプログラム',
     ],
     userProfile: {
@@ -75,7 +75,7 @@ const studios = [
       purpose: ['姿勢改善', 'ボディメイク', '体幹強化', 'リハビリ'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '8:15〜21:45',
       closed: '不定休',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', 'バレル', '更衣室'],
     },
@@ -83,22 +83,22 @@ const studios = [
   {
     name: 'COCOLANCE 三鷹店',
     image: '/images/studios/cocolance-mitaka.webp',
-    price: 'パーソナルレッスン（詳細は公式サイト参照）',
-    trial: '体験レッスンあり',
+    price: '月4回 35,200円／月8回 68,640円／月12回 100,320円（税込）',
+    trial: '体験レッスン 0円（初回限定・通常 7,700円）',
     features: ['女性専門', '個室プライベート', '産後ダイエット対応', '姿勢矯正対応'],
     description: '女性専門の個室プライベートピラティススタジオです。完全個室でのマンツーマン指導で、周囲を気にせず集中してレッスンを受けられます。産後ダイエットや姿勢矯正など、女性ならではの体の悩みに特化したプログラムを提供しています。一人ひとりの目的や体の状態に合わせたオーダーメイドのレッスンが魅力です。',
-    access: 'JR中央線「三鷹駅」周辺',
-    address: '東京都三鷹市エリア（詳細は公式サイトでご確認ください）',
+    access: '三鷹駅 徒歩1分',
+    address: '東京都三鷹市下連雀3-45-2 麻沼ビル 3階',
     popularPlan: {
       name: 'プライベートレッスン',
       description: '女性専門・完全個室でのマンツーマンピラティスです。産後ダイエット・姿勢矯正に対応しています。',
-      price: '詳細は公式サイト参照',
+      price: '月4回 35,200円（1回55分・税込）',
     },
     options: [
       '個室プライベートレッスン',
       '産後ダイエットプログラム',
       '姿勢矯正プログラム',
-      '体験レッスンあり',
+      '体験レッスン 0円・単発 9,350円（税込）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心（産後ママも多数）',
@@ -106,8 +106,8 @@ const studios = [
       purpose: ['産後ダイエット', '姿勢矯正', 'ボディメイク', '体質改善'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '9:00〜21:45',
+      closed: '年末年始',
       facilities: ['ピラティスマシン', '完全個室', '更衣室'],
     },
   },
@@ -155,7 +155,7 @@ const faqs = [
   },
   {
     question: '三鷹のピラティスの料金相場は？',
-    answer: 'ピラティスミラーは月6回12,100円です。YUZU、COCOLANCE、Pilaticiseはパーソナルレッスンで料金は公式サイトをご確認ください。目的と頻度に合わせてお選びください。',
+    answer: 'ピラティスミラーは月6回12,100円です。マンツーマンの月4回は、YUZU 三鷹店が31,200円、COCOLANCE 三鷹店が35,200円です（税込・各公式・2026年12月28日確認）。Pilaticise の料金は公式サイトでご確認ください。目的と頻度に合わせてお選びください。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -167,7 +167,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスミラーは体験0円と気軽に試せます。YUZU、COCOLANCE、Pilaticiseも体験レッスンを実施しています。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスミラーと COCOLANCE は体験0円、YUZU は500円です。Pilaticise も体験レッスンを実施しています。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -201,7 +201,7 @@ export default function MitakaPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス三鷹おすすめ4選
               <br className="hidden md:block" />
@@ -222,6 +222,15 @@ export default function MitakaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">三鷹のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、三鷹で月額が一番低いのは、南口から徒歩8分の <strong>ピラティスミラー 三鷹で、月6回まで 12,100円</strong>（税込・1回30分）です。</p><p>マンツーマンの月4回は、YUZU 三鷹店が 31,200円、COCOLANCE 三鷹店が 35,200円（税込）です。体験はピラティスミラーと COCOLANCE が0円、YUZU が500円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスミラー 三鷹</td><td className="px-4 py-3">0円（1人1回まで）</td><td className="px-4 py-3">月6回まで 12,100円、1回券 2,750円（税込）。入会金 11,000円</td><td className="px-4 py-3">30分のマシンのグループ・18歳以上の女性専用</td><td className="px-4 py-3">三鷹駅 南口 徒歩8分／水曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">YUZU 三鷹店</td><td className="px-4 py-3">500円</td><td className="px-4 py-3">月4回 31,200円／月6回 43,200円、月2回 16,800円は3か月継続後（税込）。入会金 22,000円</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">三鷹駅 徒歩3分／8:15〜21:45</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">COCOLANCE 三鷹店</td><td className="px-4 py-3">0円（初回限定・通常 7,700円）</td><td className="px-4 py-3">月4回 35,200円／月8回 68,640円／月12回 100,320円、単発 9,350円（税込）。入会金は体験当日の入会で 16,500円</td><td className="px-4 py-3">マシンのマンツーマン（55分）・女性専用</td><td className="px-4 py-3">三鷹駅 徒歩1分／9:00〜21:45</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">Pilaticise（ピラティシーズ）は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://www.konami.com/sportsclub/pilatesmirror/mitaka/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスミラー 三鷹</a>／<a href="https://yuzu-pilates.com/studios/mitaka/" target="_blank" rel="noopener noreferrer" className="underline">YUZU 三鷹店</a>／<a href="https://cocolance.jp/location/mitaka/" target="_blank" rel="noopener noreferrer" className="underline">COCOLANCE 三鷹店</a></p>
+        </div></section>
 
         <TableOfContents areaName="三鷹" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -297,15 +306,15 @@ export default function MitakaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">11,000円（月6回）</td>
+                    <td className="px-4 py-3">12,100円（月6回）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">各スタジオの公式サイトでご確認ください</td>
+                    <td className="px-4 py-3">月4回 31,200円〜35,200円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">2,200円</td>
+                    <td className="px-4 py-3">0円〜500円</td>
                   </tr>
                 </tbody>
               </table>
@@ -448,7 +457,7 @@ export default function MitakaPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">予算別の料金相場</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜13,000円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4〜6回</p>
                 <p className="text-sm text-warm-600 mb-4">手軽に始めたい方に適しています。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
@@ -469,8 +478,8 @@ export default function MitakaPage() {
                 <p className="text-3xl font-bold text-warm-800 mb-4">完全個室</p>
                 <p className="text-sm text-warm-600 mb-4">本気で体を変えたい方におすすめです。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• YUZU（豊富なマシン完備）</li>
-                  <li>• COCOLANCE（女性専門）</li>
+                  <li>• YUZU（月4回 31,200円）</li>
+                  <li>• COCOLANCE（月4回 35,200円）</li>
                   <li>• Pilaticise（女性限定）</li>
                 </ul>
               </div>

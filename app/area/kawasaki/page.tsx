@@ -47,7 +47,7 @@ const studios = [
     },
     basicInfo: {
       hours: '月〜金 10:00-15:00 / 17:30-22:00、土・祝 10:00-19:00、日 10:00-17:30',
-      closed: '第一月曜日',
+      closed: '第1月曜日',
       facilities: ['ロッカー', 'パウダールーム', 'ウォーターサーバー', 'レンタルウェア'],
     },
   },
@@ -56,7 +56,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン）',
     features: ['マット&マシン', '全国150店舗他店利用', '男性利用可', '医療機関推奨'],
     description: '全国150店舗展開の大手ピラティススタジオです。京急川崎駅中央口から徒歩5分、JR川崎駅中央東口から徒歩6分です。マットグループ、マシングループ、プライベートレッスンがあり、男性も利用可能です。医療機関も推奨している本格的なピラティスで、いつまでもアクティブに人生を愉しめる身体づくりをサポートしています。',
     access: '京急川崎駅中央口から徒歩5分 / JR川崎駅中央東口から徒歩6分',
@@ -86,16 +86,16 @@ const studios = [
     name: 'Rintosull 川崎店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '月4回 14,800円〜',
-    trial: '体験レッスン 無料',
+    price: '月4回 9,800円〜（税込）',
+    trial: '体験会 0円',
     features: ['AI姿勢分析', 'LAVA連携', '女性専用', 'JR川崎駅徒歩5分'],
     description: 'AI姿勢分析を導入した最新型ピラティススタジオです。2025年5月1日オープンです。JR川崎駅から徒歩5分です。マシンピラティス、ホットヨガ、暗闇キックボクシングの通い放題プランがあります。全国540店舗以上のLAVAとも連携です。AI姿勢分析で身体のバランスや骨格を計測し、最適なトレーニング方法を提案しています。',
-    access: 'JR川崎駅から徒歩5分',
-    address: '神奈川県川崎市川崎区砂子2丁目6番地2 川崎三恵ビル6階',
+    access: 'JR川崎駅 東口 徒歩5分 / 京急川崎駅 中央口 徒歩7分',
+    address: '神奈川県川崎市川崎区砂子2-6-2 川崎三恵ビル6F',
     popularPlan: {
       name: '通い放題プラン',
       description: 'マシンピラティス、ホットヨガ、暗闇キックボクシングが通い放題です。LAVA連携です。',
-      price: '月額 19,800円（税込）',
+      price: '月額 14,800円（1店舗）／16,800円（系列全店・税込）',
     },
     options: [
       '入会金＋登録金 10,000円 → 0円（体験会当日入会）',
@@ -109,8 +109,8 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', 'AI分析'],
     },
     basicInfo: {
-      // 営業時間: 公式（rintosull.jp/shop/kanagawa/kawasaki/）に営業時間の記載が無いため非表示（2026-10-08）
-      closed: '毎週日曜・第4木曜',
+      hours: '月〜金 8:10〜22:20／土・祝 7:30〜19:10',
+      closed: '日曜・第4木曜',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi', 'AI姿勢分析システム', '女性専用'],
     },
   },
@@ -180,20 +180,20 @@ const studios = [
     name: 'TSUTAYA Conditioning PILATES 川崎駅前店',
     image: '/images/studios/tsutaya-pilates-kawasaki.webp',
     price: '月4回 13,200円〜',
-    trial: '体験レッスン 1,000円',
+    trial: '体験 0円（1人1回まで）',
     features: ['女性専用', '少人数制', '京急川崎駅徒歩1分', 'TSUTAYA併設'],
     description: '女性専用・少人数制のマシンピラティス専門スタジオです。JR川崎駅から徒歩4分、京急川崎駅中央口から徒歩1分の好立地です。TSUTAYAの蔦屋書店に併設され、買い物ついでに通えます。楽々ピラティスのコンセプトで初心者でも安心です。インストラクターが丁寧に指導する少人数制グループレッスンです。',
     access: '京急川崎駅中央口から徒歩1分 / JR川崎駅から徒歩4分',
-    address: '神奈川県川崎市川崎区駅前本町8番地',
+    address: '神奈川県川崎市川崎区駅前本町8 ダイスビル5F',
     popularPlan: {
       name: '月4回プラン',
       description: '少人数制グループレッスンです。女性専用で安心して通える人気プランです。',
       price: '月4回 13,200円（税込）',
     },
     options: [
-      '月8回プラン（16,500円）',
-      'デイタイムプラン（平日昼 月4回 11,000円）',
-      '追加レッスン（1回 3,300円）',
+      '月8回プラン（19,800円）',
+      '会員登録料 2,200円（初回のみ）',
+      '追加レッスン（1回 3,850円）',
       'ウェア・タオルレンタル（月額 2,200円）',
     ],
     userProfile: {
@@ -202,8 +202,8 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リラックス', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 10:00〜21:00 / 土日祝 10:00〜19:00',
-      closed: '不定休',
+      hours: '公式のレッスンスケジュールでご確認ください',
+      closed: '年末年始を除き無休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', '女性専用', 'TSUTAYA併設'],
     },
   },
@@ -213,10 +213,10 @@ const studios = [
     image: '/images/studios/club-pilates.webp',
     price: '月4回 11,990円／月8回 19,900円／通い放題 21,890円（公式店舗ページ・税表記なし）',
     trial: '体験レッスン 無料',
-    features: ['アメリカ発', 'グループ&プライベート', '川崎駅東口徒歩3分', '世界800店舗'],
-    description: 'アメリカ発の世界最大級ピラティススタジオチェーンです。川崎駅東口から徒歩3分です。グループレッスンからプライベートレッスンまで幅広く対応しています。全米No.1のピラティスメソッドで、初心者から上級者まで満足できるプログラムを提供しています。世界800店舗以上展開で出張先でも通えます。',
-    access: '川崎駅東口から徒歩3分',
-    address: '神奈川県川崎市川崎区駅前本町12-1 リバークビル5F',
+    features: ['アメリカ発', 'グループ&プライベート', 'JR川崎駅徒歩8分', '世界800店舗'],
+    description: 'アメリカ発の世界最大級ピラティススタジオチェーンです。JR川崎駅から徒歩8分です。グループレッスンからプライベートレッスンまで幅広く対応しています。全米No.1のピラティスメソッドで、初心者から上級者まで満足できるプログラムを提供しています。世界800店舗以上展開で出張先でも通えます。',
+    access: 'JR川崎駅 徒歩8分',
+    address: '神奈川県川崎市幸区南幸町1-7 B1',
     popularPlan: {
       name: 'グループ月4回プラン',
       description: '全米No.1メソッドです。グループレッスンで楽しく続けられる人気プランです。',
@@ -228,7 +228,7 @@ const studios = [
       purpose: ['本格的なピラティス', '姿勢改善', '体幹強化', 'ボディメイク'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 9:00〜19:00',
+      hours: '月〜土 7:00〜21:00 / 日 7:00〜18:00',
       closed: '不定休',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'Wi-Fi', 'マシン完備'],
     },
@@ -275,7 +275,7 @@ const faqs = [
   },
   {
     question: '川崎のピラティススタジオの料金相場は？',
-    answer: '川崎エリアのピラティススタジオの料金相場は、月4回で12,000円〜15,000円程度です。体験レッスンは無料〜3,000円が一般的です。プライベートレッスンは1回8,000円〜10,000円が相場となっています。',
+    answer: 'グループの月4回は、Rintosull が9,800円、zen place pilates のマットが10,450円、CLUB PILATES が11,990円（税表記なし）、TSUTAYA Conditioning PILATES が13,200円、ピラティスK が13,420円、the SILK が14,370円です。マンツーマンの24/7ピラティスは月4回 27,000円〜です（各公式・2026年12月28日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -322,7 +322,7 @@ export default function KawasakiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス川崎おすすめ8選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -342,6 +342,19 @@ export default function KawasakiPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">川崎のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、川崎で月額が一番低いのは、川崎駅から徒歩5分の <strong>Rintosull 川崎店で、月4回 9,800円</strong>（税込）です。マットのグループなら zen place pilates 川崎が月4回 10,450円（税込）です。</p><p>体験は、下の7店のうち zen place pilates を除く6店が無料です。マンツーマンは24/7ピラティスの月2回 14,500円〜（税込）が入口です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 川崎店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 9,800円／1店舗通い放題 14,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">川崎駅 東口 徒歩5分／月〜金 8:10〜22:20・土祝 7:30〜19:10・日曜と第4木曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 川崎</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">京急川崎駅 徒歩5分・川崎駅 徒歩6分／平日 8:00〜21:30・土日祝 8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 川崎</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 11,990円／月8回 19,900円／通い放題 21,890円。入会金 5,500円（以上は税表記なし）・事務手数料 2,200円（税込）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">川崎駅 徒歩8分（幸区南幸町）／月〜土 7:00〜21:00・日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">TSUTAYA Conditioning PILATES 川崎駅前店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,200円／月8回 19,800円（税込）。会員登録料 2,200円</td><td className="px-4 py-3">マシン</td><td className="px-4 py-3">京急川崎駅 徒歩1分・川崎駅 徒歩4分／年末年始を除き無休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 川崎店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">京急川崎駅 徒歩2分・川崎駅 徒歩5分／月〜金 10:00〜15:00と17:30〜22:00・土祝 10:00〜19:00・日 10:00〜17:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 川崎店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月3回 12,280円／月4回 14,370円／平日昼 17,780円／毎日1回 19,980円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">京急川崎駅 徒歩2分・川崎駅 徒歩4分／7:30〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">24/7ピラティス 川崎店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜／月12回 74,400円〜（税込）。入会金なし</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">川崎駅 徒歩7分／8:00〜21:00（日により変動）</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">STUZIO ONCE 川崎店は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://rintosull.jp/shop/kanagawa/kawasaki/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 川崎店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-kawasaki" target="_blank" rel="noopener noreferrer" className="underline">zen place 川崎</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/kawasaki/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 川崎</a>／<a href="https://tc.tsite.jp/store/kanagawa/1824-kawasaki-ekimae/" target="_blank" rel="noopener noreferrer" className="underline">TSUTAYA 川崎駅前店</a>／<a href="https://pilates-k.jp/studio/kanagawa/kawasaki" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 川崎店</a>／<a href="https://the-silk.co.jp/studios/kanagawa/kawasaki/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 川崎店</a>／<a href="https://247-sports.jp/pilates/studio/kantou/kanagawa/kawasaki.html" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 川崎店</a></p>
+        </div></section>
 
         <TableOfContents areaName="川崎" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -416,11 +429,11 @@ export default function KawasakiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,800円〜19,800円</td>
+                    <td className="px-4 py-3">9,800円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 13,200円〜39,800円</td>
+                    <td className="px-4 py-3">月4回 27,000円〜38,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -587,7 +600,7 @@ export default function KawasakiPage() {
                   グループレッスンが中心です。初心者向けの基本的なレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• zen place pilates</li>
+                  <li>• Rintosull（月4回 9,800円）</li><li>• zen place pilates（マット 月4回 10,450円）</li><li>• CLUB PILATES（月4回 11,990円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -639,7 +652,7 @@ export default function KawasakiPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  川崎エリアの料金相場は月4回で12,000円〜15,000円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  川崎エリアのグループの月4回は9,800円〜15,400円です（掲載店の公式料金・2026年12月28日確認）。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -648,7 +661,7 @@ export default function KawasakiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。多くのスタジオが無料〜1,000円程度で体験レッスンを提供しているので、体験レッスンをご利用ください。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。体験は、ピラティスK・Rintosull・the SILK・TSUTAYA・CLUB PILATES・24/7ピラティスが無料なので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

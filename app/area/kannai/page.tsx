@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/kannai/' },
-  title: '関内のピラティス7社を比較｜無料体験2社・月額最安9,680円〜',
+  title: '関内のピラティス7社を比較｜無料体験3社・月額最安8,580円〜',
   description: '関内エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,関内,馬車道,横浜,神奈川,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -27,8 +27,8 @@ const studios = [
     name: 'アーバンクラシックピラティス 関内店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 9,680円〜',
-    trial: '体験レッスンあり',
+    price: '月4回 8,580円〜',
+    trial: '体験会 無料',
     features: ['関内駅徒歩1分', 'サーキット形式', '30分完結', '予約不要'],
     description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式のスタジオです。関内駅から徒歩1分、マリナード地下街内です。30分で全身を効率よく鍛えられます。予約不要で通い放題プランがあります。',
     access: 'JR根岸線・横浜市営地下鉄ブルーライン「関内駅」徒歩1分',
@@ -36,11 +36,11 @@ const studios = [
     popularPlan: {
       name: '月4回プラン',
       description: '30分サーキット形式のマシンピラティス＆ファンクショナルトレーニングです。',
-      price: '月4回 9,680円（税込）',
+      price: '月4回 8,580円（税込）',
     },
     options: [
-      '月8回プラン',
-      '通い放題プラン',
+      '月8回プラン（10,780円）',
+      '通い放題プラン（12,980円・1日1回まで）',
       '予約不要',
       '体験レッスンあり',
     ],
@@ -49,8 +49,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '運動不足解消', '体幹強化'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '平日 9:30〜21:30 / 土祝 9:30〜19:30',
+      closed: '日曜日',
       facilities: ['リフォーマーマシン', 'ファンクショナルトレーニング機器', '更衣室', 'ロッカー'],
     },
   },
@@ -59,10 +59,10 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン）',
     features: ['元町エリア', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。横浜元町エリアに位置し、関内からもアクセス可能です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。男性も歓迎です。',
-    access: 'みなとみらい線「元町・中華街駅」周辺 / JR「関内駅」徒歩圏内',
+    access: 'みなとみらい線「元町・中華街駅」3番出口 徒歩3分 / JR「石川町駅」元町口 徒歩7分',
     address: '神奈川県横浜市中区山下町123-1 横浜クリード 8階',
     popularPlan: {
       name: 'フリープラン（マットグループ）',
@@ -80,8 +80,8 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リフレッシュ', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 7:00〜21:00 / 土日祝 7:00〜18:00',
-      closed: '不定休',
+      hours: '平日 10:00〜19:30 / 土日祝 7:30〜16:00',
+      closed: '公式サイトでご確認ください',
       facilities: ['リフォーマー', 'マット', 'ロッカー', '更衣室'],
     },
   },
@@ -243,7 +243,7 @@ const faqs = [
   },
   {
     question: '関内エリアの料金相場は？',
-    answer: '関内エリアのピラティススタジオの料金相場は、グループ月4回で9,680円〜10,450円程度です。アーバンクラシックが月4回9,680円〜と最も手頃です。パーソナルは1回8,800円〜が相場となっています。',
+    answer: '関内エリアのピラティススタジオの料金相場は、グループの月4回が8,580円〜15,400円です。公式で料金を確認できた店の中では、アーバンクラシック 関内店の8,580円が一番低い月額です（税込・各公式・2026年12月28日確認）。マンツーマンは24/7ピラティスが月2回 14,500円〜・月4回 27,000円〜です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -290,7 +290,7 @@ export default function KannaiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス関内おすすめ7選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -312,6 +312,16 @@ export default function KannaiPage() {
         </section>
         <AreaConclusion studios={studios} areaName="関内" />
 
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">関内のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、関内で月額が一番低いのは、関内駅から徒歩1分の <strong>アーバンクラシックピラティス 関内店で、月4回 8,580円</strong>（税込）です。通い放題でも 12,980円（税込・1日1回まで）です。</p><p>アーバンクラシック・Pilates Mee・24/7ピラティスは体験が無料です。マンツーマンは24/7ピラティス 関内店の月2回 14,500円〜（税込）が入口です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">アーバンクラシックピラティス 関内店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）。別に運営管理費 月480円（4か月目以降）</td><td className="px-4 py-3">30分のサーキット形式・男女可</td><td className="px-4 py-3">関内駅 徒歩1分／平日 9:30〜21:30・土祝 9:30〜19:30・日曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 横浜元町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">元町・中華街駅 徒歩3分・石川町駅 徒歩7分／平日 10:00〜19:30・土日祝 7:30〜16:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 関内店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナル、パーソナル・女性専用</td><td className="px-4 py-3">関内駅 徒歩1分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">24/7ピラティス 関内店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜／月12回 74,400円〜（税込）。入会金なし</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">関内駅 徒歩5分／8:00〜21:00（日により変動）</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">マシンピラティスあるく・Cachette・スタジオ・ヨギー横浜は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://urbanclassic.jp/pilates-studio/kannai/" target="_blank" rel="noopener noreferrer" className="underline">アーバンクラシック 関内店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-motomachi" target="_blank" rel="noopener noreferrer" className="underline">zen place 横浜元町</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://m-pilates.com/shop/kanagawa/kannai/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 関内店</a>／<a href="https://247-sports.jp/pilates/studio/kantou/kanagawa/kannai.html" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 関内店</a></p>
+        </div></section>
 
         <TableOfContents areaName="関内" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -387,15 +397,15 @@ export default function KannaiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,680円〜16,940円</td>
+                    <td className="px-4 py-3">8,580円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,800円〜11,000円</td>
+                    <td className="px-4 py-3">月4回 27,000円〜39,600円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜</td>
+                    <td className="px-4 py-3">無料〜3,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -491,7 +501,7 @@ export default function KannaiPage() {
                   月額1万円前後で通えるスタジオです。グループレッスン中心で気軽に始められます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• アーバンクラシック（月4回 9,680円〜）</li>
+                  <li className="text-warm-700">• アーバンクラシック（月4回 8,580円〜）</li>
                   <li className="text-warm-700">• zen place（月4回 10,450円〜）</li>
                 </ul>
               </div>
@@ -555,7 +565,7 @@ export default function KannaiPage() {
                   グループレッスンが中心です。初心者向けの基本的なレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• アーバンクラシック（9,680円〜）</li>
+                  <li>• アーバンクラシック（8,580円〜）</li>
                   <li>• zen place（10,450円〜）</li>
                 </ul>
               </div>
@@ -607,7 +617,7 @@ export default function KannaiPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  関内の料金相場はグループ月4回で9,680円〜10,450円です。パーソナルは1回8,800円〜です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  関内の料金相場はグループ月4回で8,580円〜15,400円、マンツーマンは月4回 27,000円〜39,600円です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -686,7 +696,7 @@ export default function KannaiPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン1,000円〜です。<br />
+              初回限定の体験レッスン無料〜3,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

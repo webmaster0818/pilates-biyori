@@ -38,7 +38,7 @@ const studios = [
     options: [
       'マンスリー8メンバー（月8回 16,170円）',
       '追加受講（1回 2,200円）',
-      '当日入会で入会金・登録料0円',
+      '入会時の初期費用 13,530円・施設維持費 月825円（税込）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -46,7 +46,7 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '火・水・金 10:10-21:30 / 木 17:10-21:30 / 土・祝 10:10-18:30 / 日 10:10-16:00',
+      hours: '火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30',
       closed: '月曜',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'パウダールーム'],
     },
@@ -151,8 +151,8 @@ const studios = [
     trial: '体験レッスン 0円',
     features: ['女性専用', 'ドンキ内', '体験0円', '2店舗展開'],
     description: '浜松2店舗目の女性専用マシンピラティス専門スタジオです。MEGAドン・キホーテUNY浜松泉町店内に位置し、広い駐車場を完備しているため車でも通いやすい環境です。メイワン店と同じ料金・プログラムで、2店舗間の相互利用も可能です。',
-    access: 'MEGAドン・キホーテUNY浜松泉町店内・駐車場完備',
-    address: '静岡県浜松市中央区泉町（MEGAドン・キホーテUNY浜松泉町店内）',
+    access: 'バス停「泉町南」徒歩2分・駐車場あり',
+    address: '静岡県浜松市中央区泉1-6-1 MEGAドン・キホーテUNY浜松泉町店 1階',
     popularPlan: {
       name: 'マンスリー4メンバー（月4回）',
       description: '女性専用マシンピラティス月4回です。メイワン店との相互利用可能です。',
@@ -161,7 +161,7 @@ const studios = [
     options: [
       'マンスリー8メンバー（月8回 16,170円）',
       '追加受講（1回 2,200円）',
-      '当日入会で入会金・登録料0円',
+      '入会時の初期費用 13,530円・施設維持費 月825円（税込）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -169,8 +169,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30',
+      closed: '月曜日',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'パウダールーム'],
     },
   },
@@ -216,7 +216,7 @@ const faqs = [
   },
   {
     question: '浜松のピラティスの料金相場は？',
-    answer: 'グループ月4回で13,420円〜15,400円程度です。ピラティスKが月4回13,420円〜で最もリーズナブルです。HELSTAは通い放題8,800円〜です。',
+    answer: 'グループの月4回は、ピラティスK の浜松メイワン店・浜松泉町店が13,420円（税込）です。マンツーマンの24/7ピラティス 浜松店は月2回 14,500円〜・月4回 27,000円〜です（各公式・2026年12月28日確認）。HELSTAは通い放題8,800円〜です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -240,7 +240,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'ピラティスK浜松メイワン店・泉町店は体験0円です。KASANEは体験3,000円、ルーエは体験4,400円です。',
+    answer: 'ピラティスK浜松メイワン店・泉町店と24/7ピラティス 浜松店は体験0円です。KASANEは体験3,000円、ルーエは体験4,400円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -263,7 +263,7 @@ export default function HamamatsuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス浜松おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -283,6 +283,15 @@ export default function HamamatsuPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">浜松のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>浜松駅に直結する <strong>ピラティスK 浜松メイワン店は、マシンのグループが月4回 13,420円・月8回 16,170円</strong>（税込）で、体験は0円です。車で通うなら、駐車場のある浜松泉町店が同じ料金です。</p><p>マンツーマンは24/7ピラティス 浜松店が月2回 14,500円〜・月4回 27,000円〜（税込）で、体験は無料、入会金はかかりません。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 浜松メイワン店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">浜松駅 直結（メイワン6階）／火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30・月曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 浜松泉町店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">バス停「泉町南」徒歩2分・駐車場あり／営業時間はメイワン店と同じ・月曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">24/7ピラティス 浜松店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜／月12回 74,400円〜（税込）。入会金なし</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">浜松駅 徒歩9分／8:00〜21:00（日により変動）</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">Pilates KASANE・ルーエ・HELSTA は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://pilates-k.jp/studio/shizuoka-ken/hamamatsu" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 浜松メイワン店</a>／<a href="https://pilates-k.jp/studio/shizuoka-ken/hamamatsu-izumicho" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 浜松泉町店</a>／<a href="https://247-sports.jp/pilates/studio/toukai/shizuoka/hamamatsu.html" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 浜松店</a></p>
+        </div></section>
 
         <TableOfContents areaName="浜松" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -357,7 +366,7 @@ export default function HamamatsuPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">3,025円〜15,400円</td>
+                    <td className="px-4 py-3">13,420円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -365,7 +374,7 @@ export default function HamamatsuPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">3,000円〜4,400円</td>
+                    <td className="px-4 py-3">無料〜4,400円</td>
                   </tr>
                 </tbody>
               </table>
@@ -577,7 +586,7 @@ export default function HamamatsuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  浜松の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は13,420円〜15,400円（ピラティスK 浜松メイワン店・Pilates KASANE 浜松プラザフレスポ店・ピラティスK MEGAドン・キホーテUNY浜松泉町店・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  浜松の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は13,420円〜15,400円（ピラティスK の2店は2026年12月28日、Pilates KASANE は2026年10月に確認）です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -656,7 +665,7 @@ export default function HamamatsuPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              初回限定の体験レッスン無料〜4,400円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

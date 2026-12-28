@@ -26,11 +26,11 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 13,420円',
-    trial: 'トライアルレッスン 0円',
+    trial: '体験レッスン 0円',
     features: ['女性専用', '音楽レッスン', 'トライアル0円', '部位別プログラム'],
     description: '女性専用マシンピラティス専門スタジオです。2024年5月川越にオープンしています。音楽に合わせた楽しいリフォーマーレッスンと部位別ボディメイクプログラムが充実しています。トライアルレッスン0円で気軽に体験可能です。',
     access: '西武新宿線「本川越駅」徒歩6分 / 東武東上線・JR埼京線「川越駅」徒歩7分',
-    address: '埼玉県川越市（詳細は公式サイトでご確認ください）',
+    address: '埼玉県川越市脇田町12-4 平和ビル脇田町2階',
     popularPlan: {
       name: 'マンスリー4メンバー（月4回）',
       description: '女性専用マシンピラティス月4回です。部位別プログラムも選べます。',
@@ -39,6 +39,7 @@ const studios = [
     options: [
       'マンスリー4メンバー（月4回 13,420円）',
       'マンスリー8メンバー（月8回 16,170円）',
+      '施設維持費 月825円・入会時の初期費用 13,530円（税込）',
       '追加受講あり',
       'トライアルレッスン0円',
     ],
@@ -48,8 +49,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30',
+      closed: '月曜日',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'パウダールーム'],
     },
   },
@@ -58,7 +59,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
     price: '月4回 8,580円（税込）',
-    trial: '体験レッスンあり',
+    trial: '体験会 無料',
     features: ['川越駅徒歩1分', '予約不要', 'サーキット形式', '30分レッスン'],
     description: '川越駅西口から徒歩1分のマシンピラティス＆ファンクショナルトレーニングスタジオです。予約不要のセミパーソナル形式で、マシンピラティスとワークアウトを組み合わせたサーキットトレーニングです。1レッスン30分で効率的です。',
     access: '東武東上線・JR埼京線「川越駅」西口 徒歩1分',
@@ -70,9 +71,9 @@ const studios = [
     },
     options: [
       '月4回プラン（8,580円）',
-      '月8回プラン',
-      '通い放題プラン',
-      '体験レッスンあり',
+      '月8回プラン（10,780円）',
+      '通い放題プラン（12,980円・1日1回まで）',
+      '体験会 無料',
     ],
     userProfile: {
       ageRange: '20代〜50代が中心',
@@ -80,7 +81,7 @@ const studios = [
     },
     basicInfo: {
       hours: '平日 9:30〜21:30 / 土祝 9:30〜19:30',
-      closed: '日曜',
+      closed: '日曜日',
       facilities: ['リフォーマー', 'ファンクショナルトレーニング機器', '更衣室', 'ロッカー'],
     },
   },
@@ -88,10 +89,10 @@ const studios = [
     name: 'Rintosull 本川越店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '月4回 8,800円〜',
-    trial: '体験会 無料（ピラティススタートキャンペーン：通い放題コース3ヶ月間 月額2,980円・税込、12月末まで。2026年12月1日公式確認）',
+    price: '月4回 8,800円〜（税込）',
+    trial: '体験会 0円',
     features: ['女性専用', '本川越駅徒歩3分', '2026年1月OPEN', 'LAVA系列'],
-    description: '女性専用マシンピラティススタジオです。2026年1月4日に本川越駅近くにオープンしています。LAVA系列のRintosullで大画面モニターを見ながらグループレッスンです。姿勢診断付きです。ピラティススタートキャンペーン（12月末まで）では、来店当日の登録で通い放題コースが3ヶ月間 月額2,980円（税込）になります（2026年12月1日公式確認）。',
+    description: '女性専用マシンピラティススタジオです。2026年1月4日に本川越駅近くにオープンしています。LAVA系列のRintosullで大画面モニターを見ながらグループレッスンです。姿勢診断付きです。',
     access: '西武新宿線「本川越駅」徒歩3分',
     address: '埼玉県川越市新富町2-4-2 太陽ビル 3F',
     popularPlan: {
@@ -101,8 +102,8 @@ const studios = [
     },
     options: [
       '月4回プラン（8,800円）',
-      '通い放題プラン（16,800円）',
-      '通い放題コース3ヶ月間 月額2,980円（税込・12月末まで）',
+      '系列全店の通い放題（16,800円）',
+      '1店舗の通い放題（13,800円）・運営管理費 月680円',
       'LAVA会員特典あり',
     ],
     userProfile: {
@@ -111,8 +112,8 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '月〜金 8:50〜22:20／土・祝 7:40〜19:10',
+      closed: '日曜・第4水曜',
       facilities: ['リフォーマー', '大画面モニター', '更衣室', 'ロッカー'],
     },
   },
@@ -120,20 +121,20 @@ const studios = [
     name: 'La pilates 川越店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp',
-    price: '要問合せ',
-    trial: '初回体験 3,000円〜',
+    price: '月1回 12,000円／月2回 22,000円／月4回 40,000円（税込）',
+    trial: '初回トライアル 3,000円（90分・通常14,000円）',
     features: ['整体×ピラティス', '川越駅徒歩6分', '体のケア重視', '資格保持者'],
-    description: '整体とマシンピラティスを融合させたスタジオです。JR川越駅から徒歩6分です。整体師の資格を持つインストラクターが体の歪みやコリを見ながらマシンピラティスのレッスンを提供しています。体のケアとトレーニングを同時に行えます。',
-    access: '東武東上線・JR埼京線「川越駅」徒歩6分 / 西武新宿線「本川越駅」徒歩8分',
+    description: '整体とマシンピラティスを融合させたスタジオです。川越駅東口から徒歩5分の女性専用スタジオです。整体師の資格を持つインストラクターが体の歪みやコリを見ながらマシンピラティスのレッスンを提供しています。体のケアとトレーニングを同時に行えます。',
+    access: '川越駅 東口 徒歩5分',
     address: '埼玉県川越市脇田町33-1 アイシンビル 6F',
     popularPlan: {
       name: '整体×マシンピラティス',
       description: '整体の知識を活かしたマシンピラティスレッスンです。',
-      price: '詳細は公式サイトでご確認ください',
+      price: '月4回 40,000円（1回 10,000円・税込）',
     },
     options: [
-      '初回体験（3,000円〜）',
-      '回数券・月額プランあり',
+      '初回トライアル（90分 3,000円）',
+      '月1回 12,000円／月2回 22,000円／月6回 54,000円（税込）',
       '整体メニューあり',
     ],
     userProfile: {
@@ -142,7 +143,7 @@ const studios = [
     },
     basicInfo: {
       hours: '9:00〜21:00',
-      closed: '不定休',
+      closed: '年末年始',
       facilities: ['リフォーマー', '整体ベッド', '更衣室'],
     },
   },
@@ -182,7 +183,7 @@ const faqs = [
   },
   {
     question: '川越のピラティスの料金相場は？',
-    answer: 'グループ月4回で8,800円〜11,220円程度です。URBAN CLASSICが月4回8,580円（税込）、Rintosullが月4回8,800円で、この2店が最もリーズナブルです。ピラティスKは月4回13,420円です。',
+    answer: 'グループの月4回は、URBAN CLASSIC PILATES が8,580円、Rintosull 本川越店が8,800円、ピラティスK が13,420円です。少人数制の Pilates Mee は月4回 19,800円、マンツーマンの La pilates は月4回 40,000円です（いずれも税込・各公式・2026年12月28日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -194,7 +195,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKはトライアルレッスン0円、La pilatesは初回体験3,000円〜です。各スタジオの公式サイトで確認してください。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKはトライアルレッスン0円、La pilatesは初回トライアルが3,000円（90分）です。各スタジオの公式サイトで確認してください。',
   },
   {
     question: '川越駅と本川越駅、どちらが便利ですか？',
@@ -202,11 +203,11 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'URBAN CLASSIC PILATES、La pilatesは男性も通えます。ピラティスK、Rintosullは女性専用です。',
+    answer: 'URBAN CLASSIC PILATES 川越店は男性も入会できます（公式の店舗ページ・2026年12月28日確認）。ピラティスK・Rintosull・La pilates・Pilates Mee は女性専用です。',
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'ピラティスKがトライアルレッスン0円です。Rintosullは体験会が無料で、12月末までのキャンペーンでは通い放題コースが3ヶ月間 月額2,980円（税込）です（2026年12月1日公式確認）。',
+    answer: 'ピラティスK・Rintosull・URBAN CLASSIC PILATES・Pilates Mee の4社です。La pilates は初回トライアルが3,000円（90分・税込）です（各公式・2026年12月28日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -229,7 +230,7 @@ export default function KawagoePage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス川越おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -249,6 +250,17 @@ export default function KawagoePage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">川越のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>川越で月額が一番低いのは、川越駅西口から徒歩1分の <strong>URBAN CLASSIC PILATES 川越店で、月4回 8,580円</strong>（税込）です。次が本川越駅から徒歩3分の Rintosull 本川越店の月4回 8,800円（税込）です。</p><p>体験は5社のうち4社が無料で、La pilates 川越店だけ 3,000円（90分）です。マンツーマンは La pilates が月1回 12,000円から、Pilates Mee が月2回 22,000円から（税込）です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 川越店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）。別に運営管理費 月480円（4か月目以降）</td><td className="px-4 py-3">30分のサーキット形式</td><td className="px-4 py-3">川越駅 西口 徒歩1分／平日 9:30〜21:30・土祝 9:30〜19:30・日曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 本川越店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／1店舗通い放題 13,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">本川越駅 東口 徒歩3分／月〜金 8:50〜22:20・土祝 7:40〜19:10・日曜と第4水曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 川越店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">本川越駅 徒歩6分・川越駅 徒歩7分／火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30・月曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 川越店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナル、パーソナル・女性専用</td><td className="px-4 py-3">川越駅 徒歩2分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">La pilates 川越店</td><td className="px-4 py-3">3,000円（90分）</td><td className="px-4 py-3">月1回 12,000円／月2回 22,000円／月4回 40,000円／月6回 54,000円（税込）</td><td className="px-4 py-3">整体とマシンのマンツーマン・女性専用</td><td className="px-4 py-3">川越駅 東口 徒歩5分／9:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金などの初期費用は店舗ごとに違います。出典：<a href="https://urbanclassic.jp/pilates-studio/kawagoe/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC 川越店</a>／<a href="https://rintosull.jp/shop/saitama/honkawagoe/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 本川越店</a>／<a href="https://pilates-k.jp/studio/saitama/kawagoe" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 川越店</a>／<a href="https://m-pilates.com/shop/saitama/kawagoe/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 川越店</a>／<a href="https://la-pilates.jp/studio/kawagoe/" target="_blank" rel="noopener noreferrer" className="underline">La pilates 川越店</a></p>
+        </div></section>
 
         <TableOfContents areaName="川越" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -328,11 +340,11 @@ export default function KawagoePage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">月2回 22,000円〜（Pilates Mee のパーソナル）</td>
+                    <td className="px-4 py-3">月2回 22,000円、月4回 39,600円〜40,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,980円〜3,000円</td>
+                    <td className="px-4 py-3">無料〜3,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -546,7 +558,7 @@ export default function KawagoePage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  川越の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は8,580円〜13,420円（ピラティスK 川越店・URBAN CLASSIC PILATES 川越店・Rintosull 本川越店・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  川越の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は8,580円〜13,420円（ピラティスK 川越店・URBAN CLASSIC PILATES 川越店・Rintosull 本川越店・2026年12月28日確認）です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -555,7 +567,7 @@ export default function KawagoePage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、ピラティスK 川越店が「トライアルレッスン 0円」、Rintosull 本川越店が「体験会 無料（ピラティススタートキャンペーン：通い放題コース3ヶ月間 月額2,980円・税込、12月末まで。2026年12月1日公式確認）」、La pilates 川越店が「初回体験 3,000円〜」、Pilates Mee川越店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、ピラティスK・Rintosull・URBAN CLASSIC PILATES・Pilates Mee が無料、La pilates 川越店が3,000円（90分）です（2026年12月28日確認）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -625,7 +637,7 @@ export default function KawagoePage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              初回限定の体験レッスン無料〜3,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

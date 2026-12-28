@@ -79,7 +79,7 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'ボディメイク', '健康維持'],
     },
     basicInfo: {
-      hours: '月〜木 10:00〜23:00 / 土 10:00〜21:00 / 日祝 10:00〜20:00',
+      hours: '平日 7:30〜20:55 / 土日祝 7:00〜19:40',
       closed: '不定休',
       facilities: ['リフォーマー', 'マットスタジオ', '更衣室', 'ロッカー'],
     },
@@ -111,7 +111,7 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', 'リフレッシュ'],
     },
     basicInfo: {
-      hours: '7:30〜21:00（目安）',
+      hours: '7:30〜21:30',
       closed: '年末年始（12/29〜1/3）',
       facilities: ['リフォーマーマシン', '更衣室', 'パウダールーム', 'ウォーターサービス', 'レンタルウェア・タオル・ソックス'],
     },
@@ -119,16 +119,16 @@ const studios = [
   {
     name: 'SAKURA ピラティス 五反田店',
     image: '/images/studios/sakura-pilates-gotanda.webp',
-    price: '要確認（パーソナル）',
-    trial: '体験レッスンあり',
+    price: '月4回 33,000円／月8回 63,800円（税込）',
+    trial: '体験レッスンあり（通常 5,500円）',
     features: ['完全パーソナル', 'プライベート空間', '大崎広小路駅徒歩2分', '部位別プログラム'],
     description: '「最も美しい身体づくり」を掲げるパーソナルマシンピラティススタジオです。五反田駅から徒歩5分、大崎広小路駅から徒歩2分です。プライベート空間で高品質なレッスンを提供しています。部位別のボディメイクや姿勢改善など充実したプログラムです。リーズナブルな価格設定です。',
-    access: '五反田駅 徒歩5分 / 東急池上線「大崎広小路駅」徒歩2分',
+    access: '五反田駅 西口 徒歩5分',
     address: '東京都品川区西五反田エリア（詳細は公式サイトでご確認ください）',
     popularPlan: {
       name: 'パーソナルレッスン',
       description: 'プライベート空間でのマンツーマンマシンピラティスです。部位別プログラムが充実しています。',
-      price: '要確認（公式サイト参照）',
+      price: '月4回 33,000円（1回 8,250円・税込）',
     },
     options: [
       'パーソナルレッスン',
@@ -150,12 +150,12 @@ const studios = [
     name: 'STUDIO IVY 五反田',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月2回 15,000円〜',
-    trial: '体験レッスン 4,500円',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）',
+    trial: '体験レッスン 4,500円（2027年1月31日まで0円のキャンペーン）',
     features: ['完全パーソナル', 'マシン完備', '月謝制', '1レッスン6,250円〜'],
     description: '完全プライベートのマシンピラティス専門スタジオです。一人ひとりの目的・体力に合わせたオーダーメイドレッスンです。月謝制で1レッスン6,250円〜とリーズナブルです。リフォーマー・キャデラック・チェアなど本格マシン完備です。',
-    access: '五反田エリア',
-    address: '東京都品川区五反田エリア（詳細は公式サイトでご確認ください）',
+    access: '五反田駅 徒歩5分',
+    address: '東京都品川区東五反田1-8-3 ディー・ウイング島津山701',
     popularPlan: {
       name: '月4回コース',
       description: '完全パーソナルのマシンピラティスです。1回あたり7,000円です。',
@@ -185,8 +185,8 @@ const studios = [
     trial: '体験トレーニング 無料（入会金も0円・公式の店舗ページ表示・2026年10月23日確認）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
     description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。五反田エリアです（詳細は公式サイト参照）。',
-    access: '五反田エリア（詳細は公式サイト参照）',
-    address: '東京都（詳細は公式サイト参照）',
+    access: 'JR五反田駅 東口 徒歩1分',
+    address: '東京都品川区東五反田5-27-6 第1五反田ビル',
   },
 ]
 
@@ -201,7 +201,7 @@ const faqs = [
   },
   {
     question: '五反田のピラティススタジオの料金相場は？',
-    answer: 'グループ月4回で9,625円〜15,280円程度です。パーソナルは月2回15,000円〜です。the SILKは無料体験、STUDIO IVYは4,500円で体験可能です。',
+    answer: 'グループの月4回は、zen place pilates のマットが西口 9,625円・東口 10,450円、the SILK のマシンが15,280円です。マンツーマンの月4回は、STUDIO IVY が28,000円、Dr.ピラティスが29,700円（45分）、SAKURA が33,000円です（税込・各公式・2026年12月28日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -248,7 +248,7 @@ export default function GotandaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス五反田おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -268,6 +268,18 @@ export default function GotandaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">五反田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>五反田で月額が一番低いのは、西口から徒歩4分の <strong>zen place pilates 五反田西口で、マットのグループが月4回 9,625円</strong>（税込）です。マシンのグループは the SILK 五反田店の月3回 13,280円・月4回 15,280円、zen place の月4回 15,400円（税込）です。</p><p>マンツーマンの月4回は、STUDIO IVY 28,000円、Dr.ピラティス 29,700円（45分）、SAKURA 33,000円（税込）の順です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 五反田西口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円、プライベート 月4回 33,880円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">五反田駅 西口 徒歩4分／平日 10:00〜22:00・土日祝 9:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 五反田東口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">五反田駅 東口 徒歩5分／平日 7:30〜20:55・土日祝 7:00〜19:40</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 五反田店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼 19,280円／毎日1回 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">五反田駅 徒歩3分／7:30〜21:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 五反田店</td><td className="px-4 py-3">0円（2027年1月31日まで・通常 4,500円）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン・男女可</td><td className="px-4 py-3">五反田駅 徒歩5分／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dr.ピラティス 五反田店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 45分 29,700円／60分 39,600円、月8回 45分 57,600円／60分 76,800円</td><td className="px-4 py-3">マンツーマン</td><td className="px-4 py-3">五反田駅 東口 徒歩1分／9:00〜22:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">SAKURA 五反田店</td><td className="px-4 py-3">通常 5,500円</td><td className="px-4 py-3">月4回 33,000円／月8回 63,800円、回数券8枚 70,400円（税込）。入会金 33,000円</td><td className="px-4 py-3">マンツーマン</td><td className="px-4 py-3">五反田駅 西口 徒歩5分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">SAKURA は店舗ごとに体験と入会金のキャンペーンがあります。出典：<a href="https://www.zenplace.co.jp/studios/pilates-gotanda" target="_blank" rel="noopener noreferrer" className="underline">zen place 五反田西口</a>／<a href="https://www.zenplace.co.jp/studios/pilates-gotandahigashi" target="_blank" rel="noopener noreferrer" className="underline">zen place 五反田東口</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://the-silk.co.jp/studios/tokyo/gotanda/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 五反田店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://www.pilates-ivy.jp/studio/gotanda" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 五反田店</a>／<a href="https://drpilates.drtraining.jp/location/gotanda/" target="_blank" rel="noopener noreferrer" className="underline">Dr.ピラティス 五反田店</a>／<a href="https://sakura-pilates.jp/studios/gotanda/" target="_blank" rel="noopener noreferrer" className="underline">SAKURA 五反田店</a>／<a href="https://sakura-pilates.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">SAKURA 料金</a></p>
+        </div></section>
 
         <TableOfContents areaName="五反田" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -342,11 +354,11 @@ export default function GotandaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,625円〜15,280円</td>
+                    <td className="px-4 py-3">9,625円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 15,000円〜28,000円</td>
+                    <td className="px-4 py-3">月4回 28,000円〜39,600円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -468,7 +480,7 @@ export default function GotandaPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• the SILK（駅徒歩3分）</li>
-                  <li className="text-warm-700">• zen place 東口（平日23時まで）</li>
+                  <li className="text-warm-700">• zen place 東口（平日20:55まで）</li>
                   <li className="text-warm-700">• zen place 西口（平日22時まで）</li>
                 </ul>
               </div>
@@ -535,7 +547,9 @@ export default function GotandaPage() {
                   完全パーソナルです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• STUDIO IVY（28,000円〜）</li>
+                  <li>• STUDIO IVY（28,000円/月4回）</li>
+                    <li>• Dr.ピラティス（45分 29,700円/月4回）</li>
+                    <li>• SAKURA（33,000円/月4回）</li>
                   <li>• zen place プライベート（33,880円〜）</li>
                 </ul>
               </div>
@@ -565,7 +579,7 @@ export default function GotandaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  五反田エリアの料金相場はグループ月4回で9,625円〜15,280円です。入会金やレンタル料もご確認ください。
+                  五反田エリアの料金相場はグループ月4回で9,625円〜15,400円です。入会金やレンタル料もご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -574,7 +588,7 @@ export default function GotandaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは手ぶらで参加可能の無料体験、STUDIO IVYは4,500円で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
+                  the SILKは手ぶらで参加可能の無料体験、STUDIO IVYは4,500円（2027年1月31日まで0円）で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

@@ -22,14 +22,14 @@ const studios = [
     name: 'ピラティスK 堺東店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
-    price: '月4回 11,220円〜',
-    trial: '体験レッスン 無料',
+    price: '月4回 13,420円（税込）',
+    trial: '体験レッスン 0円',
     features: ['女性専用', '堺東駅徒歩1分', 'マシン専門', '体験無料'],
     description: '女性専用マシンピラティス専門スタジオです。南海高野線「堺東駅」より徒歩1分です。音楽に合わせた楽しいレッスンとボディメイクに特化したプログラムが充実しています。',
-    access: '南海高野線「堺東駅」徒歩1分',
-    address: '大阪府堺市堺区（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: '人気プラン', description: '女性専用マシンピラティス専門スタジオです。南海高野線「堺東駅」より徒歩1分です。音楽に合', price: '月4回 11,220円〜' },
-    options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
+    access: '南海高野線「堺東駅」北西口 徒歩1分',
+    address: '大阪府堺市堺区北瓦町2-4-16 堺富士ビル8F',
+    popularPlan: { name: '人気プラン', description: '女性専用マシンピラティス専門スタジオです。南海高野線「堺東駅」より徒歩1分です。音楽に合', price: '月4回 13,420円（税込）' },
+    options: ['月8回 16,170円／毎日2レッスン 18,920円（税込）', '施設維持費 月825円・入会時の初期費用 13,530円（税込）'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
@@ -63,14 +63,14 @@ const studios = [
     name: 'Rintosull（リントスル）堺東店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '月4回 8,800円〜',
-    trial: '体験レッスンあり',
+    price: '月4回 8,800円〜（税込）',
+    trial: '体験会 0円',
     features: ['低価格', 'LAVA相互利用', '堺東駅徒歩30秒', 'マシン専門'],
-    description: 'ホットヨガLAVAの姉妹ブランドです。堺東駅から徒歩30秒の好立地です。月4回8,800円〜と低価格でLAVA全店との相互利用も可能です。',
+    description: 'ホットヨガLAVAの姉妹ブランドです。堺東駅から徒歩30秒の好立地です。月4回8,800円〜と低価格で系列全店の通い放題は16,800円（税込）です。',
     access: '南海高野線「堺東駅」徒歩30秒',
     address: '大阪府堺市堺区北瓦町2-4-12岡本ビル6F',
     popularPlan: { name: '人気プラン', description: 'ホットヨガLAVAの姉妹ブランドです。堺東駅から徒歩30秒の好立地です。月4回8,800', price: '月4回 8,800円〜' },
-    options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
+    options: ['1店舗通い放題 13,800円／系列全店通い放題 16,800円（税込）', '運営管理費 月680円（税込）'],
     userProfile: { ageRange: '20代〜50代が中心', genderRatio: '女性100%（女性専用）', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
@@ -92,13 +92,13 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。堺エリアのスタジオはほとんどが初心者歓迎です。体験レッスンから気軽に始められます。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷を調整しやすく、初心者におすすめです。' },
-  { question: '堺のピラティスの料金相場は？', answer: 'グループ月4回で8,800円〜11,220円程度です。パーソナルは1回 8,000円〜15,000円が目安です。' },
+  { question: '堺のピラティスの料金相場は？', answer: 'マシンのグループの月4回は、Rintosull 堺東店が8,800円、ピラティスK 堺東店が13,420円です（税込・各公式・2026年12月28日確認）。1店舗の通い放題は Rintosull が13,800円です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。大切なのは継続することです。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続が大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。靴下（滑り止め付き推奨）も用意しておくと安心です。' },
   { question: 'ピラティスとヨガの違いは何ですか？', answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。目的に合わせてお選びください。' },
   { question: '男性でも通えるスタジオはありますか？', answer: '堺エリアには男性利用可のスタジオもあります。各スタジオの詳細は公式サイトでご確認ください。' },
-  { question: '無料で体験できるスタジオは？', answer: 'ピラティスKをはじめ、無料体験を実施しているスタジオが多くあります。各スタジオの最新キャンペーン情報をご確認ください。' },
+  { question: '無料で体験できるスタジオは？', answer: 'ピラティスK 堺東店の体験レッスンと、Rintosull 堺東店の体験会が0円です（各公式・2026年12月28日確認）。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。最低2ヶ月は継続することをおすすめします。' },
 ]
 
@@ -115,7 +115,7 @@ export default function SakaiPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス堺おすすめ5選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1>
           </div>
         </section>
@@ -126,6 +126,14 @@ export default function SakaiPage() {
             </nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">堺のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、堺で月額が一番低いのは、堺東駅から徒歩30秒の <strong>Rintosull 堺東店で、マシンのグループが月4回 8,800円</strong>（税込）です。1店舗の通い放題は 13,800円（税込）です。</p><p>堺東駅から徒歩1分のピラティスK 堺東店は月4回 13,420円・月8回 16,170円（税込）です。体験はどちらも0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 堺東店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／1店舗通い放題 13,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">堺東駅 北西口 徒歩30秒／月〜金 8:50〜22:10・土祝 7:30〜19:10・日曜と第4水曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 堺東店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">堺東駅 北西口 徒歩1分／火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30・月曜休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">スリールピラティス・Ciao! Pilates・Pilates Studio Lusso は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://rintosull.jp/shop/osaka/sakaihigashi/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 堺東店</a>／<a href="https://pilates-k.jp/studio/osaka/sakaihigashi" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 堺東店</a></p>
+        </div></section>
+
         <TableOfContents areaName="堺" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -157,7 +165,7 @@ export default function SakaiPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">料金重視で選ぶ方におすすめです。</p>
-                <ul className="space-y-2 text-sm"><li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li><li className="text-warm-700">• ピラティスK（月4回 11,220円〜）</li></ul>
+                <ul className="space-y-2 text-sm"><li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li><li className="text-warm-700">• ピラティスK（月4回 13,420円）</li></ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">女性専用</h3>
@@ -179,9 +187,9 @@ export default function SakaiPage() {
               <table className="w-full text-sm border-collapse">
                 <thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">種別</th><th className="px-4 py-3 text-left">料金相場</th></tr></thead>
                 <tbody>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">8,800円〜11,220円</td></tr>
-                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">1回 8,000円〜15,000円</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料〜5,000円</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">8,800円〜13,420円</td></tr>
+                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">各スタジオの公式サイトでご確認ください</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料（ピラティスK・Rintosull）</td></tr>
                 </tbody>
               </table>
             </div>
@@ -246,7 +254,7 @@ export default function SakaiPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">失敗しないスタジオの選び方</h2>
             <div className="space-y-8">
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、体幹強化など目的によって最適なスタジオは変わります。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">堺の料金相場はグループ月4回で8,800円〜11,220円です。入会金やキャンペーンもご確認ください。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">堺の料金相場はグループ月4回で8,800円〜13,420円です。入会金やキャンペーンもご確認ください。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">複数のスタジオで体験レッスンを受けて比較することをおすすめします。体験当日の入会で特典を用意しているスタジオもあります。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">自宅や職場からの距離、駅からの徒歩時間、営業時間をご確認ください。継続するには通いやすさが最も重要です。</p></div>
             </div>
@@ -270,7 +278,7 @@ export default function SakaiPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜5,000円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">ピラティスK 堺東店と Rintosull 堺東店は、初回の体験が無料です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>

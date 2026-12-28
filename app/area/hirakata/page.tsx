@@ -28,11 +28,11 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
     price: '月4回 11,220円',
-    trial: '体験レッスン 無料',
+    trial: '体験レッスン 0円',
     features: ['女性専用', 'くずはモール内', '京阪樟葉駅直結', '体験無料'],
-    description: '女性専用マシンピラティス専門スタジオです。くずはモール内に位置し、京阪樟葉駅から直結でアクセス抜群です。音楽に合わせた楽しいレッスンと部位別ボディメイクプログラムが充実しています。買い物ついでに通える便利さも魅力です。',
-    access: '京阪本線「樟葉駅」直結（くずはモール内）',
-    address: '大阪府枚方市楠葉花園町 くずはモール内',
+    description: '女性専用マシンピラティス専門スタジオです。くずはモール内に位置し、京阪樟葉駅から徒歩4分です。音楽に合わせた楽しいレッスンと部位別ボディメイクプログラムが充実しています。買い物ついでに通える便利さも魅力です。',
+    access: '京阪本線「樟葉駅」徒歩4分',
+    address: '大阪府枚方市楠葉花園町10-85 くずはモール南館ヒカリノモール 1階',
     popularPlan: {
       name: 'マンスリー4メンバー（月4回）',
       description: '女性専用マシンピラティス月4回です。部位別プログラムも選べます。',
@@ -50,8 +50,8 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
+      hours: '火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30',
+      closed: '月曜日',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'パウダールーム'],
     },
   },
@@ -90,7 +90,7 @@ const studios = [
     name: 'luluto（ルルト）枚方店', officialUrl: 'https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808',
     image: '/images/studios/luluto.webp',
     price: '月3回 29,700円〜',
-    trial: '公式の店舗一覧で体験受付停止中と表示（公式サイトでご確認ください）',
+    trial: '新規受付停止中（定員満了・公式の店舗ページ・2026年12月28日確認）',
     features: ['完全マンツーマン', '理学療法士監修', '高品質指導', 'カスタマイズ'],
     description: '全国展開の完全マンツーマンマシンピラティススタジオです。理学療法士が監修したプログラムで、実技試験に合格したプロフェッショナルなトレーナーが一人ひとりの体に合わせて指導しています。',
     access: '京阪枚方市駅から徒歩3分（公式の店舗一覧）',
@@ -186,7 +186,7 @@ const faqs = [
   },
   {
     question: '枚方のピラティスの料金相場は？',
-    answer: 'グループ月4回で11,220円程度です。パーソナル（ルルトのマンツーマン）は1回あたり9,000円〜9,900円です（月8回72,000円〜月3回29,700円・公式の店舗ページ）。Pilates KASANEは1回3,025円〜とリーズナブルなグループレッスンもあります。',
+    answer: 'グループの月4回は、ピラティスK くずはモール店が11,220円（税込）です。パーソナル（ルルトのマンツーマン）は1回あたり9,000円〜9,900円です（月8回72,000円〜月3回29,700円・公式の店舗ページ）。Pilates KASANEは1回3,025円〜とリーズナブルなグループレッスンもあります。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -233,7 +233,7 @@ export default function HirakataPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス枚方おすすめ5選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -255,6 +255,14 @@ export default function HirakataPage() {
         </section>
         <AreaConclusion studios={studios} areaName="枚方" />
 
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">枚方のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>枚方でグループの月額を公式で確認できたのは <strong>ピラティスK くずはモール店で、月4回 11,220円・月8回 15,070円</strong>（税込）です。体験は0円です。</p><p>マンツーマンの luluto 枚方店は月4回 38,400円（税込）ですが、定員満了のため新規の受付を停止しています。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK くずはモール店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 11,220円／月8回 15,070円／毎日2レッスン 17,820円（税込）。別に施設維持費 月825円、入会時の初期費用 13,530円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">樟葉駅 徒歩4分・駐車場あり／火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30・月曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">luluto 枚方店</td><td className="px-4 py-3">新規受付停止中</td><td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">枚方市駅 徒歩3分／9:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">Pilates KASANE・kiraris・Studio K は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://pilates-k.jp/studio/osaka/kuzuha" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK くずはモール店</a>／<a href="https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_hirakata/" target="_blank" rel="noopener noreferrer" className="underline">luluto 枚方店</a></p>
+        </div></section>
 
         <TableOfContents areaName="枚方" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -481,7 +489,7 @@ export default function HirakataPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  枚方の料金相場はグループ月4回で11,220円程度です。Pilates KASANEは1回3,025円〜の回数券があり、始めやすい料金設定です。入会金やキャンペーンもご確認ください。
+                  枚方のグループの月4回は、ピラティスK くずはモール店が11,220円（税込）です。Pilates KASANEは1回3,025円〜の回数券があり、始めやすい料金設定です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: '体験レッスン 1,000円（初回・マットグループ）',
+    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン）',
     features: ['マシン完備', '男性利用可', '藤沢駅徒歩2分', '全国他店利用可'],
     description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。JR東海道線・小田急江ノ島線「藤沢駅」南口から徒歩2分の好立地です。リフォーマー以外にチェアやキャデラックなど豊富なマシンを完備しています。男性も受講可能です。',
     access: 'JR東海道線・小田急江ノ島線「藤沢駅」南口 徒歩2分 / 江ノ島電鉄「藤沢駅」徒歩5分',
@@ -49,8 +49,8 @@ const studios = [
       purpose: ['姿勢改善', '体幹強化', 'リラックス', '健康維持'],
     },
     basicInfo: {
-      hours: '平日 9:00〜22:00 / 土 9:00〜21:00 / 日 9:00〜19:00',
-      closed: '毎週火曜日・季節休業日',
+      hours: '平日 7:30〜21:05 / 土日祝 7:30〜20:25',
+      closed: '公式サイトでご確認ください',
       facilities: ['リフォーマー', 'キャデラック', 'チェア', '男女別更衣室', 'ロッカー'],
     },
   },
@@ -58,7 +58,7 @@ const studios = [
     name: 'Pilates Mee 藤沢店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=F10273P.1.9146255O.U1357808',
     image: '/images/studios/pilates-mee.webp',
-    price: '1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出',
+    price: 'セミパーソナル月4回 19,800円 / パーソナル月4回 39,600円（税込）',
     priceList: ['体験レッスン無料', 'セミパーソナル：月2回 11,000円／月4回 19,800円／通い放題 37,500円（税込）', 'パーソナル：月2回 22,000円／月4回 39,600円／月8回 70,400円（税込）'],
     trial: '体験レッスン無料',
     features: ['女性専用', 'マシンピラティス専門', '最大3名セミパーソナル＋完全パーソナル'],
@@ -68,7 +68,7 @@ const studios = [
     popularPlan: {
       name: '定額制プラン',
       description: 'セミパーソナルのマシンピラティスです。通い放題で1回あたり3,750円です（※37,500円の通い放題コースを月10回利用した場合・公式の算出）。',
-      price: '定額制（詳細は公式サイト参照）',
+      price: '月4回 19,800円／通い放題 37,500円（税込）',
     },
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -146,12 +146,12 @@ const studios = [
     name: 'La pilates 藤沢店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp',
-    price: '月1回 12,000円〜',
-    trial: '初回トライアル 3,000円（90分・通常14,000円・税込／公式・2026年10月24日確認）',
-    features: ['女性専用', '整体×ピラティス', '年中無休', '産前産後可'],
-    description: '女性専用の整体×マシンピラティス融合スタジオです。姿勢改善に特化し、女性インストラクターが丁寧に指導しています。産前産後にも対応しています。年中無休・朝9時から夜21時まで営業しています。初回トライアルは90分3,000円（税込）です。',
-    access: '藤沢エリア',
-    address: '神奈川県藤沢市（詳細は公式サイトでご確認ください）',
+    price: '月1回 12,000円／月2回 22,000円／月4回 40,000円（税込）',
+    trial: '初回トライアル 3,000円（90分・通常14,000円・税込）',
+    features: ['女性専用', '整体×ピラティス', '年末年始休', '産前産後可'],
+    description: '女性専用の整体×マシンピラティス融合スタジオです。姿勢改善に特化し、女性インストラクターが丁寧に指導しています。産前産後にも対応しています。朝9時から夜21時まで営業しています（年末年始は休み）。初回トライアルは90分3,000円（税込）です。',
+    access: '藤沢駅 北口 徒歩3分',
+    address: '神奈川県藤沢市藤沢101-6 シティポート藤沢302',
     popularPlan: {
       name: '月2回プラン',
       description: '整体×マシンピラティスのパーソナルレッスン月2回です。',
@@ -159,7 +159,7 @@ const studios = [
     },
     options: [
       '月1回（12,000円）',
-      '月3回（30,000円）',
+      '月6回（54,000円）',
       '月4回（40,000円）',
       '初回トライアル 90分 3,000円（通常14,000円・税込）',
     ],
@@ -198,7 +198,7 @@ const faqs = [
   },
   {
     question: '藤沢のピラティススタジオの料金相場は？',
-    answer: 'グループ月4回で9,600円〜15,300円程度です。Pilates Meeは定額制で1回あたり3,750円です（※37,500円の通い放題コースを月10回利用した場合・公式の算出）。パーソナルはLa pilatesなら月1回12,000円〜です。',
+    answer: 'グループの月4回は、zen place pilates のマットが10,450円・マシンが15,400円、the SILK が15,280円です。少人数制の Pilates Mee は月4回 19,800円、マンツーマンの La pilates は月1回 12,000円・月4回 40,000円です（税込・各公式・2026年12月28日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -245,7 +245,7 @@ export default function FujisawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス藤沢おすすめ6選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -267,6 +267,16 @@ export default function FujisawaPage() {
         </section>
         <AreaConclusion studios={studios} areaName="藤沢" />
 
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">藤沢のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、藤沢でグループの月額が一番低いのは、南口から徒歩2分の <strong>zen place pilates 藤沢で、マットが月4回 10,450円</strong>（税込）です。マシンは the SILK 藤沢店の月3回 13,280円・月4回 15,280円、zen place の月4回 15,400円（税込）です。</p><p>the SILK と Pilates Mee は体験が無料、zen place は1,000円（マット）、La pilates は3,000円（90分）です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 藤沢</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">藤沢駅 南口 徒歩2分／平日 7:30〜21:05・土日祝 7:30〜20:25</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 藤沢店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼 19,280円／毎日1回 22,280円（税込）。別に施設利用料 月700円。パーソナル 月2回 22,000円／月4回 37,400円</td><td className="px-4 py-3">マシンのグループ、パーソナル・女性専用</td><td className="px-4 py-3">藤沢駅 徒歩1分／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 藤沢店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナル、パーソナル・女性専用</td><td className="px-4 py-3">藤沢駅 徒歩5分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">La pilates 藤沢店</td><td className="px-4 py-3">3,000円（90分）</td><td className="px-4 py-3">月1回 12,000円／月2回 22,000円／月4回 40,000円／月6回 54,000円（税込）</td><td className="px-4 py-3">整体とマシンのマンツーマン・女性専用</td><td className="px-4 py-3">藤沢駅 北口 徒歩3分／9:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">LOrena 藤沢店と N pilates studio は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://www.zenplace.co.jp/studios/pilates-fujisawa" target="_blank" rel="noopener noreferrer" className="underline">zen place 藤沢</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://the-silk.co.jp/studios/kanagawa/fujisawa/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 藤沢店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://m-pilates.com/shop/kanagawa/fujisawa/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 藤沢店</a>／<a href="https://la-pilates.jp/studio/fujisawa/" target="_blank" rel="noopener noreferrer" className="underline">La pilates 藤沢店</a></p>
+        </div></section>
 
         <TableOfContents areaName="藤沢" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -342,11 +352,11 @@ export default function FujisawaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">6,600円〜22,000円</td>
+                    <td className="px-4 py-3">10,450円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回あたり3,750円〜12,000円（※Pilates Meeは37,500円の通い放題コースを月10回利用した場合・公式の算出）</td>
+                    <td className="px-4 py-3">月4回 37,400円〜40,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -507,13 +517,13 @@ export default function FujisawaPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   グループ・セミパーソナル中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• Pilates Mee（1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出）</li>
+                  <li>• Pilates Mee（月2回 11,000円）</li>
                   <li>• zen place（10,450円〜/月4回）</li>
                 </ul>
               </div>
@@ -566,7 +576,7 @@ export default function FujisawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  藤沢エリアの料金相場はグループ月4回で9,600円〜15,300円です。入会金やレンタル料もご確認ください。
+                  藤沢エリアの料金相場はグループ月4回で10,450円〜15,400円です。入会金やレンタル料もご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
