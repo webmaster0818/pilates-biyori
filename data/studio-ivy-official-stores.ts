@@ -1,9 +1,9 @@
 // STUDIO IVY 公式「店舗一覧」（https://www.pilates-ivy.jp/studio）に載っている全店。最寄駅・住所は一覧の「最寄駅」「住所」欄、extra は一覧のタグ（新規受付停止中・新規OPENキャンペーン中 等）。
-// 2026-11-22 に公式から取得（154店舗。11-19 の152店舗に府中店・海老名店が増）。2026-11-29 に公式を取り直して全項目一致を確認（asOf のみ更新）。2026-12-09 に公式を取り直し 157店舗（戸塚店・徳島川内店・なんば日本橋店が増・既存154店の店名/最寄駅/住所は変化なし・タグは芦屋/渋谷青山通りのキャンペーン表示と蔵前の新規受付停止中が消えた）に丸ごと置き換え。2026-12-19 に公式を取り直し 157店舗（店名/最寄駅/住所/新規OPENキャンペーン中21店は 12/9 と一致）・新規受付停止中の表示が仙台長町・武蔵新城・久我山の3店から消えた（7→4）＝その3行の extra のみ削除。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
+// 2026-11-22 に公式から取得（154店舗。11-19 の152店舗に府中店・海老名店が増）。2026-11-29 に公式を取り直して全項目一致を確認（asOf のみ更新）。2026-12-09 に公式を取り直し 157店舗（戸塚店・徳島川内店・なんば日本橋店が増・既存154店の店名/最寄駅/住所は変化なし・タグは芦屋/渋谷青山通りのキャンペーン表示と蔵前の新規受付停止中が消えた）に丸ごと置き換え。2026-12-19 に公式を取り直し 157店舗（店名/最寄駅/住所/新規OPENキャンペーン中21店は 12/9 と一致）・新規受付停止中の表示が仙台長町・武蔵新城・久我山の3店から消えた（7→4）＝その3行の extra のみ削除。2026-12-29 に公式を取り直し 159店舗（原宿店・甲府店が増・白島店の番地 11-2→11-20・ほか156店の店名/最寄駅/住所/タグは一致）。⚠️ 値を手で書き足さない。更新するときは公式を取り直して丸ごと置き換える。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const STUDIO_IVY_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月19日',
+  asOf: '2026年12月29日',
   sourceLabel: 'STUDIO IVY公式 店舗一覧',
   sourceUrl: 'https://www.pilates-ivy.jp/studio',
   extraLabel: '受付状況（公式一覧の表示）',
@@ -30,6 +30,7 @@ export const STUDIO_IVY_OFFICIAL: OfficialStoreList = {
     { "pref": "千葉県", "name": "STUDIO IVY 船橋店", "access": "船橋駅", "address": "千葉県船橋市本町1-26-14 サンライズ船橋701", "url": "https://www.pilates-ivy.jp/studio/funabashi" },
     { "pref": "千葉県", "name": "STUDIO IVY 千葉店", "access": "千葉駅", "address": "千葉県千葉市中央区弁天1-8-12 ART弁天603", "url": "https://www.pilates-ivy.jp/studio/chiba" },
     { "pref": "千葉県", "name": "STUDIO IVY 浦安店", "access": "浦安駅", "address": "千葉県浦安市北栄1-1-20 ルミエール 201", "url": "https://www.pilates-ivy.jp/studio/urayasu" },
+    { "pref": "東京都", "name": "STUDIO IVY 原宿店", "access": "原宿駅・明治神宮前駅", "address": "東京都渋谷区神宮前1-15-12 シャトーヒロ本館207", "url": "https://www.pilates-ivy.jp/studio/harajuku", "extra": "新規OPENキャンペーン中" },
     { "pref": "東京都", "name": "STUDIO IVY 府中店", "access": "府中駅", "address": "東京都府中市府中町1-30-3 オークワンビル3F", "url": "https://www.pilates-ivy.jp/studio/fuchu", "extra": "新規OPENキャンペーン中" },
     { "pref": "東京都", "name": "STUDIO IVY 両国店", "access": "両国駅", "address": "東京都墨田区両国1-16-3 アーバネックス両国店舗1", "url": "https://www.pilates-ivy.jp/studio/ryogoku", "extra": "新規OPENキャンペーン中" },
     { "pref": "東京都", "name": "STUDIO IVY 人形町店", "access": "人形町駅", "address": "東京都中央区日本橋富沢町11-15 月村マンションNo.29 203", "url": "https://www.pilates-ivy.jp/studio/ningyocho", "extra": "新規OPENキャンペーン中" },
@@ -120,6 +121,7 @@ export const STUDIO_IVY_OFFICIAL: OfficialStoreList = {
     { "pref": "神奈川県", "name": "STUDIO IVY 武蔵新城店", "access": "武蔵新城駅", "address": "神奈川県川崎市中原区上新城2-3-16 LAPORTA307", "url": "https://www.pilates-ivy.jp/studio/musashishinjou" },
     { "pref": "神奈川県", "name": "STUDIO IVY 戸塚店", "access": "戸塚駅", "address": "神奈川県横浜市戸塚区上倉田町507 吉倉橋ビル402", "url": "https://www.pilates-ivy.jp/studio/totsuka", "extra": "新規OPENキャンペーン中" },
     { "pref": "福井県", "name": "STUDIO IVY 福井大宮店", "access": "日華化学前駅", "address": "福井県福井市大宮6-17-35 高由ビル101", "url": "https://www.pilates-ivy.jp/studio/fukuiomiya", "extra": "新規OPENキャンペーン中" },
+    { "pref": "山梨県", "name": "STUDIO IVY 甲府店", "access": "甲府駅", "address": "山梨県甲府市北口1-2-14 甲府北口プラザビル705", "url": "https://www.pilates-ivy.jp/studio/kofu", "extra": "新規OPENキャンペーン中" },
     { "pref": "愛知県", "name": "STUDIO IVY 名古屋東別院店", "access": "東別院駅", "address": "愛知県名古屋市中区大井町2-4-2 アソシエ東別院402", "url": "https://www.pilates-ivy.jp/studio/nagoyahigashibetsuin", "extra": "新規OPENキャンペーン中" },
     { "pref": "愛知県", "name": "STUDIO IVY 名古屋新栄町店", "access": "新栄町駅", "address": "愛知県名古屋市東区葵1-17-14 エルブ葵1004", "url": "https://www.pilates-ivy.jp/studio/nagoyashinsakaemachi" },
     { "pref": "愛知県", "name": "STUDIO IVY 名古屋店", "access": "名古屋駅", "address": "愛知県名古屋市中村区竹橋町19-7 プレシャス名駅901", "url": "https://www.pilates-ivy.jp/studio/nagoya" },
@@ -153,7 +155,7 @@ export const STUDIO_IVY_OFFICIAL: OfficialStoreList = {
     { "pref": "兵庫県", "name": "STUDIO IVY 西宮店", "access": "西宮駅", "address": "兵庫県西宮市池田町10-19 JNIビル302", "url": "https://www.pilates-ivy.jp/studio/nishinomiya" },
     { "pref": "兵庫県", "name": "STUDIO IVY 阪神尼崎店", "access": "尼崎駅（阪神線）駅", "address": "兵庫県尼崎市東灘波町5-9-22-2 TYハイツ東灘波町102", "url": "https://www.pilates-ivy.jp/studio/amagasaki" },
     { "pref": "兵庫県", "name": "STUDIO IVY 三宮店", "access": "神戸三宮駅", "address": "兵庫県神戸市中央区下山手通2-17-2 モモビル804", "url": "https://www.pilates-ivy.jp/studio/sannomiya" },
-    { "pref": "広島県", "name": "STUDIO IVY 白島店", "access": "白島駅", "address": "広島県広島市中区東白島町11-2 グラステック多田ビル201", "url": "https://www.pilates-ivy.jp/studio/hakushima" },
+    { "pref": "広島県", "name": "STUDIO IVY 白島店", "access": "白島駅", "address": "広島県広島市中区東白島町11-20 グラステック多田ビル201", "url": "https://www.pilates-ivy.jp/studio/hakushima" },
     { "pref": "広島県", "name": "STUDIO IVY 広島三川町店", "access": "八丁堀駅", "address": "広島県広島市中区三川町10-12 La Dolce平和通り0702", "url": "https://www.pilates-ivy.jp/studio/hiroshimamikawacho" },
     { "pref": "徳島県", "name": "STUDIO IVY 徳島川内店", "access": "徳島駅", "address": "徳島県徳島市川内町平石古田86-6 YOU建テナント 2F", "url": "https://www.pilates-ivy.jp/studio/tokushima", "extra": "新規OPENキャンペーン中" },
     { "pref": "福岡県", "name": "STUDIO IVY 博多祇園店", "access": "祇園駅", "address": "福岡県福岡市博多区御供所町5-27 グラムビル御供所町302", "url": "https://www.pilates-ivy.jp/studio/hakatagion" },
