@@ -28,7 +28,7 @@ const studios = [
     trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['マット&マシン完備', '各プラン最安価格帯', '薬院エリア', 'エデュケーター養成'],
     description: '全国130店舗以上を展開する大手ピラティススタジオの福岡薬院スタジオです。マットピラティスからマシンピラティスまで豊富なレッスンメニューを用意しています。各プランが最安価格帯で設定されており、コストパフォーマンスに優れています。解剖学に基づいた科学的なアプローチと経験豊富なエデュケーターによる質の高い指導が特徴です。初心者から経験者まで幅広いレベルに対応しています。',
-    access: '西鉄天神大牟田線「薬院駅」から徒歩圏内',
+    access: '地下鉄七隈線「薬院大通駅」動植物園口 徒歩4分',
     address: '福岡県福岡市中央区薬院4丁目3-5 セレス薬院 3階',
     popularPlan: {
       name: 'マットグループ月4回',
@@ -38,7 +38,7 @@ const studios = [
     options: [
       'マットグループレッスン',
       'マシングループレッスン',
-      'プライベートレッスン（1回 8,250円〜）',
+      'プライベートレッスン（月4回 38,280円）',
       '全店舗利用可能プランあり',
       'エデュケーター養成コース（別途）',
     ],
@@ -56,12 +56,12 @@ const studios = [
     name: 'CLUB PILATES 福岡赤坂薬院店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5805739&p_id=4728&pc_id=12432&pl_id=62359',
     image: '/images/studios/club-pilates.webp',
-    price: '料金は店舗により異なる（公式の店舗ページで確認）',
-    trial: '体験レッスンあり（公式サイトで確認）',
-    features: ['世界最大級チェーン', '薬院大通駅徒歩9分', '8種類のマシン', 'レベル別クラス'],
-    description: '世界最大級のピラティスチェーン「CLUB PILATES」の福岡赤坂薬院店です。薬院大通駅から徒歩9分の立地です。リフォーマーをはじめ8種類の本格マシンを使ったグループレッスンを提供しています。レベル1（初心者）からレベル2.5（上級）まで段階別のクラス構成で、自分のペースでステップアップ可能です。海外研修を受けた質の高いインストラクターが在籍しています。',
-    access: '地下鉄七隈線「薬院大通駅」から徒歩9分',
-    address: '福岡県福岡市中央区赤坂（詳細は公式サイトでご確認ください）',
+    price: '公式の店舗ページに月額の記載なし（12月29日確認）',
+    trial: '体験レッスン 無料（30分）',
+    features: ['世界最大級チェーン', '警固交差点徒歩1分', '8種類のマシン', 'レベル別クラス'],
+    description: '世界最大級のピラティスチェーン「CLUB PILATES」の福岡赤坂薬院店です。警固交差点から徒歩1分の立地です。リフォーマーをはじめ8種類の本格マシンを使ったグループレッスンを提供しています。レベル1（初心者）からレベル2.5（上級）まで段階別のクラス構成で、自分のペースでステップアップ可能です。海外研修を受けた質の高いインストラクターが在籍しています。',
+    access: '警固交差点から徒歩1分',
+    address: '福岡県福岡市中央区警固1-12-11 アーバンスクエア警固 1階',
     popularPlan: {
       name: 'EFTプラン（月4回）',
       description: '世界最大級チェーンの本格マシンピラティスです。レベル別クラスで初心者でも安心です。',
@@ -73,7 +73,7 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', '体幹強化', 'ダイエット'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '月〜金 7:00〜21:00・日 7:00〜18:00（公式の店舗ページ）',
       closed: '不定休',
       facilities: ['リフォーマー', 'EXOチェア', 'スプリングボード', 'TRX', 'ロッカー', '更衣室'],
     },
@@ -152,7 +152,7 @@ const faqs = [
   },
   {
     question: '薬院のピラティスの料金相場は？',
-    answer: 'zen place pilates福岡薬院は月4回10,450円〜、CLUB PILATES福岡赤坂薬院店は月4回 10,890〜17,050円（店舗により異なる）、edgy pilates studioはマットグループの月謝（月4回）12,000円〜（税抜）、AR pilatesは都度利用で1回8,800円〜です。目的と頻度に合わせてお選びください。',
+    answer: 'zen place pilates福岡薬院はマットの月4回が10,450円、リフォーマーの月4回が15,400円（税込）です。CLUB PILATES福岡赤坂薬院店は、公式の店舗ページに月額の記載がありません。edgy pilates studioはマットグループの月謝（月4回）12,000円〜（税抜）、AR pilatesは都度利用で1回8,800円〜です。目的と頻度に合わせてお選びください。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -172,11 +172,11 @@ const faqs = [
   },
   {
     question: '薬院駅からのアクセスは？',
-    answer: '薬院駅は西鉄天神大牟田線・地下鉄七隈線が利用でき、天神に隣接する便利なエリアです。zen place pilates福岡薬院・edgy pilates studioは薬院駅から徒歩圏内です。CLUB PILATES福岡赤坂薬院店は薬院大通駅から徒歩9分です。',
+    answer: '薬院駅は西鉄天神大牟田線・地下鉄七隈線が利用でき、天神に隣接する便利なエリアです。zen place pilates福岡薬院は薬院大通駅から徒歩4分、edgy pilates studioは薬院駅から徒歩5分です。CLUB PILATES福岡赤坂薬院店は警固交差点から徒歩1分です。',
   },
   {
     question: 'プライベートレッスンを受けたいのですが？',
-    answer: 'AR pilatesは完全プライベート専門で、理学療法士による専門的な指導が受けられます（都度利用1回8,800円〜）。zen place pilates福岡薬院もプライベートレッスン（1回8,250円〜）を提供しています。',
+    answer: 'AR pilatesは完全プライベート専門で、理学療法士による専門的な指導が受けられます（都度利用1回8,800円〜）。zen place pilates福岡薬院もプライベートレッスン（月4回38,280円）を提供しています。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -198,7 +198,7 @@ export default function YakuinPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス薬院おすすめ4選
               <br className="hidden md:block" />
@@ -219,6 +219,15 @@ export default function YakuinPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">薬院のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、月4回が一番安いのは <strong>zen place pilates 福岡薬院のマットグループで 10,450円</strong>（税込）です。マシンのグループは同じ店のリフォーマーが 15,400円、エッジィが 19,800円（税抜 18,000円）です。</p><p>無料で体験できるのは CLUB PILATES 福岡赤坂薬院店（30分）です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 福岡薬院</td><td className="px-4 py-3">マット 500円（1/31までの体験予約・通常 3,300円〜）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円。リフォーマー 月4回 15,400円（税込）</td><td className="px-4 py-3">マットとマシンのグループ・プライベート・男性可</td><td className="px-4 py-3">薬院大通駅 動植物園口 徒歩4分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 福岡赤坂薬院店</td><td className="px-4 py-3">無料（30分）</td><td className="px-4 py-3">公式の店舗ページに月額の記載なし。入会金 5,500円</td><td className="px-4 py-3">マシンのグループ・男性可</td><td className="px-4 py-3">警固1-12-11・警固交差点 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">エッジィ ピラティススタジオ（edgy pilates studio）</td><td className="px-4 py-3">マット 2,500円／シルクサスペンション 3,000円／マシン 4,000円／パーソナル 6,500円（税抜）</td><td className="px-4 py-3">月4回 マット 12,000円／シルクサスペンション 14,000円／マシン 18,000円／パーソナル 28,000円（税抜）</td><td className="px-4 py-3">グループとパーソナル</td><td className="px-4 py-3">薬院駅 徒歩5分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">AR pilates は公式サイトを確認できなかったため、表に入れていません。エッジィの体験料は、公式の料金ページの額です（体験の案内ページではマシン 3,000円・シルクサスペンション 4,000円と逆に書かれています）。出典：<a href="https://www.zenplace.co.jp/studios/pilates-fukuokatenjin" target="_blank" rel="noopener noreferrer" className="underline">zen place 福岡薬院</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/akasakayakuin/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 福岡赤坂薬院</a>／<a href="https://edgy-pilates.com/price/" target="_blank" rel="noopener noreferrer" className="underline">エッジィ 料金</a></p>
+        </div></section>
 
         <TableOfContents areaName="薬院" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -294,15 +303,15 @@ export default function YakuinPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,800円〜12,100円</td>
+                    <td className="px-4 py-3">10,450円〜19,800円（zen place・エッジィ、税込）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,800円〜12,100円</td>
+                    <td className="px-4 py-3">月4回 30,800円〜38,280円（エッジィ・zen place、税込）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜</td>
+                    <td className="px-4 py-3">グループは無料〜4,400円（税込）</td>
                   </tr>
                 </tbody>
               </table>
@@ -395,7 +404,7 @@ export default function YakuinPage() {
                 <p className="text-warm-600 text-sm mb-4">月額1万円台から始めることをおすすめします。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• CLUB PILATES（月4回 10,890〜17,050円・店舗により異なる）</li>
+                  <li className="text-warm-700">• CLUB PILATES（月額は店舗に確認・体験は無料）</li>
                   <li className="text-warm-700">• edgy pilates studio（マット月4回 12,000円〜・税抜）</li>
                 </ul>
               </div>
@@ -404,7 +413,7 @@ export default function YakuinPage() {
                 <p className="text-warm-600 text-sm mb-4">マンツーマンで丁寧な指導です。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• AR pilates（完全プライベート・理学療法士）</li>
-                  <li className="text-warm-700">• zen place pilates（プライベート 8,250円〜）</li>
+                  <li className="text-warm-700">• zen place pilates（プライベート 月4回 38,280円）</li>
                   <li className="text-warm-700">• 都度利用で自分のペースで通える</li>
                 </ul>
               </div>
@@ -461,16 +470,16 @@ export default function YakuinPage() {
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">マシンピラティスで着実に成果です。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• CLUB PILATES（月4回 10,890〜17,050円・店舗により異なる）</li>
+                  <li>• CLUB PILATES（月額は店舗に確認・体験は無料）</li>
                   <li>• edgy pilates studio（マット 12,000円〜/月4回・税抜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-bold text-warm-900 mb-2">プライベートレッスン</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">1回8,250円〜</p>
+                <p className="text-3xl font-bold text-warm-800 mb-4">1回8,800円〜</p>
                 <p className="text-sm text-warm-600 mb-4">専門家による個別指導しています。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• zen place（プライベート 8,250円〜）</li>
+                  <li>• zen place（プライベート 月4回 38,280円）</li>
                   <li>• AR pilates（都度利用 8,800円〜）</li>
                 </ul>
               </div>
@@ -516,7 +525,7 @@ export default function YakuinPage() {
                   <h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  薬院は西鉄天神大牟田線・地下鉄七隈線の2路線が利用でき、天神にも隣接する交通の便が良いエリアです。zen place pilates・edgy pilates studioは薬院駅から徒歩圏内、CLUB PILATESは薬院大通駅から徒歩9分です。仕事帰りやお出かけの前後にも通いやすい立地です。
+                  薬院は西鉄天神大牟田線・地下鉄七隈線の2路線が利用でき、天神にも隣接する交通の便が良いエリアです。zen place pilatesは薬院大通駅から徒歩4分、edgy pilates studioは薬院駅から徒歩5分、CLUB PILATESは警固交差点から徒歩1分です。仕事帰りやお出かけの前後にも通いやすい立地です。
                 </p>
               </div>
             </div>

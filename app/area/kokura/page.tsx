@@ -56,7 +56,7 @@ const studios = [
     name: 'スターピラティス 小倉駅前スタジオ',
     image: '/images/studios/star-pilates-kokura.webp',
     price: '月額 5,500円〜',
-    trial: '体験レッスンあり',
+    trial: '体験 550円（キャンペーン・通常1,100円）',
     features: ['小倉駅直結', 'サウナ完備', '女性専用', '個室シャワー'],
     description: '小倉駅直結のマシンピラティススタジオです。サウナと個室シャワーを完備しています。女性専用で月額5,500円〜のリーズナブルな料金設定です。雨の日でも快適アクセスです。',
     access: 'JR「小倉駅」直結',
@@ -306,7 +306,7 @@ export default function KokuraPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円程度</td>
+                    <td className="px-4 py-3">無料〜550円（Rintosull・スターピラティス）</td>
                   </tr>
                 </tbody>
               </table>

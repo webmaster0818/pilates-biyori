@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '1回 6,250円〜',
-    trial: '体験レッスンあり',
+    trial: '初回体験 4,500円（税込）',
     features: ['四条大宮駅徒歩5分', 'パーソナル専門', 'オーダーメイド', '月謝制'],
     description: '京都四条大宮のパーソナル専門マシンピラティススタジオです。嵐電四条大宮駅から徒歩5分です。完全プライベート空間でお客様のお悩みに沿ったオーダーメイドプログラムを提供しています。月謝制で1レッスン6,250円〜で継続しやすい価格設定です。',
     access: '嵐電嵐山本線「四条大宮駅」徒歩5分 / 阪急京都線「大宮駅」徒歩5分',
@@ -389,7 +389,7 @@ export default function NijoPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">0円〜3,000円</td>
+                    <td className="px-4 py-3">0円〜5,500円</td>
                   </tr>
                 </tbody>
               </table>
@@ -572,7 +572,7 @@ export default function NijoPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,000円です。<br />
+              初回限定の体験レッスン無料〜5,500円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

@@ -347,7 +347,7 @@ export default function KuramaePage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円</td>
+                    <td className="px-4 py-3">無料〜4,400円</td>
                   </tr>
                 </tbody>
               </table>

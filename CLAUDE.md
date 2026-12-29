@@ -2137,3 +2137,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 🚨変更: URBAN「茨木店」→公式の「南茨木店」、K なんば 月4回 15,070→13,420円、K 岐阜「通い放題12,320円」→月8回15,070円、帯広 LAVA の料金、津山の「業界一般の目安」の相場表→ルルト津山店の公式料金。
 - 🚨注意: `trial` に「無料」の語を注記で入れると、共通部品の集計が無料体験の店として数える（VITARISE で「6店のうち6店が無料」と出た）。有料の店の trial に「無料」と書かない。
 - 期限: STUDIO IVY 福岡赤坂店の体験無料は 1/31 まで（通常 4,500円）、zen place の体験割引も 1/31 まで。2/1 に hakata・gifu・machine-pilates-beginner・brands-aggregate.json を直す。
+
+## 2026-12-29 12:40 成長ルーチン① 2回目（早見表6頁・体験の幅・the SILK の徒歩分数）
+- 早見表を新設: yakuin・daikanyama・fukuoka・tachikawa・kamata・tokorozawa。蒲田の URBAN CLASSIC「通い放題 9,680円」→公式 12,980円（月4回 8,580円）、「La pilates 福岡店」→公式名「福岡天神店」（studio-reviews.ts のキーも変更）。
+- 体験の幅「無料〜3,000円」は掲載店の公式値に合う頁だけ残した。約95頁の「業界一般の目安 無料〜3,300円」と components/PilatesFAQ.tsx の「無料〜3,000円が一般的」は未変更（判断待ち）。
+- the SILK は公式48頁の「最寄駅」欄と照合し、千葉・中目黒・銀座一丁目・吉祥寺・田町・高田馬場・八重洲の分数を訂正。
+- 🚨pilates-kasane.jp は robots.txt で ClaudeBot・anthropic-ai を拒否＝開かない。eutils.ncbi.nlm.nih.gov も Disallow: / ＝使わない。
+- 期限: IVY 福岡大橋・鹿児島・八王子の体験無料は 1/31 まで（千葉は 1/20〜1/31）。the SILK 以外に zen place の体験割引も 1/31 まで。

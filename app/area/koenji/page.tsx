@@ -175,7 +175,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '月2回 15,000円〜',
-    trial: '体験レッスンあり',
+    trial: '初回体験 4,500円（税込）',
     features: ['完全個室パーソナル', '月2回15,000円〜', 'オーダーメイドレッスン', '高品質な指導'],
     description: '完全個室のパーソナルマシンピラティススタジオです。月2回15,000円〜で、一人ひとりの体の状態や目標に合わせたオーダーメイドのマンツーマンレッスンを提供しています。高円寺エリアで本格的なパーソナルピラティスを受けたい方におすすめです。プライベート空間で集中してトレーニングに取り組めます。',
     access: 'JR中央線・総武線「高円寺駅」周辺',
@@ -460,7 +460,7 @@ export default function KoenjiPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円程度</td>
+                    <td className="px-4 py-3">無料〜4,500円</td>
                   </tr>
                 </tbody>
               </table>

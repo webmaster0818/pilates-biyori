@@ -296,7 +296,7 @@ export default function MusashikosugiPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">0円〜3,000円</td>
+                    <td className="px-4 py-3">0円〜1,100円</td>
                   </tr>
                 </tbody>
               </table>

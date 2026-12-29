@@ -24,7 +24,7 @@ const studios = [
     name: 'Rintosull（リントスル）京橋店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp', reviewCount: 132,
-    price: '月額 8,800円〜', trial: '体験レッスンあり',
+    price: '月額 8,800円〜', trial: '体験会 無料',
     features: ['京橋駅徒歩1分', '女性専用', '通い放題あり', '映像×インストラクター'],
     description: 'ホットヨガLAVAが手がける女性専用マシンピラティススタジオです。京橋駅から徒歩1分の好立地です。大型スクリーンの映像とインストラクターのハイブリッドレッスンで初心者でも安心です。月額8,800円〜とリーズナブルな通い放題プランが魅力です。',
     access: 'JR大阪環状線・京阪本線「京橋駅」徒歩1分',
@@ -204,7 +204,7 @@ export default function KyobashiOsakaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円</td>
+                    <td className="px-4 py-3">無料〜3,000円（プライベート体験を除く）</td>
                   </tr>
                 </tbody>
               </table>
@@ -493,7 +493,7 @@ export default function KyobashiOsakaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,000円です。<br />
+              初回限定の体験レッスン無料〜3,000円（プライベート体験を除く）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

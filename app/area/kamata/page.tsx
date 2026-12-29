@@ -55,10 +55,10 @@ const studios = [
     price: '月4回 8,800円〜', trial: '体験レッスン 無料',
     features: ['LAVA系列', '女性専用', '蒲田駅徒歩1分', '割安'],
     description: 'ホットヨガLAVA系列の女性専用マシンピラティススタジオです。蒲田駅から徒歩1分です。月4回8,800円のリーズナブルな料金です。87%以上が初心者で未経験者も安心です。プレミアムフリーフルタイム16,800円でLAVA等全店利用可能です。',
-    access: 'JR「蒲田駅」徒歩1分',
+    access: 'JR「蒲田駅」西口 徒歩1分',
     address: '東京都大田区西蒲田7-2-3 第2醍醐ビル6F',
-    popularPlan: { name: 'マシンピラティス月4回プラン', description: 'リフォーマーを使った本格マシンピラティスです。1回あたり2,200円と割安です。', price: '月4回 8,800円（税込）' },
-    options: ['通い放題プラン', 'プレミアムフリーフルタイム（月額16,800円・LAVA等全店利用可）', '施設使用料あり', '無料体験・入会キャンペーンあり'],
+    popularPlan: { name: 'マシンピラティス月4回プラン', description: 'リフォーマーを使った本格マシンピラティスです。1回あたり2,200円です。', price: '月4回 8,800円（税込）' },
+    options: ['通い放題 13,800円（税込）', 'プレミアムフリーフルタイム（月額16,800円・LAVA等全店利用可）', '施設使用料あり', '無料体験・入会キャンペーンあり'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%（女性専用）', purpose: ['ボディメイク', 'ダイエット', 'ヨガ&ピラティス両方', '健康維持'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'シャワー'] },
   },
@@ -80,13 +80,13 @@ const studios = [
     name: 'アーバンクラシックピラティス 蒲田店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp', reviewCount: 92,
-    price: '月額 9,680円〜（通い放題）', trial: '体験レッスンあり',
+    price: '月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）', trial: '体験会 無料',
     features: ['サーキット形式', '30分レッスン', '予約不要', '通い放題'],
     description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式のボディメイクスタジオです。30分で効率よく全身を鍛えられます。予約不要の通い放題で忙しい方にもおすすめです。',
-    access: 'JR「蒲田駅」周辺',
-    address: '東京都大田区蒲田エリア（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: '月額通い放題プラン', description: '30分サーキット形式のマシンピラティス＆ファンクショナルトレーニング通い放題です。', price: '月額 9,680円〜（税込）' },
-    options: ['予約不要', '30分の効率レッスン', 'マシンピラティス＆ファンクショナル', '体験レッスンあり'],
+    access: 'JR京浜東北線「蒲田駅」東口 徒歩1分',
+    address: '東京都大田区蒲田5-15-1 Vort蒲田 9F',
+    popularPlan: { name: '月額通い放題プラン', description: '30分サーキット形式のマシンピラティス＆ファンクショナルトレーニング通い放題です。', price: '通い放題 12,980円（税込）' },
+    options: ['予約不要', '30分の効率レッスン', 'マシンピラティス＆ファンクショナル', '無料体験会'],
     userProfile: { ageRange: '20代〜40代が中心', purpose: ['ボディメイク', 'ダイエット', '運動不足解消', '体幹強化'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマーマシン', 'ファンクショナルトレーニング機器', '更衣室', 'ロッカー'] },
   },
@@ -118,7 +118,7 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。蒲田エリアのスタジオはほとんどが初心者歓迎です。Rintosullは87%以上が初心者、CLUB PILATESは4段階のレベル分けがあります。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷調整しやすく初心者におすすめです。蒲田はマシン専門スタジオが充実しています。' },
-  { question: '蒲田のピラティスの料金相場は？', answer: 'グループ月4回で8,800円〜15,070円程度です。Rintosullが月4回8,800円で最安級です。通い放題ならアーバンクラシック9,680円〜です。' },
+  { question: '蒲田のピラティスの料金相場は？', answer: 'グループの月4回は8,580円〜15,400円です。一番安いのはアーバンクラシックピラティス 蒲田店の8,580円、次が Rintosull 蒲田店の8,800円です。通い放題はアーバンクラシックが12,980円です（税込・各公式・2026年12月29日確認）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。通い放題プランなら好きなだけ通えます。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続が大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。the SILKは手ぶらで体験可能です（ウェア・タオル無料貸出）。CLUB PILATESとRintosullも無料体験があります。' },
@@ -143,7 +143,7 @@ export default function KamataPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス蒲田おすすめ6選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -163,6 +163,18 @@ export default function KamataPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">蒲田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>月4回が一番安いのは <strong>蒲田駅 東口から徒歩1分の URBAN CLASSIC PILATES 蒲田店で 8,580円</strong>（税込）です。西口から徒歩1分の Rintosull 蒲田店は 8,800円です。</p><p>通い放題は URBAN CLASSIC PILATES が 12,980円、Rintosull が 13,800円です。zen place 以外の5店は、体験が無料です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 蒲田店</td><td className="px-4 py-3">無料（体験会）</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）</td><td className="px-4 py-3">マシンのサーキット（30分）・予約不要</td><td className="px-4 py-3">蒲田駅 東口 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 蒲田店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／通い放題 13,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">蒲田駅 西口 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 蒲田スタジオ</td><td className="px-4 py-3">マット 500円（1/31までの体験予約・通常 3,300円〜）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円。リフォーマー 月4回 15,400円（税込）</td><td className="px-4 py-3">マットとマシンのグループ・プライベート・男性可</td><td className="px-4 py-3">蒲田駅 東口 徒歩4分・京急蒲田駅 西口 徒歩6分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 蒲田店</td><td className="px-4 py-3">無料（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式の表記）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">京急蒲田駅 徒歩5分・蒲田駅 徒歩7分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 蒲田店</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／通い放題 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">蒲田駅 徒歩1分・京急蒲田駅 徒歩10分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 蒲田店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円。パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">マシンのセミパーソナル・パーソナル・女性専用</td><td className="px-4 py-3">蒲田駅 徒歩2分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">URBAN CLASSIC PILATES の料金は公式の料金ページの共通料金です。出典：<a href="https://urbanclassic.jp/pilates-studio/kamata/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC PILATES 蒲田店</a>／<a href="https://urbanclassic.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">同・料金</a>／<a href="https://rintosull.jp/shop/tokyo/kamata/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 蒲田店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-kamata" target="_blank" rel="noopener noreferrer" className="underline">zen place 蒲田</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/kamata/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 蒲田</a>／<a href="https://the-silk.co.jp/studios/tokyo/kamata/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 蒲田店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://m-pilates.com/shop/tokyo/kamata/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 蒲田店</a></p>
+        </div></section>
 
         <TableOfContents areaName="蒲田" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -237,11 +249,11 @@ export default function KamataPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,800円〜15,070円</td>
+                    <td className="px-4 py-3">8,580円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,800円〜15,070円</td>
+                    <td className="px-4 py-3">月4回 38,280円〜39,600円（zen place・Pilates Mee）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -342,7 +354,7 @@ export default function KamataPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li>
-                  <li className="text-warm-700">• アーバンクラシック（通い放題 9,680円〜）</li>
+                  <li className="text-warm-700">• アーバンクラシック（月4回 8,580円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -407,7 +419,7 @@ export default function KamataPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• Rintosull（8,800円/月4回）</li>
-                  <li>• アーバンクラシック（9,680円〜/通い放題）</li>
+                  <li>• アーバンクラシック（8,580円/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -459,7 +471,7 @@ export default function KamataPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  蒲田の料金相場はグループ月4回で8,800円〜15,070円です。入会金やキャンペーンもご確認ください。
+                  蒲田の料金相場はグループ月4回で8,580円〜15,400円です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

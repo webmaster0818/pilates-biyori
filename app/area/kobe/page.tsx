@@ -422,7 +422,7 @@ export default async function KobeAreaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円</td>
+                    <td className="px-4 py-3">無料〜3,000円（プライベート体験を除く）</td>
                   </tr>
                 </tbody>
               </table>
@@ -718,7 +718,7 @@ export default async function KobeAreaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,000円です。<br />
+              初回限定の体験レッスン無料〜3,000円（プライベート体験を除く）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

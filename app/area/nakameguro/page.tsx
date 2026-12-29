@@ -57,9 +57,9 @@ const studios = [
     image: '/images/studios/the-silk.webp',
     price: 'Standard4 15,280円〜（別途施設利用料 月700円・税込）',
     trial: '体験レッスン 無料',
-    features: ['女性専用', 'マシンピラティス専門', '中目黒駅すぐ', '音楽×マシン'],
-    description: '女性専用マシンピラティス専門スタジオです。中目黒駅から徒歩すぐの好立地です。最新のリフォーマーマシンを完備し、音楽に合わせた独自プログラムで楽しくトレーニングです。無料体験レッスンを実施中です。',
-    access: '東急東横線・日比谷線「中目黒駅」徒歩すぐ',
+    features: ['女性専用', 'マシンピラティス専門', '中目黒駅徒歩2分', '音楽×マシン'],
+    description: '女性専用マシンピラティス専門スタジオです。中目黒駅から徒歩2分です。最新のリフォーマーマシンを完備し、音楽に合わせた独自プログラムで楽しくトレーニングです。無料体験レッスンを実施中です。',
+    access: '東急「中目黒駅」徒歩2分',
     address: '東京都目黒区上目黒1-18-6 NMビル4F',
     popularPlan: {
       name: 'Standard4（月4回）',
@@ -414,7 +414,7 @@ export default function NakameguroPage() {
                 <h3 className="text-xl font-bold text-warm-900 mb-4">駅近・通いやすさ</h3>
                 <p className="text-warm-600 text-sm mb-4">中目黒駅から徒歩すぐのスタジオです。レッスン後のカフェ巡りも楽しめます。</p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• the SILK 中目黒（駅徒歩すぐ）</li>
+                  <li className="text-warm-700">• the SILK 中目黒（駅徒歩2分）</li>
                   <li className="text-warm-700">• STUDIO IVY（駅徒歩2分）</li>
                   <li className="text-warm-700">• ピラティスミラー（駅徒歩圏内）</li>
                 </ul>

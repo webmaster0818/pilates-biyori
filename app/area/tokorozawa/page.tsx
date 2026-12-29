@@ -26,9 +26,9 @@ const studios = [
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
     trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
-    features: ['所沢駅徒歩3分', 'ピラティス専門', '男性利用可', '全国他店利用'],
-    description: 'ピラティス専門の大手スタジオです。所沢駅西口から徒歩3分です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。体験当日入会で入会金無料です。',
-    access: '西武新宿線・西武池袋線「所沢駅」西口 徒歩3分',
+    features: ['所沢駅徒歩4分', 'ピラティス専門', '男性利用可', '全国他店利用'],
+    description: 'ピラティス専門の大手スタジオです。所沢駅西口から徒歩4分です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。体験当日入会で入会金無料です。',
+    access: '西武新宿線・西武池袋線「所沢駅」西口 徒歩4分',
     address: '埼玉県所沢市日吉町9-22 いせきビル3F',
     popularPlan: {
       name: 'フリープラン（マットグループ）',
@@ -37,8 +37,8 @@ const studios = [
     },
     options: [
       '月4回プラン（9,625円〜）',
-      'マシングループ体験（3,000円）',
-      'プライベートレッスン（体験 9,900円）',
+      'マシングループ体験（通常 5,000円〜）',
+      'プライベートレッスン（体験 8,250円〜）',
       '体験当日入会で入会金無料',
     ],
     userProfile: {
@@ -200,7 +200,7 @@ export default function TokorozawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス所沢おすすめ4選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -220,6 +220,16 @@ export default function TokorozawaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">所沢のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>月4回が一番安いのは <strong>zen place pilates 所沢スタジオのマットグループで 9,625円</strong>（税込）です。マシンのグループは、所沢駅 西口から徒歩1分の CLUB PILATES 所沢店が 11,990円、ピラティスK が 13,420円、the SILK が 14,370円です。</p><p>体験は CLUB PILATES・ピラティスK・the SILK が無料です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 所沢スタジオ</td><td className="px-4 py-3">マット 500円（1/31までの体験予約・通常 2,200円〜）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円。リフォーマー 月4回 15,400円（税込）</td><td className="px-4 py-3">マットとマシンのグループ・プライベート・男性可</td><td className="px-4 py-3">所沢駅 西口 徒歩4分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 所沢店</td><td className="px-4 py-3">無料（30分）</td><td className="px-4 py-3">月4回 11,990円／月8回 21,890円／通い放題 36,190円（公式の表記）</td><td className="px-4 py-3">マシンのグループ・男性可</td><td className="px-4 py-3">所沢駅 西口 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 所沢店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">所沢駅 西口 徒歩2分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 所沢店</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">月3回 12,280円／月4回 14,370円／通い放題 19,980円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">所沢駅 徒歩2分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://www.zenplace.co.jp/studios/pilates-tokorozawa" target="_blank" rel="noopener noreferrer" className="underline">zen place 所沢</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/tokorozawa/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 所沢</a>／<a href="https://pilates-k.jp/studio/saitama/tokorozawa" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 所沢店</a>／<a href="https://the-silk.co.jp/studios/saitama/tokorozawa/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 所沢店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a></p>
+        </div></section>
 
         <TableOfContents areaName="所沢" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -294,11 +304,11 @@ export default function TokorozawaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,625円〜16,940円</td>
+                    <td className="px-4 py-3">9,625円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 10,450円〜16,940円</td>
+                    <td className="px-4 py-3">月4回 33,880円（zen place）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>

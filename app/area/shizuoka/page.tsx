@@ -452,7 +452,7 @@ export default function ShizuokaAreaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円程度</td>
+                    <td className="px-4 py-3">無料〜500円（公式で確認できた店）</td>
                   </tr>
                 </tbody>
               </table>

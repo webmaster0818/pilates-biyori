@@ -66,7 +66,7 @@ const studios = [
     trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-daikanyama', checkedAt: '2026-11-12' },
     features: ['マシン完備', '男性利用可', '代官山駅徒歩4分', '全国他店利用可'],
-    description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。代官山駅北口から徒歩4分です。2021年9月オープンのプライベートレッスン専門スタジオです。マットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
+    description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。代官山駅北口から徒歩4分です。2021年9月にオープンしました。マットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
     access: '東急東横線「代官山駅」北口 徒歩4分',
     address: '東京都渋谷区代官山町15-9 代官山センタービル 4F',
     popularPlan: { name: 'マットグループ月4回', description: 'マットグループレッスン（マットピラティス・ヨガ）を月4回受講できます。マシンのリフォーマーグループは別プラン（月4回 15,400円・グレード共通・開催の有無はスタジオにより異なります）です。', price: '月額 10,450円〜（税込）' },
@@ -82,7 +82,7 @@ const studios = [
     trial: '体験レッスン 0円（50分・手ぶらで参加可能）',
     features: ['女性専用', 'マシン専門', '中目黒駅徒歩3分', 'PMA監修'],
     description: '女性専用マシンピラティス専門スタジオです。中目黒駅から徒歩3分、代官山エリアからも好アクセスです。PMA加盟団体のプロが監修したレッスンです。プロフェッショナルグレードのリフォーマーマシンを使用し、音楽に合わせた50分のグループレッスンで楽しくボディメイクを目指せます。初心者が80%で安心です。',
-    access: '東急東横線・日比谷線「中目黒駅」徒歩3分',
+    access: '東急「中目黒駅」徒歩2分 / 東急「代官山駅」徒歩9分',
     address: '東京都目黒区上目黒1丁目18-6 NMビル 4階',
     popularPlan: { name: 'Standard4（月4回）', description: '月4回の標準プランです。PMA監修のプロフェッショナルグレードリフォーマーレッスンです。', price: '月4回 15,280円（税込）+ 施設利用料700円' },
     options: ['Light3（月3回 13,280円）', 'Full Day（平日デイタイム無制限 19,280円）', 'Full（無制限 22,280円）', 'レンタル（ウェア・タオル・ソックスあり）'],
@@ -96,10 +96,10 @@ const studios = [
     trial: '体験レッスン 0円',
     features: ['コナミ運営', 'マシン専門', '中目黒', '月6回制'],
     description: 'コナミスポーツクラブが運営するマシンピラティス専門スタジオです。中目黒エリアに位置し、代官山からも好アクセスです。月会費12,100円で月6回まで通える費用対効果の良いプランです。プライベートレッスンも30分4,400円からとリーズナブルです。大手運営ならではの安心感と清潔な施設が魅力です。',
-    access: '中目黒エリア / 代官山からもアクセス可',
+    access: '東急東横線・東京メトロ日比谷線「中目黒駅」西口1 徒歩8分',
     address: '東京都目黒区青葉台1丁目14-4 CONTRAL nakameguro',
-    popularPlan: { name: '月会費プラン（月6回）', description: 'マシンピラティス月6回までです。コナミ運営の安心感です。', price: '月会費 11,000円（税込）' },
-    options: ['入会金 11,000円', 'プライベートレッスン30分（4,400円）', 'プライベートレッスン50分（6,600円）', '体験レッスン（2,200円）'],
+    popularPlan: { name: '月会費プラン（月6回）', description: 'マシンピラティス月6回までです。コナミ運営の安心感です。', price: '月会費 12,100円（税込）' },
+    options: ['入会金 11,000円', 'プライベートレッスン30分（4,400円）', 'プライベートレッスン50分（6,600円）', '体験レッスン 0円（1人1回）'],
     userProfile: { ageRange: '20代〜50代が中心（全体の75%）', purpose: ['姿勢改善', 'ボディメイク', '健康維持', '運動不足解消'] },
     basicInfo: { hours: '平日 7:00〜21:00 / 土 8:00〜18:00 / 日 8:00〜19:00', closed: '毎週木曜日', facilities: ['リフォーマーマシン', 'ミラー設備', 'フィッティングルーム（カーテン仕切り）', '荷物置きBOX（鍵なし）'] },
   },
@@ -151,7 +151,7 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。代官山エリアのピラティススタジオのほとんどが初心者向けのレッスンを用意しています。CLUB PILATESはレベル分けがあり、the SILKは初心者が80%です。BDC PILATESはグループ体験が1月31日までのキャンペーンで1,100円（税込・通常4,070円）です。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットピラティスは自重を使ったエクササイズで、マシンピラティスは専用マシン（リフォーマーなど）を使ったトレーニングです。マシンは負荷を調整しやすく、初心者におすすめです。代官山エリアではマシン専門スタジオが充実しています。' },
-  { question: '代官山のピラティススタジオの料金相場は？', answer: '代官山エリアの料金相場は、グループレッスン月4回で10,000円〜16,280円程度です。BDC PILATES 恵比寿スタジオは月4回16,280円（税込・公式・2026年10月確認）です。パーソナルは1回5,500円〜18,700円と幅があります。体験レッスンは無料〜5,500円です。' },
+  { question: '代官山のピラティススタジオの料金相場は？', answer: '代官山エリアの料金相場は、グループレッスン月4回で10,450円〜16,280円です。BDC PILATES 恵比寿スタジオは月4回16,280円（税込・公式・2026年10月確認）です。パーソナルは1回5,500円〜18,700円と幅があります。体験レッスンは無料〜5,500円です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: 'ピラティス初心者は週1〜2回（月4〜8回）がおすすめです。慣れてきたら週2〜3回に増やすと効果を実感しやすくなります。大切なのは継続することです。無理のないペースで長く続けることが理想です。' },
   { question: 'ピラティスで痩せますか？', answer: 'ピラティスにはダイエット効果が期待できます。インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。ただし即効性はないので、最低でも2〜3ヶ月は継続することが大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '基本的に動きやすい服装と飲み物があれば問題ありません。the SILKは手ぶらで参加可能の無料体験、BDC PILATESはグループ体験1,100円（1/31までのキャンペーン・通常4,070円）で体験できます。各スタジオの案内を確認してください。' },
@@ -174,7 +174,7 @@ export default function DaikanyamaPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス代官山おすすめ8選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -188,6 +188,16 @@ export default function DaikanyamaPage() {
             </nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">代官山のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>代官山駅から歩ける店で、月4回が一番安いのは <strong>zen place pilates 代官山のマットグループで 10,450円</strong>（税込）です。マシンのグループは、CLUB PILATES 代官山店が 14,190円、zen place のリフォーマーが 15,400円です。</p><p>無料で体験できるのは CLUB PILATES と、中目黒駅から徒歩2分（代官山駅から徒歩9分）の the SILK 中目黒店です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 代官山</td><td className="px-4 py-3">マット 500円（1/31までの体験予約・通常 3,300円〜）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円。リフォーマー 月4回 15,400円（税込）</td><td className="px-4 py-3">マットとマシンのグループ・プライベート・男性可</td><td className="px-4 py-3">代官山駅 北口 徒歩4分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 代官山店</td><td className="px-4 py-3">無料（30分）</td><td className="px-4 py-3">月4回 14,190円／月8回 26,290円／通い放題 40,590円（公式の表記）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">代官山駅 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 中目黒店</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／通い放題 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">中目黒駅 徒歩2分・代官山駅 徒歩9分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 中目黒</td><td className="px-4 py-3">0円（1人1回）</td><td className="px-4 py-3">月6回まで 12,100円／1回 2,750円（税込）</td><td className="px-4 py-3">マシンのグループ（30分）</td><td className="px-4 py-3">中目黒駅 西口1 徒歩8分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">BREST（公式 11月7日確認）・BDC PILATES 恵比寿（公式 10月確認）の月額はカードに載せています。Pilates en Rose とピラティスラボは、公式で料金を確認できなかったため表に入れていません。出典：<a href="https://www.zenplace.co.jp/studios/pilates-daikanyama" target="_blank" rel="noopener noreferrer" className="underline">zen place 代官山</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/daikanyama/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 代官山</a>／<a href="https://the-silk.co.jp/studios/tokyo/nakameguro/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 中目黒店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://www.konami.com/sportsclub/pilatesmirror/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスミラー</a></p>
+        </div></section>
+
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">本ページでは、代官山・中目黒エリアでおすすめのピラティススタジオ8選をまとめました。</p>
@@ -231,11 +241,11 @@ export default function DaikanyamaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜15,280円</td>
+                    <td className="px-4 py-3">10,450円〜16,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 11,000円〜13,420円</td>
+                    <td className="px-4 py-3">月4回 25,080円〜38,280円（BREST・zen place）、1回 11,000円〜（ピラティスラボ・掲載時の情報）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -350,7 +360,7 @@ export default function DaikanyamaPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• CLUB PILATES（代官山駅 徒歩1分）</li>
                   <li className="text-warm-700">• Pilates en Rose（代官山駅 徒歩2分）</li>
-                  <li className="text-warm-700">• the SILK（中目黒駅 徒歩3分）</li>
+                  <li className="text-warm-700">• the SILK（中目黒駅 徒歩2分）</li>
                 </ul>
               </div>
             </div>
@@ -400,7 +410,7 @@ export default function DaikanyamaPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">失敗しないピラティススタジオの選び方</h2>
             <div className="space-y-8">
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、体幹強化、美容など、目的によって最適なスタジオは変わります。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">代官山エリアの料金相場はグループ月4回で10,000円〜15,000円程度です。入会金やレンタル料もご確認ください。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">代官山エリアの料金相場はグループ月4回で10,450円〜16,280円です。入会金やレンタル料もご確認ください。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">BDC PILATESはグループ体験1,100円（1/31までのキャンペーン・通常4,070円）、the SILKは無料体験、CLUB PILATESは30分の無料イントロクラスを実施しています。体験レッスンで実際の雰囲気をご確認ください。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">代官山は東急東横線で渋谷・中目黒から1駅です。CLUB PILATESは駅徒歩1分、Pilates en Roseは徒歩2分と駅近スタジオが充実しています。</p></div>
             </div>
@@ -436,7 +446,7 @@ export default function DaikanyamaPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜2,200円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜5,500円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>

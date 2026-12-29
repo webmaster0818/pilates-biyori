@@ -56,7 +56,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5805739&p_id=4728&pc_id=12432&pl_id=62359',
     image: '/images/studios/club-pilates.webp',
     price: '月4回 11,990円／月8回 15,290円／通い放題 18,590円（公式店舗ページ・税表記なし）',
-    trial: '体験レッスン あり',
+    trial: '体験レッスン 無料（30分）',
     features: ['アメリカ発', '世界最大級', 'グループ＆プライベート', '初心者歓迎'],
     description: 'アメリカ発の世界最大級ピラティススタジオチェーンです。ピラティスが初めての方、運動習慣がない方も安心してスタジオにお越しください。クラブピラティスのインストラクターは、豊富な専門知識と観察力で、一人ひとりの動き方やクセに合わせた的確なレッスンを行います。',
     access: '千葉エリア（詳細は公式サイト参照）',
@@ -82,7 +82,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808',
     image: '/images/studios/luluto.webp',
     price: '要問合せ',
-    trial: '体験レッスン あり',
+    trial: '初回体験 1,000円（45分・期間限定）',
     features: ['理学療法士考案', '千葉駅徒歩1分', 'マンツーマン', '医療的視点'],
     description: 'ピラティススタジオ『ルルト』千葉2号店はJR千葉駅から徒歩1分程の便利な立地にあります。身体の専門家である理学療法士が考案したスタジオです。昼間は主婦や休日のお客様が多く、夜間は仕事帰りのお客様を中心にご来店されます。初心者大歓迎のマンツーマンレッスンで、医療的視点から身体を整えます。',
     access: 'JR千葉駅徒歩1分',
@@ -113,7 +113,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '要問合せ',
-    trial: '体験レッスン あり',
+    trial: '体験会 無料',
     features: ['LAVA運営', 'ホットヨガ併用可', '初心者87%', '相互利用可'],
     description: 'ホットヨガスタジオLAVAを運営する会社が手がけるマシンピラティス専門スタジオです。運動やピラティスを初めて行う方向けのプログラムをご用意しています。インストラクターがしっかりサポートいたしますので、ご安心ください。Rintosull全店とLAVA全店を相互利用できるお得なプランも用意しています。',
     access: '千葉エリア（詳細は公式サイト参照）',
@@ -144,7 +144,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '要問合せ',
-    trial: '体験レッスン あり',
+    trial: '初回体験 4,500円（税込・1月20日から31日はキャンペーンあり）',
     features: ['パーソナル専門', '完全プライベート', '1対1指導', '人目を気にせず'],
     description: '千葉のパーソナルマシンピラティススタジオです。インストラクターとお客様が1対1で向き合う完全プライベート制を採用しています。人目を気にせず、自分だけの時間に集中できる環境をご用意しています。パーソナルでのマシンピラティスが初めての方でも、安心して通っていただけます。',
     access: '千葉エリア（詳細は公式サイト参照）',
@@ -270,8 +270,8 @@ const studios = [
     price: 'グループ月4回(Standard4) 14,370円 / 通い放題 19,980円（別途施設利用料月700円）/ パーソナル月2回 22,000円〜',
     trial: '体験レッスン 無料',
     features: ['女性専用', 'マシンピラティス専門', 'グループ＋パーソナル'],
-    description: '女性専用のマシンピラティス専門スタジオです。レベル別・部位別の豊富なグループプログラムとパーソナルレッスンを提供し、洗練された空間が特徴です。千葉駅から徒歩1分です（情報引用元: the SILK公式サイト the-silk.co.jp）。',
-    access: '千葉駅から徒歩1分',
+    description: '女性専用のマシンピラティス専門スタジオです。レベル別・部位別の豊富なグループプログラムとパーソナルレッスンを提供し、洗練された空間が特徴です。千葉駅から徒歩3分です（情報引用元: the SILK公式サイト the-silk.co.jp）。',
+    access: 'JR千葉駅・京成千葉駅 徒歩3分',
     address: '千葉県千葉市中央区富士見2-2-3 吉田興業第一ビル4F',
   },
 ]
@@ -436,7 +436,7 @@ export default function ChibaAreaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円</td>
+                    <td className="px-4 py-3">無料〜4,500円</td>
                   </tr>
                 </tbody>
               </table>
@@ -732,7 +732,7 @@ export default function ChibaAreaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,000円です。<br />
+              初回限定の体験レッスン無料〜4,500円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

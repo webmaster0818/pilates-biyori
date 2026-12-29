@@ -38,7 +38,7 @@ const studios = [
     name: 'La pilates（ラピラティス）江坂店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp', reviewCount: 92,
-    price: 'パーソナル 1回 8,800円〜', trial: '体験レッスンあり',
+    price: 'パーソナル 1回 8,800円〜', trial: '初回トライアル 3,000円（90分・通常14,000円）',
     features: ['女性専用', '整体×ピラティス', 'パーソナル専門', '江坂駅徒歩2分'],
     description: '整体×マシンピラティスを融合した女性専用プライベートスタジオです。江坂駅から徒歩2分です。姿勢改善に特化したWメソッドで、整体で体を整えてからピラティスで鍛える効率的なアプローチです。リラックスできる空間設計が特徴です。',
     access: '大阪メトロ御堂筋線「江坂駅」徒歩2分',
@@ -209,7 +209,7 @@ export default function SuitaPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円</td>
+                    <td className="px-4 py-3">500円〜3,000円（zen place・La pilates）</td>
                   </tr>
                 </tbody>
               </table>

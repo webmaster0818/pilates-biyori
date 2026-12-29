@@ -1094,7 +1094,7 @@
       "trial": "初回体験 0円",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "千葉県千葉市中央区富士見2-2-3 吉田興業第一ビル4F",
-      "access": "千葉中央駅から富士見エリア・千葉駅/京成千葉駅東口徒歩3分（千葉駅は千葉中央駅から徒歩10〜15分）",
+      "access": "JR千葉駅・京成千葉駅 徒歩3分",
       "areaSlug": "chiba-chuo",
       "areaName": "千葉中央"
     },
@@ -1144,7 +1144,7 @@
       "trial": "体験レッスン 0円（50分・手ぶらで参加可能）",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "東京都目黒区上目黒1丁目18-6 NMビル 4階",
-      "access": "東急東横線・日比谷線「中目黒駅」徒歩3分",
+      "access": "東急「中目黒駅」徒歩2分 / 「代官山駅」徒歩9分",
       "areaSlug": "daikanyama",
       "areaName": "代官山"
     },
@@ -1204,7 +1204,7 @@
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "東京都中央区銀座1丁目5-8 Ginza Willow Avenue BLDG. 4階",
-      "access": "有楽町線「銀座一丁目駅」徒歩2分",
+      "access": "東京メトロ「銀座一丁目駅」徒歩1分 / 「京橋駅」徒歩4分",
       "areaSlug": "ginza",
       "areaName": "銀座"
     },
@@ -1314,7 +1314,7 @@
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "東京都武蔵野市吉祥寺本町1丁目12-9 VORT吉祥寺3階",
-      "access": "JR中央線・京王井の頭線「吉祥寺駅」周辺",
+      "access": "JR「吉祥寺駅」徒歩5分",
       "areaSlug": "kichijoji",
       "areaName": "吉祥寺"
     },
@@ -1334,7 +1334,7 @@
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "東京都中央区八重洲1-5-9 八重洲加藤ビルディング5階",
-      "access": "大手町駅B10出口徒歩5分・東京駅八重洲北口徒歩5分",
+      "access": "日本橋駅 徒歩2分・東京駅 徒歩3分・大手町駅 徒歩5分",
       "areaSlug": "marunouchi",
       "areaName": "丸の内"
     },
@@ -1364,7 +1364,7 @@
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "東京都港区芝浦3丁目13−12 PhilPark 田町 Shibaura5F",
-      "access": "JR「田町駅」周辺",
+      "access": "JR「田町駅」徒歩4分 / 都営「三田駅」徒歩8分",
       "areaSlug": "mita",
       "areaName": "三田"
     },
@@ -1424,7 +1424,7 @@
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "東京都新宿区高田馬場2-13-2 Primegate 高田馬場 7階 （旧：JMFビル高田馬場）",
-      "access": "JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内",
+      "access": "JR「高田馬場駅」徒歩2分 / 東京メトロ「西早稲田駅」徒歩7分",
       "areaSlug": "takadanobaba",
       "areaName": "高田馬場"
     },
@@ -3449,7 +3449,7 @@
       "trial": "マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認",
       "officialUrl": "https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808",
       "address": "福岡県福岡市中央区舞鶴1-1-11 天神グラスビルディング9階",
-      "access": "福岡天神（詳細は公式サイト参照）",
+      "access": "天神駅 西1出口 徒歩5分 / 赤坂駅 5番出口 徒歩5分",
       "areaSlug": "fukuoka",
       "areaName": "福岡"
     },
@@ -4190,7 +4190,7 @@
       "trial": "マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認",
       "officialUrl": "https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808",
       "address": "福岡県福岡市中央区薬院4丁目3-5 セレス薬院 3階",
-      "access": "西鉄天神大牟田線「薬院駅」から徒歩圏内",
+      "access": "薬院大通駅 動植物園口 徒歩4分",
       "areaSlug": "yakuin",
       "areaName": "薬院"
     },
@@ -7975,12 +7975,12 @@
       "areaName": "藤沢"
     },
     {
-      "name": "La pilates 福岡店",
+      "name": "La pilates 福岡天神店",
       "price": "サブスク月1回 12,000円〜",
       "trial": "体験レッスン 3,000円",
       "officialUrl": "https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623",
-      "address": "福岡県福岡市中央区（詳細は公式サイト参照）",
-      "access": "赤坂駅徒歩3分/天神駅徒歩7分",
+      "address": "福岡県福岡市中央区天神2-4-12 天神矢野ビル6階B",
+      "access": "「西鉄福岡駅」中央口 徒歩4分",
       "areaSlug": "fukuoka",
       "areaName": "福岡"
     },
@@ -8300,11 +8300,11 @@
     },
     {
       "name": "STUDIO IVY 福岡大橋店",
-      "price": "要問合せ",
-      "trial": "体験レッスン あり",
+      "price": "月2回 15,000円／月4回 28,000円（税込）",
+      "trial": "初回体験 無料（1月31日まで・通常 4,500円）",
       "officialUrl": "https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623",
-      "address": "福岡県福岡市（詳細は公式サイト参照）",
-      "access": "福岡大橋（詳細は公式サイト参照）",
+      "address": "福岡県福岡市南区大橋1-11-18 メゾンストローム 102",
+      "access": "西鉄「大橋駅」徒歩3分",
       "areaSlug": "fukuoka",
       "areaName": "福岡"
     },

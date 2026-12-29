@@ -58,8 +58,8 @@ const studios = [
     price: '月4回 13,420円',
     trial: '無料体験レッスン',
     features: ['音楽×マシン', '女性専用', '暗闇レッスン', 'グループレッスン'],
-    description: '音楽に合わせて楽しくボディメイクを目指せます。女性専用スタジオのため安心して通えます。立川駅北口から徒歩3分です。暗闇×音楽×マシンピラティスの融合レッスンが人気です。周りの目を気にせず集中できる環境で、楽しみながら理想のボディラインを手に入れられます。',
-    access: 'JR立川駅北口徒歩3分 / 多摩都市モノレール立川北駅徒歩3分',
+    description: '音楽に合わせて楽しくボディメイクを目指せます。女性専用スタジオのため安心して通えます。立川駅北口から徒歩4分です。暗闇×音楽×マシンピラティスの融合レッスンが人気です。周りの目を気にせず集中できる環境で、楽しみながら理想のボディラインを手に入れられます。',
+    access: 'JR立川駅北口 徒歩4分 / 多摩都市モノレール立川北駅 徒歩3分',
     address: '東京都立川市曙町2丁目7-17 イイノ立川2F',
     popularPlan: {
       name: 'マンスリー4メンバー',
@@ -176,7 +176,7 @@ export default function TachikawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス立川おすすめ4選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -196,6 +196,16 @@ export default function TachikawaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">立川のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>月4回が一番安いのは <strong>zen place pilates 立川スタジオのマットグループで 9,625円</strong>（税込）です。マシンのグループは、ピラティスK 立川が 13,420円、the SILK 立川店が 14,370円、zen place のリフォーマーが 15,400円です。</p><p>体験は the SILK・ピラティスK・Pilates Mee が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 立川スタジオ</td><td className="px-4 py-3">マット 500円（1/31までの体験予約・通常 2,200円〜）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円。リフォーマー 月4回 15,400円（税込）</td><td className="px-4 py-3">マットとマシンのグループ・プライベート・男性可</td><td className="px-4 py-3">立川駅 北口 徒歩7分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 立川</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">立川駅 北口 徒歩4分・立川北駅 徒歩3分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 立川店</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">月3回 12,280円／月4回 14,370円／通い放題 19,980円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">立川駅 徒歩5分・立川北駅 徒歩6分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 立川店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円。パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">マシンのセミパーソナル・パーソナル・女性専用</td><td className="px-4 py-3">立川駅 徒歩5分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://www.zenplace.co.jp/studios/pilates-tachikawa" target="_blank" rel="noopener noreferrer" className="underline">zen place 立川</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://pilates-k.jp/studio/tokyo/tachikawa" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 立川</a>／<a href="https://the-silk.co.jp/studios/tokyo/tachikawa/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 立川店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://m-pilates.com/shop/tokyo/area/tachikawa/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 立川店</a></p>
+        </div></section>
 
         <TableOfContents areaName="立川" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -274,7 +284,7 @@ export default function TachikawaPage() {
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 14,190円〜</td>
+                    <td className="px-4 py-3">月4回 33,880円〜39,600円（zen place・Pilates Mee）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -390,10 +400,10 @@ export default function TachikawaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">駅近・商業施設</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  立川駅から徒歩3分以内です。伊勢丹など大型商業施設の近くで、買い物のついでに通えます。
+                  立川駅から徒歩5分以内です。伊勢丹など大型商業施設の近くで、買い物のついでに通えます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• ピラティスK 立川店（立川駅北口徒歩3分）</li>
+                  <li className="text-warm-700">• ピラティスK 立川店（立川駅北口徒歩4分）</li>
                 </ul>
               </div>
             </div>

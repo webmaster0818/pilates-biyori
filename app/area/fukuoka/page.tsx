@@ -29,7 +29,7 @@ const studios = [
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-fukuoka', checkedAt: '2026-12-02' },
     features: ['全国150店舗', 'マット＆マシン', '男性利用可', '福岡県2スタジオ目'],
     description: 'zen place pilates 福岡天神スタジオは2026年12月1日にオープンしました。福岡県で2スタジオ目になります。全国150店舗以上を展開する大手ピラティススタジオです。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあり、男性も可能です。ご自身の目指したい姿やライフスタイルに合わせて、自由にプランを選ぶことができます。初心者から経験者まで幅広く対応しています。',
-    access: '福岡天神（詳細は公式サイト参照）',
+    access: '地下鉄空港線「天神駅」西1出口 徒歩5分 / 「赤坂駅」5番出口 徒歩5分',
     address: '福岡県福岡市中央区舞鶴1-1-11 天神グラスビルディング9階',
     popularPlan: {
       name: 'マットグループ 月4',
@@ -172,16 +172,16 @@ const studios = [
     name: 'STUDIO IVY 福岡大橋店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '要問合せ',
-    trial: '体験レッスン あり',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）',
+    trial: '初回体験 無料（1月31日まで・通常 4,500円）',
     features: ['福岡大橋', 'パーソナル専門', '完全プライベート', '人目を気にせず'],
     description: '福岡大橋のパーソナルマシンピラティス STUDIO IVY福岡大橋店です。当スタジオでは、インストラクターとお客様が1対1で向き合う完全プライベート制を採用しています。人目を気にせず、自分だけの時間に集中できる環境をご用意しています。パーソナルでのマシンピラティスが初めての方でも、安心して通っていただけます。',
-    access: '福岡大橋（詳細は公式サイト参照）',
-    address: '福岡県福岡市（詳細は公式サイト参照）',
+    access: '西鉄天神大牟田線「大橋駅」徒歩3分',
+    address: '福岡県福岡市南区大橋1-11-18 メゾンストローム 102',
     popularPlan: {
       name: 'パーソナルレッスン',
       description: '完全プライベート制です。人目を気にせず集中できます。',
-      price: '要問合せ',
+      price: '月4回 28,000円（税込）',
     },
     options: [
       'パーソナルレッスン',
@@ -193,7 +193,7 @@ const studios = [
       purpose: ['パーソナル希望', '完全プライベート', '人目を気にしない', 'ボディメイク'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
+      hours: '8:00〜21:00',
       closed: '詳細は公式サイト参照',
       facilities: ['完全個室', 'ロッカー', 'パウダールーム', 'マシン完備'],
     },
@@ -228,15 +228,15 @@ const studios = [
     },
   },
   {
-    name: 'La pilates 福岡店',
+    name: 'La pilates 福岡天神店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp',
-    price: 'サブスク月1回 12,000円〜',
-    trial: '体験レッスン 3,000円',
-    features: ['整体×マシンピラティス', '赤坂駅徒歩3分', '女性専用', '天神駅徒歩7分'],
-    description: '福岡のマシンピラティスならLa pilates｜女性専用・整体×ピラティススタジオです。赤坂駅徒歩3分/天神駅徒歩7分です。La pilates福岡店は、整体とマシンピラティスを融合させた、女性専用のスタジオです。身体の歪みを整えながらボディメイクです。明るいスタジオで楽しくレッスンです。',
-    access: '赤坂駅徒歩3分/天神駅徒歩7分',
-    address: '福岡県福岡市中央区（詳細は公式サイト参照）',
+    price: 'サブスク 月1回 12,000円／月2回 22,000円／月4回 40,000円（税込）',
+    trial: '初回トライアル 3,000円（90分・通常14,000円）',
+    features: ['整体×マシンピラティス', '西鉄福岡駅徒歩4分', '女性専用'],
+    description: '福岡のマシンピラティスならLa pilates｜女性専用・整体×ピラティススタジオです。「西鉄福岡駅」中央口から徒歩4分です。La pilates福岡天神店は、整体とマシンピラティスを融合させた、女性専用のスタジオです。身体の歪みを整えながらボディメイクです。明るいスタジオで楽しくレッスンです。',
+    access: '「西鉄福岡駅」中央口 徒歩4分',
+    address: '福岡県福岡市中央区天神2-4-12 天神矢野ビル6階B',
     popularPlan: {
       name: 'サブスクプラン',
       description: '整体×マシンピラティスの組み合わせです。女性専用のため安心して通えます。',
@@ -293,19 +293,19 @@ const faqs = [
   },
   {
     question: '天神駅から一番近いピラティススタジオはどこですか？',
-    answer: 'zen place pilates 福岡天神が天神駅近くにあります。また、La pilates 福岡店は天神駅徒歩7分/赤坂駅徒歩3分でアクセス良好です。天神エリアは地下鉄空港線と西鉄の両方が使えるので、福岡市内からの通いやすさは抜群です。',
+    answer: 'zen place pilates 福岡天神が天神駅近くにあります。また、La pilates 福岡天神店は西鉄福岡駅の中央口から徒歩4分です。天神エリアは地下鉄空港線と西鉄の両方が使えるので、福岡市内からの通いやすさは抜群です。',
   },
   {
     question: '福岡で一番安いピラティススタジオはどこですか？',
-    answer: 'zen place pilates 福岡天神が月4回10,450円で最もリーズナブルです。また、La pilates 福岡店はサブスク月1回12,000円〜で通えます。それ以外のスタジオは要問合せとなりますので、体験レッスン時に料金をご確認ください。',
+    answer: 'zen place pilates 福岡天神が月4回10,450円で最もリーズナブルです。また、La pilates 福岡天神店はサブスク月1回12,000円〜で通えます。STUDIO IVY 福岡大橋店は月2回15,000円です。それ以外のスタジオは要問合せとなりますので、体験レッスン時に料金をご確認ください。',
   },
   {
     question: '女性専用のピラティススタジオはありますか？',
-    answer: 'はい、La pilates 福岡店は女性専用スタジオです。整体×マシンピラティスで身体の歪みを整えながらボディメイクできます。赤坂駅徒歩3分、天神駅徒歩7分と好アクセスです。',
+    answer: 'はい、La pilates 福岡天神店は女性専用スタジオです。整体×マシンピラティスで身体の歪みを整えながらボディメイクできます。西鉄福岡駅の中央口から徒歩4分です。',
   },
   {
     question: '体験レッスンはありますか？料金はいくらですか？',
-    answer: 'ほとんどのスタジオで体験レッスンを実施しています。La pilates 福岡店は3,000円で体験可能です。その他のスタジオ（zen place pilates 福岡天神、ピラティスラボ 福岡、ピラティススタジオ エアー、PILATES JAPAN、kuon、STUDIO IVY、スタジオKANON）は各スタジオにお問い合わせください。',
+    answer: 'Pilates Mee Life 志免店は無料、STUDIO IVY 福岡大橋店は1月31日まで無料（通常4,500円）、zen place pilates 福岡天神はマットグループが500円（2027年1月のキャンペーン価格）、La pilates 福岡天神店は3,000円です（各公式・2026年12月29日確認）。ほかの店の体験料は、公式で確認できませんでした。',
   },
   {
     question: 'マシンピラティスとマットピラティスの違いは何ですか？',
@@ -321,7 +321,7 @@ const faqs = [
   },
   {
     question: '博多駅周辺から通いやすいスタジオはどこですか？',
-    answer: '博多駅から天神までは地下鉄空港線で約5分です。zen place pilates 福岡天神やLa pilates 福岡店（赤坂駅）は地下鉄一本で通えます。また、西鉄を利用すればSTUDIO IVY 福岡大橋店やピラティスラボ 福岡（薬院）にもアクセス可能です。',
+    answer: '博多駅から天神までは地下鉄空港線で約5分です。zen place pilates 福岡天神やLa pilates 福岡天神店（赤坂駅）は地下鉄一本で通えます。また、西鉄を利用すればSTUDIO IVY 福岡大橋店やピラティスラボ 福岡（薬院）にもアクセス可能です。',
   },
   {
     question: 'パーソナルとグループ、どちらがおすすめですか？',
@@ -344,7 +344,7 @@ export default function FukuokaAreaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス福岡おすすめ9選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -364,6 +364,16 @@ export default function FukuokaAreaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">福岡のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、月4回が一番安いのは <strong>天神駅 西1出口から徒歩5分の zen place pilates 福岡天神のマットグループで 10,450円</strong>（税込）です。マシンのグループは、Pilates Mee Life 志免店の5人制が 14,800円、zen place のリフォーマーが 15,400円です。</p><p>パーソナルは STUDIO IVY 福岡大橋店の月2回 15,000円・月4回 28,000円が下限です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 福岡天神</td><td className="px-4 py-3">マット 500円（1/31までの体験予約・通常 3,300円〜）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円。リフォーマー 月4回 15,400円（税込）</td><td className="px-4 py-3">マットとマシンのグループ・プライベート・男性可</td><td className="px-4 py-3">天神駅 西1出口 徒歩5分・赤坂駅 5番出口 徒歩5分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee Life 志免店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">5人制 月2回 8,800円／月4回 14,800円／月8回 22,000円／通い放題 24,600円（税込）</td><td className="px-4 py-3">マシンの5人制・女性専用</td><td className="px-4 py-3">福岡空港駅 徒歩8分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 福岡大橋店</td><td className="px-4 py-3">無料（1/31まで・通常 4,500円）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">大橋駅 徒歩3分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">La pilates 福岡天神店</td><td className="px-4 py-3">3,000円（90分・通常 14,000円）</td><td className="px-4 py-3">月1回 12,000円／月2回 22,000円／月4回 40,000円（税込）</td><td className="px-4 py-3">整体とマシンのパーソナル・女性専用</td><td className="px-4 py-3">西鉄福岡駅 中央口 徒歩4分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ピラティスラボ・エアー・PILATES JAPAN・kuon・スタジオKANON は、公式で料金を確認できなかったため表に入れていません。出典：<a href="https://www.zenplace.co.jp/studios/pilates-fukuoka" target="_blank" rel="noopener noreferrer" className="underline">zen place 福岡天神</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://m-pilates.com/shop/fukuoka/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 福岡の店舗</a>／<a href="https://www.pilates-ivy.jp/studio/fukuokaoohashi" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 福岡大橋店</a>／<a href="https://la-pilates.jp/studio/tenjin/" target="_blank" rel="noopener noreferrer" className="underline">La pilates 福岡天神店</a></p>
+        </div></section>
 
         <TableOfContents areaName="福岡" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -453,7 +463,7 @@ export default function FukuokaAreaPage() {
                   女性専用の安心空間や、整体と組み合わせた独自アプローチのスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• La pilates 福岡店（整体×マシン・女性専用）</li>
+                  <li className="text-warm-700">• La pilates 福岡天神店（整体×マシン・女性専用）</li>
                   <li className="text-warm-700">• スタジオKANON（ピラティス＆ヨガ）</li>
                 </ul>
               </div>
@@ -509,7 +519,7 @@ export default function FukuokaAreaPage() {
                   整体併用やマシン完備のスタジオです。少人数制・セミプライベートのスタジオもあります。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• La pilates 福岡店（12,000円〜）</li>
+                  <li>• La pilates 福岡天神店（12,000円〜）</li>
                   <li>• zen place フリープラン（16,940円）</li>
                 </ul>
               </div>
@@ -595,7 +605,7 @@ export default function FukuokaAreaPage() {
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">パーソナル・セミプライベート</h3>
                   <p className="text-3xl font-bold text-warm-800 mb-2">要問合せが多い</p>
-                  <p className="text-sm text-warm-600">福岡の地元スタジオ（ピラティスラボ・ピラティスエアー・PILATES JAPAN・kuon・スタジオKANON）は、パーソナル料金を公開していないケースが大半です。STUDIO IVY福岡大橋店もパーソナル専門で体験レッスンから始められます。</p>
+                  <p className="text-sm text-warm-600">福岡の地元スタジオ（ピラティスラボ・ピラティスエアー・PILATES JAPAN・kuon・スタジオKANON）は、パーソナル料金を公開していないケースが大半です。STUDIO IVY 福岡大橋店は公式に料金があり、月2回 15,000円・月4回 28,000円（税込）です。</p>
                 </div>
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">

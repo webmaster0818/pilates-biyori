@@ -137,7 +137,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '要問合せ',
-    trial: '体験レッスン あり',
+    trial: '体験会 無料',
     features: ['LAVA運営', 'ホットヨガ併用可', '仙台駅近', '初心者87%'],
     description: 'ホットヨガスタジオLAVAを運営する会社が手がけるマシンピラティス専門スタジオです。会員様の87%以上がマシンピラティス未経験から始めることをおすすめします。初心者でも安心して取り組める環境づくりを大切にしています。Rintosull全店とLAVA全店を相互利用できるお得なプランも用意しています。',
     access: '仙台駅近',

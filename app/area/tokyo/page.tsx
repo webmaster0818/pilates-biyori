@@ -148,8 +148,8 @@ const studios = [
     price: 'グループ月4回(Standard4) 15,280円 / 通い放題 22,280円（別途施設利用料月700円）/ パーソナル月2回 22,000円〜',
     trial: '体験レッスン 無料',
     features: ['女性専用', 'マシンピラティス専門', 'グループ＋パーソナル'],
-    description: '女性専用のマシンピラティス専門スタジオです。レベル別・部位別の豊富なグループプログラムとパーソナルレッスンを提供し、洗練された空間が特徴です。東京駅から徒歩5分です（情報引用元: the SILK公式サイト the-silk.co.jp）。',
-    access: '東京駅から徒歩5分',
+    description: '女性専用のマシンピラティス専門スタジオです。レベル別・部位別の豊富なグループプログラムとパーソナルレッスンを提供し、洗練された空間が特徴です。東京駅から徒歩3分です（情報引用元: the SILK公式サイト the-silk.co.jp）。',
+    access: '東京駅 徒歩3分 / 日本橋駅 徒歩2分 / 大手町駅 徒歩5分',
     address: '東京都中央区八重洲1-5-9 八重洲加藤ビルディング5階',
   },
 ]
@@ -297,7 +297,7 @@ export default async function TokyoAreaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円程度</td>
+                    <td className="px-4 py-3">無料〜1,650円（公式で確認できた店）</td>
                   </tr>
                 </tbody>
               </table>

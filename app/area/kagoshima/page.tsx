@@ -87,7 +87,7 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '月2回 15,000円〜',
-    trial: '体験レッスンあり',
+    trial: '初回体験 無料（1月31日まで・通常 4,500円）',
     features: ['鹿児島中央駅徒歩5分', '完全個室', 'オーダーメイド', 'パーソナル専門'],
     description: '鹿児島中央駅から徒歩5分の完全個室パーソナルマシンピラティススタジオです。一人ひとりの目標に合わせたオーダーメイドプログラムを提供しています。月額制で1回約6,500円〜と続けやすい価格設定です。',
     access: 'JR「鹿児島中央駅」徒歩5分',
@@ -305,7 +305,7 @@ export default function KagoshimaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">3,000円〜3,000円</td>
+                    <td className="px-4 py-3">無料〜3,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -594,7 +594,7 @@ export default function KagoshimaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              初回限定の体験レッスン無料〜3,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

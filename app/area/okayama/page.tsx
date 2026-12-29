@@ -175,7 +175,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '要問合せ',
-    trial: '体験レッスン あり',
+    trial: '体験会 無料',
     features: ['女性専用', '初心者歓迎', 'LAVAグループ', 'マシン専門'],
     description: 'マシンピラティススタジオRintosull 岡山店です。Rintosullでは、運動やピラティスを初めて行う方向けのプログラムをご用意しています。インストラクターがしっかりサポートいたしますので、ご安心ください。美尻や美脚に必要な筋肉にアプローチです。初心者でも安心して通えるスタジオです。',
     access: '岡山市内（詳細は公式サイト参照）',

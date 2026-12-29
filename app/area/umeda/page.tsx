@@ -505,7 +505,7 @@ export default function UmedaPage() {
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
                 <h3 className="font-bold text-warm-900 mb-3">入会金・体験レッスン費用</h3>
-                <p className="text-sm text-warm-600">入会金は5,000円〜33,000円程度です。キャンペーン期間中の入会が割安です。体験レッスンは0円〜3,000円です（プライベート体験を除く）。ピラティスK・the SILK・DAYS PILATES・Dr.ピラティスは無料で体験できます。複数スタジオを体験してから入会を決めるのがおすすめです。</p>
+                <p className="text-sm text-warm-600">入会金は5,000円〜33,000円程度です。キャンペーン期間中の入会が割安です。体験レッスンは0円〜2,980円です（プライベート体験を除く）。ピラティスK・the SILK・DAYS PILATES・Dr.ピラティスは無料で体験できます。複数スタジオを体験してから入会を決めるのがおすすめです。</p>
               </div>
             </div>
           </div>
