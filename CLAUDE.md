@@ -2144,3 +2144,5 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - the SILK は公式48頁の「最寄駅」欄と照合し、千葉・中目黒・銀座一丁目・吉祥寺・田町・高田馬場・八重洲の分数を訂正。
 - 🚨pilates-kasane.jp は robots.txt で ClaudeBot・anthropic-ai を拒否＝開かない。eutils.ncbi.nlm.nih.gov も Disallow: / ＝使わない。
 - 期限: IVY 福岡大橋・鹿児島・八王子の体験無料は 1/31 まで（千葉は 1/20〜1/31）。the SILK 以外に zen place の体験割引も 1/31 まで。
+
+- 12:56 /area/chiba/: Rintosull 千葉店「要問合せ」→月4回 8,800円（税込・公式 12/29）。FAQ「一番安いのは La pilates」の誤り、相場表・目安・予算別の一覧、brands-aggregate も同じ値に。

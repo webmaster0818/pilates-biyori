@@ -112,7 +112,7 @@ const studios = [
     name: 'Rintosull 千葉店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
-    price: '要問合せ',
+    price: '月4回 8,800円（税込）',
     trial: '体験会 無料',
     features: ['LAVA運営', 'ホットヨガ併用可', '初心者87%', '相互利用可'],
     description: 'ホットヨガスタジオLAVAを運営する会社が手がけるマシンピラティス専門スタジオです。運動やピラティスを初めて行う方向けのプログラムをご用意しています。インストラクターがしっかりサポートいたしますので、ご安心ください。Rintosull全店とLAVA全店を相互利用できるお得なプランも用意しています。',
@@ -287,7 +287,7 @@ const faqs = [
   },
   {
     question: '千葉で一番安いピラティススタジオはどこですか？',
-    answer: 'La pilates 千葉店が月1回12,000円から通えます。また、ピラティスK 千葉店は月4回13,420円で無料体験レッスンも実施しています。予算に合わせて月の回数を選べるスタジオが多いので、まずは月1〜4回の少ない回数から始めてみるのがおすすめです。',
+    answer: '料金を確認できた掲載店では、Rintosull 千葉店の月4回8,800円（税込）が最も安く、体験会は無料です（公式・2026年12月29日確認。ほかに運営管理費 月680円と、入会時の施設使用料2,500円がかかります）。ピラティスK 千葉店は月4回13,420円で、無料体験レッスンがあります。La pilates 千葉店は月1回12,000円からです。予算に合わせて月の回数を選べるスタジオが多いので、まずは月1〜4回の少ない回数から始めてみるのがおすすめです。',
   },
   {
     question: '女性専用のピラティススタジオはありますか？',
@@ -428,7 +428,7 @@ export default function ChibaAreaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">12,000円〜13,420円</td>
+                    <td className="px-4 py-3">8,800円〜13,420円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
@@ -532,6 +532,7 @@ export default function ChibaAreaPage() {
                   月額15,000円以下で通えるスタジオです。料金重視で始めたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
+                  <li className="text-warm-700">• Rintosull 千葉店（月4回 8,800円）</li>
                   <li className="text-warm-700">• La pilates 千葉店（月1回 12,000円〜）</li>
                   <li className="text-warm-700">• ピラティスK 千葉店（月4回 13,420円〜）</li>
                 </ul>
@@ -599,6 +600,7 @@ export default function ChibaAreaPage() {
                   グループレッスンが中心です。手軽にピラティスを始めたい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• Rintosull 千葉店（8,800円）</li>
                   <li>• La pilates 千葉店（12,000円〜）</li>
                   <li>• ピラティスK 千葉店（13,420円〜）</li>
                 </ul>
@@ -653,7 +655,7 @@ export default function ChibaAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  千葉エリアの料金相場はグループで月4回12,000円〜15,000円程度、パーソナルは月額22,000円〜40,000円程度です。無理なく継続できる予算を決めることをおすすめします。入会金やレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  千葉エリアの料金相場はグループで月4回8,800円〜13,420円、パーソナルは月額22,000円〜40,000円程度です。無理なく継続できる予算を決めることをおすすめします。入会金やレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
