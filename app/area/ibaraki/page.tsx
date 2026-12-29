@@ -28,7 +28,7 @@ const studios = [
     features: ['女性専用', 'JR茨木駅徒歩1分', 'マシン専門', '体験無料'],
     description: '女性専用マシンピラティス専門スタジオです。JR茨木駅東口から徒歩1分のサンプラザ茨木駅前ビル2階です。音楽に合わせた楽しいレッスンとボディメイクに特化したプログラムが充実しています。',
     access: 'JR東海道本線「茨木駅」東口 徒歩1分',
-    address: '大阪府茨木市春日1丁目 サンプラザ茨木駅前ビル2F',
+    address: '大阪府茨木市駅前1-2-10 サンプラザ茨木駅前ビル 2階',
     popularPlan: { name: 'マンスリー4メンバー（月4回）', description: '女性専用マシンピラティス月4回です。', price: '月4回 11,220円〜（税込）+ 施設維持費 月825円' },
     options: ['マンスリー4メンバー（11,220円）', 'マンスリー8メンバー（月8回 15,070円）', 'マンスリープレミアムメンバー（毎日2レッスン 17,820円）', '施設維持費 月825円'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%（女性専用）', purpose: ['ボディメイク', 'ダイエット', '姿勢改善', '運動不足解消'] },
@@ -49,43 +49,43 @@ const studios = [
   },
   {
     name: 'VITARISE（ビタライズ）茨木店',
-    price: 'パーソナル制（詳細は公式サイト）',
-    trial: '体験レッスンあり',
-    features: ['理学療法士在籍', '整形外科提携', 'メディカル対応', '南茨木駅近く'],
+    price: 'パーソナル 1回 8,000円／6回 45,000円／12回 87,000円',
+    trial: '60分体験 6,000円（条件は予約時に確認）',
+    features: ['理学療法士在籍', '整形外科提携', 'メディカル対応', '茨木市元町'],
     description: '理学療法士の国家資格保有者が在籍し、整形外科クリニックと提携です。医学的なアプローチに基づいた安全で効果的なマシンピラティスを提供しています。',
-    access: '阪急京都線「南茨木駅」/ JR「茨木駅」徒歩圏内',
-    address: '大阪府茨木市（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: 'パーソナルレッスン', description: '理学療法士による医学的アプローチのマシンピラティスです。', price: '詳細は公式サイトでご確認ください' },
+    access: '茨木市元町（公式に駅からの徒歩分数の記載なし）',
+    address: '大阪府茨木市元町2-9 FLEX茨木202号室 2F',
+    popularPlan: { name: 'パーソナルレッスン', description: '理学療法士による医学的アプローチのマシンピラティスです。', price: '1回 8,000円（公式サイトのメニュー欄）' },
     options: ['パーソナルレッスン', '体験レッスン', '整形外科提携プログラム', 'リハビリ対応'],
     userProfile: { ageRange: '30代〜60代が中心', purpose: ['痛み改善', 'リハビリ', '姿勢改善', '健康維持'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室'] },
+    basicInfo: { hours: '月・火・木〜日 10:00〜21:00（最終受付20:00）', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室'] },
   },
   {
     name: 'Rintosull（リントスル）茨木店',
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '月4回 8,800円〜',
-    trial: '体験レッスンあり（予約制）',
+    trial: '体験会 0円（予約制）',
     features: ['低価格', 'LAVA相互利用', 'マシン専門', '映像レッスン'],
-    description: 'ホットヨガLAVAの姉妹ブランドのマシンピラティス専門スタジオです。月4回8,800円〜と低価格です。LAVA全店との相互利用が可能です。',
-    access: 'JR「茨木駅」/ 阪急「茨木市駅」徒歩圏内',
+    description: 'ホットヨガLAVAの姉妹ブランドのマシンピラティス専門スタジオです。月4回8,800円〜と低価格です。LAVAなど系列全店も使えるのは、月16,800円のプランです。',
+    access: '阪急「茨木市駅」東出口 徒歩1分',
     address: '大阪府茨木市双葉町10-1 茨木東阪急ビル1F',
-    popularPlan: { name: 'マンスリーメンバー4（月4回）', description: 'マシンピラティス月4回です。LAVA全店も相互利用可能です。', price: '月4回 8,800円（税込）' },
-    options: ['月4回プラン（8,800円）', '通い放題プラン', 'LAVA全店相互利用可能', '体験レッスン（予約制）'],
+    popularPlan: { name: 'マンスリーメンバー4（月4回）', description: 'マシンピラティス月4回です。利用できるのは茨木店です。', price: '月4回 8,800円（税込）' },
+    options: ['月4回プラン（8,800円）', '通い放題 13,800円（税込）', '系列全店通い放題 16,800円（税込・LAVA含む）', '体験レッスン（予約制）'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', '姿勢改善', '運動不足解消', 'リフレッシュ'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', '更衣室', 'ロッカー'] },
   },
   {
-    name: 'URBAN CLASSIC PILATES 茨木店',
+    name: 'URBAN CLASSIC PILATES 南茨木店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月額制（詳細は公式サイト）',
-    trial: '体験レッスンあり',
+    price: '月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）',
+    trial: '体験会 無料（予約制）',
     features: ['サーキット形式', '予約不要', '個別ペース', 'ファンクショナルトレーニング'],
     description: 'マシンピラティスとファンクショナルトレーニングを組み合わせたサーキット形式のボディメイクスタジオです。グループレッスンではなく一人ずつ違う動きを行うため、運動が久しぶりの方でも気軽に始められます。',
-    access: 'JR「茨木駅」/ 阪急「茨木市駅」徒歩圏内',
+    access: '阪急京都本線「南茨木駅」徒歩1分',
     address: '大阪府茨木市（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: 'サーキットレッスン', description: 'マシンピラティス×ファンクショナルトレーニングのサーキット形式です。', price: '詳細は公式サイトでご確認ください' },
+    popularPlan: { name: 'サーキットレッスン', description: 'マシンピラティス×ファンクショナルトレーニングのサーキット形式です。', price: '月4回 8,580円〜（税込）' },
     options: ['サーキットレッスン', '体験レッスン', '予約不要プラン', '月額制'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['ボディメイク', 'ダイエット', '運動不足解消', '体幹強化'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'ファンクショナルトレーニング器具', '更衣室'] },
@@ -147,13 +147,13 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。茨木エリアのスタジオはほとんどが初心者歓迎です。ピラティスKは初心者向けクラスが充実、URBAN CLASSICは個別ペースで進められます。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷調整しやすく初心者におすすめです。茨木はマシン専門スタジオが充実しています。' },
-  { question: '茨木のピラティスの料金相場は？', answer: 'グループ月4回で8,800円〜11,220円程度です。Rintosullが月4回8,800円〜で最もリーズナブルです。ピラティスKは月4回11,220円〜です。' },
+  { question: '茨木のピラティスの料金相場は？', answer: '月4回は、URBAN CLASSIC PILATES 南茨木店が8,580円、Rintosull 茨木店が8,800円、ピラティスK 茨木店が11,220円、Pilates Mee 茨木店のセミパーソナルが19,800円です（税込・各公式・2026年12月29日確認）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。大切なのは継続することです。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続が大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKは無料体験があります。靴下（滑り止め付き推奨）も用意しておくと安心です。' },
   { question: 'ピラティスとヨガの違いは何ですか？', answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。RintosullはLAVA全店も利用可能で両方楽しめます。' },
   { question: '男性でも通えるスタジオはありますか？', answer: 'ma-eum、VITARISE、URBAN CLASSICは男性も可能です。ピラティスKは女性専用です。' },
-  { question: '無料で体験できるスタジオは？', answer: 'ピラティスKは無料体験があります。まずは無料体験から始めるのがおすすめです。' },
+  { question: '無料で体験できるスタジオは？', answer: 'ピラティスK・Rintosull・URBAN CLASSIC PILATES 南茨木店・Pilates Mee・24/7ピラティスの5店が無料です（各公式・2026年12月29日確認）。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。最低2ヶ月は継続することをおすすめします。' },
 ]
 
@@ -170,7 +170,7 @@ export default function IbarakiPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス茨木おすすめ7選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1>
           </div>
         </section>
@@ -181,6 +181,18 @@ export default function IbarakiPage() {
             </nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">茨木のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、月4回が一番安いのは、阪急の南茨木駅から徒歩1分の <strong>URBAN CLASSIC PILATES 南茨木店で 8,580円</strong>（税込）です。茨木市駅から徒歩1分の Rintosull 茨木店は 8,800円、JR茨木駅から徒歩1分のピラティスK 茨木店は 11,220円です。</p><p>体験は、下の表の VITARISE 以外の5店が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 南茨木店</td><td className="px-4 py-3">無料（体験会）</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）</td><td className="px-4 py-3">マシンとTRXのサーキット・予約不要</td><td className="px-4 py-3">南茨木駅 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 茨木店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／通い放題（1店舗追加可） 13,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">茨木市駅 東出口 徒歩1分／月〜金 8:50〜22:20・土祝 7:20〜19:45・日曜と第4水曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 茨木店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 11,220円／月8回 15,070円／毎日2レッスン 17,820円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">JR茨木駅 東口 徒歩1分／火・水・金 10:00〜15:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜19:00、日 10:00〜17:30・月曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 茨木店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円。パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">マシンのセミパーソナル・パーソナル・女性専用</td><td className="px-4 py-3">茨木駅 徒歩1分／9:00〜21:15・不定休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">24/7ピラティス 茨木店</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜（税込・入会金不要）</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">茨木市駅 徒歩2分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">VITARISE 茨木スタジオ</td><td className="px-4 py-3">60分 6,000円（公式に「体験料金が無料」の表示もあり。条件は予約時に確認）</td><td className="px-4 py-3">1回 8,000円／3回 24,000円／6回 45,000円／12回 87,000円</td><td className="px-4 py-3">パーソナル</td><td className="px-4 py-3">茨木市元町2-9／月・火・木〜日 10:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ma-eum ピラティス JR茨木店は、公式ページで料金を確認できなかったため、表に入れていません。URBAN CLASSIC PILATES の料金は公式の料金ページの共通料金で、店舗や時期により変わる場合があります。出典：<a href="https://urbanclassic.jp/pilates-studio/minamiibaraki/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC PILATES 南茨木店</a>／<a href="https://urbanclassic.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">同・料金</a>／<a href="https://rintosull.jp/shop/osaka/ibaraki/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 茨木店</a>／<a href="https://pilates-k.jp/studio/osaka/ibaraki" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 茨木店</a>／<a href="https://m-pilates.com/shop/osaka/ibaraki-ekimae/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 茨木店</a>／<a href="https://247-sports.jp/pilates/studio/kinki/osaka/ibaraki.html" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 茨木店</a>／<a href="https://vitarise.jp/" target="_blank" rel="noopener noreferrer" className="underline">VITARISE</a></p>
+        </div></section>
+
         <TableOfContents areaName="茨木" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -212,7 +224,7 @@ export default function IbarakiPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
-                <p className="text-warm-600 text-sm mb-4">月額1万円以下から通えるスタジオです。</p>
+                <p className="text-warm-600 text-sm mb-4">月額1万円前後から通えるスタジオです。</p>
                 <ul className="space-y-2 text-sm"><li className="text-warm-700">• Rintosull（月4回 8,800円〜）</li><li className="text-warm-700">• ピラティスK（月4回 11,220円〜）</li></ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -235,9 +247,9 @@ export default function IbarakiPage() {
               <table className="w-full text-sm border-collapse">
                 <thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">種別</th><th className="px-4 py-3 text-left">料金相場</th></tr></thead>
                 <tbody>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">8,800円〜11,220円</td></tr>
-                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">1回 8,000円〜12,000円</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料〜5,000円</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">8,580円〜11,220円</td></tr>
+                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">月4回 27,000円〜39,600円（24/7ピラティス・Pilates Mee）、1回 8,000円（VITARISE）</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料〜6,000円</td></tr>
                 </tbody>
               </table>
             </div>
@@ -302,7 +314,7 @@ export default function IbarakiPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">失敗しないスタジオの選び方</h2>
             <div className="space-y-8">
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、痛み改善など目的によって最適なスタジオは変わります。VITARISEは痛み改善、ピラティスKはボディメイク向けです。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">茨木の料金相場はグループ月4回で8,800円〜11,220円です。Rintosullが最安の月4回8,800円です。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">茨木の料金相場はグループ月4回で8,580円〜11,220円です。一番安いのは URBAN CLASSIC PILATES 南茨木店の月4回8,580円です。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">ピラティスKは無料体験があります。複数のスタジオで体験レッスンを受けて比較することをおすすめします。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">JR茨木駅周辺にスタジオが集中しています。ピラティスKは駅徒歩1分、ma-eumは徒歩3分とアクセス良好です。</p></div>
             </div>
@@ -326,7 +338,7 @@ export default function IbarakiPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜5,000円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜6,000円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>

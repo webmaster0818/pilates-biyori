@@ -21,11 +21,11 @@ export const metadata = {
 const faqs = [
   {
     question: '蕨でピラティス、いくらから始められる？',
-    answer: '蕨エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '月4回は、URBAN CLASSIC PILATES 蕨が8,580円、ピラティスK 蕨店が13,420円、Pilates Mee 蕨店のセミパーソナルが19,800円です（税込・各公式・2026年12月29日確認）。体験は3店とも無料です。',
   },
   {
     question: '蕨の駅近でおすすめのスタジオは？',
-    answer: '蕨エリアでは蕨駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '掲載している3店はどれも駅の近くです。蕨駅から、Pilates Mee 蕨店が徒歩1分、ピラティスK 蕨店と URBAN CLASSIC PILATES 蕨が徒歩2分です。',
   },
   {
     question: '蕨でマシンピラティスができるスタジオは？',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     question: '蕨に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '掲載している3店（Pilates Mee 蕨店・ピラティスK 蕨店・URBAN CLASSIC PILATES 蕨）は、どれも体験が無料です（各公式・2026年12月29日確認）。',
   },
   {
     question: '蕨近隣のエリアは？',
@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス蕨おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -83,6 +83,15 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">蕨のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>蕨で月4回が一番安いのは、駅から徒歩2分の <strong>URBAN CLASSIC PILATES 蕨で 8,580円</strong>（税込）です。通い放題も 12,980円です。</p><p>マシンのグループならピラティスK 蕨店が月4回 13,420円、少人数・パーソナルなら Pilates Mee 蕨店がセミパーソナル月2回 11,000円からです。体験は3店とも無料です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 蕨</td><td className="px-4 py-3">無料（体験会）</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）</td><td className="px-4 py-3">マシンとTRXのサーキット・予約不要</td><td className="px-4 py-3">蕨駅 徒歩2分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 蕨店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">蕨駅 徒歩2分・塚越1-2-15 マルベリービル3階／火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30・月曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 蕨店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円。パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">マシンのセミパーソナル・パーソナル・女性専用</td><td className="px-4 py-3">蕨駅 徒歩1分／9:00〜21:15・不定休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">URBAN CLASSIC PILATES の料金は公式の料金ページの共通料金で、店舗や時期により変わる場合があります。出典：<a href="https://urbanclassic.jp/pilates-studio/warabi/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC PILATES 蕨</a>／<a href="https://urbanclassic.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">同・料金</a>／<a href="https://pilates-k.jp/studio/saitama/warabi" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 蕨店</a>／<a href="https://m-pilates.com/shop/saitama/warabi/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 蕨店</a></p>
+        </div></section>
 
         <TableOfContents areaName="蕨" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -127,11 +136,11 @@ export default function Page() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              蕨のピラティス料金相場【業界一般の目安】
+              蕨のピラティス料金相場（掲載3店）
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                蕨エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
+                蕨エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は掲載3店の公式の料金（税込・2026年12月29日確認）です。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
@@ -144,29 +153,29 @@ export default function Page() {
                   </thead>
                   <tbody>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">サーキット形式（月4回）</td>
+                      <td className="px-4 py-3">8,580円</td>
+                      <td className="px-4 py-3 text-warm-600">URBAN CLASSIC PILATES 蕨です。予約不要で、マシンとTRXを使います。</td>
                     </tr>
                     <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
+                      <td className="px-4 py-3 font-medium">マシンのグループ（月4回）</td>
+                      <td className="px-4 py-3">13,420円</td>
+                      <td className="px-4 py-3 text-warm-600">ピラティスK 蕨店です。女性専用です。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">セミパーソナル・パーソナル（月4回）</td>
+                      <td className="px-4 py-3">19,800円・39,600円</td>
+                      <td className="px-4 py-3 text-warm-600">Pilates Mee 蕨店です。セミパーソナルは1回最大3名です。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
                       <td className="px-4 py-3 font-medium">体験レッスン</td>
-                      <td className="px-4 py-3">無料〜3,300円</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
+                      <td className="px-4 py-3">無料</td>
+                      <td className="px-4 py-3 text-warm-600">3店とも無料です。</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
+              <p className="text-warm-500 text-xs mt-4">※ 料金は変わることがあります。最新の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
             </div>
           </div>
         </section>

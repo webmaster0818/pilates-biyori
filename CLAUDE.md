@@ -2131,3 +2131,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - URBAN CLASSIC：モニター会員募集（先着20名）は有効期限 1月末 2027。金額・条件は不変。
 - 🚨同じ値が area 頁の本文・早見表・FAQ・カードと data（area-studios.ts・brand-store-facts.ts・brands-aggregate.json・bdc-stores.ts・brands.ts・store-pilot-202612.ts）に散らばる。カードの trial には店名が無い行があり、「BDC」を含む行だけ探すと漏れる。
 - 🔁 2/1 に BDC・zen place・URBAN CLASSIC・STUDIO IVY の期限を公式で見直す。
+
+## 2026-12-29 12:00 成長ルーチン①（エリア11頁・記事4本）
+- 早見表（`#quick-table`）＋料金の答えを新設: ibaraki・urawa・otsu・toyama・gifu・hakata・warabi・obihiro。値の訂正だけ: tsuyama・namba・amagasaki。記事: pilates-magic-circle・pilates-frequency・pilates-over-40・machine-pilates-beginner（出典の無い継続率・期間・★の行を外し、論文の結果に置き換え）。
+- 🚨変更: URBAN「茨木店」→公式の「南茨木店」、K なんば 月4回 15,070→13,420円、K 岐阜「通い放題12,320円」→月8回15,070円、帯広 LAVA の料金、津山の「業界一般の目安」の相場表→ルルト津山店の公式料金。
+- 🚨注意: `trial` に「無料」の語を注記で入れると、共通部品の集計が無料体験の店として数える（VITARISE で「6店のうち6店が無料」と出た）。有料の店の trial に「無料」と書かない。
+- 期限: STUDIO IVY 福岡赤坂店の体験無料は 1/31 まで（通常 4,500円）、zen place の体験割引も 1/31 まで。2/1 に hakata・gifu・machine-pilates-beginner・brands-aggregate.json を直す。

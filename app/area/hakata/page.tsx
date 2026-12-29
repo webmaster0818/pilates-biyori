@@ -75,7 +75,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '月4回 8,800円〜',
-    trial: 'キャンペーン価格あり',
+    trial: '体験会 0円',
     features: ['LAVA系列', 'マシン専門', '博多駅徒歩1分', '割安'],
     description: 'ホットヨガLAVA系列のマシンピラティス専門スタジオです。博多駅筑紫口から徒歩1分、地下鉄空港線東5出口からも徒歩1分の好立地です。月4回8,800円とリーズナブルです。プレミアムフリーフルタイム16,800円でLAVA等系列店も利用可能です。',
     access: 'JR「博多駅」筑紫口 徒歩1分 / 福岡市地下鉄空港線「博多駅」東5出口 徒歩1分',
@@ -97,18 +97,18 @@ const studios = [
       purpose: ['ボディメイク', 'ダイエット', 'ヨガ&ピラティス両方', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '毎週日曜日',
+      hours: '月〜金 9:00〜22:20／土・祝 7:30〜19:10',
+      closed: '毎週日曜・第4木曜',
       facilities: ['リフォーマーマシン', '更衣室', 'ロッカー', 'シャワー'],
     },
   },
   {
     name: 'スターピラティス 博多マルイスタジオ',
     image: '/images/studios/star-pilates-hakata.webp',
-    price: '月額 5,500円〜',
-    trial: '体験レッスンあり',
-    features: ['女性専用', '博多マルイ内', '月額5,500円〜', 'チケット制'],
-    description: '女性専用のマシンピラティス専門スタジオです。博多マルイ7Fに位置し、博多駅直結でアクセス抜群です。月額5,500円からとマシンピラティスでは破格の料金設定です。月2回から利用できるチケット制で無理なく始められます。',
+    price: '月2回 5,500円／月4回 8,800円（税込）',
+    trial: '体験 550円（通常 1,100円・30分）',
+    features: ['女性専用', '博多マルイ内', '月額5,500円〜', '月2回から'],
+    description: '女性専用のマシンピラティス専門スタジオです。博多マルイ7Fに位置し、博多駅直結でアクセス抜群です。月額5,500円からとマシンピラティスでは破格の料金設定です。月2回 5,500円・月4回 8,800円（税込）の月額プランです。',
     access: 'JR「博多駅」直結 博多マルイ7F',
     address: '福岡県福岡市博多区博多駅中央街9-1 博多マルイ 7F',
     popularPlan: {
@@ -117,7 +117,7 @@ const studios = [
       price: '月額 5,500円〜（税込）',
     },
     options: [
-      '月2回からのチケット制',
+      '追加レッスン 1回 2,200円（税込）',
       '登録料 5,500円',
       '博多マルイ内で買い物も便利',
       '女性専用',
@@ -138,11 +138,11 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '月2回 15,000円〜',
-    trial: '体験レッスン 4,500円',
+    trial: '初回体験 無料（キャンペーン 12/1〜1/31・通常 4,500円）',
     features: ['完全パーソナル', 'マシン完備', '福岡赤坂', '月謝制'],
     description: '完全プライベートのマシンピラティス専門スタジオです。福岡市赤坂エリアに位置し、博多からも地下鉄でアクセスできます。一人ひとりの目的・体力に合わせたオーダーメイドレッスンです。月謝制で1レッスン6,250円〜です。',
-    access: '福岡市地下鉄空港線「赤坂駅」周辺 / 博多駅から地下鉄でアクセス可',
-    address: '福岡県福岡市中央区赤坂エリア（詳細は公式サイトでご確認ください）',
+    access: '福岡市地下鉄空港線「赤坂駅」1番・5番出口 徒歩1分',
+    address: '福岡県福岡市中央区大名2-4-38 チサンマンション天神III 904',
     popularPlan: {
       name: '月4回コース',
       description: '完全パーソナルのマシンピラティスです。1回あたり7,000円です。',
@@ -231,7 +231,7 @@ const faqs = [
   },
   {
     question: '博多のピラティススタジオの料金相場は？',
-    answer: 'グループ月4回で5,500円〜14,190円程度です。スターピラティスが月額5,500円で最安級、Rintosullが月4回8,800円です。パーソナルは月2回15,000円〜です。',
+    answer: 'グループの月4回は、スターピラティス 博多マルイスタジオと Rintosull 博多店が8,800円、CLUB PILATES 博多店が13,090円、Pilates Mee Life（5人制）が14,800円です。スターピラティスには月2回 5,500円のプランもあります。パーソナルは24/7ピラティス 博多店が月2回 14,500円〜です（各公式・2026年12月29日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -243,7 +243,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは無料体験、STUDIO IVYは4,500円で体験可能です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATES・Rintosullは無料で体験でき、STUDIO IVYは1/31まで無料（通常4,500円）です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -278,7 +278,7 @@ export default function HakataPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス博多おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -298,6 +298,19 @@ export default function HakataPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">博多のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>グループの月4回が一番安いのは、<strong>博多マルイ7階のスターピラティスと、博多駅筑紫口から徒歩1分の Rintosull 博多店で、どちらも 8,800円</strong>（税込）です。月2回でよければ、スターピラティスの 5,500円が一番低い月額です。</p><p>通い放題は Rintosull が 13,800円、CLUB PILATES が 37,290円です。パーソナルは 24/7ピラティス 博多店の月2回 14,500円〜が下限です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">スターピラティス 博多マルイスタジオ</td><td className="px-4 py-3">550円（通常 1,100円・30分）</td><td className="px-4 py-3">月2回 5,500円／月4回 8,800円（税込）。登録料 5,500円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">博多マルイ7F</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 博多店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／通い放題（1店舗追加可） 13,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">博多駅 筑紫口 徒歩1分／月〜金 9:00〜22:20・土祝 7:30〜19:10・日曜と第4木曜休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 博多店</td><td className="px-4 py-3">無料（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式の表記）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">博多駅 徒歩5分／月〜金 7:00〜21:00・土日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee Life 博多・住吉店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">5人制 月2回 8,800円／月4回 14,800円／月8回 22,000円／通い放題 24,600円（税込）</td><td className="px-4 py-3">マシンの5人制・女性専用</td><td className="px-4 py-3">博多駅 徒歩6分／9:00〜21:15・不定休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee Life 博多南店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">5人制 月2回 8,800円／月4回 14,800円／月8回 22,000円／通い放題 24,600円（税込）</td><td className="px-4 py-3">マシンの5人制・女性専用</td><td className="px-4 py-3">博多南駅 徒歩3分／9:00〜21:15・不定休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">24/7ピラティス 博多店</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜（税込・入会金不要）</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">博多駅 徒歩6分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 福岡赤坂店</td><td className="px-4 py-3">無料（1/31まで・通常 4,500円）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円（税込）</td><td className="px-4 py-3">マシンのパーソナル・男性可</td><td className="px-4 py-3">赤坂駅 徒歩1分（博多駅からは地下鉄）／8:00〜21:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://starpilates.jp/hakata/" target="_blank" rel="noopener noreferrer" className="underline">スターピラティス 博多マルイスタジオ</a>／<a href="https://rintosull.jp/shop/fukuoka/hakata/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 博多店</a>／<a href="https://clubpilates.co.jp/studio/hakata/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 博多店</a>／<a href="https://m-pilates.com/shop/fukuoka/hakata/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee Life 博多・住吉店</a>／<a href="https://m-pilates.com/shop/fukuoka/hakataminami/" target="_blank" rel="noopener noreferrer" className="underline">同 博多南店</a>／<a href="https://247-sports.jp/pilates/studio/kyusyu/fukuoka/hakata.html" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 博多店</a>／<a href="https://www.pilates-ivy.jp/studio/fukuokaakasaka" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 福岡赤坂店</a></p>
+        </div></section>
 
         <TableOfContents areaName="博多" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -372,15 +385,15 @@ export default function HakataPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">5,500円〜15,000円</td>
+                    <td className="px-4 py-3">8,800円〜14,800円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 28,000円〜</td>
+                    <td className="px-4 py-3">月4回 27,000円〜39,600円（24/7ピラティス・STUDIO IVY・Pilates Mee Life）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜4,500円</td>
+                    <td className="px-4 py-3">無料〜550円（STUDIO IVY は2月から 4,500円）</td>
                   </tr>
                 </tbody>
               </table>
@@ -541,13 +554,13 @@ export default function HakataPage() {
                   グループレッスンが中心です。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• スターピラティス（5,500円〜）</li>
+                  <li>• スターピラティス（月2回 5,500円／月4回 8,800円）</li>
                   <li>• Rintosull（8,800円/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 14,000円〜</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000円〜</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   大手スタジオです。
@@ -592,7 +605,7 @@ export default function HakataPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  博多エリアの料金相場はグループ月4回で5,500円〜14,190円です。入会金もご確認ください。
+                  博多エリアの料金相場はグループ月4回で8,800円〜14,800円です。入会金もご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -601,7 +614,7 @@ export default function HakataPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  CLUB PILATESは無料体験、STUDIO IVYは4,500円で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
+                  CLUB PILATES・Rintosullは無料で体験でき、STUDIO IVYは1/31まで無料（通常4,500円）です。体験レッスンで実際の雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -671,7 +684,7 @@ export default function HakataPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜4,500円です。<br />
+              初回限定の体験レッスンは無料〜550円です（STUDIO IVY の無料は1/31まで）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

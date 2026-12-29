@@ -21,11 +21,11 @@ export const metadata = {
 const faqs = [
   {
     question: '津山でピラティス、いくらから始められる？',
-    answer: '公式サイトで料金を確認できたルルト津山店（マシンピラティスのマンツーマン）は、月3回29,700円・月4回38,400円・月6回55,800円・月8回72,000円で、入会金22,000円（体験日の入会で無料）です。初回体験は期間限定1,000円（45分）です（公式の店舗ページ・2026年11月13日確認）。',
+    answer: '公式サイトで料金を確認できたルルト津山店（マシンピラティスのマンツーマン）は、月3回29,700円・月4回38,400円・月6回55,800円・月8回72,000円で、入会金22,000円（体験日の入会で無料）です。初回体験は期間限定1,000円（45分）です（公式の店舗ページ・2026年12月29日確認）。',
   },
   {
     question: '津山の駅近でおすすめのスタジオは？',
-    answer: '津山エリアではJR津山駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '津山駅から歩ける距離の掲載店はありません。ルルト津山店は津山駅から車で15分で、駐車場が8台あります（公式の店舗ページ・2026年12月29日確認）。',
   },
   {
     question: '津山でマシンピラティスができるスタジオは？',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     question: '津山に体験レッスン無料スタジオはある？',
-    answer: '2026年11月13日時点で、当ページ掲載のスタジオに無料体験はありません。ルルト津山店の初回体験は期間限定1,000円（45分）です（公式の店舗ページ）。',
+    answer: '2026年12月29日時点で、公式に無料体験を確認できた掲載店はありません。ルルト津山店の初回体験は期間限定1,000円（45分）です（公式の店舗ページ）。',
   },
   {
     question: '津山近隣のエリアは？',
@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス津山おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -70,7 +70,7 @@ export default function Page() {
             </p>
           </div>
         </section>
-        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">津山の早見表｜アクセス・月額・体験（公式 2026年11月13日確認）</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ルルト 津山店（東一宮31-16 1F）</td><td className="px-4 py-3">津山駅から車で15分（駐車場8台）</td><td className="px-4 py-3">マシンピラティス・マンツーマン</td><td className="px-4 py-3">月3回 29,700円（月4回 38,400円）＋入会金22,000円（体験日の入会で無料）</td><td className="px-4 py-3">期間限定 1,000円（45分）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティス教室 ルアナ（美咲町原田）</td><td className="px-4 py-3">公式サイトを確認できず</td><td className="px-4 py-3">チケット制（掲載時の情報）</td><td className="px-4 py-3">月謝制なし（1回 1,500円・掲載時の情報）</td><td className="px-4 py-3">1,000円（掲載時の情報・未照合）</td></tr></tbody></table></div><p className="text-xs text-warm-500 mt-2 leading-relaxed">津山駅の徒歩圏で、公式サイトで料金を確認できるピラティススタジオは見つかりませんでした（2026年11月13日時点）。ルルト津山店の営業時間は 9:00〜21:00 です。ピラティス教室 ルアナは公式サイトを確認できなかったため、料金は掲載時の情報のまま（未照合）です。出典：<a href="https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_tsuyama/" className="underline" rel="nofollow noopener" target="_blank">ルルト 津山店（公式の店舗ページ・2026年11月13日確認）</a></p></div></section>
+        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">津山の早見表｜アクセス・月額・体験（公式 2026年12月29日確認）</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">駅からの距離</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ルルト 津山店（東一宮31-16 1F）</td><td className="px-4 py-3">津山駅から車で15分（駐車場8台）</td><td className="px-4 py-3">マシンピラティス・マンツーマン</td><td className="px-4 py-3">月3回 29,700円（月4回 38,400円）＋入会金22,000円（体験日の入会で無料）</td><td className="px-4 py-3">期間限定 1,000円（45分）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティス教室 ルアナ（美咲町原田）</td><td className="px-4 py-3">公式サイトを確認できず</td><td className="px-4 py-3">チケット制（掲載時の情報）</td><td className="px-4 py-3">月謝制なし（1回 1,500円・掲載時の情報）</td><td className="px-4 py-3">1,000円（掲載時の情報・未照合）</td></tr></tbody></table></div><p className="text-xs text-warm-500 mt-2 leading-relaxed">津山駅の徒歩圏で、公式サイトで料金を確認できるピラティススタジオは見つかりませんでした（2026年11月13日時点）。ルルト津山店の営業時間は 9:00〜21:00 です。ピラティス教室 ルアナは公式サイトを確認できなかったため、料金は掲載時の情報のまま（未照合）です。出典：<a href="https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_tsuyama/" className="underline" rel="nofollow noopener" target="_blank">ルルト 津山店（公式の店舗ページ・2026年12月29日確認）</a></p></div></section>
 
 
         {/* Breadcrumbs */}
@@ -131,36 +131,31 @@ export default function Page() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              津山のピラティス料金相場【業界一般の目安】
+              津山のピラティス料金相場【掲載店の公式料金】
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                津山エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
+                公式サイトで料金を確認できたのは、ルルト津山店です（税込・2026年12月29日確認）。グループレッスンは、公式で料金を確認できる店が見つかりませんでした。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
                     <tr className="bg-warm-800 text-white">
                       <th className="px-4 py-3 text-left">種別</th>
-                      <th className="px-4 py-3 text-left">料金相場の目安</th>
+                      <th className="px-4 py-3 text-left">公式の料金</th>
                       <th className="px-4 py-3 text-left">特徴</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">マシンのパーソナル（月額）</td>
+                      <td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円</td>
+                      <td className="px-4 py-3 text-warm-600">ルルト津山店。入会金 22,000円（体験日の入会で無料）です。</td>
                     </tr>
                     <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
+                      <td className="px-4 py-3 font-medium">1回あたり</td>
+                      <td className="px-4 py-3">約9,000円〜9,900円</td>
+                      <td className="px-4 py-3 text-warm-600">上の月額を回数で割った金額です。</td>
                     </tr>
                     <tr className="border-b border-warm-200">
                       <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -170,7 +165,7 @@ export default function Page() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
+              <p className="text-warm-500 text-xs mt-4">※ 料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
             </div>
           </div>
         </section>
@@ -194,7 +189,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">津山ではJR津山駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">ルルト津山店は津山駅から車で15分の東一宮にあります。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -240,11 +235,11 @@ export default function Page() {
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">JR津山駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">ルルト津山店は、津山駅から車で15分です。駅から歩ける距離の掲載店はありません。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">ルルト津山店には駐車場が8台あります。ほかの教室では駐車場がない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
                 </div>
               </div>
             </div>

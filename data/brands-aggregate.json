@@ -600,12 +600,12 @@
       "areaName": "二俣川"
     },
     {
-      "name": "URBAN CLASSIC PILATES 茨木店",
-      "price": "月額制（詳細は公式サイト）",
-      "trial": "体験レッスンあり",
+      "name": "URBAN CLASSIC PILATES 南茨木店",
+      "price": "月4回 8,580円／通い放題 12,980円（税込月額）",
+      "trial": "無料体験あり",
       "officialUrl": "https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808",
       "address": "大阪府茨木市（詳細は公式サイトでご確認ください）",
-      "access": "JR「茨木駅」/ 阪急「茨木市駅」徒歩圏内",
+      "access": "阪急京都本線「南茨木駅」徒歩1分",
       "areaSlug": "ibaraki",
       "areaName": "茨木"
     },
@@ -1474,7 +1474,7 @@
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808",
       "address": "埼玉県さいたま市浦和区高砂2-6-18 No.R浦和 3F",
-      "access": "JR「浦和駅」西口 徒歩約2分",
+      "access": "JR「浦和駅」徒歩4分",
       "areaSlug": "urawa",
       "areaName": "浦和"
     },
@@ -4579,8 +4579,8 @@
       "trial": "体験レッスン 無料",
       "rating": 4.6,
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "岐阜県本巣市 モレラ岐阜1F",
-      "access": "樽見鉄道「モレラ岐阜駅」徒歩圏内（モレラ岐阜1F）",
+      "address": "岐阜県本巣市三橋1100 モレラ岐阜1階",
+      "access": "樽見鉄道「モレラ岐阜駅」徒歩1分",
       "areaSlug": "gifu",
       "areaName": "岐阜"
     },
@@ -4670,7 +4670,7 @@
       "price": "月4回 11,220円",
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "大阪府茨木市春日1丁目 サンプラザ茨木駅前ビル2F",
+      "address": "大阪府茨木市駅前1-2-10 サンプラザ茨木駅前ビル 2階",
       "access": "JR東海道本線「茨木駅」東口 徒歩1分",
       "areaSlug": "ibaraki",
       "areaName": "茨木"
@@ -4899,11 +4899,11 @@
     },
     {
       "name": "ピラティスK なんば",
-      "price": "月4回 15,070円〜",
+      "price": "月4回 13,420円（税込）",
       "trial": "無料体験レッスン",
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "大阪府大阪市中央区難波5-1-60 なんばスカイオ 5F",
-      "access": "なんば駅から徒歩5分",
+      "address": "大阪府大阪市中央区難波3-6-11 なんば池田ビル2F",
+      "access": "なんば駅 11番口・20番口 徒歩1分",
       "areaSlug": "namba",
       "areaName": "なんば"
     },
@@ -4992,8 +4992,8 @@
       "price": "月4回 11,220円〜",
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "滋賀県大津市 大津テラス内",
-      "access": "JR「大津駅」徒歩圏内（大津テラス内）",
+      "address": "滋賀県大津市馬場1-19-1 Oh!Me 大津テラス 新館1階",
+      "access": "JR「膳所駅」北口 徒歩6分",
       "areaSlug": "otsu",
       "areaName": "大津"
     },
@@ -5173,8 +5173,8 @@
       "trial": "体験レッスン 無料",
       "rating": 4.6,
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "富山県富山市（詳細は公式サイトでご確認ください）",
-      "access": "富山市内（詳細は公式サイトでご確認ください）",
+      "address": "富山県富山市婦中町下轡田165-1 フューチャーシティファボーレ 2階",
+      "access": "地鉄バス「ファボーレ前」停留所 徒歩5分",
       "areaSlug": "toyama",
       "areaName": "富山"
     },
@@ -6020,7 +6020,7 @@
     {
       "name": "Rintosull 博多店",
       "price": "月4回 8,800円〜",
-      "trial": "キャンペーン価格あり",
+      "trial": "体験会 0円",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
       "address": "福岡県福岡市博多区博多駅中央街5-12 博多東ビル 5・7F(受付5F)",
       "access": "JR「博多駅」筑紫口 徒歩1分 / 福岡市地下鉄空港線「博多駅」東5出口 徒歩1分",
@@ -6070,10 +6070,10 @@
     {
       "name": "Rintosull（リントスル）茨木店",
       "price": "月4回 8,800円〜",
-      "trial": "体験レッスンあり（予約制）",
+      "trial": "体験会 0円",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
       "address": "大阪府茨木市双葉町10-1 茨木東阪急ビル1F",
-      "access": "JR「茨木駅」/ 阪急「茨木市駅」徒歩圏内",
+      "access": "阪急「茨木市駅」東出口 徒歩1分",
       "areaSlug": "ibaraki",
       "areaName": "茨木"
     },
@@ -6451,7 +6451,7 @@
     {
       "name": "Rintosull（リントスル）マイプラザ南富山店",
       "price": "月4回 8,800円〜",
-      "trial": "体験レッスンあり",
+      "trial": "体験レッスン 0円",
       "rating": 4.5,
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
       "address": "富山県富山市堀川町355-7 マイプラザ 1・2F(受付2F)",
@@ -8341,10 +8341,10 @@
     {
       "name": "STUDIO IVY 福岡赤坂店",
       "price": "月2回 15,000円〜",
-      "trial": "体験レッスン 4,500円",
+      "trial": "初回体験 無料（キャンペーン 12/1〜1/31・通常 4,500円）",
       "officialUrl": "https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623",
-      "address": "福岡県福岡市中央区赤坂エリア（詳細は公式サイトでご確認ください）",
-      "access": "福岡市地下鉄空港線「赤坂駅」周辺 / 博多駅から地下鉄でアクセス可",
+      "address": "福岡県福岡市中央区大名2-4-38 チサンマンション天神III 904",
+      "access": "福岡市地下鉄空港線「赤坂駅」徒歩1分",
       "areaSlug": "hakata",
       "areaName": "博多"
     },

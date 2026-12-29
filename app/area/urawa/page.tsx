@@ -88,9 +88,9 @@ const studios = [
     image: '/images/studios/the-silk.webp',
     price: '月3回 13,280円〜（別途施設利用料 月700円・税込）',
     trial: '体験レッスン 無料',
-    features: ['女性専用', '浦和駅徒歩2分', '手ぶらで体験可能', '朝7:30〜'],
-    description: '女性専用マシンピラティススタジオです。浦和駅西口から徒歩約2分です。音楽のリズムに合わせた独自のレッスンスタイルで初心者でも楽しく続けられます。手ぶらで体験可能です。ウェア・タオル無料貸出があります。',
-    access: 'JR「浦和駅」西口 徒歩約2分',
+    features: ['女性専用', '浦和駅徒歩4分', '手ぶらで体験可能', '朝7:30〜'],
+    description: '女性専用マシンピラティススタジオです。浦和駅から徒歩4分です。音楽のリズムに合わせた独自のレッスンスタイルで初心者でも楽しく続けられます。手ぶらで体験可能です。ウェア・タオル無料貸出があります。',
+    access: 'JR「浦和駅」徒歩4分',
     address: '埼玉県さいたま市浦和区高砂2-6-18 No.R浦和 3F',
     popularPlan: {
       name: 'Standard4（月4回）',
@@ -220,7 +220,7 @@ const faqs = [
   },
   {
     question: '浦和のピラティスの料金相場は？',
-    answer: '当サイト掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（zen place pilates 浦和スタジオ（マット）・ピラティスK 浦和PARCO店・the SILK 浦和店・CLUB PILATES 浦和店・ルキナ 北浦和店・2026年10月確認）です。zen placeが月4回10,450円〜で最もリーズナブルです。ピラティスKは月4回13,420円です。the SILKは月3回13,280円〜です。',
+    answer: '当サイト掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（zen place pilates 浦和スタジオ（マット）・ピラティスK 浦和PARCO店・the SILK 浦和店・CLUB PILATES 浦和店・ルキナ 北浦和店・2026年12月29日確認）です。zen placeが月4回10,450円〜で最もリーズナブルです。ピラティスKは月4回13,420円です。the SILKは月3回13,280円〜です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -267,7 +267,7 @@ export default function UrawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス浦和おすすめ7選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -287,6 +287,19 @@ export default function UrawaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">浦和のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>グループの月4回は、<strong>マットなら zen place pilates 浦和の 10,450円、マシンならルキナ 北浦和店の 10,450円</strong>が下限です（税込）。浦和駅から歩ける店のマシンのグループでは、浦和PARCO 6階のピラティスK が 13,420円、CLUB PILATES が 14,300円、the SILK が 15,280円です。</p><p>体験は、ピラティスK・the SILK・CLUB PILATES・Pilates Mee・24/7ピラティスの5店が無料です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 浦和</td><td className="px-4 py-3">マットのグループ 500円（1/1〜1/31の体験予約・通常 3,300円〜）</td><td className="px-4 py-3">マットのグループ 月4回 10,450円（税込）。別に設備運営管理費 550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">浦和駅 中央改札西口 徒歩4分／平日 10:00〜21:00・土日祝 9:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ルキナ 北浦和店</td><td className="px-4 py-3">1,100円（12月7日に公式料金ページで確認した額）</td><td className="px-4 py-3">マシン 月4回 10,450円／月8回 13,750円（税込）</td><td className="px-4 py-3">マシンのグループ・ホットヨガ</td><td className="px-4 py-3">北浦和駅 西口 徒歩1分／10:00〜・毎月10日と20日休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 浦和PARCO店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">浦和駅 東口 徒歩1分／月・水・金 10:00〜16:00／17:30〜22:00、火・木 10:00〜15:00／17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 浦和店</td><td className="px-4 py-3">無料（30分）</td><td className="px-4 py-3">月4回 14,300円／月8回 17,600円／通い放題 26,950円（公式の表記）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">浦和駅 徒歩5分／月〜金 7:00〜21:00・土日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 浦和店</td><td className="px-4 py-3">0円（期間限定・50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／毎日1回 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">浦和駅 徒歩4分／7:30〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 浦和店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円。パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">マシンのセミパーソナル・パーソナル・女性専用</td><td className="px-4 py-3">浦和駅 徒歩3分／9:00〜21:15・不定休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">24/7ピラティス 北浦和店</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜（税込・入会金不要）</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">北浦和駅 東口 徒歩3分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://www.zenplace.co.jp/studios/pilates-urawa" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 浦和</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">同・料金</a>／<a href="https://www.collagenstudio-lucina.jp/studio/kitaurawa/price.html" target="_blank" rel="noopener noreferrer" className="underline">ルキナ 北浦和店</a>／<a href="https://pilates-k.jp/studio/saitama/urawa-parco" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 浦和PARCO店</a>／<a href="https://clubpilates.co.jp/studio/urawa/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 浦和店</a>／<a href="https://the-silk.co.jp/studios/saitama/urawa/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 浦和店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">同・料金</a>／<a href="https://m-pilates.com/shop/saitama/urawa/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 浦和店</a>／<a href="https://247-sports.jp/pilates/studio/kantou/saitama/kitaurawa.html" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 北浦和店</a></p>
+        </div></section>
 
         <TableOfContents areaName="浦和" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -361,15 +374,15 @@ export default function UrawaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜16,940円</td>
+                    <td className="px-4 py-3">10,450円〜15,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 19,800円〜</td>
+                    <td className="px-4 py-3">月4回 27,000円〜39,600円（24/7ピラティス・Pilates Mee）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,000円</td>
+                    <td className="px-4 py-3">無料〜1,100円</td>
                   </tr>
                 </tbody>
               </table>
@@ -489,7 +502,7 @@ export default function UrawaPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• ピラティスK 浦和PARCO店（JR「浦和駅」東口 徒歩1分（浦和PARCO 6F））</li>
                   <li className="text-warm-700">• ルキナ 北浦和店（JR京浜東北線北浦和駅西口から徒歩1分）</li>
-                  <li className="text-warm-700">• the SILK 浦和店（JR「浦和駅」西口 徒歩約2分）</li>
+                  <li className="text-warm-700">• the SILK 浦和店（JR「浦和駅」徒歩4分）</li>
                 </ul>
               </div>
             </div>
@@ -588,7 +601,7 @@ export default function UrawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  浦和の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（zen place pilates 浦和スタジオ（マット）・ピラティスK 浦和PARCO店・the SILK 浦和店・CLUB PILATES 浦和店・ルキナ 北浦和店・2026年10月確認）です。入会金やキャンペーンもご確認ください。
+                  浦和の掲載店のうち、公式サイトで料金を確認できた店舗のグループ月4回は10,450円〜15,280円（zen place pilates 浦和スタジオ（マット）・ピラティスK 浦和PARCO店・the SILK 浦和店・CLUB PILATES 浦和店・ルキナ 北浦和店・2026年12月29日確認）です。入会金やキャンペーンもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -606,7 +619,7 @@ export default function UrawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  浦和はJR京浜東北線・宇都宮線・高崎線が乗り入れるターミナル駅です。ピラティスKは浦和PARCO内で徒歩1分、the SILKは西口徒歩2分と駅近スタジオが充実しています。
+                  浦和はJR京浜東北線・宇都宮線・高崎線が乗り入れるターミナル駅です。ピラティスKは浦和PARCO内で徒歩1分、the SILKは徒歩4分と駅近スタジオが充実しています。
                 </p>
               </div>
             </div>
@@ -667,7 +680,7 @@ export default function UrawaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜9,900円です。<br />
+              初回限定の体験レッスンは無料〜1,100円です（zen place のマシングループ・プライベートを除く）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

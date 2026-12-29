@@ -20,11 +20,11 @@ export const metadata = {
 const faqs = [
   {
     question: '帯広でピラティス、いくらから始められる？',
-    answer: '帯広エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'WOW帯広にある Rintosull 帯広店（LAVA帯広店内）は、月4回 8,800円、2店舗の通い放題 10,800円です（税込・公式・2026年12月29日確認）。体験は無料です。',
   },
   {
     question: '帯広の駅近でおすすめのスタジオは？',
-    answer: '帯広エリアではJR帯広駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '掲載している Rintosull 帯広店と LAVA 帯広店は同じ WOW帯広1階にあり、駅前ではありません。帯広駅から南へ車で7分、十勝バス「西5条30丁目」から徒歩5分です。駐車場があります（公式・2026年12月29日確認）。',
   },
   {
     question: '帯広でマシンピラティスができるスタジオは？',
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     question: '帯広に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Rintosull 帯広店・LAVA 帯広店とも、体験レッスンが無料です（公式・2026年12月29日確認）。',
   },
   {
     question: '帯広近隣のエリアは？',
@@ -59,7 +59,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス帯広おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -82,6 +82,13 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">帯広のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>帯広の Rintosull は、WOW帯広1階の LAVA 帯広店の中にあります。料金は2店共通で、<strong>月4回 8,800円、2店舗の通い放題 10,800円</strong>（税込）です。体験は無料です。</p><p>場所は駅前ではなく、帯広駅から南へ車で7分です。駐車場があります。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 帯広店（LAVA 帯広店内）</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 10,800円（平日17時まで 9,800円）／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・ホットヨガ</td><td className="px-4 py-3">西4条南29丁目1-8 WOW帯広1F・帯広駅から車で7分／月〜金 9:00〜22:55・土祝 9:00〜20:25・日 9:00〜19:10・金曜休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">公式の営業時間欄は「月〜金」、定休日欄は「毎週金曜」の表記です。最新は公式のスケジュールでご確認ください。出典：<a href="https://rintosull.jp/shop/hokkaido/nagasakiya_obihiro/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 帯広店</a>／<a href="https://yoga-lava.com/shop/hokkaido/nagasakiya_obihiro/" target="_blank" rel="noopener noreferrer" className="underline">LAVA 帯広店</a></p>
+        </div></section>
 
         <TableOfContents areaName="帯広" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -125,11 +132,11 @@ export default function Page() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              帯広のピラティス料金相場【業界一般の目安】
+              帯広のピラティス料金相場
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                帯広エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は業界一般の目安として参考にしてください。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
+                帯広エリアのピラティス料金は、レッスン形態や設備によって幅があります。以下は Rintosull 帯広店・LAVA 帯広店の公式の料金（税込・2026年12月29日確認）です。<strong>正確な料金は各スタジオの公式サイトで必ずご確認ください。</strong>
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
@@ -140,31 +147,10 @@ export default function Page() {
                       <th className="px-4 py-3 text-left">特徴</th>
                     </tr>
                   </thead>
-                  <tbody>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                      <td className="px-4 py-3">8,000円〜15,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マット中心です。ほかの参加者と一緒に続けたい方に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200 bg-warm-50">
-                      <td className="px-4 py-3 font-medium">マシンピラティス（月4回）</td>
-                      <td className="px-4 py-3">12,000円〜18,000円</td>
-                      <td className="px-4 py-3 text-warm-600">リフォーマー等を使用しています。正しいフォームの習得に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                      <td className="px-4 py-3">1回 8,000円〜12,000円</td>
-                      <td className="px-4 py-3 text-warm-600">マンツーマンで集中的に指導を受けられます。短期間で成果を目指したい方に適しています。</td>
-                    </tr>
-                    <tr className="border-b border-warm-200">
-                      <td className="px-4 py-3 font-medium">体験レッスン</td>
-                      <td className="px-4 py-3">無料〜3,300円</td>
-                      <td className="px-4 py-3 text-warm-600">スタジオごとに料金は異なります。</td>
-                    </tr>
-                  </tbody>
+                  <tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">月4回</td><td className="px-4 py-3">8,800円</td><td className="px-4 py-3 text-warm-600">利用できるのは帯広店だけです。</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">2店舗の通い放題</td><td className="px-4 py-3">10,800円</td><td className="px-4 py-3 text-warm-600">平日17時までのデイタイムは 9,800円です。</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">系列全店の通い放題</td><td className="px-4 py-3">16,800円</td><td className="px-4 py-3 text-warm-600">LAVA・Rintosull などの系列店で使えます。</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料</td><td className="px-4 py-3 text-warm-600">LAVA 帯広店・Rintosull 帯広店とも無料です。</td></tr></tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ 上記は業界一般の目安です。実際の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
+              <p className="text-warm-500 text-xs mt-4">※ 料金は変わることがあります。最新の料金・キャンペーンは各スタジオ公式サイトで必ずご確認ください。</p>
             </div>
           </div>
         </section>
@@ -188,7 +174,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">帯広ではJR帯広駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">掲載店は帯広駅から車で7分の WOW帯広にあります。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -234,11 +220,11 @@ export default function Page() {
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">JR帯広駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">掲載店へは、帯広駅から南へ車で7分、または十勝バス「西5条30丁目」から徒歩5分です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">WOW帯広の Rintosull 帯広店・LAVA 帯広店には、駐車場と駐輪場があります（公式の店舗ページ）。</p>
                 </div>
               </div>
             </div>

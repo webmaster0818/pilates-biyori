@@ -22,14 +22,14 @@ const studios = [
     name: 'ピラティスK 大津テラス店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
     image: '/images/studios/pilates-k.webp',
-    price: '月4回 11,220円〜',
-    trial: '体験レッスン 無料',
+    price: '月4回 11,220円（税込）',
+    trial: '体験レッスン 0円',
     features: ['女性専用', '大津テラス内', 'マシン専門', '体験無料'],
     description: '女性専用マシンピラティス専門スタジオです。大津テラス内に位置し、買い物ついでに通える便利さが魅力です。',
-    access: 'JR「大津駅」徒歩圏内（大津テラス内）',
-    address: '滋賀県大津市 大津テラス内',
+    access: 'JR「膳所駅」北口 徒歩6分／京阪膳所駅 徒歩8分／石場駅 徒歩9分',
+    address: '滋賀県大津市馬場1-19-1 Oh!Me 大津テラス 新館1階',
     popularPlan: { name: '人気プラン', description: '女性専用マシンピラティス専門スタジオです。大津テラス内に位置し、買い物ついでに通える', price: '月4回 11,220円〜' },
-    options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
+    options: ['月8回 15,070円／毎日2レッスン 17,820円（税込）', '施設維持費 月825円・入会時の初期費用 13,530円（税込）'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
@@ -64,13 +64,13 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。大津エリアのスタジオはほとんどが初心者歓迎です。体験レッスンから気軽に始められます。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷を調整しやすく、初心者におすすめです。' },
-  { question: '大津のピラティスの料金相場は？', answer: 'グループ月4回でピラティスKの11,220円〜です。パーソナルは1回 8,000円〜15,000円が目安です。' },
+  { question: '大津のピラティスの料金相場は？', answer: '公式で料金を確認できたのはピラティスK 大津テラス店で、マシンのグループが月4回 11,220円・月8回 15,070円です（税込・2026年12月29日確認）。別に施設維持費が月825円かかります。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。大切なのは継続することです。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続が大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。靴下（滑り止め付き推奨）も用意しておくと安心です。' },
   { question: 'ピラティスとヨガの違いは何ですか？', answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。目的に合わせてお選びください。' },
   { question: '男性でも通えるスタジオはありますか？', answer: '大津エリアには男性利用可のスタジオもあります。各スタジオの詳細は公式サイトでご確認ください。' },
-  { question: '無料で体験できるスタジオは？', answer: 'ピラティスKをはじめ、無料体験を実施しているスタジオが多くあります。各スタジオの最新キャンペーン情報をご確認ください。' },
+  { question: '無料で体験できるスタジオは？', answer: 'ピラティスK 大津テラス店の体験レッスンが0円です（公式・2026年12月29日確認）。ほかの掲載店の体験料金は、公式ページで確認できませんでした。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。最低2ヶ月は継続することをおすすめします。' },
 ]
 
@@ -87,7 +87,7 @@ export default function OtsuPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス大津おすすめ3選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1>
           </div>
         </section>
@@ -98,6 +98,13 @@ export default function OtsuPage() {
             </nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">大津のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p>公式で料金を確認できたのは、<strong>ピラティスK 大津テラス店（マシンのグループ・女性専用）で、月4回 11,220円</strong>（税込）です。体験は0円です。</p><p>最寄りは大津駅ではなく <strong>JR膳所駅で、北口から徒歩6分</strong>です。駐車場は2時間無料です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 大津テラス店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 11,220円／月8回 15,070円／毎日2レッスン 17,820円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">JR膳所駅 北口 徒歩6分・京阪膳所駅 徒歩8分・石場駅 徒歩9分／火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30・月曜休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">B.walk 瀬田店・美ボディクラブ紬は、公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://pilates-k.jp/studio/shiga/otsu" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 大津テラス店</a></p>
+        </div></section>
+
         <TableOfContents areaName="大津" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -152,8 +159,8 @@ export default function OtsuPage() {
                 <thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">種別</th><th className="px-4 py-3 text-left">料金相場</th></tr></thead>
                 <tbody>
                   <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">11,220円〜</td></tr>
-                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">1回 8,000円〜15,000円</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料〜5,000円</td></tr>
+                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">公式で確認できた店なし</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">0円（ピラティスK）</td></tr>
                 </tbody>
               </table>
             </div>
@@ -242,7 +249,7 @@ export default function OtsuPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜5,000円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">ピラティスK 大津テラス店の体験レッスンは0円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>
