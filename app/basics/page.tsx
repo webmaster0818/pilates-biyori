@@ -45,6 +45,16 @@ export default function BasicsPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">はじめる前によくある疑問と答え</h2>
+          <div className="overflow-x-auto"><table className="w-full min-w-[560px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">疑問</th><th className="px-4 py-3 text-left">答え</th><th className="px-4 py-3 text-left">くわしい記事</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">週に何回通う？</td><td className="px-4 py-3">目安は週2回です。慢性の腰痛がある296人の研究では、6週間後の痛みと動作のしづらさは週2回が週1回より良い結果でした。</td><td className="px-4 py-3"><Link href="/articles/pilates-frequency/" className="underline">頻度の目安</Link></td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">マットとマシンの違いは？</td><td className="px-4 py-3">マットは自分の体重を使い、自宅でもできます。マシンはリフォーマーなどの器具を使い、バネで負荷を調整します。</td><td className="px-4 py-3"><Link href="/articles/mat-machine-difference/" className="underline">マットとマシンの違い</Link></td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ヨガとの違いは？</td><td className="px-4 py-3">ピラティスは20世紀に生まれた体幹を使う運動、ヨガはインドが起源で呼吸や瞑想も含む実践です。</td><td className="px-4 py-3"><Link href="/articles/pilates-yoga-difference/" className="underline">ヨガとの違い</Link></td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">自宅でもできる？</td><td className="px-4 py-3">マット1枚と手足を伸ばせる広さがあれば始められます。</td><td className="px-4 py-3"><Link href="/articles/pilates-beginner-home/" className="underline">自宅での始め方</Link></td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">頻度の出典：<a href="https://pubmed.ncbi.nlm.nih.gov/29525763/" target="_blank" rel="noopener noreferrer" className="underline">Miyamoto GC ほか（Br J Sports Med. 2018）</a>（2026年12月29日確認）</p>
+        </div></section>
+
         {/* Articles Grid */}
         <section className="py-16 md:py-20 bg-white">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">

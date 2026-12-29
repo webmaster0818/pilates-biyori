@@ -14,14 +14,14 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/gamo/' },
   title: 'ピラティス蒲生おすすめスタジオ｜料金プランの比較',
-  description: '蒲生駅から電車で1駅の新越谷・南越谷駅前にあるマシンピラティス3店を比較しています。月4回8,800円〜の料金、体験0円〜5,500円、営業時間を2026年12月25日に各公式サイトで確認して掲載しています。',
+  description: '蒲生駅から電車で1駅の新越谷・南越谷駅前にあるマシンピラティス3店を比較しています。月4回8,800円〜の料金、体験0円〜5,500円、営業時間を2026年12月29日に各公式サイトで確認して掲載しています。',
   keywords: 'ピラティス,蒲生,埼玉県,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '蒲生でピラティス、いくらから始められる？',
-    answer: '掲載している3店では、女性専用グループレッスンのRintosull 南越谷店が月4回8,800円です（税込・ほかに運営管理費680円/月）。マンツーマンのスタジオは、exeed pilates 南越谷店が月2回16,500円・月4回32,000円、パーソナルマシンピラティスSAKURA 越谷店が月4回33,000円です（税込・2026年12月25日 各公式サイトで確認）。',
+    answer: '掲載している3店では、女性専用グループレッスンのRintosull 南越谷店が月4回8,800円です（税込・ほかに運営管理費680円/月）。マンツーマンのスタジオは、exeed pilates 南越谷店が月2回16,500円・月4回32,000円、パーソナルマシンピラティスSAKURA 越谷店が月4回33,000円です（税込・2026年12月29日 各公式サイトで確認）。',
   },
   {
     question: '蒲生の駅近でおすすめのスタジオは？',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     question: '蒲生に体験レッスン無料スタジオはある？',
-    answer: 'Rintosull 南越谷店の体験会は0円です。exeed pilates 南越谷店は3,300円で、体験当日に入会すると0円になります。SAKURA 越谷店は5,500円で、体験時のレンタルウェアは無料です（税込・2026年12月25日 各公式サイトで確認）。',
+    answer: 'Rintosull 南越谷店の体験会は0円です。exeed pilates 南越谷店は3,300円で、体験当日に入会すると0円になります。SAKURA 越谷店は5,500円で、体験時のレンタルウェアは無料です（税込・2026年12月29日 各公式サイトで確認）。',
   },
   {
     question: '早朝や夜に通えるスタジオは？',
@@ -64,13 +64,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス蒲生おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              東武スカイツリーラインの蒲生駅は埼玉県越谷市にあり、JR武蔵野線の南越谷駅に接続する新越谷駅の隣の駅です。本ページでは、蒲生駅から電車で1駅の新越谷・南越谷駅前にあるマシンピラティス3店について、2026年12月25日に各公式サイトで確認した料金・体験・営業時間をまとめました。
+              東武スカイツリーラインの蒲生駅は埼玉県越谷市にあり、JR武蔵野線の南越谷駅に接続する新越谷駅の隣の駅です。本ページでは、蒲生駅から電車で1駅の新越谷・南越谷駅前にあるマシンピラティス3店について、2026年12月29日に各公式サイトで確認した料金・体験・営業時間をまとめました。
             </p>
           </div>
         </section>
@@ -88,6 +88,14 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">蒲生から通えるピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p><strong>月4回で最も安いのはRintosull 南越谷店の8,800円</strong>（税込・ほかに運営管理費 月680円）です。体験会は0円です。</p><p>マンツーマンなら、exeed pilates 南越谷店が月2回 16,500円から、SAKURA 越谷店が月4回 33,000円です。3店とも蒲生駅の隣の新越谷駅・南越谷駅の駅前にあります。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 南越谷店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／ライト 13,800円／プレミアムフリー 16,800円<br />運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">南越谷駅南口・新越谷駅北口 徒歩1分<br />日曜・第4木曜休</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">exeed pilates 南越谷店</td><td className="px-4 py-3">3,300円（当日入会で0円）</td><td className="px-4 py-3">月2回 16,500円／月3回 24,500円／月4回 32,000円<br />入会金 0円</td><td className="px-4 py-3">マシンの個別指導</td><td className="px-4 py-3">新越谷駅 徒歩1分・南越谷駅 徒歩2分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">SAKURA 越谷店</td><td className="px-4 py-3">5,500円</td><td className="px-4 py-3">月4回 33,000円／月8回 63,800円<br />回数券8枚 70,400円・入会金 33,000円</td><td className="px-4 py-3">マシンの個別指導（女性専用）</td><td className="px-4 py-3">新越谷駅西口・南越谷駅南口 徒歩1分</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://rintosull.jp/shop/saitama/minami-koshigaya/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 南越谷店</a>／<a href="https://www.exeed-pilates-minamikoshigaya.com/" target="_blank" rel="noopener noreferrer" className="underline">exeed pilates 南越谷店</a>／<a href="https://sakura-pilates.jp/studios/koshigaya/" target="_blank" rel="noopener noreferrer" className="underline">SAKURA 越谷店</a>（いずれも2026年12月29日確認）。価格は税込です。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p>
+        </div></section>
         <TableOfContents areaName="蒲生" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -135,7 +143,7 @@ export default function Page() {
             </h2>
             <div className="bg-warm-50 rounded-lg p-6 md:p-8 border border-warm-200 mb-6">
               <p className="text-warm-600 leading-relaxed mb-6">
-                掲載している3店の公式料金を、レッスンの形式別にまとめました（税込・2026年12月25日確認）。<strong>最新の料金は各スタジオの公式サイトでご確認ください。</strong>
+                掲載している3店の公式料金を、レッスンの形式別にまとめました（税込・2026年12月29日確認）。<strong>最新の料金は各スタジオの公式サイトでご確認ください。</strong>
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">

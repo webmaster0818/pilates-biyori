@@ -13,26 +13,26 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/musashikoganei/' },
   title: 'ピラティス武蔵小金井おすすめスタジオ｜料金プランの比較',
-  description: '武蔵小金井（小金井市）のピラティススタジオ4店を比較しています。CLUB PILATES・ウェルピラティス・N PILATES&FITNESS・YUZUの料金、体験レッスン、駅からの距離を2026年12月13日に各公式サイトで確認して掲載しています。',
+  description: '武蔵小金井（小金井市）のピラティススタジオ4店を比較しています。CLUB PILATES・ウェルピラティス・N PILATES&FITNESS・YUZUの料金、体験レッスン、駅からの距離を2026年12月29日に各公式サイトで確認して掲載しています。',
   keywords: 'ピラティス,武蔵小金井,東京,小金井市,スタジオ,おすすめ,マシンピラティス,パーソナル,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '武蔵小金井でピラティス、いくらから始められる？',
-    answer: '本ページに掲載している4店のうち、月会費制のスタジオでは、CLUB PILATES 武蔵小金井店が月4回 13,090円（公式店舗ページの表記）、パーソナルマシンピラティスYUZU 武蔵小金井店が月4プラン 31,200円（税込）、ウェルピラティス 武蔵小金井店がレギュラー 月4回 39,920円（税込・適用条件付きの価格 36,520円）です。N PILATES&FITNESSは60分 8,800円で、4回券は33,400円です（2026年12月13日 各店舗の公式ページで確認）。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
+    answer: '本ページに掲載している4店のうち、月会費制のスタジオでは、CLUB PILATES 武蔵小金井店が月4回 13,090円（公式店舗ページの表記）、パーソナルマシンピラティスYUZU 武蔵小金井店が月4プラン 31,200円（税込）、ウェルピラティス 武蔵小金井店がレギュラー 月4回 39,920円（税込・適用条件付きの価格 36,520円）です。N PILATES&FITNESSは60分 8,800円で、4回券は33,400円です（2026年12月29日 各店舗の公式ページで確認）。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
   },
   {
     question: '武蔵小金井駅から近いスタジオは？',
-    answer: 'CLUB PILATES 武蔵小金井店が武蔵小金井駅から徒歩1分、パーソナルマシンピラティスYUZU 武蔵小金井店が徒歩3分、ウェルピラティス 武蔵小金井店が徒歩6分、N PILATES&FITNESSが徒歩10分です（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: 'CLUB PILATES 武蔵小金井店が武蔵小金井駅から徒歩1分、パーソナルマシンピラティスYUZU 武蔵小金井店が徒歩3分、ウェルピラティス 武蔵小金井店が徒歩6分、N PILATES&FITNESSが徒歩10分です（2026年12月29日 各店舗の公式ページで確認）。',
   },
   {
     question: '武蔵小金井でグループレッスンを受けられるスタジオは？',
-    answer: '本ページの掲載店では、CLUB PILATES 武蔵小金井店がマシンを使ったグループレッスンを行っています。ほかの3店（YUZU・ウェルピラティス・N PILATES&FITNESS）はマンツーマンのパーソナルレッスンです（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: '本ページの掲載店では、CLUB PILATES 武蔵小金井店がマシンを使ったグループレッスンを行っています。ほかの3店（YUZU・ウェルピラティス・N PILATES&FITNESS）はマンツーマンのパーソナルレッスンです（2026年12月29日 各店舗の公式ページで確認）。',
   },
   {
     question: '武蔵小金井に体験レッスン無料のスタジオはある？',
-    answer: 'はい。CLUB PILATES 武蔵小金井店は30分の体験レッスンが無料です。パーソナルマシンピラティスYUZU 武蔵小金井店は体験レッスン 500円（税込）、ウェルピラティス 武蔵小金井店は50分の体験レッスンが980円（通常 11,000円）、N PILATES&FITNESSは60分の初回体験が5,500円です（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: 'はい。CLUB PILATES 武蔵小金井店は30分の体験レッスンが無料です。パーソナルマシンピラティスYUZU 武蔵小金井店は体験レッスン 500円（税込）、ウェルピラティス 武蔵小金井店は50分の体験レッスンが980円（通常 11,000円）、N PILATES&FITNESSは60分の初回体験が5,500円です（2026年12月29日 各店舗の公式ページで確認）。',
   },
   {
     question: '武蔵小金井近隣のエリアは？',
@@ -59,13 +59,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月13日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス武蔵小金井おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              JR中央線の武蔵小金井駅（小金井市）から徒歩1〜10分の範囲にある、マシンピラティスを受けられるスタジオ4店をまとめました。料金・体験・営業時間は2026年12月13日に各店舗の公式サイトで確認した内容です。
+              JR中央線の武蔵小金井駅（小金井市）から徒歩1〜10分の範囲にある、マシンピラティスを受けられるスタジオ4店をまとめました。料金・体験・営業時間は2026年12月29日に各店舗の公式サイトで確認した内容です。
             </p>
           </div>
         </section>
@@ -83,6 +83,15 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">武蔵小金井のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p><strong>月4回で最も安いのはCLUB PILATES 武蔵小金井店の13,090円</strong>です。30分の体験は無料で、武蔵小金井駅から徒歩1分です。</p><p>マンツーマンなら、YUZU 武蔵小金井店が月4回 31,200円、N PILATES&amp;FITNESSが60分4回券 33,400円、ウェルピラティス 武蔵小金井店が月4回 39,920円です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 武蔵小金井店</td><td className="px-4 py-3">30分 無料</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円<br />入会金 5,500円</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">武蔵小金井駅 徒歩1分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">YUZU 武蔵小金井店</td><td className="px-4 py-3">500円</td><td className="px-4 py-3">月4回 31,200円／月6回 43,200円<br />入会金 22,000円（体験当日の入会で無料）</td><td className="px-4 py-3">マシンの個別指導</td><td className="px-4 py-3">武蔵小金井駅 徒歩3分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ウェルピラティス 武蔵小金井店</td><td className="px-4 py-3">50分 980円（通常 11,000円）</td><td className="px-4 py-3">月2回 19,960円／月4回 39,920円／月6回 59,880円<br />入会金 22,000円（体験当日の入会で無料）</td><td className="px-4 py-3">マシンの個別指導（男性可）</td><td className="px-4 py-3">武蔵小金井駅 徒歩6分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">N PILATES&amp;FITNESS</td><td className="px-4 py-3">60分 5,500円</td><td className="px-4 py-3">60分 8,800円／4回券 33,400円／8回券 63,360円<br />入会金 無料</td><td className="px-4 py-3">マシンの個別指導</td><td className="px-4 py-3">武蔵小金井駅 徒歩10分</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://clubpilates.co.jp/studio/musashikoganei/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 武蔵小金井店</a>／<a href="https://yuzu-pilates.com/studios/musashi-koganei/" target="_blank" rel="noopener noreferrer" className="underline">YUZU 武蔵小金井店</a>／<a href="https://well-pilates.jp/location/musashikoganei/" target="_blank" rel="noopener noreferrer" className="underline">ウェルピラティス 武蔵小金井店</a>／<a href="https://www.npilafit.com/営業時間-料金" target="_blank" rel="noopener noreferrer" className="underline">N PILATES&amp;FITNESS 料金</a>（いずれも2026年12月29日確認）。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p>
+        </div></section>
         <TableOfContents areaName="武蔵小金井" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}

@@ -28,7 +28,7 @@ const studios = [
     trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['キッズルーム併設', 'balanced body製マシン', '男性利用可', '全国150店舗他店利用'],
     description: 'zen placeで唯一キッズルームを併設した門前仲町スタジオです。balanced body製のリフォーマー・チェア・バレルなどマシン各種を完備し、本格的なマシンピラティスを提供しています。マットグループは月4回10,450円、マシンのリフォーマーグループは月4回15,400円（いずれも税込・リフォーマーグループの開催はスタジオにより異なります）で、マットグループ体験は500円（2027年1月のキャンペーン価格）と気軽にお試し可能です。男性も利用可能です。全国150店舗以上を他店利用でき、ライフスタイルに合わせて柔軟に通えます。',
-    access: '東京メトロ東西線・都営大江戸線「門前仲町駅」周辺',
+    access: '東京メトロ東西線・都営大江戸線「門前仲町駅」6番出口 徒歩2分／3番出口 徒歩3分',
     address: '東京都江東区門前仲町1丁目14-3 オフィスプラネット仲町ビル 6階',
     popularPlan: {
       name: 'マットグループ月4回',
@@ -38,7 +38,7 @@ const studios = [
     options: [
       'グループレッスン（月4回 10,450円〜）',
       'プライベートレッスンあり',
-      'グループ体験 1,000円',
+      'マットグループ体験 通常3,300円〜',
       '全国150店舗他店利用可能',
       'キッズルーム完備',
     ],
@@ -85,16 +85,16 @@ const studios = [
   {
     name: 'YARD 清澄白河',
     image: '/images/studios/yard.webp',
-    price: '公式サイトでご確認ください',
-    trial: '体験レッスンあり',
+    price: '月4回 9,680円／月8回 13,860円／通い放題 18,480円',
+    trial: '体験レッスン 0円',
     features: ['ヨガ&ピラティス専門', '40種類以上のプログラム', 'マットピラティス', 'ホイールヨガあり'],
     description: 'ヨガとピラティスの専門スタジオ「YARD」清澄白河店です。マットピラティスを中心に、40種類以上の多彩なプログラムを提供しています。ホイールヨガやエアフローヨガなどユニークなクラスも用意されており、ピラティスとヨガの両方を楽しみたい方に最適です。初心者向けクラスも充実しています。',
-    access: '東京メトロ半蔵門線・都営大江戸線「清澄白河駅」周辺',
-    address: '東京都江東区清澄白河エリア（詳細は公式サイトでご確認ください）',
+    access: '東京メトロ半蔵門線・都営大江戸線「清澄白河駅」B1・B2出口 徒歩2分',
+    address: '東京都江東区白河2-1-4 Solid SHARES 2F〜4F',
     popularPlan: {
       name: 'マットピラティスクラス',
       description: '40種類以上のプログラムから選べます。ヨガとの組み合わせも可能です。',
-      price: '公式サイトでご確認ください',
+      price: '月4回 9,680円',
     },
     options: [
       'マットピラティスクラス',
@@ -156,7 +156,7 @@ const faqs = [
   },
   {
     question: '門前仲町のピラティスの料金相場は？',
-    answer: 'zen place pilatesは月4回10,450円〜です。ピラティススタジオDIVAはパーソナルセッションです（詳細は公式サイト参照）。目的と頻度に合わせてお選びください。',
+    answer: 'グループの月4回は、YARD 清澄白河が9,680円、zen place pilatesがマット10,450円・リフォーマー15,400円です。個別指導は、zen place pilatesのプライベートが月4回38,280円です（2026年12月29日 各公式サイトで確認）。ピラティススタジオDIVAとスタジオプラスの料金は、公式サイトを確認できていません。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -202,7 +202,7 @@ export default function MonzenNakachoPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス門前仲町おすすめ4選
               <br className="hidden md:block" />
@@ -224,6 +224,15 @@ export default function MonzenNakachoPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">門前仲町のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p><strong>月4回で最も安いのは、隣の清澄白河駅にあるYARD 清澄白河の9,680円</strong>で、体験は0円です。</p><p>門前仲町駅から歩けるのはzen place pilates 門前仲町（6番出口 徒歩2分）で、マットグループ月4回 10,450円、リフォーマーグループ月4回 15,400円、プライベート月4回 38,280円です（税込）。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 門前仲町</td><td className="px-4 py-3">マット 500円・マシン 1,000円（2027年1月のキャンペーン価格）<br />通常はマット 3,300円〜・マシン 5,000円〜</td><td className="px-4 py-3">マット月4回 10,450円／フリー 16,940円<br />リフォーマー月4回 15,400円<br />プライベート月4回 38,280円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">門前仲町駅 6番出口 徒歩2分・3番出口 徒歩3分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">YARD 清澄白河</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 9,680円／月8回 13,860円／通い放題 18,480円<br />入会金 8,800円・登録料 2,200円</td><td className="px-4 py-3">マットピラティス・ヨガのグループ</td><td className="px-4 py-3">清澄白河駅 B1・B2出口 徒歩2分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオDIVA</td><td className="px-4 py-3">公式ページを確認できず</td><td className="px-4 py-3">公式ページを確認できず</td><td className="px-4 py-3">パーソナル（60分）</td><td className="px-4 py-3">掲載情報は門前仲町駅 徒歩3分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">スタジオプラス 清澄白河</td><td className="px-4 py-3">公式ページを確認できず</td><td className="px-4 py-3">公式ページを確認できず</td><td className="px-4 py-3">ピラティス・エアリアルヨガ</td><td className="px-4 py-3">掲載情報は清澄白河駅・森下駅周辺</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://www.zenplace.co.jp/studios/pilates-monnaka" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 門前仲町</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://yard-yp.com/studio/kiyosumi-shirakawa/" target="_blank" rel="noopener noreferrer" className="underline">YARD 清澄白河</a>／<a href="https://yard-yp.com/menu/" target="_blank" rel="noopener noreferrer" className="underline">YARD 料金</a>（いずれも2026年12月29日確認）。DIVAとスタジオプラスは公式ページが見つからなかったため、料金を載せていません。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p>
+        </div></section>
         <TableOfContents areaName="門前仲町" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -298,15 +307,15 @@ export default function MonzenNakachoPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜</td>
+                    <td className="px-4 py-3">9,680円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">各スタジオの公式サイトでご確認ください</td>
+                    <td className="px-4 py-3">月4回 38,280円（zen place）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,000円</td>
+                    <td className="px-4 py-3">0円〜（有料の店もあり）</td>
                   </tr>
                 </tbody>
               </table>
@@ -396,8 +405,9 @@ export default function MonzenNakachoPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
-                <p className="text-warm-600 text-sm mb-4">月額10,450円〜のスタジオもあります。</p>
+                <p className="text-warm-600 text-sm mb-4">月4回9,680円から通えます。</p>
                 <ul className="space-y-2 text-sm">
+                  <li className="text-warm-700">• YARD 清澄白河（月4回 9,680円）</li>
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
                 </ul>
               </div>
@@ -452,16 +462,18 @@ export default function MonzenNakachoPage() {
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">手軽に始めたい方に適しています。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• YARD 清澄白河（9,680円/月4回）</li>
                   <li>• zen place pilates（10,450円/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000円前後/月</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">月3〜4回</p>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜16,000円/月</h3>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月4〜8回</p>
                 <p className="text-sm text-warm-600 mb-4">週1回ペースで着実に成果です。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• zen place pilates（10,450円/月4回）</li>
+                  <li>• YARD 清澄白河（13,860円/月8回）</li>
+                  <li>• zen place pilates（リフォーマー 15,400円/月4回）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">

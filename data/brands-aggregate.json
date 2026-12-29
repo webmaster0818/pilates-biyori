@@ -54,11 +54,11 @@
     },
     {
       "name": "ELEMENT",
-      "price": "詳細は公式サイト参照",
-      "trial": "体験レッスンあり",
+      "price": "通い放題 月55,000円〜（税込）",
+      "trial": "体験トレーニング 3,300円",
       "officialUrl": "https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808",
-      "address": "東京都台東区（浅草エリア、詳細住所は公式サイト参照）",
-      "access": "浅草駅より徒歩圏内",
+      "address": "東京都台東区寿4-16-6 寿ビル8階",
+      "access": "田原町駅 徒歩1分・浅草駅 徒歩6分",
       "areaSlug": "asakusa",
       "areaName": "浅草"
     },
@@ -831,11 +831,11 @@
     },
     {
       "name": "URBAN CLASSIC PILATES 多摩センター",
-      "price": "月額制",
-      "trial": "体験レッスンあり",
+      "price": "月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）",
+      "trial": "体験レッスン 無料",
       "officialUrl": "https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808",
-      "address": "東京都多摩市（多摩センター駅徒歩1分）",
-      "access": "多摩センター駅徒歩1分",
+      "address": "東京都多摩市落合1-39-1 マグレブEAST 7F",
+      "access": "小田急線・京王線 多摩センター駅 徒歩1分／多摩モノレール 多摩センター駅 徒歩3分",
       "areaSlug": "tama-center",
       "areaName": "多摩センター"
     },
@@ -3368,7 +3368,7 @@
       "trial": "マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認",
       "officialUrl": "https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808",
       "address": "東京都台東区駒形2丁目7-5 前川ビル 7階",
-      "access": "浅草駅より徒歩圏内",
+      "access": "都営浅草線「浅草駅」A2a出口 徒歩1分／銀座線「浅草駅」A3出口 徒歩6分",
       "areaSlug": "asakusa",
       "areaName": "浅草"
     },
@@ -3800,7 +3800,7 @@
       "trial": "マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認",
       "officialUrl": "https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808",
       "address": "東京都江東区門前仲町1丁目14-3 オフィスプラネット仲町ビル 6階",
-      "access": "東京メトロ東西線・都営大江戸線「門前仲町駅」周辺",
+      "access": "東京メトロ東西線・都営大江戸線「門前仲町駅」6番出口 徒歩2分／3番出口 徒歩3分",
       "areaSlug": "monzen-nakacho",
       "areaName": "門前仲町"
     },
@@ -4912,8 +4912,8 @@
       "price": "月4回 11,220円〜",
       "trial": "体験レッスン 無料",
       "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "奈良県奈良市大安寺（詳細は公式サイトでご確認ください）",
-      "access": "奈良市大安寺エリア（詳細は公式サイトでご確認ください）",
+      "address": "奈良県奈良市大安寺町514-1 PAKETテラス2階",
+      "access": "バス停「柏木町」徒歩2分（駐車場あり）",
       "areaSlug": "nara",
       "areaName": "奈良"
     },
@@ -5451,7 +5451,7 @@
   "rintosull": [
     {
       "name": "マシンピラティススタジオRintosull イオンモール秋田店",
-      "price": "月会費 8,800円～16,800円",
+      "price": "月4回 8,800円／ライト 10,800円／プレミアムフリー 16,800円（税込・運営管理費680円/月）",
       "trial": "体験レッスン0円",
       "rating": 4.5,
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
@@ -6646,10 +6646,10 @@
     {
       "name": "CLUB PILATES 浅草吾妻橋店",
       "price": "月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式店舗ページ・税表記なし）",
-      "trial": "体験レッスンあり",
+      "trial": "30分の体験レッスン 無料",
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5805739&p_id=4728&pc_id=12432&pl_id=72794",
-      "address": "東京都台東区（浅草吾妻橋エリア、詳細住所は公式サイト参照）",
-      "access": "浅草駅より徒歩圏内",
+      "address": "東京都墨田区吾妻橋1-23-30 パトリア吾妻橋2F",
+      "access": "浅草駅 徒歩4分",
       "areaSlug": "asakusa",
       "areaName": "浅草"
     },
@@ -8912,8 +8912,8 @@
   "beat-pilates": [
     {
       "name": "BEAT PILATES 秋田店",
-      "price": "公式サイト記載(画像)",
-      "trial": "体験セッション予約あり",
+      "price": "月4回 9,000円〜13,200円（ブランド公式の表記・店舗により異なる）",
+      "trial": "体験 45分 1,000円（通常3,300円）",
       "rating": 4.3,
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290",
       "address": "秋田県秋田市川元山下町2-1 広幡歯科ビル1階",

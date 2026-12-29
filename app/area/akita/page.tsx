@@ -20,19 +20,19 @@ export const metadata = {
 const faqs = [
   {
     question: '秋田でピラティス、いくらから始められる？',
-    answer: '秋田エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '月4回で比べると、Rintosull イオンモール秋田店が8,800円（税込・ほかに運営管理費 月680円）、anella 秋田スタジオ（旧 STUDIO CAMAKURA）が11,000円です。BEAT PILATES 秋田店は、ブランド公式の料金ページで月4回9,000円〜13,200円（店舗により異なる）と案内されています（2026年12月29日 各公式サイトで確認）。',
   },
   {
     question: '秋田の駅近でおすすめのスタジオは？',
-    answer: '秋田エリアではJR秋田駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '秋田駅から歩けるのはanella 秋田スタジオ（旧 STUDIO CAMAKURA）で、徒歩9分です。Rintosull イオンモール秋田店は、秋田駅東口5番のバスで「イオンモール秋田」下車すぐ、車では秋田駅から約15分です。BEAT PILATES 秋田店は川元山下町にあります。',
   },
   {
     question: '秋田でマシンピラティスができるスタジオは？',
-    answer: 'はい、秋田にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: '掲載している3店はいずれもマシンピラティスのスタジオです。Rintosull イオンモール秋田店とanella 秋田スタジオ（最大10名）は女性専用のグループレッスン、BEAT PILATES 秋田店は暗闇系のマシンピラティスです。',
   },
   {
     question: '秋田に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Rintosull イオンモール秋田店の体験会は0円です。BEAT PILATES 秋田店は45分の体験が1,000円（通常3,300円）、anella 秋田スタジオは通常3,000円です（2026年12月29日 各公式サイトで確認）。キャンペーンで変わることがあるため、予約前に公式サイトでご確認ください。',
   },
   {
     question: '秋田近隣のエリアは？',
@@ -59,7 +59,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス秋田おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -83,6 +83,14 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">秋田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p><strong>月4回で最も安いのはRintosull イオンモール秋田店の8,800円</strong>（税込・ほかに運営管理費 月680円）です。体験会も0円です。</p><p>秋田駅から歩いて通うなら、徒歩9分のanella 秋田スタジオ（旧 STUDIO CAMAKURA）が月4回 11,000円です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull イオンモール秋田店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／ライト 10,800円／プレミアムフリー 16,800円<br />運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">秋田駅東口5番バス「イオンモール秋田」下車すぐ・秋田駅から車で約15分（駐車場あり）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">anella 秋田スタジオ（旧 STUDIO CAMAKURA）</td><td className="px-4 py-3">通常 3,000円</td><td className="px-4 py-3">月4回 11,000円／月6回 14,300円／平日昼の通い放題 16,500円／プレミアム 18,700円<br />入会金 16,500円・事務手数料 5,500円</td><td className="px-4 py-3">マシンのグループ（最大10名・女性専用）</td><td className="px-4 py-3">秋田駅 徒歩9分（東通2-3-1）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">BEAT PILATES 秋田店</td><td className="px-4 py-3">45分 1,000円（通常 3,300円）</td><td className="px-4 py-3">月4回 9,000円〜13,200円（ブランド共通ページの表記・店舗により異なる）<br />入会金 11,000円・事務手数料 3,300円</td><td className="px-4 py-3">暗闇系のマシン</td><td className="px-4 py-3">川元山下町2-1<br />平日 9:00〜21:00・土曜 9:00〜18:00・日曜休</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://rintosull.jp/shop/akita/aeon_akita/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull イオンモール秋田店</a>／<a href="https://anella-pilates.jp/studio/akita/" target="_blank" rel="noopener noreferrer" className="underline">anella 秋田スタジオ</a>／<a href="https://beat-pilates.com/akita/" target="_blank" rel="noopener noreferrer" className="underline">BEAT PILATES 秋田店</a>／<a href="https://beat-pilates.com/price/" target="_blank" rel="noopener noreferrer" className="underline">BEAT PILATES 料金</a>（いずれも2026年12月29日確認）。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p>
+        </div></section>
         <TableOfContents areaName="秋田" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}

@@ -20,7 +20,7 @@ export const metadata = {
 const faqs = [
   {
     question: '生駒でピラティス、いくらから始められる？',
-    answer: '生駒エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'グループの月4回は、GRANDY 生駒店がマット9,800円・リフォーマー13,200円、pilates K イオンモール奈良登美ヶ丘店が11,220円です。マンツーマンは、ピラティスアヴニール生駒店の30分が月4回19,360円です（2026年12月29日 各公式サイトで確認）。',
   },
   {
     question: '生駒の駅近でおすすめのスタジオは？',
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     question: '生駒に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'pilates K イオンモール奈良登美ヶ丘店は体験が0円です。GRANDY 生駒店はマット1,100円・リフォーマー2,200円、ピラティスアヴニール生駒店は初回90分2,980円です（2026年12月29日 各公式サイトで確認）。',
   },
   {
     question: '生駒近隣のエリアは？',
@@ -59,7 +59,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス生駒おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -98,7 +98,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-warm-500 text-xs mt-3">出典: <a href="https://grandy-pt.com/" target="_blank" rel="noopener noreferrer" className="underline">GRANDY（公式）</a>・<a href="https://pilates.avenir-training.com/stores-2-4/ikoma/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスアヴニール生駒店（公式）</a>・<a href="https://pilates-k.jp/studio/nara-ken/nara-tomigaoka" target="_blank" rel="noopener noreferrer" className="underline">pilates K 奈良登美ヶ丘店（公式）</a>（いずれも2026年11月14日確認）。キャンペーンは期間限定のため、申し込む前に公式サイトでご確認ください。</p>
+            <p className="text-warm-500 text-xs mt-3">出典: <a href="https://grandy-pt.com/" target="_blank" rel="noopener noreferrer" className="underline">GRANDY（公式）</a>・<a href="https://pilates.avenir-training.com/stores-2-4/ikoma/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスアヴニール生駒店（公式）</a>・<a href="https://pilates-k.jp/studio/nara-ken/nara-tomigaoka" target="_blank" rel="noopener noreferrer" className="underline">pilates K 奈良登美ヶ丘店（公式）</a>（いずれも2026年12月29日確認）。キャンペーンは期間限定のため、申し込む前に公式サイトでご確認ください。</p>
           </div>
         </section>
 

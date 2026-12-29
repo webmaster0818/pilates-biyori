@@ -17,7 +17,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/asakusa/' },
-  title: '浅草のピラティス9社を比較｜無料体験2社・月額最安10,450円〜',
+  title: '浅草のピラティスを料金で比較｜無料体験4社・月4回9,680円〜',
   description: '浅草エリアでおすすめのピラティススタジオを料金・無料体験・マシン対応で比較しています。初心者向けの選び方、駅近スタジオ、体験レッスンの有無までわかります。',
   keywords: 'ピラティス,浅草,東京,台東区,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
@@ -31,7 +31,7 @@ const studios = [
     trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', 'スカイツリー見える', '隅田川沿い', '全国150店舗他店利用'],
     description: '全国展開の大手ピラティススタジオです。隅田川沿いにあり、スカイツリーを見ながらピラティスができる最高のロケーションです。朝は額縁のような窓から差す日光が心地良く、夜はスカイツリーを背景とした綺麗な夜景と共に、身体を整えることができます。エデュケーターさんがクライアントに寄り添い、身体の状態を確認しながら親切に教えてくださいます。全国150店舗がすべて利用可能で、出張先や旅行先でも継続できます。',
-    access: '浅草駅より徒歩圏内',
+    access: '都営浅草線「浅草駅」A2a出口 徒歩1分／銀座線「浅草駅」A3出口 徒歩6分',
     address: '東京都台東区駒形2丁目7-5 前川ビル 7階',
     popularPlan: {
       name: 'マットグループ月4',
@@ -51,7 +51,7 @@ const studios = [
       purpose: ['運動不足解消', '姿勢改善', '健康維持', 'リフレッシュ'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
+      hours: '平日 7:00〜21:00／土日祝 8:00〜18:00',
       closed: '不定休',
       facilities: ['ロッカー', '更衣室（男女別）', 'ウォーターサーバー', 'ピラティス専用マシン完備'],
     },
@@ -61,17 +61,17 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5805739&p_id=4728&pc_id=12432&pl_id=72794',
     image: '/images/studios/club-pilates.webp',
     price: '月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式店舗ページ・税表記なし）',
-    trial: '体験レッスンあり',
+    trial: '30分の体験レッスン 無料',
     features: ['世界最大級', '800店舗以上', 'マシン専門', '初心者歓迎'],
     description: '世界最大級のマシンピラティススタジオで、世界800店舗以上展開しています。ピラティスが初めての方、運動習慣がない方も安心してスタジオにお越しください。クラブピラティスのインストラクターは、豊富な専門知識と観察力で、一人ひとりの動き方やクセに合わせた的確なレッスンを行います。マシンピラティス専門なので、正しいフォームで効率的にエクササイズできます。浅草駅から近くて通いやすい立地です。',
-    access: '浅草駅より徒歩圏内',
-    address: '東京都台東区（浅草吾妻橋エリア、詳細住所は公式サイト参照）',
+    access: '浅草駅 徒歩4分',
+    address: '東京都墨田区吾妻橋1-23-30 パトリア吾妻橋2F',
     popularPlan: {
       name: 'マシンピラティスレッスン',
       description: '世界最大級のマシンピラティス専門スタジオ',
       price: '月4回 13,090円（税表記なし）',
     },
-    options: ['月8回 24,090円', '通い放題 37,290円', '入会金 5,500円（税込）・事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年10月14日確認）'],
+    options: ['月8回 24,090円', '通い放題 37,290円', '入会金 5,500円（税込）・事務手数料 2,200円（税込）', '料金は公式の店舗ページ（2026年12月29日確認）'],
     userProfile: {
       ageRange: '20代〜60代が中心',
       purpose: ['ボディメイク', '運動不足解消', '姿勢改善', 'リフレッシュ'],
@@ -85,23 +85,18 @@ const studios = [
   {
     name: 'ヨガ&ピラティススタジオMAKOTO 浅草橋',
     image: '/images/studios/yoga-makoto-asakusabashi.webp',
-    price: '詳細は公式サイト参照',
-    trial: '体験レッスンあり',
-    features: ['駅徒歩1分', 'ヨガ&ピラティス', '初心者〜上級者', 'リフォーマー完備'],
-    description: '浅草駅より徒歩1分に位置し、初心者から上級者まで楽しめるピラティスとヨガを提供しています。広く開放的なスタジオで、リフォーマーなどのマシンも完備しています。ピラティスとヨガの両方が楽しめるので、気分に合わせて選べます。駅から徒歩1分の好立地で、仕事帰りや買い物ついでに通いやすいスタジオです。初心者から上級者まで、幅広いレベルに対応しています。',
-    access: '浅草駅より徒歩1分',
-    address: '東京都台東区（浅草橋エリア、詳細住所は公式サイト参照）',
+    price: '2026年10月末で閉店（公式のお知らせ）',
+    trial: '受付終了',
+    features: ['2026年10月末で閉店', '後継はstudio SHEEP'],
+    description: '2026年10月末で閉店したスタジオです。公式サイトの2026年9月30日付のお知らせでは、11月中旬〜下旬からstudio SHEEPが運営するピラティス&ヨガのスタジオに生まれ変わると案内されています。新しいスタジオの料金は確認できていません。',
+    access: '浅草橋駅 東口 徒歩1分',
+    address: '東京都台東区柳橋1-23-3',
     popularPlan: {
       name: 'ピラティス&ヨガレッスン',
-      description: '初心者から上級者まで楽しめるレッスン',
-      price: '詳細は公式サイト参照',
+      description: '現在は受け付けていません',
+      price: '2026年10月末で閉店（公式のお知らせ）',
     },
-    options: [
-      'ピラティスクラス',
-      'ヨガクラス',
-      'マシンピラティス',
-      '体験レッスンあり',
-    ],
+    options: ['閉店のため受付終了'],
     userProfile: {
       ageRange: '20代〜60代が中心',
       purpose: ['運動不足解消', '姿勢改善', 'リラックス', '健康維持'],
@@ -115,16 +110,16 @@ const studios = [
   {
     name: 'YARD',
     image: '/images/studios/yard.webp',
-    price: '月4回 10,450円〜',
-    trial: '体験レッスンあり',
-    features: ['ヨガ&ピラティス', '初心者7割', 'アットホーム', '浅草駅近'],
-    description: 'ヨガとピラティスの両方が楽しめるスタジオです。会員の7割が初心者なので、運動が久しぶりでも安心して通えます。アットホームな雰囲気が特徴で、インストラクターが丁寧に指導してくれます。ヨガとピラティスを組み合わせて通えるので、飽きずに続けられます。浅草駅から近くて便利な立地で、仕事帰りにも通いやすいスタジオです。',
-    access: '浅草駅より徒歩圏内',
-    address: '東京都台東区（浅草エリア、詳細住所は公式サイト参照）',
+    price: '月4回 9,680円／月8回 13,860円／通い放題 18,480円',
+    trial: '体験レッスン 0円',
+    features: ['ヨガ&ピラティス', '初心者7割', 'アットホーム', '蔵前駅 徒歩5分'],
+    description: 'ヨガとピラティスの両方が楽しめるスタジオです。会員の7割が初心者なので、運動が久しぶりでも安心して通えます。アットホームな雰囲気が特徴で、インストラクターが丁寧に指導してくれます。ヨガとピラティスを組み合わせて通えるので、飽きずに続けられます。公式の店舗一覧に浅草の店舗はなく、最寄りは蔵前スタジオ（蔵前駅 徒歩5分）です。会員は全店舗を追加料金なしで利用できます。',
+    access: '蔵前駅 徒歩5分（蔵前スタジオ）',
+    address: '東京都台東区蔵前4-16-6',
     popularPlan: {
       name: 'ヨガ&ピラティスレッスン',
       description: '初心者7割のアットホームなスタジオ',
-      price: '月4回 10,450円〜（税込）',
+      price: '月4回 9,680円',
     },
     options: [
       'ヨガクラス',
@@ -146,16 +141,16 @@ const studios = [
     name: 'ELEMENT',
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
-    price: '詳細は公式サイト参照',
-    trial: '体験レッスンあり',
-    features: ['パーソナル', '完全個室', 'マシンピラティス', '一人ひとりに合わせた指導'],
-    description: 'パーソナルトレーニングで一人ひとりに合わせた指導が受けられるスタジオです。完全個室なので他人の目を気にせず集中できます。マシンピラティスのパーソナルレッスンで、正しいフォームをしっかり学べます。パーソナルなので、自分のペースで進められ、丁寧な指導で体の変化を感じられます。効果を実感しやすいスタジオです。',
-    access: '浅草駅より徒歩圏内',
-    address: '東京都台東区（浅草エリア、詳細住所は公式サイト参照）',
+    price: '通い放題 月55,000円〜（税込）',
+    trial: '体験トレーニング 3,300円',
+    features: ['パーソナル', '1回30分から', 'マシンピラティス', '一人ひとりに合わせた指導'],
+    description: 'パーソナルトレーニングで一人ひとりに合わせた指導が受けられるスタジオです。1回30分から受けられます。マシンピラティスのパーソナルレッスンで、正しいフォームをしっかり学べます。パーソナルなので、自分のペースで進められ、丁寧な指導で体の変化を感じられます。効果を実感しやすいスタジオです。',
+    access: '田原町駅 徒歩1分・浅草駅 徒歩6分',
+    address: '東京都台東区寿4-16-6 寿ビル8階',
     popularPlan: {
       name: 'パーソナルレッスン',
-      description: '完全個室のマンツーマン指導',
-      price: '詳細は公式サイト参照',
+      description: 'マンツーマン指導です。入会金は33,000円（初回体験後の入会で16,500円）です。',
+      price: '通い放題 月55,000円〜（税込）',
     },
     options: [
       'パーソナルレッスン',
@@ -169,7 +164,7 @@ const studios = [
     basicInfo: {
       hours: '詳細は公式サイト参照',
       closed: '不定休',
-      facilities: ['完全個室', 'マシンピラティス', 'ロッカー', '更衣室'],
+      facilities: ['マシンピラティス', 'ロッカー', '更衣室'],
     },
   },
   {
@@ -180,7 +175,7 @@ const studios = [
     trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', 'スカイツリー近く', '全国150店舗他店利用', '世界基準の資格'],
     description: '全国展開の大手ピラティススタジオです。浅草から半蔵門線で2駅の錦糸町駅近です。スカイツリー近くの好立地です。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあり、男性も可能です。日本トップの実績を持ち、世界基準の資格と豊富な経験を持つエデュケーターが在籍しています。全国150店舗がすべて利用可能で、出張先や旅行先でも継続できます。',
-    access: '錦糸町駅より徒歩圏内（浅草から半蔵門線で2駅）',
+    access: '錦糸町駅 南口・2番出口 徒歩4分（浅草から半蔵門線で2駅）',
     address: '東京都墨田区江東橋4丁目25-8 オカバ錦糸町ビル 601',
     popularPlan: {
       name: 'マットグループ月4',
@@ -199,7 +194,7 @@ const studios = [
       purpose: ['運動不足解消', '姿勢改善', '健康維持', 'リフレッシュ'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
+      hours: '平日 8:00〜21:00／土日祝 8:00〜18:00',
       closed: '不定休',
       facilities: ['ロッカー', '更衣室（男女別）', 'ウォーターサーバー', 'ピラティス専用マシン完備'],
     },
@@ -211,8 +206,8 @@ const studios = [
     price: '月4回 10,450円〜',
     trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', '少人数制', '上野駅近', '全国150店舗他店利用'],
-    description: '全国展開の大手ピラティススタジオです。浅草から銀座線で2駅の上野駅近です。上野公園近くの好立地で、レッスン前後に散策も楽しめます。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあり、男性も可能です。少人数制なので一人ひとり丁寧に見てもらえます。全国150店舗がすべて利用可能で、浅草・錦糸町・上野の各店舗を自由に使い分けられます。',
-    access: '上野駅より徒歩圏内（浅草から銀座線で2駅）',
+    description: '全国展開の大手ピラティススタジオです。浅草から銀座線で行ける上野広小路駅の近くです。レッスン前後に散策も楽しめます。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあり、男性も可能です。少人数制なので一人ひとり丁寧に見てもらえます。全国150店舗がすべて利用可能で、浅草・錦糸町・上野の各店舗を自由に使い分けられます。',
+    access: '上野広小路駅・上野御徒町駅 A4出口 徒歩1分／御徒町駅 南口 徒歩3分',
     address: '東京都台東区上野1丁目20-1 上野一丁目ビル 10階',
     popularPlan: {
       name: 'マットグループ月4',
@@ -231,7 +226,7 @@ const studios = [
       purpose: ['運動不足解消', '姿勢改善', '健康維持', 'リフレッシュ'],
     },
     basicInfo: {
-      hours: '詳細は公式サイト参照',
+      hours: '平日 7:00〜21:55／土日祝 6:30〜21:45',
       closed: '不定休',
       facilities: ['ロッカー', '更衣室（男女別）', 'ウォーターサーバー'],
     },
@@ -283,7 +278,7 @@ const faqs = [
   },
   {
     question: '浅草のピラティススタジオの料金相場は？',
-    answer: '浅草エリアのピラティススタジオの料金相場は、グループレッスンで月4回10,450円〜13,090円程度です。zen place pilates 浅草が月4回10,450円〜、CLUB PILATES 浅草吾妻橋店が月4回 13,090円です。パーソナルレッスンはELEMENTなどで受けられます。体験レッスンは1,000円前後のスタジオが中心です。',
+    answer: 'グループの月4回は、YARD（蔵前）が9,680円、zen place pilates 浅草がマット10,450円・リフォーマー15,400円、CLUB PILATES 浅草吾妻橋店が13,090円、the SILK 浅草店が15,280円です。個別指導は、zen place pilates 浅草のプライベートが月4回38,280円、ELEMENT 浅草・田原町店が通い放題 月55,000円〜です。体験が無料なのはCLUB PILATES・the SILK・YARD・Pilates Meeの4社です（2026年12月29日 各公式サイトで確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -299,7 +294,7 @@ const faqs = [
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
-    answer: 'ピラティスは体幹（コア）を鍛えることに特化したエクササイズです。ヨガは柔軟性と精神的なリラックスを重視します。浅草エリアではヨガ&ピラティススタジオMAKOTOやYARDのように両方楽しめるスタジオもあるので、目的に合わせてお選びください。',
+    answer: 'ピラティスは体幹（コア）を鍛えることに特化したエクササイズです。ヨガは柔軟性と精神的なリラックスを重視します。浅草エリアではYARD（蔵前）のように両方楽しめるスタジオもあるので、目的に合わせてお選びください。',
   },
   {
     question: 'ピラティスで肩こりや腰痛は改善しますか？',
@@ -311,7 +306,7 @@ const faqs = [
   },
   {
     question: 'パーソナルとグループ、どちらがおすすめですか？',
-    answer: 'それぞれに利点があります。パーソナルは一人ひとりに合わせた指導で効果が出やすく、短期間で結果を出したい方におすすめです。浅草エリアではELEMENTが完全個室パーソナルを提供しています。グループは料金を抑えやすく、ほかの参加者と一緒に続けられる点が利点です。まずは体験レッスンで両方を試すことをおすすめします。',
+    answer: 'それぞれに利点があります。パーソナルは一人ひとりに合わせた指導で効果が出やすく、短期間で結果を出したい方におすすめです。浅草エリアではELEMENT 浅草・田原町店がマンツーマンのパーソナルを提供しています。グループは料金を抑えやすく、ほかの参加者と一緒に続けられる点が利点です。まずは体験レッスンで両方を試すことをおすすめします。',
   },
 ]
 
@@ -330,7 +325,7 @@ export default function AsakusaAreaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス浅草おすすめ9選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -353,6 +348,19 @@ export default function AsakusaAreaPage() {
         <AreaConclusion studios={studios} areaName="浅草" />
 
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">浅草のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p><strong>月4回で最も安いのはYARD（最寄りは蔵前スタジオ）の9,680円</strong>、浅草駅から歩ける店ではzen place pilates 浅草のマットグループ月4回 10,450円です。</p><p>マシンのグループは、CLUB PILATES 浅草吾妻橋店が月4回 13,090円、the SILK 浅草店が15,280円、zen place pilates 浅草が15,400円です。CLUB PILATES・the SILK・YARD・Pilates Meeの4社は体験が無料です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 浅草</td><td className="px-4 py-3">マット 500円・マシン 1,000円（2027年1月のキャンペーン価格）<br />通常はマット 3,300円〜・マシン 5,000円〜</td><td className="px-4 py-3">マット月4回 10,450円／フリー 16,940円<br />リフォーマー月4回 15,400円<br />プライベート月4回 38,280円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">都営浅草線 浅草駅 A2a出口 徒歩1分・銀座線 浅草駅 A3出口 徒歩6分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 浅草吾妻橋店</td><td className="px-4 py-3">30分 無料</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円<br />入会金 5,500円・事務手数料 2,200円</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">浅草駅 徒歩4分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 浅草店</td><td className="px-4 py-3">50分 無料</td><td className="px-4 py-3">月4回 15,280円／通い放題 22,280円<br />パーソナル月4回 37,400円<br />施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・パーソナル（女性専用）</td><td className="px-4 py-3">東京メトロ 浅草駅 徒歩1分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ELEMENT 浅草・田原町店</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">通い放題 月55,000円〜<br />入会金 33,000円（初回体験後の入会で16,500円）</td><td className="px-4 py-3">マシンのパーソナル（1回30分から）</td><td className="px-4 py-3">田原町駅 徒歩1分・浅草駅 徒歩6分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">YARD 蔵前スタジオ</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 9,680円／月8回 13,860円／通い放題 18,480円<br />入会金 8,800円・登録料 2,200円</td><td className="px-4 py-3">マットピラティス・ヨガのグループ</td><td className="px-4 py-3">蔵前駅 徒歩5分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 浅草橋店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">3人までのグループ月4回 19,800円<br />パーソナル月4回 39,600円</td><td className="px-4 py-3">マシンのセミパーソナル・パーソナル（女性専用）</td><td className="px-4 py-3">浅草橋駅 徒歩3分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 錦糸町・上野</td><td className="px-4 py-3">浅草と同じ</td><td className="px-4 py-3">マット月4回 10,450円／リフォーマー月4回 15,400円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">錦糸町駅 徒歩4分／上野広小路駅 徒歩1分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">スタジオMAKOTO 浅草橋</td><td className="px-4 py-3">受付終了</td><td className="px-4 py-3">2026年10月末で閉店</td><td className="px-4 py-3">—</td><td className="px-4 py-3">studio SHEEPが運営するスタジオに変わると公式が案内</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://www.zenplace.co.jp/studios/pilates-asakusa" target="_blank" rel="noopener noreferrer" className="underline">zen place pilates 浅草</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/asakusaazumabashi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 浅草吾妻橋店</a>／<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/asakusa-tawaramachi/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 浅草・田原町店</a>／<a href="https://yard-yp.com/menu/" target="_blank" rel="noopener noreferrer" className="underline">YARD 料金</a>／<a href="https://m-pilates.com/shop/tokyo/asakusabashi/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 浅草橋店</a>（いずれも2026年12月29日確認）。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p>
+        </div></section>
         <TableOfContents areaName="浅草" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -427,15 +435,15 @@ export default function AsakusaAreaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜13,090円</td>
+                    <td className="px-4 py-3">9,680円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 10,450円〜</td>
+                    <td className="px-4 py-3">月4回 37,400円〜39,600円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">1,000円〜1,000円</td>
+                    <td className="px-4 py-3">無料〜3,300円</td>
                   </tr>
                 </tbody>
               </table>
@@ -528,11 +536,11 @@ export default function AsakusaAreaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額10,450円から通えるスタジオです。グループレッスンやヨガ併設スタジオなど、費用を抑えたい方におすすめです。
+                  月4回9,680円から通えるスタジオです。グループレッスンやヨガ併設スタジオなど、費用を抑えたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates 浅草（月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• YARD（月4回 10,450円〜）</li>
+                  <li className="text-warm-700">• YARD 蔵前（月4回 9,680円）</li>
                   <li className="text-warm-700">• zen place pilates 上野（月4回 10,450円〜）</li>
                 </ul>
               </div>
@@ -544,7 +552,7 @@ export default function AsakusaAreaPage() {
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• CLUB PILATES 浅草吾妻橋店（マシン専門）</li>
                   <li className="text-warm-700">• zen place pilates 浅草</li>
-                  <li className="text-warm-700">• ELEMENT（完全個室マシン）</li>
+                  <li className="text-warm-700">• ELEMENT 浅草・田原町店（マンツーマン）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -553,9 +561,9 @@ export default function AsakusaAreaPage() {
                   浅草駅から徒歩圏内です。東京メトロ銀座線・都営浅草線・つくばエクスプレスを利用でき、通いやすい環境です。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• ヨガ&ピラティススタジオMAKOTO（駅徒歩1分）</li>
-                  <li className="text-warm-700">• zen place pilates 浅草（駅徒歩圏内）</li>
-                  <li className="text-warm-700">• CLUB PILATES 浅草吾妻橋店（駅徒歩圏内）</li>
+                  <li className="text-warm-700">• the SILK 浅草店（駅徒歩1分）</li>
+                  <li className="text-warm-700">• zen place pilates 浅草（A2a出口 徒歩1分）</li>
+                  <li className="text-warm-700">• CLUB PILATES 浅草吾妻橋店（駅徒歩4分）</li>
                 </ul>
               </div>
             </div>
@@ -600,12 +608,12 @@ export default function AsakusaAreaPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• zen place pilates 浅草（10,450円〜）</li>
-                  <li>• YARD（10,450円〜）</li>
+                  <li>• YARD 蔵前（9,680円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 11,000〜15,000円</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 11,000〜16,000円</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   マシン完備の大手スタジオです。世界最大級のマシン専門スタジオもあります。
@@ -622,7 +630,7 @@ export default function AsakusaAreaPage() {
                   完全パーソナルレッスンです。短期集中で成果を目指したい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• ELEMENT（完全個室パーソナル）</li>
+                  <li>• ELEMENT 浅草・田原町店（通い放題 55,000円〜）</li>
                   <li>• zen place プライベート月4（38,280円）</li>
                 </ul>
               </div>
@@ -652,7 +660,7 @@ export default function AsakusaAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  浅草エリアの料金相場はグループで月4回10,450円〜13,090円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  浅草エリアの料金相場はグループで月4回9,680円〜15,400円です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やマット・ウェアのレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -661,7 +669,7 @@ export default function AsakusaAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。多くのスタジオが無料〜1,000円程度で体験レッスンを提供しているので、体験レッスンをご利用ください。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。無料で体験できるスタジオが4社あるので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -731,7 +739,7 @@ export default function AsakusaAreaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン1,000円〜です。<br />
+              体験レッスンは無料のスタジオもあります。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

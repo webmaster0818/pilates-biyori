@@ -182,7 +182,7 @@ const faqs = [
   },
   {
     question: '築地のピラティスの料金相場は？',
-    answer: '掲載店の公式料金（2026年10月25日確認・税込）では、パーソナルは1回あたり約7,000円（STUDIO IVY 月4回28,000円）〜9,600円（BIRTH pilates studio 1回）、セミパーソナルはPilates Mee 築地店の月4回19,800円（1回あたり4,950円）です。',
+    answer: '掲載店の公式料金（2026年12月29日確認・税込）では、パーソナルは1回あたり約7,000円（STUDIO IVY 月4回28,000円）〜9,600円（BIRTH pilates studio 1回）、セミパーソナルはPilates Mee 築地店の月4回19,800円（1回あたり4,950円）です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -229,7 +229,7 @@ export default function TsukijiPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス築地おすすめ5選<br className="hidden md:block" />
               築地駅からの徒歩分・体験料金・料金プランの比較
@@ -331,11 +331,11 @@ export default function TsukijiPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">掲載スタジオなし</td>
+                    <td className="px-4 py-3">少人数（最大3名）は月4回 19,800円（Pilates Mee）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 9,000円〜37,500円</td>
+                    <td className="px-4 py-3">1回あたり 約7,000円〜9,600円（IVY 月4回 28,000円／BIRTH 1回 9,600円）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>

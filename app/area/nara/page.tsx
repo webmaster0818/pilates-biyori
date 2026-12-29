@@ -26,8 +26,8 @@ const studios = [
     trial: '体験レッスン 無料',
     features: ['女性専用', 'マシン専門', '体験無料', '部位別プログラム'],
     description: '女性専用マシンピラティス専門スタジオです。音楽に合わせたテンポの良いレッスンが特徴です。部位別に特化した多彩なプログラムがあります。',
-    access: '奈良市大安寺エリア（詳細は公式サイトでご確認ください）',
-    address: '奈良県奈良市大安寺（詳細は公式サイトでご確認ください）',
+    access: 'バス停「柏木町」徒歩2分（駐車場あり）',
+    address: '奈良県奈良市大安寺町514-1 PAKETテラス2階',
     popularPlan: { name: '人気プラン', description: '女性専用マシンピラティス専門スタジオです。音楽に合わせたテンポの良いレッスンが特徴です。', price: '月4回 11,220円〜' },
     options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
@@ -63,14 +63,14 @@ const studios = [
   },
   {
     name: 'studio Kulah（スタジオクーラ）',
-    price: '月額制（詳細は公式サイト）',
-    trial: '体験レッスンあり',
+    price: 'グループ月4回 9,600円／パーソナル月4回 35,200円（税込）',
+    trial: 'グループ体験3回 4,500円／パーソナル体験3回 19,800円（税込）',
     features: ['学園前駅徒歩4分', '少人数制', 'ヨガ併設', 'プライベートあり'],
     description: '近鉄学園前駅徒歩4分のピラティス・ヨガ専門スタジオです。少人数制のグループレッスンからプライベートレッスンまで提供しています。',
-    access: '近鉄奈良線「学園前駅」徒歩4分',
-    address: '奈良県奈良市学園前（詳細は公式サイトでご確認ください）',
-    popularPlan: { name: '人気プラン', description: '近鉄学園前駅徒歩4分のピラティス・ヨガ専門スタジオです。少人数制のグループレッスンか', price: '月額制（詳細は公式サイト）' },
-    options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
+    access: '近鉄奈良線「学園前駅」北出口 徒歩4分',
+    address: '奈良県奈良市学園北1-14-5 モンテクール学園前',
+    popularPlan: { name: '人気プラン', description: '近鉄学園前駅徒歩4分のピラティス・ヨガ専門スタジオです。少人数制のグループレッスンか', price: 'グループ月4回 9,600円（税込）' },
+    options: ['ドロップイン 3,500円', '4回券 11,500円／9回券 24,000円', 'Balance（グループ3回＋個人1回）16,400円', '入会金 10,000円（体験期間中は5,000円）'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
@@ -89,14 +89,14 @@ const studios = [
   },
   {
     name: 'GRANDY PILATES STUDIO 学園前店',
-    price: 'パーソナル制（詳細は公式サイト）',
-    trial: '体験レッスンあり',
+    price: 'プライベート月2回 14,300円／月4回 26,400円／1回 7,700円',
+    trial: '体験3回 16,500円',
     features: ['プライベート専門', 'マシン＆マット', '男性利用可', '子連れ歓迎'],
     description: '奈良市のプライベート専門ピラティススタジオです。リフォーマーを用いたマシンピラティスやマットピラティスを提供しています。男性やお子様連れも歓迎です。',
-    access: '近鉄奈良線「学園前駅」徒歩圏内',
-    address: '奈良県奈良市学園前エリア',
-    popularPlan: { name: '人気プラン', description: '奈良市のプライベート専門ピラティススタジオです。リフォーマーを用いたマシンピラティス', price: 'パーソナル制（詳細は公式サイト）' },
-    options: ['体験レッスン', '月額プラン', '回数券', '入会金キャンペーン'],
+    access: '近鉄奈良線「学園前駅」徒歩4分',
+    address: '奈良県奈良市学園前北2-5-1 アネックスミタカ学園前203',
+    popularPlan: { name: '人気プラン', description: '奈良市のプライベート専門ピラティススタジオです。リフォーマーを用いたマシンピラティス', price: '月4回 26,400円' },
+    options: ['月2回 14,300円', '1回（ドロップイン）7,700円', '体験3回 16,500円', '入会金 10,000円'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   }
@@ -105,13 +105,13 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。奈良エリアのスタジオはほとんどが初心者歓迎です。体験レッスンから気軽に始められます。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマー等の専用マシンを使用しています。マシンは負荷を調整しやすく、初心者におすすめです。' },
-  { question: '奈良のピラティスの料金相場は？', answer: 'グループ月4回で11,220円〜程度です。パーソナルは1回 8,000円〜15,000円が目安です。' },
+  { question: '奈良のピラティスの料金相場は？', answer: 'グループの月4回は、studio Kulahが9,600円、ピラティスK 奈良大安寺店が11,220円です。パーソナルの月4回は、GRANDY 学園前店が26,400円、studio Kulahが35,200円、ピラティススタジオDEP 奈良店が37,200円です（2026年12月29日 各公式サイトで確認）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。大切なのは継続することです。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続が大切です。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。靴下（滑り止め付き推奨）も用意しておくと安心です。' },
   { question: 'ピラティスとヨガの違いは何ですか？', answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。目的に合わせてお選びください。' },
-  { question: '男性でも通えるスタジオはありますか？', answer: '奈良エリアには男性利用可のスタジオもあります。各スタジオの詳細は公式サイトでご確認ください。' },
-  { question: '無料で体験できるスタジオは？', answer: 'ピラティスKをはじめ、無料体験を実施しているスタジオが多くあります。各スタジオの最新キャンペーン情報をご確認ください。' },
+  { question: '男性でも通えるスタジオはありますか？', answer: 'GRANDY 学園前店は男性も利用できます。studio Kulahは、家族・カップルでの参加や紹介などの場合に限り男性も利用できます。ピラティスK 奈良大安寺店は女性専用です。' },
+  { question: '無料で体験できるスタジオは？', answer: '公式サイトで体験が0円と確認できたのは、ピラティスK 奈良大安寺店です。ピラティススタジオDEP 奈良店は2,980円（LINE予約限定・通常9,900円）、studio Kulahはグループ体験3回で4,500円、GRANDY 学園前店は体験3回で16,500円です（2026年12月29日確認）。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。最低2ヶ月は継続することをおすすめします。' },
 ]
 
@@ -128,7 +128,7 @@ export default function NaraPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス奈良おすすめ5選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1>
           </div>
         </section>
@@ -139,6 +139,16 @@ export default function NaraPage() {
             </nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">奈良のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月29日に各公式ページで確認）</p><p><strong>グループの月4回で最も安いのはstudio Kulahの9,600円</strong>（学園前）、次がピラティスK 奈良大安寺店の11,220円です。体験が0円なのはピラティスKです。</p><p>マンツーマンの月4回は、GRANDY 学園前店が26,400円、studio Kulahが35,200円、DEP 奈良店が37,200円です。近鉄奈良駅から歩けるのはDEP 奈良店（徒歩5分）です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">studio Kulah</td><td className="px-4 py-3">グループ3回 4,500円／パーソナル3回 19,800円</td><td className="px-4 py-3">グループ月4回 9,600円・1回 3,500円<br />パーソナル月4回 35,200円<br />入会金 10,000円</td><td className="px-4 py-3">グループ・パーソナル（男性は家族・紹介等に限る）</td><td className="px-4 py-3">近鉄 学園前駅 北出口 徒歩4分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 奈良大安寺店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 11,220円／月8回 15,070円／通い放題（1日2回まで）17,820円<br />施設維持費 月825円・初期費用 13,530円</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">バス停「柏木町」徒歩2分・駐車場あり<br />月曜休</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">GRANDY 学園前店</td><td className="px-4 py-3">3回 16,500円</td><td className="px-4 py-3">月2回 14,300円／月4回 26,400円・1回 7,700円<br />入会金 10,000円</td><td className="px-4 py-3">プライベート</td><td className="px-4 py-3">近鉄 学園前駅 徒歩4分</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオDEP 奈良店</td><td className="px-4 py-3">2,980円（LINE予約限定・通常 9,900円）</td><td className="px-4 py-3">月2回 19,200円／月4回 37,200円／月7回 63,000円</td><td className="px-4 py-3">マシンのパーソナル50分（理学療法士・作業療法士が担当）</td><td className="px-4 py-3">近鉄奈良駅 徒歩5分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates butterfly</td><td className="px-4 py-3">公式ページを確認できず</td><td className="px-4 py-3">公式ページを確認できず</td><td className="px-4 py-3">プライベート（女性専用）</td><td className="px-4 py-3">掲載情報は近鉄奈良駅 徒歩3分</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://www.studiokulah.com/price" target="_blank" rel="noopener noreferrer" className="underline">studio Kulah 料金</a>／<a href="https://pilates-k.jp/studio/nara-ken/nara-daianji" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 奈良大安寺店</a>／<a href="https://grandy-pt.com/" target="_blank" rel="noopener noreferrer" className="underline">GRANDY</a>／<a href="https://dep-pilates.com/shop/kinki/nara/" target="_blank" rel="noopener noreferrer" className="underline">DEP 奈良店</a>（いずれも2026年12月29日確認）。Pilates butterflyは公式ページが見つからなかったため、料金を載せていません。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p>
+        </div></section>
         <TableOfContents areaName="奈良" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -170,7 +180,7 @@ export default function NaraPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">料金重視で選ぶ方におすすめです。</p>
-                <ul className="space-y-2 text-sm"><li className="text-warm-700">• ピラティスK 奈良大安寺店（月4回 11,220円〜）</li></ul>
+                <ul className="space-y-2 text-sm"><li className="text-warm-700">• studio Kulah（グループ月4回 9,600円）</li><li>• ピラティスK 奈良大安寺店（月4回 11,220円〜）</li></ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">女性専用</h3>
@@ -192,9 +202,9 @@ export default function NaraPage() {
               <table className="w-full text-sm border-collapse">
                 <thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">種別</th><th className="px-4 py-3 text-left">料金相場</th></tr></thead>
                 <tbody>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">11,220円〜</td></tr>
-                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">1回 8,000円〜15,000円</td></tr>
-                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料〜5,000円</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">9,600円〜11,220円</td></tr>
+                  <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">月4回 26,400円〜37,200円</td></tr>
+                  <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">1回 0円〜2,980円／3回 4,500円〜19,800円</td></tr>
                 </tbody>
               </table>
             </div>
@@ -259,7 +269,7 @@ export default function NaraPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">失敗しないスタジオの選び方</h2>
             <div className="space-y-8">
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、体幹強化など目的によって最適なスタジオは変わります。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">奈良の料金相場はグループ月4回で11,220円〜です。入会金やキャンペーンもご確認ください。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">奈良の掲載店では、グループ月4回が9,600円〜11,220円、パーソナル月4回が26,400円〜37,200円です。入会金やキャンペーンもご確認ください。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">複数のスタジオで体験レッスンを受けて比較することをおすすめします。体験当日の入会で特典を用意しているスタジオもあります。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">自宅や職場からの距離、駅からの徒歩時間、営業時間をご確認ください。継続するには通いやすさが最も重要です。</p></div>
             </div>
@@ -283,7 +293,7 @@ export default function NaraPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスン無料〜5,000円です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">体験レッスンは0円のスタジオもあります。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>

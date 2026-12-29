@@ -2146,3 +2146,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 期限: IVY 福岡大橋・鹿児島・八王子の体験無料は 1/31 まで（千葉は 1/20〜1/31）。the SILK 以外に zen place の体験割引も 1/31 まで。
 
 - 12:56 /area/chiba/: Rintosull 千葉店「要問合せ」→月4回 8,800円（税込・公式 12/29）。FAQ「一番安いのは La pilates」の誤り、相場表・目安・予算別の一覧、brands-aggregate も同じ値に。
+
+## 2026-12-29 16時 エリア9頁の早見表・公式値への訂正
+- 早見表（id="quick-table"）を新設：tama-center／akita／nara／asakusa／monzen-nakacho／gamo／musashikoganei。tsukiji・ikoma は既存の表を残して相場・FAQ を訂正。記事は pilates-chugakusei（7ブランド＋研究2件）・pilates-rigaku-ryouhoushi（国家資格の答え）・pilates-beginner-home（冒頭に答え・厚労省ガイドで頻度を裏づけ、出典のない目安を外した）・/basics/（よくある疑問の表）
+- 店の変化：秋田 STUDIO CAMAKURA→anella 秋田スタジオ、浅草橋 MAKOTO は 2026年10月末で閉店（カードに明記・一覧から外すかは判断待ち）、YARD は浅草に店舗なし（最寄りは蔵前）
+- 公式ページが見つからない店（早見表に「公式ページを確認できず」）：NARERU、Pilates butterfly 奈良、DIVA 門前仲町、スタジオプラス 清澄白河、Pilasuru、Star Pilates
+- 期限：zen place の体験キャンペーン（マット500円・マシン1,000円）は 2027/1/31 まで → 2/1 に tama-center・asakusa・monzen-nakacho の早見表も通常料金へ戻す。anella の体験は 12/30 までキャンペーン0円、本文は通常3,000円で記載済み

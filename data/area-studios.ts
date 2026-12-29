@@ -286,7 +286,7 @@ export const areaStudios: Record<string, AreaData> = {
         officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
         image: '/images/studios/rintosull-akita.webp',
         rating: 4.5,
-        price: '月会費 8,800円～16,800円',
+        price: '月4回 8,800円／ライト 10,800円／プレミアムフリー 16,800円（税込・運営管理費680円/月）',
         trial: '体験レッスン0円',
         features: ['女性専用', 'マシンピラティス×ホットヨガ', 'LAVA併設'],
         description:
@@ -295,15 +295,16 @@ export const areaStudios: Record<string, AreaData> = {
         address: '秋田県秋田市御所野地蔵田1-1-3 イオンモール秋田 バスロータリー横外部棟',
       },
       {
-        name: 'STUDIO CAMAKURA',
+        // 2026-12-29 公式 https://anella-pilates.jp/studio/akita/ で「旧 STUDIO CAMAKURA」表記・料金を確認して訂正
+        name: 'anella 秋田スタジオ（旧 STUDIO CAMAKURA）',
         image: '/images/studios/studio-camakura-akita.webp',
         rating: 4.6,
-        price: 'ライト11,000円/月～プレミアム15,400円/月',
-        trial: '無料体験レッスン',
-        features: ['ピラティス専門', 'マシン・マットレッスン', '初心者対応'],
+        price: '月4回 11,000円／月6回 14,300円／プレミアム 18,700円',
+        trial: '体験レッスン 通常3,000円',
+        features: ['女性専用', 'マシンピラティス', '最大10名のグループ'],
         description:
-          '秋田県初のピラティス専門スタジオです。マシン(リフォーマー)とマットの両方を提供しています。初心者向けカウンセリングを実施しています。',
-        access: 'JR秋田駅東口徒歩9分',
+          'STUDIO CAMAKURAから名称が変わった、女性専用のマシンピラティススタジオです。最大10名のグループレッスンを行っています。入会金は16,500円、事務手数料は5,500円です（2026年12月29日 公式サイトで確認）。',
+        access: '秋田駅 徒歩9分',
         address: '秋田県秋田市東通2-3-1',
       },
       {
@@ -311,8 +312,8 @@ export const areaStudios: Record<string, AreaData> = {
         officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5939224&p_id=6411&pc_id=18116&pl_id=82290', // 2026-12-04 もしも 6411（公式 beat-pilates.com の店舗一覧で同チェーンと確認）
         image: '/images/studios/beat-pilates-akita.webp',
         rating: 4.3,
-        price: '公式サイト記載(画像)',
-        trial: '体験セッション予約あり',
+        price: '月4回 9,000円〜13,200円（ブランド公式の表記・店舗により異なる）',
+        trial: '体験 45分 1,000円（通常3,300円）',
         features: ['暗闇系マシンピラティス', '回数券無期限繰越', '安定期妊婦可'],
         description:
           '暗闇系マシンピラティス専門スタジオです。回数券は無期限で繰越可能です。クレジットカード決済のみ対応です。',
@@ -4661,7 +4662,7 @@ export const areaStudios: Record<string, AreaData> = {
         price: '月4回 13,090円 / 月8回 24,090円 / 通い放題 37,290円（公式店舗ページ・税表記なし）',
         priceList: ['30分の体験レッスン 無料', '入会金 5,500円（税込）※当日入会で0円のキャンペーンあり', 'EFT4（月4回）13,090円／EFT8（月8回）24,090円／UNLIMITED（通い放題）37,290円（公式店舗ページの表記）'],
         trial: '30分の体験レッスン 無料',
-        trialSource: { url: 'https://clubpilates.co.jp/studio/musashikoganei/', checkedAt: '2026年12月13日' },
+        trialSource: { url: 'https://clubpilates.co.jp/studio/musashikoganei/', checkedAt: '2026年12月29日' },
         features: ['マシンピラティス', 'グループレッスン', '武蔵小金井駅 徒歩1分'],
         description: 'リフォーマーなどのマシンを使ったグループレッスンを行うスタジオです。料金は月4回・月8回・通い放題の3種類の月会費プランです。体験レッスン当日の入会で入会金が0円・月会費3ヶ月20%OFFになるキャンペーンが公式店舗ページに掲載されています（条件は公式サイトでご確認ください）。',
         access: '武蔵小金井駅より徒歩1分',
@@ -4674,7 +4675,7 @@ export const areaStudios: Record<string, AreaData> = {
         price: 'レギュラー月4回 39,920円（税込・適用条件付きの価格 36,520円）',
         priceList: ['体験レッスン（50分・レッスン・カウンセリング込）980円（通常 11,000円）', 'ライト 月2回 19,960円（税込）※適用条件付きの価格 18,720円', 'レギュラー 月4回 39,920円（税込）※適用条件付きの価格 36,520円', 'プレミアム 月6回 59,880円（税込）※適用条件付きの価格 54,200円', '入会金 22,000円（体験当日の入会で無料）'],
         trial: '体験レッスン（50分）980円（通常 11,000円）',
-        trialSource: { url: 'https://well-pilates.jp/location/musashikoganei/', checkedAt: '2026年12月13日' },
+        trialSource: { url: 'https://well-pilates.jp/location/musashikoganei/', checkedAt: '2026年12月29日' },
         features: ['パーソナル（マンツーマン）', 'マシンピラティス', '男性利用可'],
         description: 'マシンを使ったマンツーマンのパーソナルピラティススタジオです。公式の店舗ページでは、男性も通えると案内されています。月額プランの割引価格は定員に達し次第終了する可能性があり、適用条件は来店時に説明すると記載されています。',
         access: 'JR中央線 武蔵小金井駅 徒歩6分',
@@ -4688,7 +4689,7 @@ export const areaStudios: Record<string, AreaData> = {
         price: '60分 8,800円 / 60分4回券 33,400円 / 8回券 63,360円（1回あたり・回数券）',
         priceList: ['入会金 無料', '初回体験 60分 5,500円（姿勢・動作診断付き）', '60分トレーニングまたはパーツケア 8,800円', '90分スペシャルコース 12,000円／120分スペシャルコース 16,000円', '回数券：60分4回券 33,400円／8回券 63,360円'],
         trial: '初回体験 60分 5,500円（姿勢・動作診断付き）',
-        trialSource: { url: 'https://www.npilafit.com/', checkedAt: '2026年12月13日' },
+        trialSource: { url: 'https://www.npilafit.com/', checkedAt: '2026年12月29日' },
         features: ['パーソナル（マンツーマン）', 'マシンピラティス', '完全予約制'],
         description: 'マンツーマンのパーソナルマシンピラティススタジオで、ピラティスに筋力トレーニングとボディケアを組み合わせたメニューがあります。入会金は無料です。武蔵小金井駅からは徒歩10分です。',
         access: 'JR中央線 武蔵小金井駅より徒歩10分',
@@ -4697,7 +4698,7 @@ export const areaStudios: Record<string, AreaData> = {
         basicInfo: { hours: '9:00〜21:00（完全予約制）', closed: '公式サイトに記載なし', facilities: ['駐輪場'] },
       },
       {
-        // 2026-12-13 追加（相互リンク了承済み 12/8 メール）。値はすべて公式の店舗ページ https://yuzu-pilates.com/studios/musashi-koganei/ （2026年12月13日確認）。写真は YUZU 提供
+        // 2026-12-13 追加（相互リンク了承済み 12/8 メール）。値はすべて公式の店舗ページ https://yuzu-pilates.com/studios/musashi-koganei/ （2026年12月29日確認）。写真は YUZU 提供
         name: 'パーソナルマシンピラティスYUZU 武蔵小金井店',
         officialUrl: 'https://yuzu-pilates.com/studios/musashi-koganei/',
         dofollow: true,
@@ -4705,9 +4706,9 @@ export const areaStudios: Record<string, AreaData> = {
         price: '月4プラン 31,200円（税込・1回あたり7,800円）',
         priceList: ['体験予約 500円（税込）', 'サブスクプラン：月4プラン 31,200円（1回あたり7,800円）／月6プラン 43,200円（1回あたり7,200円）（税込）', '月2プラン 16,800円（税込・1回あたり8,400円）※月4・月6プランのいずれかで3ヶ月継続後に利用可能'],
         trial: '体験レッスン 500円（税込・マシンピラティス30分＋カウンセリング等で約60分）',
-        trialSource: { url: 'https://yuzu-pilates.com/studios/musashi-koganei/', checkedAt: '2026年12月13日' },
+        trialSource: { url: 'https://yuzu-pilates.com/studios/musashi-koganei/', checkedAt: '2026年12月29日' },
         features: ['パーソナル（マンツーマン）', '完全個室', 'マシンピラティス', '武蔵小金井駅 徒歩3分'],
-        description: '武蔵小金井駅から徒歩3分の、完全個室のパーソナルマシンピラティススタジオです。公式の店舗ページでは、インストラクターがマンツーマンで身体の状態や悩みを確認し、一人ひとりに合わせたレッスンを行うと案内されています。料金はサブスクプランの月4プラン31,200円・月6プラン43,200円（税込）で、体験レッスンは500円（税込）です（公式の店舗ページ 2026年12月13日確認）。',
+        description: '武蔵小金井駅から徒歩3分の、完全個室のパーソナルマシンピラティススタジオです。公式の店舗ページでは、インストラクターがマンツーマンで身体の状態や悩みを確認し、一人ひとりに合わせたレッスンを行うと案内されています。料金はサブスクプランの月4プラン31,200円・月6プラン43,200円（税込）で、体験レッスンは500円（税込）です（公式の店舗ページ 2026年12月29日確認）。',
         access: '武蔵小金井駅 徒歩3分（公式の店舗ページの表記）',
         address: '〒184-0004 東京都小金井市本町2丁目6-7 ペガサスマンション第2武蔵小金井 402',
         personal: true,
@@ -7413,7 +7414,7 @@ export const areaStudios: Record<string, AreaData> = {
         description: '女性専用のマシンピラティススタジオです。プレミアムフリーのプランでは、LAVAとBurnesStyleの全店も利用できます。支払いはキャッシュレスのみで、駐車場・駐輪場とシャワーはありません。',
         access: '南越谷駅南口・新越谷駅北口 徒歩1分（蒲生駅から新越谷駅まで電車1駅）',
         address: '埼玉県越谷市南越谷1-19-3 パインズビル 3F',
-        trialSource: { url: 'https://rintosull.jp/shop/saitama/minami-koshigaya/', checkedAt: '2026年12月25日' },
+        trialSource: { url: 'https://rintosull.jp/shop/saitama/minami-koshigaya/', checkedAt: '2026年12月29日' },
         basicInfo: {
           hours: '月〜金 8:20〜22:30／土・祝 7:20〜20:00（日によって異なる場合あり）',
           closed: '毎週日曜・第4木曜',
@@ -7430,7 +7431,7 @@ export const areaStudios: Record<string, AreaData> = {
         description: '女性専用のパーソナルマシンピラティススタジオです。インストラクターは全員女性で、全米スポーツ医学協会の有資格者が監修したプログラムを導入しています。月額制の未消化分は、回数の制限なく繰り越せます。',
         access: '新越谷駅西口・南越谷駅南口 徒歩1分（蒲生駅から新越谷駅まで電車1駅）',
         address: '埼玉県越谷市南越谷4-11-16 CAPITAL STATION 401号',
-        trialSource: { url: 'https://sakura-pilates.jp/studios/koshigaya/', checkedAt: '2026年12月25日' },
+        trialSource: { url: 'https://sakura-pilates.jp/studios/koshigaya/', checkedAt: '2026年12月29日' },
         basicInfo: {
           hours: '8:00〜21:30',
           closed: '年末年始（12/29〜1/3）',
@@ -7447,7 +7448,7 @@ export const areaStudios: Record<string, AreaData> = {
         description: 'マシンピラティス・筋力トレーニング・整体ストレッチを組み合わせた、完全個室・マンツーマンのスタジオです。理学療法士が監修したプログラムを取り入れています。男性も利用でき、お子様連れやベビーカーでの来店も可能です。',
         access: '新越谷駅 徒歩1分・南越谷駅 徒歩2分（蒲生駅から新越谷駅まで電車1駅）',
         address: '埼玉県越谷市南越谷4-11-4 セントエルモ新越谷603',
-        trialSource: { url: 'https://www.exeed-pilates-minamikoshigaya.com/', checkedAt: '2026年12月25日' },
+        trialSource: { url: 'https://www.exeed-pilates-minamikoshigaya.com/', checkedAt: '2026年12月29日' },
         basicInfo: {
           hours: '平日 8:00〜23:00／土日 8:00〜20:00',
           closed: '不定休',
