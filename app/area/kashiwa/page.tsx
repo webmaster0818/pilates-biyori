@@ -53,7 +53,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['柏駅徒歩1分', '2025年新規OPEN', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。柏駅から徒歩1分です。2025年1月にオープンした新しいスタジオです。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。朝7時から夜22時まで幅広い時間帯でレッスンを提供しています。',
     access: 'JR常磐線・東武野田線「柏駅」東口 徒歩1分',
@@ -228,7 +228,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'ピラティスK・the SILK・Pilates Meeは体験が無料です。zen placeはグループ体験1,000円です。Mapilaも体験レッスンがあります。',
+    answer: 'ピラティスK・the SILK・Pilates Meeは体験が無料です。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。Mapilaも体験レッスンがあります。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -282,7 +282,7 @@ export default function KashiwaPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">柏のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>柏のグループレッスン月4回は、<strong>Mapila（マピラ）柏店の7,700円が最安</strong>です。zen place のマットが9,625円、ピラティスK が13,420円、the SILK が14,370円です（税込）。</p><p>体験が無料なのは、ピラティスK・the SILK・Pilates Mee の3店です。3名までのセミパーソナルは Pilates Mee の月4回 19,800円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Mapila 柏店</td><td className="px-4 py-3">公式サイトで確認</td><td className="px-4 py-3">月4回 7,700円／月8回 11,550円／平日昼 11,550円／フルタイム 14,300円（税込）。別に営業管理費 月980円</td><td className="px-4 py-3">予約不要のマシン・女性専用</td><td className="px-4 py-3">柏駅東口改札 徒歩1分／月金 10:00〜22:00・火〜木 9:30〜22:00・土日祝 8:30〜18:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 柏</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">柏駅東口 徒歩1分／平日 8:30〜21:00・土日祝 8:30〜17:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 柏</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">柏駅東口 徒歩1分／平日 8:30〜21:00・土日祝 8:30〜17:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 柏店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">柏駅東口 徒歩3分／火金 10:00〜15:00・17:30〜22:00、土祝 10:00〜18:30・月曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 柏店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 12,280円／月4回 14,370円／平日昼の通い放題 17,780円／通い放題 19,980円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">柏駅 徒歩1分／7:30〜21:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 柏店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">3名までのセミパーソナル・個別・女性専用</td><td className="px-4 py-3">柏駅 徒歩4分／9:00〜21:15</td></tr>
@@ -370,7 +370,7 @@ export default function KashiwaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円（プライベート体験を除く）</td>
+                    <td className="px-4 py-3">無料〜1,000円（プライベート体験を除く）</td>
                   </tr>
                 </tbody>
               </table>
@@ -594,7 +594,7 @@ export default function KashiwaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ピラティスK・the SILK・Pilates Meeは体験が無料です。zen placeのマットは1,000円で体験可能です。まずは気になるスタジオで体験してみることをおすすめします。
+                  ピラティスK・the SILK・Pilates Meeは体験が無料です。zen placeのマットは500円（2027年1月のキャンペーン価格）で体験可能です。まずは気になるスタジオで体験してみることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

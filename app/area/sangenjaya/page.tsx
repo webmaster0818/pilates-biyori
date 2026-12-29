@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）／2026-12-27公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-sancha', checkedAt: '2026-12-27' },
     features: ['マット&マシン', '初心者歓迎', '三軒茶屋駅世田谷通り口徒歩3分', '男性利用可'],
     description: '全国100店舗以上展開の大手ピラティススタジオです。三軒茶屋駅世田谷通り口から徒歩3分の好立地です。マットグループ、マシン（リフォーマー）グループ、プライベートレッスンと幅広いメニューを提供しています。マットグループ月4回10,450円〜とリーズナブルです。経験豊富なエデュケーターが一人ひとりに合わせた丁寧な指導を行います。男性も利用可能です。',
@@ -363,7 +363,7 @@ export default function SangenjayaPage() {
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">NATURAglam 三軒茶屋</td><td className="px-4 py-3">1,000円</td><td className="px-4 py-3">月4回 5,280円／月8回 8,580円（税込）</td><td className="px-4 py-3">ヨガ・マットのグループ・女性専用</td><td className="px-4 py-3">南口B 徒歩1分</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 三軒茶屋店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 9,800円／2店舗通い放題 14,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・男女共用</td><td className="px-4 py-3">世田谷通り口 徒歩2分／月〜金 8:30〜22:45・土日祝 7:30〜20:15・水曜休</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CALDO 三軒茶屋店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">ホットヨガ 月4回 9,790円、マシンピラティス付き 17,710円／19,800円（税込）。別に営業管理費 月980円</td><td className="px-4 py-3">ホットヨガ＋マシン・女性専用</td><td className="px-4 py-3">北口A 徒歩1分／平日 10:00〜22:30・土日 8:30〜19:30</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 三軒茶屋</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">世田谷通り口 徒歩3分／平日 7:15〜21:10・土日祝 7:00〜18:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 三軒茶屋</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">世田谷通り口 徒歩3分／平日 7:15〜21:10・土日祝 7:00〜18:30</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスミラー 三軒茶屋</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月6回 12,100円（追加 1回 1,100円）、プライベート 30分 4,400円／50分 6,600円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">南口B 徒歩2分／水曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 三軒茶屋店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（公式に税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">徒歩3分／平日 7:00〜21:00（月木 8:00〜）・土 8:00〜17:00・日 7:00〜19:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ELEMENT 三軒茶屋本店</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">月4回 22,000円／月8回 40,000円／通い放題 55,000円</td><td className="px-4 py-3">30分のマンツーマン</td><td className="px-4 py-3">徒歩8分／10:00〜22:00</td></tr>
@@ -459,7 +459,7 @@ export default function SangenjayaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜5,000円（zen place のプライベート体験は9,900円〜・2026年12月27日 各公式で確認）</td>
+                    <td className="px-4 py-3">無料〜5,000円（zen place のプライベート体験は通常9,900円・2027年1月のキャンペーン価格5,000円・2026年12月27日 各公式で確認、zen place は12月29日）</td>
                   </tr>
                 </tbody>
               </table>

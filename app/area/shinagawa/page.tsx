@@ -52,7 +52,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&マシン', '五反田駅徒歩5分', '男性利用可', '朝7:30から'],
     description: '全国100店舗以上展開の大手ピラティススタジオです。五反田駅東口から徒歩圏内、品川からも山手線で1駅です。マットグループ、マシングループ、プライベートレッスンに対応しています。朝7:30から夜20:55まで営業しています。',
     access: 'JR山手線・東急池上線「五反田駅」東口 徒歩5分 / 品川駅から山手線で2駅',
@@ -83,7 +83,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&マシン', '大井町駅徒歩3分', '男性利用可', '初心者歓迎'],
     description: 'zen placeの大井町スタジオです。大井町駅C出口から徒歩3分です。JR京浜東北線、東急大井町線、りんかい線の3路線が利用可能です。マットグループからプライベートまで幅広く対応しています。',
     access: 'JR京浜東北線・東急大井町線・りんかい線「大井町駅」C出口 徒歩3分',
@@ -114,7 +114,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 9,625円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&マシン', '五反田駅徒歩4分', '男性利用可', '初心者歓迎'],
     description: 'zen placeの五反田エリア2店舗目です（西口側）。五反田駅西口・都営浅草線A5出口から徒歩5分です。東口店と合わせて品川区内に複数店舗展開しています。',
     access: 'JR山手線・東急池上線「五反田駅」西口 徒歩4分',
@@ -226,9 +226,9 @@ export default function ShinagawaPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">品川のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>品川駅から歩けるのは <strong>Rintosull 品川店（港南口 徒歩2分）で、月4回 8,800円</strong>です。近くの駅まで広げると、zen place 五反田西口のマットが月4回 9,625円、zen place 大井町・五反田東口のマットが10,450円、the SILK 田町店が15,280円です（税込）。</p><p>体験が無料なのは、Rintosull と the SILK の2店です。マンツーマンは STUDIO IVY 三田店の月2回 15,000円・月4回 28,000円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 品川店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円、入会時の施設使用料 2,500円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">品川駅港南口 徒歩2分／月〜金 8:40〜22:20・土祝 7:00〜19:30・日曜と第4木曜休</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 五反田西口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">五反田駅西口 徒歩4分／平日 10:00〜22:00・土日祝 9:00〜18:00</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 五反田東口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">五反田駅東口 徒歩5分／平日 7:30〜20:55・土日祝 7:00〜19:40</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 大井町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">大井町駅C出口 徒歩3分／平日 7:00〜21:10・土日祝 7:00〜16:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 五反田西口</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">五反田駅西口 徒歩4分／平日 10:00〜22:00・土日祝 9:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 五反田東口</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">五反田駅東口 徒歩5分／平日 7:30〜20:55・土日祝 7:00〜19:40</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 大井町</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">大井町駅C出口 徒歩3分／平日 7:00〜21:10・土日祝 7:00〜16:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 田町店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼の通い放題 19,280円／通い放題 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">田町駅 徒歩4分／7:30〜21:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 三田店</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円</td><td className="px-4 py-3">個室のマンツーマン</td><td className="px-4 py-3">赤羽橋駅 徒歩5分／8:00〜21:00</td></tr>
           </tbody></table></div>
@@ -541,7 +541,7 @@ export default function ShinagawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  Rintosull と the SILK は体験が無料、zen place のマットは1,000円なので、体験レッスンをご利用ください。
+                  Rintosull と the SILK は体験が無料、zen place のマットは500円（2027年1月のキャンペーン価格）なので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

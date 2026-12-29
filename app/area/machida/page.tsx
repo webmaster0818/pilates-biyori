@@ -25,9 +25,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'グループ体験 1,000円',
-    features: ['マット&マシン対応', '男性利用可', '全国150店舗他店利用', 'グループ体験1,000円'],
-    description: 'マット&マシン両方に対応したピラティススタジオです。マットグループは月4回9,625円（グレード02・税込）です。全国150店舗以上で他店利用可能です。男性も通えるスタジオです。グループ体験1,000円で気軽にスタートです。',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
+    features: ['マット&マシン対応', '男性利用可', '全国150店舗他店利用', 'マットグループ体験500円（2027年1月のキャンペーン価格）'],
+    description: 'マット&マシン両方に対応したピラティススタジオです。マットグループは月4回9,625円（グレード02・税込）です。全国150店舗以上で他店利用可能です。男性も通えるスタジオです。マットグループ体験500円（2027年1月のキャンペーン価格）で気軽にスタートです。',
     access: 'JR横浜線・小田急線「町田駅」周辺',
     address: '東京都町田市原町田4丁目15-13 サンウッド町田 4階',
     popularPlan: {
@@ -149,7 +149,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。町田エリアのスタジオはほとんどが初心者歓迎です。Rintosullは初心者87%以上、zen place pilatesはグループ体験1,000円で気軽に始められます。',
+    answer: '問題ありません。町田エリアのスタジオはほとんどが初心者歓迎です。Rintosullは初心者87%以上、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽に始められます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -527,7 +527,7 @@ export default function MachidaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ピラティスK・Rintosullは無料体験を実施しています。zen place pilatesはグループ体験1,000円です。まずは試してみることをおすすめします。
+                  ピラティスK・Rintosullは無料体験を実施しています。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）です。まずは試してみることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

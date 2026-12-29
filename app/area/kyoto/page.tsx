@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['全国150店舗他店利用', 'マット&マシン対応', '男性利用可', '四条駅・烏丸駅 徒歩1分'],
     description: '全国150店舗を展開する大手ピラティススタジオです。四条駅12番出口・烏丸駅から徒歩1分です。マットとマシン両方のレッスンに対応しています。男性も利用可能で全店舗他店利用可能です。',
     access: '阪急京都線「烏丸駅」・地下鉄烏丸線「四条駅」12番出口 徒歩1分',
@@ -232,7 +232,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKは体験0円、Rintosullとアーバンクラシックも無料体験があります。zen placeはマットグループ体験1,000円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKは体験0円、Rintosullとアーバンクラシックも無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -292,7 +292,7 @@ export default function KyotoPage() {
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">アーバンクラシック 四条河原町店</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）。4か月目から運営管理費 月480円</td><td className="px-4 py-3">30分のマシン・予約不要・男女可</td><td className="px-4 py-3">京都河原町駅 徒歩3分／平日 10:00〜21:30・土祝 10:00〜19:30・日曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 京都四条烏丸店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">烏丸駅15番出口 徒歩2分／月〜金 8:50〜22:20・土祝 7:20〜19:35・日曜と第4木曜休</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">四条駅12番出口・烏丸駅 徒歩1分／平日 7:00〜22:00・土日祝 7:10〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">四条駅12番出口・烏丸駅 徒歩1分／平日 7:00〜22:00・土日祝 7:10〜18:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 京都四条烏丸店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">烏丸駅 徒歩1分（18番出口直結）／火水金 10:00〜15:00・17:00〜22:00、木 17:30〜22:00・月曜休</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates MUSE 京都四条大宮</td><td className="px-4 py-3">3,000円（50分）</td><td className="px-4 py-3">セルフ利用 月10,000円／パーソナル月1回付き 19,900円／月4回付き 46,000円（税込）</td><td className="px-4 py-3">70分のマンツーマン＋24時間セルフ・女性専用</td><td className="px-4 py-3">大宮駅・四条大宮駅 徒歩約1分／パーソナル 9:00〜12:00・13:00〜20:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスアヴニール 京都山科店</td><td className="px-4 py-3">90分 2,980円</td><td className="px-4 py-3">30分 月2回 9,900円／月4回 19,360円、60分 月4回 35,200円（税込・Advanceトレーナーの場合）</td><td className="px-4 py-3">個室のマンツーマン・男女可</td><td className="px-4 py-3">四宮駅 徒歩2分・山科駅 徒歩9分／7:00〜23:00・年中無休</td></tr>
@@ -605,7 +605,7 @@ export default function KyotoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ピラティスKは体験0円、Rintosullとアーバンクラシックも無料体験があります。zen placeのマットグループは1,000円、Pilates MUSEは3,000円で試せます。
+                  ピラティスKは体験0円、Rintosullとアーバンクラシックも無料体験があります。zen placeのマットグループは500円（2027年1月のキャンペーン価格）、Pilates MUSEは3,000円で試せます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

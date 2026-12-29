@@ -57,7 +57,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マット月4回 10,450円〜',
-    trial: '体験レッスン 1,000円（初回・マットグループ）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['マット＆マシン', '男性利用可', '銀座一丁目駅徒歩1分', '全店他店利用可'],
     description: '全国150店舗以上を展開する日本最大級のピラティススタジオです。銀座一丁目駅10番出口から徒歩1分、有楽町駅からも近い好立地です。マットグループからマシングループ、プライベートレッスンまで多彩なプログラムを提供しています。全店舗他店利用可能で、男性も利用可能です。22年の実績と累計500万回以上のレッスン提供実績を持つ信頼のスタジオです。',
     access: '銀座一丁目駅10番出口徒歩1分 / 有楽町駅からも近い',
@@ -261,7 +261,7 @@ export default function YurakuchoPage() {
         <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">有楽町のピラティス早見表｜駅徒歩・月額・体験</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">駅から（公式表記）</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間／定休日</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 銀座店（銀座4-4-1 銀座清水ビルB2F）</td><td className="px-4 py-3">JR 有楽町駅 中央口 徒歩5分／銀座駅 B2・B4出口 徒歩1分</td><td className="px-4 py-3">月4回 9,800円＋運営管理費 月680円</td><td className="px-4 py-3">マシングループ（女性専用）</td><td className="px-4 py-3">無料体験会 0円（約45分）</td><td className="px-4 py-3">店舗ページに記載なし／毎週日曜・第4水曜</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK 銀座店（銀座1-6-10 上一ビルディング7F）</td><td className="px-4 py-3">JR 有楽町駅 京橋口 徒歩6分／銀座一丁目駅 6番出口 徒歩1分</td><td className="px-4 py-3">月4回 13,420円＋施設維持費 月825円（2027年2月度から月1,210円・税込）</td><td className="px-4 py-3">マシングループ（女性専用）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">平日 9:30〜16:00・17:30〜22:00、土日祝 9:30〜20:00／第一月曜</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 銀座二丁目（銀座2-11-15 SF銀座ビル2F）</td><td className="px-4 py-3">銀座一丁目駅 10番出口 徒歩1分／銀座駅 A13出口 徒歩4分（有楽町駅からの分数は公式に記載なし）</td><td className="px-4 py-3">マット月4回 10,450円（入会金 33,000円・体験当日の入会で無料）</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 1,000円／マシン 3,000円（初回体験キャンペーン）</td><td className="px-4 py-3">平日 7:00〜21:00・土日祝 7:30〜17:00／記載なし</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 銀座二丁目（銀座2-11-15 SF銀座ビル2F）</td><td className="px-4 py-3">銀座一丁目駅 10番出口 徒歩1分／銀座駅 A13出口 徒歩4分（有楽町駅からの分数は公式に記載なし）</td><td className="px-4 py-3">マット月4回 10,450円（入会金 33,000円・体験当日の入会で無料）</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">平日 7:00〜21:00・土日祝 7:30〜17:00／記載なし</td></tr>
         </tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">徒歩分・月額・体験・営業時間は各スタジオの公式店舗ページの表記です（2026年11月8日確認・税込）。有楽町駅からの徒歩分を公式に載せているのは Rintosull 銀座店（中央口 5分）とピラティスK 銀座店（京橋口 6分）です。the SILK 銀座店（銀座駅）・BDC PILATES 銀座スタジオ（銀座駅 C8出口）の料金と体験は、<a href="#studios" className="underline">下のスタジオ紹介</a>をご覧ください。</p></div></section>
 
         <TableOfContents areaName="有楽町" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
@@ -438,7 +438,7 @@ export default function YurakuchoPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月4回1万円前後（9,800円〜10,450円）で通えるリーズナブルなスタジオです。zen placeの体験は初回1,000円（マットグループ）です。費用を抑えたい方におすすめです。
+                  月4回1万円前後（9,800円〜10,450円）で通えるリーズナブルなスタジオです。zen placeの体験は初回500円（2027年1月のキャンペーン価格・マットグループ）です。費用を抑えたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates 銀座二丁目（月4回10,450円〜）</li>
@@ -570,7 +570,7 @@ export default function YurakuchoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。the SILKの無料体験、zen placeの初回1,000円体験など、気軽に試せるスタジオがそろっています。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。the SILKの無料体験、zen placeのマットグループ500円体験（2027年1月のキャンペーン価格）など、気軽に試せるスタジオがそろっています。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -640,7 +640,7 @@ export default function YurakuchoPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスンは無料（the SILK）や1,000円（zen place）から受けられます。<br />
+              初回限定の体験レッスンは無料（the SILK）や500円（zen place のマットグループ・2027年1月のキャンペーン価格）から受けられます。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

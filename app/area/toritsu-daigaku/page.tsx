@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: '体験レッスン 1,000円〜',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['マット&マシン', '都立大学駅徒歩3分', '少人数制', '男性利用可'],
     description: '全国150店舗以上展開の大手ピラティススタジオです。東急東横線都立大学駅北口から徒歩3分の好立地です。米BASIピラティスと提携した世界基準の教育で、有資格エデュケーターが丁寧に指導しています。マットグループ、リフォーマーグループ、プライベートに対応し、AIによる姿勢分析で効果を可視化です。全国店舗を他店利用できるのも魅力です。',
     access: '東急東横線「都立大学駅」北口 徒歩3分',
@@ -325,7 +325,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-jiyugaoka', checkedAt: '2026-11-12' },
     features: ['マット&マシン', '自由が丘駅徒歩2分', '全国店舗他店利用', '男性利用可'],
     description: '自由が丘駅から徒歩2分の好立地です。第1スタジオ（マット・マシン対応）と第2スタジオ（リフォーマー専門・奥沢）の2店舗体制で、レッスン枠が豊富です。都立大学店との他店利用も可能で、ライフスタイルに合わせて使い分けられます。BASIピラティスの世界基準の教育で質の高い指導を提供しています。',
@@ -389,7 +389,7 @@ const faqs = [
   },
   {
     question: '初心者でも大丈夫ですか？',
-    answer: 'はい、どのスタジオも初心者歓迎です。zen placeは体験1,000円〜、the SILKは無料体験、ピラティスミラーは体験0円で気軽に始められます。セミパーソナルのPilates Meeやnoaなら少人数で丁寧に指導してもらえます。',
+    answer: 'はい、どのスタジオも初心者歓迎です。zen placeはマットグループの体験500円〜（2027年1月のキャンペーン価格）、the SILKは無料体験、ピラティスミラーは体験0円で気軽に始められます。セミパーソナルのPilates Meeやnoaなら少人数で丁寧に指導してもらえます。',
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
@@ -776,7 +776,7 @@ export default function ToritsuDaigakuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは無料体験、zen placeは1,000円〜、ピラティスミラーは0円で体験できます。複数のスタジオを体験して、雰囲気やインストラクターとの相性をご確認ください。
+                  the SILKは無料体験、zen placeのマットグループは500円〜（2027年1月のキャンペーン価格）、ピラティスミラーは0円で体験できます。複数のスタジオを体験して、雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

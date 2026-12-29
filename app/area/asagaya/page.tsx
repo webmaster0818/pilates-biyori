@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', '10代〜80代まで', '全国150店舗他店利用', '窓の外に欅の木'],
     description: '全国展開の大手ピラティススタジオです。東京メトロ南阿佐ヶ谷駅2a・2b出口徒歩4分、JR中央線・総武線阿佐ヶ谷駅南口徒歩8分です。窓の外に見える欅の木が美しい、緑いっぱいの明るく開放的なスタジオです。10代から80代まで幅広い年齢層が通い、男性も可能です。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあり、様々な流派の資格を持つエデュケーターが在籍しています。医療機関も推奨している質の高いレッスンでいつまでもアクティブに人生を愉しめます。',
     access: '東京メトロ南阿佐ヶ谷駅2a・2b出口徒歩4分、JR阿佐ヶ谷駅南口徒歩8分',
@@ -135,7 +135,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', '2024年11月拡張移転', '全国150店舗他店利用', '荻窪駅徒歩5分'],
     description: '全国展開の大手ピラティススタジオです。阿佐ヶ谷から中央線で1駅の荻窪駅北口・西口から徒歩5分です。2024年11月30日に拡張移転し、大きな窓から光の入る開放的なスタジオになりました。10代から80代まで幅広い年齢層が通い、男性も可能です。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあります。全国150店舗がすべて利用可能で、阿佐ヶ谷・荻窪・高円寺の各店舗を自由に使い分けられます。',
     access: 'JR中央線・総武線荻窪駅北口・西口徒歩5分（阿佐ヶ谷から中央線で1駅）',
@@ -210,7 +210,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。マットやタオルは、スタジオでレンタルできる場合が一般的です。zen place pilatesの体験レッスンは1,000円で受けられます。詳細は各スタジオの体験レッスン案内でご確認ください。',
+    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。マットやタオルは、スタジオでレンタルできる場合が一般的です。zen place pilatesのマットグループの体験レッスンは500円（2027年1月のキャンペーン価格）で受けられます。詳細は各スタジオの体験レッスン案内でご確認ください。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -269,11 +269,11 @@ export default function AsagayaAreaPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">阿佐ヶ谷のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスンの月4回は、<strong>Rintosull阿佐ヶ谷店の8,800円</strong>（女性専用・税込）が掲載店で最も低く、zen place pilates 阿佐ヶ谷が9,625円から（男女可）、ASAGAYA GRAND PILATES が13,310円です。</p><p>パーソナルの月4回は、<strong>まるはなピラティスの31,500円</strong>から、最大3名のセミパーソナルは Pilates Mee が19,800円です。体験は Rintosull と Pilates Mee が0円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull阿佐ヶ谷店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">阿佐ヶ谷駅南口 徒歩3分／月〜金 8:50〜22:20・土祝 7:20〜19:40</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 阿佐ヶ谷</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 9,625円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">南阿佐ヶ谷駅 徒歩4分・阿佐ヶ谷駅 徒歩8分／平日 7:15〜21:35・土日祝 7:15〜20:55</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 阿佐ヶ谷</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">月4回 9,625円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">南阿佐ヶ谷駅 徒歩4分・阿佐ヶ谷駅 徒歩8分／平日 7:15〜21:35・土日祝 7:15〜20:55</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ASAGAYA GRAND PILATES</td><td className="px-4 py-3">グループ 1,100円／プライベート 3,300円</td><td className="px-4 py-3">月4回 13,310円／月8回 21,780円／フリー 32,670円。別に施設利用料 月550円</td><td className="px-4 py-3">マシンのグループ（最大8名）とプライベート</td><td className="px-4 py-3">阿佐ヶ谷駅・南阿佐ヶ谷駅 徒歩5分／平日 9:30〜21:30・土日 8:00〜17:00、月曜休み</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee阿佐ヶ谷店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">マシン・最大3名のセミパーソナルとパーソナル・女性専用</td><td className="px-4 py-3">阿佐ヶ谷駅 徒歩3分／9:00〜21:15</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">まるはなピラティス</td><td className="px-4 py-3">50分 5,000円</td><td className="px-4 py-3">月4回 31,500円／単発 9,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">阿佐ヶ谷駅 徒歩2分／8:30〜17:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 荻窪（近隣）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">荻窪駅 徒歩5分／平日 8:00〜20:55・土日祝 8:00〜19:40</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 荻窪（近隣）</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">荻窪駅 徒歩5分／平日 8:00〜20:55・土日祝 8:00〜19:40</td></tr>
           </tbody></table></div>
           <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://rintosull.jp/shop/tokyo/asagaya/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull阿佐ヶ谷店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-asagaya" target="_blank" rel="noopener noreferrer" className="underline">zen place 阿佐ヶ谷</a>／<a href="https://grandpilates.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">ASAGAYA GRAND PILATES 料金</a>／<a href="https://m-pilates.com/shop/tokyo/asagaya/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee阿佐ヶ谷店</a>／<a href="https://maruhana-studio.com/" target="_blank" rel="noopener noreferrer" className="underline">まるはなピラティス</a>／<a href="https://www.zenplace.co.jp/studios/pilates-ogikubo" target="_blank" rel="noopener noreferrer" className="underline">zen place 荻窪</a>（いずれも2026年12月27日確認）</p></div></section>
         <TableOfContents areaName="阿佐ヶ谷" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
@@ -583,7 +583,7 @@ export default function AsagayaAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。zen place pilatesは1,000円で体験できるので、体験レッスンをご利用ください。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。zen place pilatesのマットグループは500円（2027年1月のキャンペーン価格）で体験できるので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

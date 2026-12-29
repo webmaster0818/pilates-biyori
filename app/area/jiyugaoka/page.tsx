@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['自由が丘駅徒歩2分', '男性利用可', 'マット&マシン', '2スタジオ展開'],
     description: 'ピラティス専門の大手スタジオです。自由が丘駅から徒歩2分です。自由が丘エリアに第1・第2（奥沢）の2スタジオを展開しており、予約が取りやすくなっています。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: '東急東横線・大井町線「自由が丘駅」徒歩2分',
@@ -612,7 +612,7 @@ export default function JiyugaokaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILK・Dr.ピラティス・ピラティスミラー・LaLa Pilatesは体験0円です。zen placeのマットグループは1,000円、パーソナルジム＆ピラティスLeaは3,400円（当日にコースへ入会すると無料）で体験できます。
+                  the SILK・Dr.ピラティス・ピラティスミラー・LaLa Pilatesは体験0円です。zen placeのマットグループは500円（2027年1月のキャンペーン価格）、パーソナルジム＆ピラティスLeaは3,400円（当日にコースへ入会すると無料）で体験できます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

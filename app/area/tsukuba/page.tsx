@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['つくば駅徒歩5分', '茨城県初', '男性利用可', '全国他店利用'],
     description: '2026年1月にオープンした茨城県初のzen placeピラティススタジオです。つくばエクスプレスつくば駅から徒歩5分です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: 'つくばエクスプレス「つくば駅」徒歩5分',
@@ -229,7 +229,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'CLUB PILATESとPilates KASANEは無料体験があります。zen placeはマットグループ体験1,000円、モナピラティスは体験1,100円です。',
+    answer: 'CLUB PILATESとPilates KASANEは無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）、モナピラティスは体験1,100円です。',
   },
   {
     question: '車で通えるスタジオはありますか？',
@@ -275,10 +275,10 @@ export default function TsukubaPage() {
         <AreaConclusion studios={studios} areaName="つくば" />
 
 
-        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">つくばのピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>つくばのグループ月4回は、<strong>モナピラティスの7,920円が最安</strong>です（みどりの・車で通う方向け）。つくば駅から歩ける店では、zen place のマットが9,625円、CLUB PILATES つくば店が11,990円です。</p><p>マンツーマンは、ReMore が4回 36,000円、La pilates つくば店が月4回 40,000円です。体験は CLUB PILATES が無料、zen place のマットが1,000円、モナピラティスが1,100円です。</p></div>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">つくばのピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>つくばのグループ月4回は、<strong>モナピラティスの7,920円が最安</strong>です（みどりの・車で通う方向け）。つくば駅から歩ける店では、zen place のマットが9,625円、CLUB PILATES つくば店が11,990円です。</p><p>マンツーマンは、ReMore が4回 36,000円、La pilates つくば店が月4回 40,000円です。体験は CLUB PILATES が無料、zen place のマットが500円（2027年1月のキャンペーン価格）、モナピラティスが1,100円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">モナピラティス</td><td className="px-4 py-3">1,100円</td><td className="px-4 py-3">月4回 7,920円／月6回 10,450円／月8回 12,100円（税込）</td><td className="px-4 py-3">マット・リフォーマー・ヨガのグループ・女性専用</td><td className="px-4 py-3">つくば市みどりの（駐車場あり）</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates つくば</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">つくば駅 徒歩5分／平日 9:00〜19:30・土日祝 8:30〜17:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates つくば</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">つくば駅 徒歩5分／平日 9:00〜19:30・土日祝 8:30〜17:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES つくば店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 11,990円／月8回 21,890円／通い放題 36,190円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">つくば駅 徒歩3分（クレオ3F）／平日 7:00〜21:00・土日 7:00〜17:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ReMore（リモア）</td><td className="px-4 py-3">3,000円（通常5,000円・12月末まで）</td><td className="px-4 py-3">4回 36,000円／8回 68,000円／12回 96,000円（税込）</td><td className="px-4 py-3">個室のマンツーマン・女性専用</td><td className="px-4 py-3">つくば駅から車で約10分・洞峰公園 徒歩5分（駐車場あり）／9:30〜19:30</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">La pilates つくば店</td><td className="px-4 py-3">90分 3,000円（通常14,000円）</td><td className="px-4 py-3">月1回 12,000円／月2回 22,000円／月4回 40,000円（税込）</td><td className="px-4 py-3">整体＋マシンのマンツーマン・女性専用</td><td className="px-4 py-3">竹園ショッピングセンターE棟2F（駐車場あり）／9:00〜21:00</td></tr>
@@ -367,7 +367,7 @@ export default function TsukubaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">0円〜3,000円（zen place のプライベート体験は8,250円〜）</td>
+                    <td className="px-4 py-3">0円〜3,000円（zen place のプライベート体験は通常8,250円・2027年1月のキャンペーン価格5,000円）</td>
                   </tr>
                 </tbody>
               </table>
@@ -590,7 +590,7 @@ export default function TsukubaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates つくばスタジオがマットグループ 1,000円・マシングループ 3,000円、CLUB PILATES つくば店が「体験レッスン 無料（30分イントロクラス）」、Pilates KASANE つくば店が「体験レッスン 無料」、モナピラティス（MONA PILATES）が「体験レッスン 1,100円」、La pilates つくば店とReMoreが3,000円です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates つくばスタジオがマットグループ 500円・マシングループ 1,000円（2027年1月のキャンペーン価格）、CLUB PILATES つくば店が「体験レッスン 無料（30分イントロクラス）」、Pilates KASANE つくば店が「体験レッスン 無料」、モナピラティス（MONA PILATES）が「体験レッスン 1,100円」、La pilates つくば店とReMoreが3,000円です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

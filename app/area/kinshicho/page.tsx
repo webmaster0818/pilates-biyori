@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&マシン完備', '初心者歓迎', '錦糸町駅南口徒歩4分', 'エデュケーター養成'],
     description: '全国展開の大手ピラティススタジオです。JR総武線錦糸町駅南口から徒歩4分の好立地です。マットグループからマシングループまで豊富なレッスンメニューです。墨田区の商業エリアに位置し、JR総武線・半蔵門線が利用可能です。スカイツリーも近く、レッスン後の散策も楽しめます。経験豊富なエデュケーターが一人ひとりに合わせた丁寧な指導を提供します。',
     access: 'JR総武線「錦糸町駅」南口 徒歩4分 / 半蔵門線「錦糸町駅」2番出口 徒歩4分',
@@ -530,7 +530,7 @@ export default function KinshichoPage() {
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 錦糸町</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）。4か月目から運営管理費 月480円</td><td className="px-4 py-3">30分のマシン・予約不要・男女可</td><td className="px-4 py-3">錦糸町駅 徒歩1分／平日 9:30〜21:00・土祝 9:30〜19:30・日曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CALDO 錦糸町</td><td className="px-4 py-3">公式サイトで確認</td><td className="px-4 py-3">ホットヨガ 月4回 9,790円、マシンピラティス付き 15,950円／19,800円。別に営業管理費 月980円</td><td className="px-4 py-3">ホットヨガ＋マシン</td><td className="px-4 py-3">南口 徒歩1分／平日 10:00〜22:30・土日祝 8:30〜19:30・金曜休</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 錦糸町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">南口 徒歩4分／平日 8:00〜21:00・土日祝 8:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 錦糸町</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">南口 徒歩4分／平日 8:00〜21:00・土日祝 8:00〜18:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスK オリナス錦糸町店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">JR北口 徒歩5分・半蔵門線4番出口 徒歩3分／平日 〜22:00・土祝 9:30〜20:00・日 10:00〜19:00・第1月曜休</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティス&amp;ジム 1to1 錦糸町</td><td className="px-4 py-3">0円（通常5,500円）</td><td className="px-4 py-3">40分 6,600円／60分 9,900円／80分 13,200円（税込・都度払い）</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">北口 徒歩6分／7:00〜23:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ELEMENT 錦糸町</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込）</td><td className="px-4 py-3">30分のマンツーマン</td><td className="px-4 py-3">徒歩10分／10:00〜22:00</td></tr>
@@ -849,7 +849,7 @@ export default function KinshichoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。ピラティスK・URBAN CLASSIC PILATES・1to1は体験が無料、zen placeのマットは1,000円なので、体験レッスンをご利用ください。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。ピラティスK・URBAN CLASSIC PILATES・1to1は体験が無料、zen placeのマットは500円（2027年1月のキャンペーン価格）なので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

@@ -51,7 +51,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['京都市内', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。京都市内に位置し、烏丸御池エリアからもアクセス可能です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。男性も歓迎です。',
     access: '地下鉄烏丸線「四条駅」12番出口・阪急「烏丸駅」 徒歩1分',
@@ -247,7 +247,7 @@ export default function KarasumaOikePage() {
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 烏丸御池店</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円</td><td className="px-4 py-3">個室のマンツーマン・男女可</td><td className="px-4 py-3">烏丸御池駅 徒歩2分／8:00〜21:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ルルト 烏丸御池店</td><td className="px-4 py-3">新規受付停止中</td><td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円</td><td className="px-4 py-3">理学療法士監修のマンツーマン</td><td className="px-4 py-3">烏丸御池駅5番出口 徒歩3分／9:00〜21:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 京都四条烏丸店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">阪急烏丸駅15番出口 徒歩2分／月〜金 8:50〜22:20・土祝 7:20〜19:35・日曜と第4木曜休</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">四条駅12番出口・烏丸駅 徒歩1分／平日 7:00〜22:00・土日祝 7:10〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">四条駅12番出口・烏丸駅 徒歩1分／平日 7:00〜22:00・土日祝 7:10〜18:00</td></tr>
           </tbody></table></div>
           <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や初期費用は別にかかる店があります。出典：<a href="https://clubpilates.co.jp/studio/karasumaoike/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 烏丸御池店</a>／<a href="https://www.pilates-ivy.jp/studio/karasumaoike" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 烏丸御池店</a>／<a href="https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_karasumaoike/" target="_blank" rel="noopener noreferrer" className="underline">ルルト 烏丸御池店</a>／<a href="https://rintosull.jp/shop/kyoto/kyotoshijo/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 京都四条烏丸店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-kyoto" target="_blank" rel="noopener noreferrer" className="underline">zen place 京都</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a></p>
         </div></section>

@@ -42,7 +42,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['池袋駅徒歩2分', 'グレード01', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。池袋駅東口から徒歩2分です。最上位グレード01で、リフォーマー・キャデラック・チェア・ラダーバレルなど充実のマシン設備です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: 'JR各線・東京メトロ各線・西武池袋線・東武東上線「池袋駅」東口 徒歩2分',
@@ -346,7 +346,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'ピラティスK・the SILK・CLUB PILATES・Dr.ピラティス・24/7ピラティス・LaLa Pilates・Lastyleは体験0円です。有料の体験は、zen placeのマットグループが1,000円、BDC PILATESのグループがキャンペーン価格の1,100円、Celestiaが30分3,000円です（いずれも公式・2026年12月26日確認）。',
+    answer: 'ピラティスK・the SILK・CLUB PILATES・Dr.ピラティス・24/7ピラティス・LaLa Pilates・Lastyleは体験0円です。有料の体験は、zen placeのマットグループが500円（2027年1月のキャンペーン価格・12月29日確認）、BDC PILATESのグループがキャンペーン価格の1,100円、Celestiaが30分3,000円です（いずれも公式・2026年12月26日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -590,7 +590,7 @@ export default function IkebukuroPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 池袋スタジオが「グループ体験 1,000円」、ピラティスK 池袋店が「体験レッスン 0円」、the SILK 池袋東口店が「体験レッスン 無料」、CLUB PILATES 目白店が「体験レッスン 無料（30分イントロクラス）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 池袋スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、ピラティスK 池袋店が「体験レッスン 0円」、the SILK 池袋東口店が「体験レッスン 無料」、CLUB PILATES 目白店が「体験レッスン 無料（30分イントロクラス）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -630,7 +630,7 @@ export default function IkebukuroPage() {
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
                 <h3 className="font-bold text-warm-900 mb-3">入会金・体験レッスン費用</h3>
-                <p className="text-sm text-warm-600">入会金は10,000円〜33,000円程度ですが、各スタジオのキャンペーン期間中は無料になる場合が少なくありません。体験レッスンはthe SILKが無料、zen placeは1,000円〜です。まずは2〜3スタジオで体験して、自分に合う雰囲気のスタジオを見つけることをおすすめします。</p>
+                <p className="text-sm text-warm-600">入会金は10,000円〜33,000円程度ですが、各スタジオのキャンペーン期間中は無料になる場合が少なくありません。体験レッスンはthe SILKが無料、zen placeのマットグループは500円〜（2027年1月のキャンペーン価格）です。まずは2〜3スタジオで体験して、自分に合う雰囲気のスタジオを見つけることをおすすめします。</p>
               </div>
             </div>
           </div>

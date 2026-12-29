@@ -63,7 +63,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['新宿駅徒歩3分', '代々木駅徒歩8分', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。新宿駅ミライナタワー改札から徒歩3分、代々木駅からも徒歩圏内です。マットグループ・マシングループ・プライベートの3タイプから選べます。全国150店舗以上で他店利用が可能なため、ライフスタイルに合わせて通うことができます。',
     access: 'JR「新宿駅」ミライナタワー改札 徒歩3分 / 東京メトロ「新宿三丁目駅」E6出口 徒歩1分 / JR「代々木駅」徒歩8分',
@@ -313,7 +313,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILKとRintosullは無料体験があります。zen placeはグループ体験1,000円です。ピラティスK 新宿店と Mapila 新宿店も体験0円、exeed は「今だけ体験料無料」（通常5,500円）です（各公式・2026年12月26日確認）。',
+    answer: 'the SILKとRintosullは無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。ピラティスK 新宿店と Mapila 新宿店も体験0円、exeed は「今だけ体験料無料」（通常5,500円）です（各公式・2026年12月26日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -364,7 +364,7 @@ export default function YoyogiPage() {
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">exeed Pilates studio 新宿・代々木店</td><td className="px-4 py-3">代々木駅 徒歩4分・南新宿駅 徒歩2分</td><td className="px-4 py-3">マンツーマン50分・完全個室</td><td className="px-4 py-3">1回 8,800円／月2回 16,500円／月3回 24,300円／月4回 32,000円（月額は最低3ヶ月・入会金 0円）</td><td className="px-4 py-3">0円（「今だけ」の表記・通常 5,500円）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Studio Forward 代々木</td><td className="px-4 py-3">代々木駅 北口 徒歩4分・南新宿駅 徒歩2分</td><td className="px-4 py-3">マンツーマン60分・ペア50分</td><td className="px-4 py-3">1回 8,800円／ペア 1人 4,400円（税表記なし）</td><td className="px-4 py-3">4,400円（ペア 3,300円）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Mapila 新宿店</td><td className="px-4 py-3">新宿三丁目駅 E6出口</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">月4回 8,800円〜（公式の料金表は店舗により 7,700〜8,800円）</td><td className="px-4 py-3">0円</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 新宿南口（グレード01）</td><td className="px-4 py-3">新宿駅 ミライナタワー改札 徒歩3分</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">マット 月4回 10,450円／マシン 月4回 15,400円（別途 設備運営管理費 月550円）</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（12月28日までの初回体験）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 新宿南口（グレード01）</td><td className="px-4 py-3">新宿駅 ミライナタワー改札 徒歩3分</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">マット 月4回 10,450円／マシン 月4回 15,400円（別途 設備運営管理費 月550円）</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月の体験予約が対象）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 新宿西口駅前店</td><td className="px-4 py-3">新宿駅 中央西口 徒歩3分</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月4回 10,800円／ライト・フルタイム 15,800円（別途 運営管理費 月680円）</td><td className="px-4 py-3">無料体験会</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 新宿店</td><td className="px-4 py-3">新宿三丁目駅 C4出口 徒歩1分</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円（別途 施設維持費 月825円。2027年2月度会費から東京23区は 1,210円）</td><td className="px-4 py-3">0円</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 新宿店</td><td className="px-4 py-3">新宿西口駅 D5出口 徒歩1分</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円（別途 施設利用料 月700円）</td><td className="px-4 py-3">無料</td></tr>
@@ -677,7 +677,7 @@ export default function YoyogiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKとRintosullは無料体験があります。zen placeは1,000円、ピラティスK 新宿店と Mapila 新宿店は0円で体験可能です。
+                  the SILKとRintosullは無料体験があります。zen placeのマットグループは500円（2027年1月のキャンペーン価格）、ピラティスK 新宿店と Mapila 新宿店は0円で体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

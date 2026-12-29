@@ -42,7 +42,7 @@ const studios = [
   {
     name: 'zen place pilates 岐阜', image: '/images/studios/zen-place-pilates.webp', rating: 4.7, reviewCount: 22,
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
-    price: '月4回 9,625円〜', trial: 'グループ体験 1,000円', features: ['大手の安心感','多様なマシン完備','全国他店利用','男性利用可'],
+    price: '月4回 9,625円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認', features: ['大手の安心感','多様なマシン完備','全国他店利用','男性利用可'],
     description: 'リフォーマーに加えキャデラックやチェアなど多様なマシンを導入しています。全国150店舗以上で他店利用可能',
     access: '岐阜市内（詳細は公式サイトでご確認ください）',
     address: '岐阜県岐阜市神田町9丁目20 G-frontビル８F',

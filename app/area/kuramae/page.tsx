@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '\/images\/studios\/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['浅草駅徒歩1分', '隅田川ビュー', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。都営浅草線浅草駅A2a出口から徒歩1分、蔵前駅からも徒歩圏内です。2023年7月オープンの新しいスタジオで、大きな窓から隅田川やスカイツリーを望む開放的な空間です。マットグループ・マシングループ・プライベートの3タイプです。',
     access: '都営浅草線「浅草駅」A2a出口 徒歩1分 / 東京メトロ銀座線「浅草駅」4番出口 徒歩6分 / 都営大江戸線「蔵前駅」徒歩10分',
@@ -212,7 +212,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILKとYARDは無料体験があります。zen placeはグループ体験1,000円です。lulutoはキャンペーン体験1,000円です。',
+    answer: 'the SILKとYARDは無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。lulutoはキャンペーン体験1,000円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -258,7 +258,7 @@ export default function KuramaePage() {
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">蔵前のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、蔵前の周辺でグループの月額が一番低いのは、浅草駅から徒歩1分の <strong>zen place pilates 浅草スタジオで、マットが月4回 10,450円</strong>（税込）です。マシンのグループは the SILK 浅草店の月3回 13,280円・月4回 15,280円（税込）です。</p><p>マンツーマンは luluto 蔵前浅草橋店が月3回 29,700円・月4回 38,400円（税込）で、初回体験は1,000円です。the SILK と YARD は体験が0円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 浅草</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">都営浅草線 浅草駅 徒歩1分（駒形2丁目）／平日 7:00〜21:00・土日祝 8:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 浅草</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">都営浅草線 浅草駅 徒歩1分（駒形2丁目）／平日 7:00〜21:00・土日祝 8:00〜18:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 浅草店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼 19,280円／毎日1回 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">東京メトロ 浅草駅 徒歩1分／7:30〜22:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">luluto 蔵前浅草橋店</td><td className="px-4 py-3">1,000円（45分・期間限定）</td><td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円（税込）。入会金 22,000円（体験日の入会で無料）</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">浅草橋駅 徒歩6分／9:00〜21:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">YARD 蔵前スタジオ</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">店舗ページに月額の記載なし</td><td className="px-4 py-3">ヨガ・ピラティス</td><td className="px-4 py-3">蔵前駅 徒歩5分（蔵前4丁目）／平日 9:30〜22:00・土日 8:15〜17:00・祝日 8:15〜15:00</td></tr>
@@ -566,7 +566,7 @@ export default function KuramaePage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 浅草スタジオが「グループ体験 1,000円」、YARD 蔵前スタジオが「0円」、luluto 蔵前浅草橋店が「1,000円（期間限定）」、ピラティスアクス 浅草蔵前店が「体験レッスン 4,400円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 浅草スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、YARD 蔵前スタジオが「0円」、luluto 蔵前浅草橋店が「1,000円（期間限定）」、ピラティスアクス 浅草蔵前店が「体験レッスン 4,400円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

@@ -24,7 +24,7 @@ const studios = [
     name: 'zen place pilates 豊中スタジオ',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 142,
-    price: '月4回 9,625円〜', trial: 'グループ体験 1,000円',
+    price: '月4回 9,625円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['豊中駅徒歩5分', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。阪急宝塚線「豊中駅」東口から徒歩5分です。マットグループ・マシングループ・プライベートの3タイプから選べます。全国150店舗以上で他店利用可能です。正統派ピラティスの質の高い指導が特徴です。',
     access: '阪急宝塚線「豊中駅」東口 徒歩5分',
@@ -106,7 +106,7 @@ const faqs = [
   { question: '豊中のピラティスの料金相場は？', answer: 'グループ月4回で8,800円〜9,625円程度です。通い放題はRintosullが月額8,800円〜です。パーソナルは1回7,500円〜8,500円です。梅田に比べて全体的にリーズナブルです。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れたら週2〜3回に増やすと効果的です。STANCEやRintosullの通い放題プランなら毎日でも通えます。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続で体の変化を実感される方が多くなっています。' },
-  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円、ピラティスミラーは0円で試せます。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
+  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）、ピラティスミラーは0円で試せます。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
   { question: '男性でも通えるスタジオはありますか？', answer: 'zen place豊中、studio Pilates remove、Doux pilates studioは男性も通えます。STANCE、ピラティスミラー、Rintosullは女性専用です。' },
   { question: '豊中駅と曽根駅、どちらが便利？', answer: '豊中駅にはzen placeとstudio Pilates removeがあり、曽根駅にはDoux pilates studioとSTANCEがあります。自宅からの最寄り駅で選ぶのがおすすめです。' },
   { question: '豊中は大阪空港に近いですが関係ありますか？', answer: '豊中市は大阪空港（伊丹空港）に近接していますが、スタジオは住宅地にあるため飛行機の騒音は気になりません。空港従事者の方も多く通っています。' },
@@ -411,7 +411,7 @@ export default function ToyonakaPage() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span>
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">zen placeはグループ体験1,000円です。まずは2-3スタジオの体験を受けて比較することをおすすめします。</p>
+                <p className="text-warm-600 leading-relaxed">zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。まずは2-3スタジオの体験を受けて比較することをおすすめします。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4">

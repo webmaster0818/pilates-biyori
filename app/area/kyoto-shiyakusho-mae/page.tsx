@@ -27,7 +27,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['全国150店舗他店利用', '男性利用可', '四条駅徒歩1分', 'マット&マシン両対応'],
     description: '全国150店舗以上を展開する大手ピラティススタジオです。四条駅12番出口から徒歩1分です。マットピラティスとマシンピラティスの両方に対応しています。男性も通えます。全店舗他店利用が可能で、出張や旅行先でもレッスンを受けられます。',
     access: '地下鉄烏丸線「四条駅」12番出口 徒歩1分（京都市役所前から地下鉄でアクセス可）',
@@ -199,7 +199,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKは体験0円、CLUB PILATESとRintosullも無料体験があります。zen placeはグループ体験1,000円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKは体験0円、CLUB PILATESとRintosullも無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -563,7 +563,7 @@ export default function KyotoShiyakushoMaePage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ピラティスK・CLUB PILATES・Rintosullは無料体験を実施しています。zen placeはグループ体験1,000円で試せます。
+                  ピラティスK・CLUB PILATES・Rintosullは無料体験を実施しています。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）で試せます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

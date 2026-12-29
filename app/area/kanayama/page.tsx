@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['金山駅徒歩5分', 'グレード01', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。名城線・名港線「金山駅」2番出口から徒歩5分です。グレード01（最上位グレード）で設備が充実しています。マットグループ・マシングループ・プライベートの3タイプが選べます。全国150店舗以上で他店利用可能です。',
     access: '地下鉄名城線・名港線「金山駅」2番出口 徒歩5分 / JR・名鉄「金山駅」北口 徒歩7分',
@@ -253,7 +253,7 @@ const faqs = [
   },
   {
     question: '体験レッスンの料金は？',
-    answer: 'Rintosull金山店は0円で体験可能です。zen place金山はマットグループ体験1,000円です。各スタジオで体験内容・料金が異なるので公式サイトでご確認ください。',
+    answer: 'Rintosull金山店は0円で体験可能です。zen place金山はマットグループ体験500円（2027年1月のキャンペーン価格）です。各スタジオで体験内容・料金が異なるので公式サイトでご確認ください。',
   },
   {
     question: 'ホットピラティスを受けられるスタジオはありますか？',
@@ -474,7 +474,7 @@ export default function KanayamaPage() {
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div>
-                <p className="text-warm-600 leading-relaxed">Rintosull金山店は0円で体験可能です。zen placeはマットグループ体験1,000円です。まずは気軽に体験に行くことをおすすめします。</p>
+                <p className="text-warm-600 leading-relaxed">Rintosull金山店は0円で体験可能です。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。まずは気軽に体験に行くことをおすすめします。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div>

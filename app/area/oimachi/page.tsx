@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['大井町駅徒歩3分', 'balanced body製マシン', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。大井町駅C出口から徒歩3分です。balanced body製のリフォーマー・キャデラック・チェアなど充実のマシン設備です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: 'JR京浜東北線・東急大井町線・りんかい線「大井町駅」C出口 徒歩3分',
@@ -264,7 +264,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。大井町エリアのスタジオはほとんどが初心者歓迎です。Rintosullは姿勢診断付きのため、初心者でもご自身の課題を把握しやすくなっています。zen placeは体験1,000円で気軽に試せます。',
+    answer: '問題ありません。大井町エリアのスタジオはほとんどが初心者歓迎です。Rintosullは姿勢診断付きのため、初心者でもご自身の課題を把握しやすくなっています。zen placeはマットグループの体験500円（2027年1月のキャンペーン価格）で気軽に試せます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -284,7 +284,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円です。各スタジオの公式サイトで持ち物を確認してください。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。各スタジオの公式サイトで持ち物を確認してください。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -643,7 +643,7 @@ export default function OimachiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 大井町スタジオが「グループ体験 1,000円」、Pilates Mee 大井町店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 大井町スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、Pilates Mee 大井町店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

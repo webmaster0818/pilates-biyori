@@ -25,9 +25,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
-    features: ['駅直結', '全国150店舗他店利用', '男性利用可', '体験1,000円'],
-    description: '三田駅A3出口直結・田町駅徒歩1分の好立地にあるzen place pilates三田スタジオです。マットグループは月4回10,450円（グレード01）、マシンのリフォーマーグループは月4回15,400円です（開催の有無はスタジオにより異なります）。全国150店舗を他店利用できるため、出張先や旅行先でもレッスンを継続可能です。グループ体験は1,000円で気軽にお試しできます。男性も通えるスタジオです。',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
+    features: ['駅直結', '全国150店舗他店利用', '男性利用可', 'マットグループの体験500円（2027年1月のキャンペーン価格）'],
+    description: '三田駅A3出口直結・田町駅徒歩1分の好立地にあるzen place pilates三田スタジオです。マットグループは月4回10,450円（グレード01）、マシンのリフォーマーグループは月4回15,400円です（開催の有無はスタジオにより異なります）。全国150店舗を他店利用できるため、出張先や旅行先でもレッスンを継続可能です。マットグループ体験は500円（2027年1月のキャンペーン価格）で気軽にお試しできます。男性も通えるスタジオです。',
     access: '都営三田線・浅草線「三田駅」A3出口直結 / JR「田町駅」徒歩1分',
     address: '〒108-0014 東京都港区芝5-31-7 三田ステーションビルアミタ902',
     popularPlan: {
@@ -175,7 +175,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。三田エリアのスタジオはほとんどが初心者歓迎です。CLUB PILATESは4段階のレベル分けで初心者専用クラスあり、zen place pilatesはグループ体験1,000円で気軽に試せます。ピラティススタジオhibiは完全プライベートなので自分のペースで進められます。',
+    answer: '問題ありません。三田エリアのスタジオはほとんどが初心者歓迎です。CLUB PILATESは4段階のレベル分けで初心者専用クラスあり、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽に試せます。ピラティススタジオhibiは完全プライベートなので自分のペースで進められます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -195,7 +195,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。the SILKは手ぶらで参加可能でレンタルウェアもあります。CLUB PILATESは体験0円（30分）、the SILKも体験無料、zen place pilatesはグループ体験1,000円で気軽に試せます。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。the SILKは手ぶらで参加可能でレンタルウェアもあります。CLUB PILATESは体験0円（30分）、the SILKも体験無料、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽に試せます。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -459,7 +459,7 @@ export default function MitaPage() {
             <div className="bg-white rounded-lg p-8 border border-warm-200">
               <h3 className="text-xl font-bold text-warm-900 mb-4">ピラティス初心者の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">
-                週1〜2回からスタートするのがおすすめです。最低2〜3ヶ月継続することで効果を実感できます。CLUB PILATESは4段階のレベル分けがあり、初心者専用クラスから始められます。zen place pilatesはグループ体験1,000円で気軽にお試し可能です。
+                週1〜2回からスタートするのがおすすめです。最低2〜3ヶ月継続することで効果を実感できます。CLUB PILATESは4段階のレベル分けがあり、初心者専用クラスから始められます。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試し可能です。
               </p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイクが目的の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">
@@ -539,7 +539,7 @@ export default function MitaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  CLUB PILATESは体験0円（30分）、the SILKも体験無料、zen place pilatesはグループ体験1,000円です。まずは気軽に体験で雰囲気やインストラクターとの相性をご確認ください。
+                  CLUB PILATESは体験0円（30分）、the SILKも体験無料、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）です。まずは気軽に体験で雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

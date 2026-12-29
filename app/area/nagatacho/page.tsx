@@ -25,9 +25,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
-    features: ['全国150店舗他店利用', '男性利用可', '駅徒歩3分', 'グループ体験1,000円'],
-    description: '全国150店舗以上を展開する大手ピラティススタジオ「zen place pilates」の赤坂店です。赤坂見附駅10番出口から徒歩3分で、永田町からも好アクセスです。月4回10,450円〜のリーズナブルな料金設定で、グループ体験は1,000円と気軽にお試し可能です。男性も利用可能です。全国の店舗を他店利用できるため、出張先や旅行先でもピラティスを継続できます。',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
+    features: ['全国150店舗他店利用', '男性利用可', '駅徒歩3分', 'マットグループ体験500円（2027年1月のキャンペーン価格）'],
+    description: '全国150店舗以上を展開する大手ピラティススタジオ「zen place pilates」の赤坂店です。赤坂見附駅10番出口から徒歩3分で、永田町からも好アクセスです。月4回10,450円〜のリーズナブルな料金設定で、マットグループ体験は500円（2027年1月のキャンペーン価格）と気軽にお試し可能です。男性も利用可能です。全国の店舗を他店利用できるため、出張先や旅行先でもピラティスを継続できます。',
     access: '東京メトロ「赤坂見附駅」10番出口徒歩3分（永田町駅の隣駅）',
     address: '東京都港区赤坂3丁目7-13 HMビル 5階',
     popularPlan: {
@@ -179,7 +179,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。永田町・赤坂エリアのスタジオはほとんどが初心者歓迎です。zen place pilatesはグループ体験1,000円で気軽にお試し可能、the SILKは体験無料で手ぶらで参加可能です。ピラティススタジオnoaやLumeも初心者向けクラスがあり安心して始められます。',
+    answer: '問題ありません。永田町・赤坂エリアのスタジオはほとんどが初心者歓迎です。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試し可能、the SILKは体験無料で手ぶらで参加可能です。ピラティススタジオnoaやLumeも初心者向けクラスがあり安心して始められます。',
   },
   {
     question: '永田町・赤坂エリアのピラティスの料金相場は？',
@@ -195,7 +195,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。the SILKは体験無料で手ぶらで参加可能です（ウェア・タオルレンタルあり）。zen place pilatesはグループ体験1,000円、STUDIO IVYは体験4,500円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。the SILKは体験無料で手ぶらで参加可能です（ウェア・タオルレンタルあり）。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）、STUDIO IVYは体験4,500円です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -454,7 +454,7 @@ export default function NagatachoPage() {
             <div className="bg-white rounded-lg p-8 border border-warm-200">
               <h3 className="text-xl font-bold text-warm-900 mb-4">ピラティス初心者の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">
-                週1〜2回からスタートするのがおすすめです。最低2〜3ヶ月継続することで効果を実感できます。zen place pilatesはグループ体験1,000円、the SILKは体験無料で気軽に始められます。
+                週1〜2回からスタートするのがおすすめです。最低2〜3ヶ月継続することで効果を実感できます。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）、the SILKは体験無料で気軽に始められます。
               </p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイクが目的の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">
@@ -498,7 +498,7 @@ export default function NagatachoPage() {
                 <p className="text-sm text-warm-600 mb-4">まずはお試しで体験したい方におすすめです。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• the SILK（体験無料・手ぶらで参加可能）</li>
-                  <li>• zen place pilates（体験1,000円）</li>
+                  <li>• zen place pilates（マットグループの体験500円・2027年1月のキャンペーン価格）</li>
                   <li>• STUDIO IVY（体験4,500円）</li>
                 </ul>
               </div>
@@ -535,7 +535,7 @@ export default function NagatachoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは体験無料で手ぶらで参加可能、zen place pilatesはグループ体験1,000円と気軽にお試し可能です。STUDIO IVYは体験4,500円で丁寧なカウンセリング付きです。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
+                  the SILKは体験無料で手ぶらで参加可能、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）と気軽にお試し可能です。STUDIO IVYは体験4,500円で丁寧なカウンセリング付きです。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -584,7 +584,7 @@ export default function NagatachoPage() {
               永田町は東京メトロ3路線が乗り入れ、赤坂見附駅とも連絡通路で繋がるビジネス街です。全国150店舗で他店利用できるzen place pilates（月4回10,450円〜）、女性専用で音楽レッスンが楽しいthe SILK（体験無料・手ぶらで参加可能）、マシンピラティス専用のピラティススタジオnoa（赤坂駅徒歩30秒）、少人数制でタワーリフォーマー完備のLume（赤坂駅徒歩30秒）、完全オーダーメイドのSTUDIO IVY（月2回15,000円〜）と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              まずは体験無料のthe SILKや、1,000円で体験できるzen place pilatesから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
+              まずは体験無料のthe SILKや、500円（マットグループ・2027年1月のキャンペーン価格）で体験できるzen place pilatesから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
             </p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
@@ -595,7 +595,7 @@ export default function NagatachoPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              the SILKは体験無料・手ぶらで参加可能です。zen place pilatesはグループ体験1,000円です。<br />
+              the SILKは体験無料・手ぶらで参加可能です。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

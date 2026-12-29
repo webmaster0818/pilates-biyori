@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常2,200円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常2,200円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-gotanda', checkedAt: '2026-11-12' },
     features: ['マシン完備', '男性利用可', '五反田駅徒歩4分', '全国他店利用可'],
     description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。五反田駅西口から徒歩4分、大崎広小路駅からも徒歩4分の好アクセスです。マットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
@@ -57,7 +57,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-gotandahigashi', checkedAt: '2026-11-12' },
     features: ['マシン完備', '男性利用可', '五反田駅東口徒歩5分', '平日23時まで'],
     description: 'zen place pilatesの五反田東口スタジオです。五反田駅東口から徒歩5分、都営浅草線A5出口からもアクセス可能です。月〜木は23時まで営業で遅い時間にも通えます。西口店と合わせて五反田に2スタジオ展開しています。',
@@ -271,8 +271,8 @@ export default function GotandaPage() {
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">五反田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>五反田で月額が一番低いのは、西口から徒歩4分の <strong>zen place pilates 五反田西口で、マットのグループが月4回 9,625円</strong>（税込）です。マシンのグループは the SILK 五反田店の月3回 13,280円・月4回 15,280円、zen place の月4回 15,400円（税込）です。</p><p>マンツーマンの月4回は、STUDIO IVY 28,000円、Dr.ピラティス 29,700円（45分）、SAKURA 33,000円（税込）の順です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 五反田西口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円、プライベート 月4回 33,880円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">五反田駅 西口 徒歩4分／平日 10:00〜22:00・土日祝 9:00〜18:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 五反田東口</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">五反田駅 東口 徒歩5分／平日 7:30〜20:55・土日祝 7:00〜19:40</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 五反田西口</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円、プライベート 月4回 33,880円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">五反田駅 西口 徒歩4分／平日 10:00〜22:00・土日祝 9:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 五反田東口</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">五反田駅 東口 徒歩5分／平日 7:30〜20:55・土日祝 7:00〜19:40</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 五反田店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼 19,280円／毎日1回 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">五反田駅 徒歩3分／7:30〜21:30</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 五反田店</td><td className="px-4 py-3">0円（2027年1月31日まで・通常 4,500円）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン・男女可</td><td className="px-4 py-3">五反田駅 徒歩5分／8:00〜21:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dr.ピラティス 五反田店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 45分 29,700円／60分 39,600円、月8回 45分 57,600円／60分 76,800円</td><td className="px-4 py-3">マンツーマン</td><td className="px-4 py-3">五反田駅 東口 徒歩1分／9:00〜22:00</td></tr>

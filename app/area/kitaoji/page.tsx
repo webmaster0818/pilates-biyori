@@ -91,7 +91,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['四条駅徒歩1分', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。四条駅12番出口から徒歩1分、北大路からも地下鉄烏丸線1本でアクセス可能です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: '京都市営地下鉄烏丸線「四条駅」12番出口 徒歩1分（北大路駅から地下鉄1本）',
@@ -230,7 +230,7 @@ export default function KitaojiPage() {
         <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">北大路のピラティス早見表｜駅からの距離・月額・体験</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">駅から（公式表記）</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間／定休日</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">REIBELLE 京都北山店（左京区下鴨神殿町9）</td><td className="px-4 py-3">公式サイトに最寄り駅・徒歩分の記載なし</td><td className="px-4 py-3">通い放題 休日 12,980円／お昼・平日ナイト 15,180円／全日 17,380円（入会金 11,000円）</td><td className="px-4 py-3">マシングループ（女性専用）</td><td className="px-4 py-3">無料（初めての方1回）</td><td className="px-4 py-3">10:00〜22:00／公式に記載なし</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">BeTRY's（北区鞍馬口通寺町西入新御霊口町273-3）</td><td className="px-4 py-3">地下鉄 鞍馬口駅 徒歩約5分（北大路駅から1駅）</td><td className="px-4 py-3">月額制の記載なし（パーソナル60分 8,250円・都度払い）</td><td className="px-4 py-3">パーソナル（女性トレーナーは在籍なし）</td><td className="px-4 py-3">体験・新規受付を再開（公式のお知らせ・12月1日確認）</td><td className="px-4 py-3">月・火・木・金 9:00〜21:00、土日 9:00〜16:30／水曜</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都スタジオ（下京区立売東町14 イシズミ本社ビル9階）</td><td className="px-4 py-3">地下鉄 四条駅 12番出口 徒歩1分（北大路駅から烏丸線で5駅）</td><td className="px-4 py-3">マット月4回 10,450円／マシン月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 1,000円／マシン 3,000円（初回体験キャンペーン）</td><td className="px-4 py-3">平日 7:00〜22:00・土日祝 7:10〜18:00／記載なし</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 京都スタジオ（下京区立売東町14 イシズミ本社ビル9階）</td><td className="px-4 py-3">地下鉄 四条駅 12番出口 徒歩1分（北大路駅から烏丸線で5駅）</td><td className="px-4 py-3">マット月4回 10,450円／マシン月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">平日 7:00〜22:00・土日祝 7:10〜18:00／記載なし</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">style pilates 京都（下京区高材木町225-1 Metro Miru Building 3F）</td><td className="px-4 py-3">地下鉄 四条駅・阪急 烏丸駅15番出口 徒歩1分（北大路駅から烏丸線で5駅）</td><td className="px-4 py-3">リフォーマー月4回 33,200円・プライベート1回 8,800円（税表記なし）</td><td className="px-4 py-3">完全プライベート（マンツーマン）</td><td className="px-4 py-3">4,980円（当日入金で0円・期間限定）</td><td className="px-4 py-3">10:00〜21:30／不定休</td></tr>
         </tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">徒歩分・月額・体験・営業時間は各スタジオの公式サイトの表記です（2026年11月8日確認・税込）。北大路駅の近くにあるのは REIBELLE（下鴨）と BeTRY's（鞍馬口）の2店です。zen place と style pilates は四条烏丸の店舗で、北大路駅から地下鉄烏丸線で四条駅まで乗り換えなしで通えます。REIBELLE の公式サイトに表示されている「口コミ評価 4.9」は、出典（どのサイトの評価か）と件数の記載がないため、当サイトでは評価として掲載していません。</p></div></section>
         <AreaConclusion studios={studios} areaName="北大路" />
@@ -539,7 +539,7 @@ export default function KitaojiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  LAVAは体験150円と格安です。zen placeは1,000円で体験可能です。各スタジオで体験実施中です。
+                  LAVAは体験150円と格安です。zen placeのマットグループは500円（2027年1月のキャンペーン価格）で体験可能です。各スタジオで体験実施中です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

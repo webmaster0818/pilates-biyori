@@ -59,7 +59,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['元町エリア', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。横浜元町エリアに位置し、関内からもアクセス可能です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。男性も歓迎です。',
     access: 'みなとみらい線「元町・中華街駅」3番出口 徒歩3分 / JR「石川町駅」元町口 徒歩7分',
@@ -235,7 +235,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。関内エリアのスタジオはほとんどが初心者歓迎です。アーバンクラシックは30分のサーキット形式のため、初心者も無理なく始められます。zen placeはグループ体験1,000円で気軽にスタートです。',
+    answer: '問題ありません。関内エリアのスタジオはほとんどが初心者歓迎です。アーバンクラシックは30分のサーキット形式のため、初心者も無理なく始められます。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にスタートです。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -316,7 +316,7 @@ export default function KannaiPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">関内のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、関内で月額が一番低いのは、関内駅から徒歩1分の <strong>アーバンクラシックピラティス 関内店で、月4回 8,580円</strong>（税込）です。通い放題でも 12,980円（税込・1日1回まで）です。</p><p>アーバンクラシック・Pilates Mee・24/7ピラティスは体験が無料です。マンツーマンは24/7ピラティス 関内店の月2回 14,500円〜（税込）が入口です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">アーバンクラシックピラティス 関内店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）。別に運営管理費 月480円（4か月目以降）</td><td className="px-4 py-3">30分のサーキット形式・男女可</td><td className="px-4 py-3">関内駅 徒歩1分／平日 9:30〜21:30・土祝 9:30〜19:30・日曜休</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 横浜元町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">元町・中華街駅 徒歩3分・石川町駅 徒歩7分／平日 10:00〜19:30・土日祝 7:30〜16:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 横浜元町</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">元町・中華街駅 徒歩3分・石川町駅 徒歩7分／平日 10:00〜19:30・土日祝 7:30〜16:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 関内店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナル、パーソナル・女性専用</td><td className="px-4 py-3">関内駅 徒歩1分／9:00〜21:15</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">24/7ピラティス 関内店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜／月12回 74,400円〜（税込）。入会金なし</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">関内駅 徒歩5分／8:00〜21:00（日により変動）</td></tr>
           </tbody></table></div>
@@ -405,7 +405,7 @@ export default function KannaiPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円</td>
+                    <td className="px-4 py-3">無料〜1,000円</td>
                   </tr>
                 </tbody>
               </table>
@@ -626,7 +626,7 @@ export default function KannaiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。zen placeはグループ体験1,000円で気軽に試せます。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。各スタジオで体験レッスンを実施中です。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽に試せます。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。各スタジオで体験レッスンを実施中です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -696,7 +696,7 @@ export default function KannaiPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,000円です。<br />
+              初回限定の体験レッスン無料〜1,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

@@ -19,7 +19,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/nishi-nippori/' },
   title: '西日暮里のピラティス5選｜日暮里・千駄木の駅別早見表と公式料金で比較',
-  description: '西日暮里から1駅の日暮里・千駄木のピラティス5か所を公式で比較（2026年12月24日確認）。千駄木駅徒歩2分のzen placeは体験1,000円〜、日暮里駅徒歩1分のURBAN CLASSICは月4回8,580円・体験無料。駅別早見表つき。',
+  description: '西日暮里から1駅の日暮里・千駄木のピラティス5か所を公式で比較（2026年12月24日確認）。千駄木駅徒歩2分のzen placeはマットグループの体験500円〜（2027年1月のキャンペーン価格）、日暮里駅徒歩1分のURBAN CLASSICは月4回8,580円・体験無料。駅別早見表つき。',
   keywords: 'ピラティス,西日暮里,日暮里,千駄木,東京,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
@@ -88,9 +88,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円（税込・GRADE 01）',
-    trial: 'マットグループ 初回体験 1,000円／マシングループ 初回体験 3,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&リフォーマー', '千駄木駅徒歩2分', '西日暮里から千代田線1駅', '男女とも利用可'],
-    description: 'マットグループ・リフォーマーを使うマシングループ・プライベートのあるピラティス専門スタジオです。東京メトロ千代田線「千駄木駅」2番出口から徒歩2分で、西日暮里駅から千代田線で1駅です。スタジオのグレードはGRADE 01で、体験は初回キャンペーンでマットグループ1,000円・マシングループ3,000円、プライベート9,900円〜です（公式スタジオページ・2026年12月24日確認）。',
+    description: 'マットグループ・リフォーマーを使うマシングループ・プライベートのあるピラティス専門スタジオです。東京メトロ千代田線「千駄木駅」2番出口から徒歩2分で、西日暮里駅から千代田線で1駅です。スタジオのグレードはGRADE 01で、体験は初回キャンペーンでマットグループ500円・マシングループ1,000円・プライベート5,000円（2027年1月のキャンペーン価格・12月29日確認）です（公式スタジオページ・2026年12月24日確認）。',
     access: '東京メトロ千代田線「千駄木駅」2番出口 徒歩2分（西日暮里駅から千代田線で1駅）',
     address: '東京都文京区千駄木3丁目31-12 ワコーレ千駄木ビル3F',
     popularPlan: {
@@ -139,7 +139,7 @@ const faqs = [
   },
   {
     question: '西日暮里エリアの料金相場は？',
-    answer: 'マシンのグループ月4回は、URBAN CLASSICが税込8,580円、ソエルスタジオが税込9,878円、Rintosull日暮里店が9,800円（税込）、zen place 千駄木のリフォーマーグループが15,400円（税込）です。マンツーマンのYUZUは月4プラン31,200円（税込）です。体験は無料〜3,000円（zen place のプライベート体験 9,900円〜を除く）です（各公式・2026年12月24日確認）。',
+    answer: 'マシンのグループ月4回は、URBAN CLASSICが税込8,580円、ソエルスタジオが税込9,878円、Rintosull日暮里店が9,800円（税込）、zen place 千駄木のリフォーマーグループが15,400円（税込）です。マンツーマンのYUZUは月4プラン31,200円（税込）です。体験は無料〜1,000円（zen place のプライベート体験 5,000円を除く）です（各公式・2026年12月24日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -208,12 +208,12 @@ export default function NishiNipporiPage() {
         </section>
         <AreaQuickAnswer areaName="西日暮里" rows={[
           { label: '西日暮里駅', text: '西日暮里駅を最寄りとして公式に案内しているピラティス専門スタジオは、今回の確認では見つかりませんでした。掲載の5か所は、JR山手線で1駅の日暮里駅と、千代田線で1駅の千駄木駅の近くです。' },
-          { label: '千駄木駅', text: '千駄木駅から歩けるのは zen place pilates 千駄木スタジオ（千駄木駅2番出口 徒歩2分・男女共用）。マット月4回 10,450円／リフォーマーグループ月4回 15,400円＋設備運営管理費 月550円、体験はマット初回1,000円・マシン初回3,000円、営業は平日 8:00〜21:00・土日祝 7:40〜20:00です。' },
+          { label: '千駄木駅', text: '千駄木駅から歩けるのは zen place pilates 千駄木スタジオ（千駄木駅2番出口 徒歩2分・男女共用）。マット月4回 10,450円／リフォーマーグループ月4回 15,400円＋設備運営管理費 月550円、体験はマット初回500円・マシン初回1,000円（2027年1月のキャンペーン価格）、営業は平日 8:00〜21:00・土日祝 7:40〜20:00です。' },
           { label: '日暮里駅', text: 'URBAN CLASSIC（徒歩1分・マンスリー4 8,580円・体験無料）、Rintosull（東口徒歩1分・女性専用・月4回 9,800円・無料体験会・毎週火曜定休）、ソエルスタジオ（東口徒歩2分・ピラティス4プラン 9,878円・初回無料）、YUZU（徒歩5分・マンツーマン月4プラン 31,200円・体験500円）です。' },
           { label: '毎月いくら', text: 'マシンピラティスに月4回通う場合、毎月かかる費用を足した額は、URBAN CLASSIC 9,060円（4か月目以降・運営管理費480円込み）、Rintosull 10,480円（運営管理費680円込み）、zen place 千駄木 15,950円（設備運営管理費550円込み）、マンツーマンのYUZU 31,200円です。ソエルスタジオは月会費9,878円に、店舗ごとに月550〜880円の施設維持費が加わります。' },
           { label: 'ホットヨガ', text: '西日暮里から1駅のホットヨガは、日暮里駅東口 徒歩1分のLAVA 日暮里店（女性専用・月4回 9,800円＋運営管理費 月680円・体験0円）です。体験はホットヨガかマシンピラティスを選べます。Rintosull 日暮里店と同じ建物（日暮里ニュートーキョービル6・7F）にあります。' },
         ]} note="料金は税込・各スタジオの公式ページの表記（2026年12月24日確認）。駅徒歩は公式の表記です。" />
-        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">西日暮里のピラティス早見表｜駅徒歩・月額・体験</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">最寄り駅（西日暮里から1駅）</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">形式</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 日暮里店</td><td className="px-4 py-3">日暮里駅 徒歩1分</td><td className="px-4 py-3">マンスリー4 8,580円（4か月目以降は運営管理費 月480円）</td><td className="px-4 py-3">無料（要予約）</td><td className="px-4 py-3">マシン・サーキット</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 日暮里店（女性専用）</td><td className="px-4 py-3">日暮里駅東口 徒歩1分</td><td className="px-4 py-3">月4回 9,800円＋運営管理費 月680円</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">マシン・グループ</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ソエルスタジオ 日暮里店</td><td className="px-4 py-3">日暮里駅東口 徒歩2分</td><td className="px-4 py-3">ピラティス4プラン 9,878円</td><td className="px-4 py-3">初回予約の方は無料</td><td className="px-4 py-3">マシン</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルマシンピラティスYUZU 日暮里店</td><td className="px-4 py-3">日暮里駅 徒歩5分</td><td className="px-4 py-3">月2プラン 16,800円／月4プラン 31,200円</td><td className="px-4 py-3">500円</td><td className="px-4 py-3">マンツーマン</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 千駄木スタジオ</td><td className="px-4 py-3">千駄木駅2番出口 徒歩2分</td><td className="px-4 py-3">マット月4回 10,450円／マシン月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マットグループ 1,000円／マシングループ 3,000円</td><td className="px-4 py-3">マット・マシンのグループ・プライベート</td></tr></tbody></table></div><p className="text-warm-700 text-sm leading-relaxed mb-3"><strong>営業時間と年末年始</strong>：Rintosull 日暮里店は月〜金 8:30〜22:55・土日祝 7:30〜20:25、毎週火曜定休です。12月29日（火）は定休日、12月30日〜1月3日は臨時休業です。ソエルスタジオ 日暮里店は24時間営業・定休日なしですが、年末年始は休業です（スタッフの受付は平日 9:00〜22:00・土日祝 9:00〜18:00）。URBAN CLASSIC 日暮里店は平日 9:30〜21:30（13:00〜14:00は閉店）・土祝は19:30まで・日曜定休、YUZU 日暮里店は 8:15〜21:45です（公式・2026年12月24日確認）。</p><p className="text-warm-600 leading-relaxed mt-4 text-sm">西日暮里駅を最寄りとして公式に案内しているピラティス専門スタジオは、今回の確認では見つかりませんでした。掲載スタジオはJR山手線で1駅の日暮里駅、千代田線で1駅の千駄木駅の近くにあります。</p><p className="text-xs text-warm-500 mt-2 leading-relaxed">出典：<a href="https://urbanclassic.jp/pilates-studio/nippori/" className="underline" rel="nofollow noopener" target="_blank">URBAN CLASSIC 日暮里店</a>／<a href="https://rintosull.jp/shop/tokyo/nippori/" className="underline" rel="nofollow noopener" target="_blank">Rintosull 日暮里店</a>／<a href="https://lp.soelu.com/studio_new_nippori/index.html" className="underline" rel="nofollow noopener" target="_blank">ソエルスタジオ 日暮里店</a>／<a href="https://yuzu-pilates.com/studios/nippori/" className="underline" rel="nofollow noopener" target="_blank">YUZU 日暮里店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-sendagi" className="underline" rel="nofollow noopener" target="_blank">zen place 千駄木スタジオ</a>／<a href="https://www.zenplace.co.jp/price" className="underline" rel="nofollow noopener" target="_blank">zen place 料金</a>（いずれも公式・2026年11月16日確認）</p></div></section>
+        <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">西日暮里のピラティス早見表｜駅徒歩・月額・体験</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">最寄り駅（西日暮里から1駅）</th><th className="px-4 py-3 text-left">月額（税込）</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">形式</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 日暮里店</td><td className="px-4 py-3">日暮里駅 徒歩1分</td><td className="px-4 py-3">マンスリー4 8,580円（4か月目以降は運営管理費 月480円）</td><td className="px-4 py-3">無料（要予約）</td><td className="px-4 py-3">マシン・サーキット</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Rintosull 日暮里店（女性専用）</td><td className="px-4 py-3">日暮里駅東口 徒歩1分</td><td className="px-4 py-3">月4回 9,800円＋運営管理費 月680円</td><td className="px-4 py-3">無料体験会</td><td className="px-4 py-3">マシン・グループ</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ソエルスタジオ 日暮里店</td><td className="px-4 py-3">日暮里駅東口 徒歩2分</td><td className="px-4 py-3">ピラティス4プラン 9,878円</td><td className="px-4 py-3">初回予約の方は無料</td><td className="px-4 py-3">マシン</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルマシンピラティスYUZU 日暮里店</td><td className="px-4 py-3">日暮里駅 徒歩5分</td><td className="px-4 py-3">月2プラン 16,800円／月4プラン 31,200円</td><td className="px-4 py-3">500円</td><td className="px-4 py-3">マンツーマン</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 千駄木スタジオ</td><td className="px-4 py-3">千駄木駅2番出口 徒歩2分</td><td className="px-4 py-3">マット月4回 10,450円／マシン月4回 15,400円＋設備運営管理費 月550円</td><td className="px-4 py-3">マットグループ 500円／マシングループ 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット・マシンのグループ・プライベート</td></tr></tbody></table></div><p className="text-warm-700 text-sm leading-relaxed mb-3"><strong>営業時間と年末年始</strong>：Rintosull 日暮里店は月〜金 8:30〜22:55・土日祝 7:30〜20:25、毎週火曜定休です。12月29日（火）は定休日、12月30日〜1月3日は臨時休業です。ソエルスタジオ 日暮里店は24時間営業・定休日なしですが、年末年始は休業です（スタッフの受付は平日 9:00〜22:00・土日祝 9:00〜18:00）。URBAN CLASSIC 日暮里店は平日 9:30〜21:30（13:00〜14:00は閉店）・土祝は19:30まで・日曜定休、YUZU 日暮里店は 8:15〜21:45です（公式・2026年12月24日確認）。</p><p className="text-warm-600 leading-relaxed mt-4 text-sm">西日暮里駅を最寄りとして公式に案内しているピラティス専門スタジオは、今回の確認では見つかりませんでした。掲載スタジオはJR山手線で1駅の日暮里駅、千代田線で1駅の千駄木駅の近くにあります。</p><p className="text-xs text-warm-500 mt-2 leading-relaxed">出典：<a href="https://urbanclassic.jp/pilates-studio/nippori/" className="underline" rel="nofollow noopener" target="_blank">URBAN CLASSIC 日暮里店</a>／<a href="https://rintosull.jp/shop/tokyo/nippori/" className="underline" rel="nofollow noopener" target="_blank">Rintosull 日暮里店</a>／<a href="https://lp.soelu.com/studio_new_nippori/index.html" className="underline" rel="nofollow noopener" target="_blank">ソエルスタジオ 日暮里店</a>／<a href="https://yuzu-pilates.com/studios/nippori/" className="underline" rel="nofollow noopener" target="_blank">YUZU 日暮里店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-sendagi" className="underline" rel="nofollow noopener" target="_blank">zen place 千駄木スタジオ</a>／<a href="https://www.zenplace.co.jp/price" className="underline" rel="nofollow noopener" target="_blank">zen place 料金</a>（いずれも公式・2026年11月16日確認）</p></div></section>
         <AreaConclusion studios={studios} areaName="西日暮里" />
 
 
@@ -295,7 +295,7 @@ export default function NishiNipporiPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円（zen place のプライベート体験 9,900円〜を除く）</td>
+                    <td className="px-4 py-3">無料〜1,000円（zen place のプライベート体験 5,000円を除く）</td>
                   </tr>
                 </tbody>
               </table>
@@ -550,7 +550,7 @@ export default function NishiNipporiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  URBAN CLASSIC・Rintosull・ソエルスタジオは無料、zen place 千駄木は初回1,000円（マット）、YUZUは500円（税込）で体験できます。
+                  URBAN CLASSIC・Rintosull・ソエルスタジオは無料、zen place 千駄木は初回500円（2027年1月のキャンペーン価格・マット）、YUZUは500円（税込）で体験できます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -602,7 +602,7 @@ export default function NishiNipporiPage() {
               今回は西日暮里エリアのおすすめピラティススタジオをご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              西日暮里は山手線・千代田線が利用でき、日暮里駅徒歩1分のURBAN CLASSICはマンスリー4が税込8,580円で無料体験があり、千駄木のzen placeは初回体験1,000円（マット）から始められます。
+              西日暮里は山手線・千代田線が利用でき、日暮里駅徒歩1分のURBAN CLASSICはマンスリー4が税込8,580円で無料体験があり、千駄木のzen placeは初回体験500円（2027年1月のキャンペーン価格・マット）から始められます。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               本ページの情報を、スタジオ選びにお役立てください。
@@ -620,7 +620,7 @@ export default function NishiNipporiPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              体験レッスンは無料〜3,000円です（スタジオにより異なります）。<br />
+              グループの体験レッスンは無料〜1,000円です（スタジオにより異なります）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

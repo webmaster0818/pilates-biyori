@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['全国展開大手', 'マット&マシン完備', '男女共用', '全店舗利用可能'],
     description: '全国130店舗以上を展開する大手ピラティススタジオです。JR中央線「国立駅」南口徒歩3分です。世界トップクラスの流派から受け継いだ正統派ピラティスを学べます。マットグループ・マシングループ・プライベートの3形態に対応しています。ウェアレンタルがあります。',
     access: 'JR中央線「国立駅」南口徒歩3分',
@@ -198,7 +198,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。Rintosull国立店は体験無料キャンペーン中、zen placeは体験1,000円、ピラティスミラーは体験0円です。zen placeはウェアレンタルもあり手ぶらで体験可能です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。Rintosull国立店は体験無料キャンペーン中、zen placeはマットグループの体験500円（2027年1月のキャンペーン価格）、ピラティスミラーは体験0円です。zen placeはウェアレンタルもあり手ぶらで体験可能です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -464,7 +464,7 @@ export default function KunitachiPage() {
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div>
-                <p className="text-warm-600 leading-relaxed">Rintosullは体験無料、zen placeは1,000円です。まずは気軽に体験してスタジオの雰囲気をご確認ください。</p>
+                <p className="text-warm-600 leading-relaxed">Rintosullは体験無料、zen placeのマットグループは500円（2027年1月のキャンペーン価格）です。まずは気軽に体験してスタジオの雰囲気をご確認ください。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div>
@@ -500,7 +500,7 @@ export default function KunitachiPage() {
             <p className="text-warm-600 leading-relaxed mb-6">
               国立は文教都市らしい落ち着いた雰囲気の中で、質の高いピラティスが楽しめるエリアです。zen place pilates国立（男女共用・全店舗利用可）、Rintosull国立店（女性専用・体験無料）、ピラティスミラー国立（コナミ運営・少人数制）、YU&apos;s PILATES（女性限定・資格保有）、COCOLANCE国立店（完全個室パーソナル）と、個性豊かなスタジオが揃っています。
             </p>
-            <p className="text-warm-600 leading-relaxed mb-6">まずは体験無料のRintosull国立店や体験1,000円のzen placeから始めてみることをおすすめします。</p>
+            <p className="text-warm-600 leading-relaxed mb-6">まずは体験無料のRintosull国立店やマットグループ体験500円（2027年1月のキャンペーン価格）のzen placeから始めてみることをおすすめします。</p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
         </section>

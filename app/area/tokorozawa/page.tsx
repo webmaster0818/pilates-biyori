@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['所沢駅徒歩3分', 'ピラティス専門', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。所沢駅西口から徒歩3分です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。体験当日入会で入会金無料です。',
     access: '西武新宿線・西武池袋線「所沢駅」西口 徒歩3分',
@@ -177,7 +177,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILK、CLUB PILATES、ピラティスKは無料体験があります。zen placeはグループ体験1,000円〜です。',
+    answer: 'the SILK、CLUB PILATES、ピラティスKは無料体験があります。zen placeはマットグループ体験500円〜（2027年1月のキャンペーン価格）です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -527,7 +527,7 @@ export default function TokorozawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 所沢スタジオが「グループ体験 1,000円」、ピラティスK 所沢店が「体験レッスン 0円」、the SILK 所沢店が「体験レッスン 無料」、CLUB PILATES 所沢店が「体験レッスン 無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 所沢スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、ピラティスK 所沢店が「体験レッスン 0円」、the SILK 所沢店が「体験レッスン 無料」、CLUB PILATES 所沢店が「体験レッスン 無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

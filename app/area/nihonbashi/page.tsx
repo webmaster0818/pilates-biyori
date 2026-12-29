@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: 'マットグループ初回 1,000円（今だけ・通常3,300円〜）／マシングループ初回 3,000円（通常5,000円〜）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&マシン', '初心者歓迎', '日本橋駅徒歩3分', '男性利用可'],
     description: '全国100店舗以上展開の大手ピラティススタジオです。日本橋駅A7出口から徒歩3分の好立地です。マットグループ、マシン（リフォーマー）グループ、プライベートレッスンと幅広いメニューです。世界初のAI「背骨ムーブメント解析」を導入し、科学的なアプローチも可能です。',
     access: '日本橋駅A7出口 徒歩3分 / 日本橋駅B3出口 徒歩3分 / 東京駅八重洲北口 徒歩5分',
@@ -159,7 +159,7 @@ const faqs = [
   },
   {
     question: '日本橋エリアのピラティススタジオの料金相場は？',
-    answer: '日本橋エリアのピラティススタジオの料金相場は、グループレッスン月3〜4回で9,000円〜15,400円程度です。体験レッスンは、the SILK 東京八重洲店とピラティスK 銀座店が無料、zen place 八重洲がマットグループ初回1,000円（今だけ）です（2026年10月25日公式確認）。完全個室のパーソナルでは、マシンピラティス ウィング 東京日本橋が月2回20,000円・月4回36,000円（1回あたり9,000円・50分）・単発10,000円、体験レッスン8,000円・入会金無料です（2026年12月21日 店舗からのご連絡）。まずは体験で試してみるのがおすすめです。',
+    answer: '日本橋エリアのピラティススタジオの料金相場は、グループレッスン月3〜4回で9,000円〜15,400円程度です。体験レッスンは、the SILK 東京八重洲店とピラティスK 銀座店が無料、zen place 八重洲がマットグループ初回500円（2027年1月のキャンペーン価格・12月29日確認）です（2026年10月25日公式確認）。完全個室のパーソナルでは、マシンピラティス ウィング 東京日本橋が月2回20,000円・月4回36,000円（1回あたり9,000円・50分）・単発10,000円、体験レッスン8,000円・入会金無料です（2026年12月21日 店舗からのご連絡）。まずは体験で試してみるのがおすすめです。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -292,7 +292,7 @@ export default function NihonbashiPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料（the SILK・ピラティスK）〜1,000円（zen place マット初回・今だけ）※2026年10月25日公式確認の店舗</td>
+                    <td className="px-4 py-3">無料（the SILK・ピラティスK）〜1,000円（zen place マシン初回・2027年1月のキャンペーン価格。マット初回は500円）※2026年10月25日公式確認の店舗</td>
                   </tr>
                 </tbody>
               </table>
@@ -487,7 +487,7 @@ export default function NihonbashiPage() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span>
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。the SILK とピラティスKは無料、zen place はマットグループ初回1,000円（今だけ）で体験できます。体験レッスンをご利用ください。</p>
+                <p className="text-warm-600 leading-relaxed">気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。the SILK とピラティスKは無料、zen place はマットグループ初回500円（2027年1月のキャンペーン価格）で体験できます。体験レッスンをご利用ください。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4">
@@ -537,7 +537,7 @@ export default function NihonbashiPage() {
         <section className="py-16 bg-warm-800 text-white" id="contact">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
-            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスンは無料（the SILK・ピラティスK）〜1,000円（zen place マット初回・今だけ）です。<br />まずは体験レッスンへの参加をおすすめします。</p>
+            <p className="text-warm-200 mb-8 leading-relaxed">初回限定の体験レッスンは無料（the SILK・ピラティスK）〜1,000円（zen place マシン初回・2027年1月のキャンペーン価格。マット初回は500円）です。<br />まずは体験レッスンへの参加をおすすめします。</p>
             <Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link>
           </div>
         </section>

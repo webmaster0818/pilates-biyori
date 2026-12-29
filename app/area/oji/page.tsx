@@ -91,7 +91,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '\/images\/studios\/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['駒込駅徒歩4分', '全国他店利用', '男性利用可', '2003年創業（公式）'],
     description: 'ピラティス専門の大手スタジオです。駒込駅東口から徒歩4分で王子エリアからもアクセス良好です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。運営元のzen placeは公式サイトで2003年創業・「20年以上、日本のピラティスをリードしてきました」と案内しています（2026年11月3日確認）。',
     access: 'JR山手線「駒込駅」東口 徒歩4分 / 東京メトロ南北線「駒込駅」3番出口 徒歩15分',
@@ -154,7 +154,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'Rintosull王子は体験0円です。zen placeはグループ体験1,000円です。Pilates Studio Mは体験6,000円です。',
+    answer: 'Rintosull王子は体験0円です。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。Pilates Studio Mは体験6,000円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -200,7 +200,7 @@ export default function OjiPage() {
         <section className="py-6 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">王子のピラティス早見表｜駅徒歩・月額・体験</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">駅から（公式表記）</th><th className="px-4 py-3 text-left">月額・料金（税込）</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間／定休日</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 王子店（王子1-13-16 エイムビル8F）</td><td className="px-4 py-3">メトロ 王子駅 出口5 徒歩1分／JR 王子駅 北口 徒歩4分</td><td className="px-4 py-3">月4回 8,800円／王子店通い放題 13,800円＋運営管理費 月680円</td><td className="px-4 py-3">リフォーマーのマシングループ（女性専用）</td><td className="px-4 py-3">無料体験会 0円</td><td className="px-4 py-3">店舗ページに記載なし／毎週日曜・第4水曜</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Studio M（王子2-18-11 マンション小林会館405号室）</td><td className="px-4 py-3">JR 王子駅 徒歩7分</td><td className="px-4 py-3">月額制の記載なし（60分 1回 9,000円・10回券 86,000円）</td><td className="px-4 py-3">プライベート（マンツーマン）</td><td className="px-4 py-3">6,000円（60分）</td><td className="px-4 py-3">9:00〜21:00／不定休</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 駒込スタジオ（北区中里1-10-6 駒込Kビル5F）</td><td className="px-4 py-3">JR 駒込駅 東口 徒歩4分（王子駅から JR で田端乗り換え2駅）</td><td className="px-4 py-3">マット月4回 9,625円（入会金 22,000円・体験当日の入会で無料）</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 1,000円／マシン 3,000円（初回体験キャンペーン）</td><td className="px-4 py-3">平日 8:20〜21:40・土日祝 7:00〜21:30／記載なし</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 駒込スタジオ（北区中里1-10-6 駒込Kビル5F）</td><td className="px-4 py-3">JR 駒込駅 東口 徒歩4分（王子駅から JR で田端乗り換え2駅）</td><td className="px-4 py-3">マット月4回 9,625円（入会金 22,000円・体験当日の入会で無料）</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">マットグループ 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">平日 8:20〜21:40・土日祝 7:00〜21:30／記載なし</td></tr>
         </tbody></table></div><p className="text-warm-500 text-xs leading-relaxed mt-3">徒歩分・料金・体験・営業時間は各スタジオの公式ページの表記です（2026年11月8日確認・税込）。王子駅から歩いて通えるのは Rintosull（出口5から1分）と Pilates Studio M（7分）です。リフォーマーのグループレッスンを王子駅前で受けられるのは Rintosull 王子店で、zen place は駒込駅（JR 京浜東北線で田端、山手線に乗り換えて1駅）のスタジオです。</p></div></section>
         <AreaConclusion studios={studios} areaName="王子" />
 
@@ -533,7 +533,7 @@ export default function OjiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、Rintosull 王子店が「体験レッスン 0円」、Pilates Studio Mが「体験レッスン 6,000円」、zen place pilates 駒込スタジオが「グループ体験 1,000円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、Rintosull 王子店が「体験レッスン 0円」、Pilates Studio Mが「体験レッスン 6,000円」、zen place pilates 駒込スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

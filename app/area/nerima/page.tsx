@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['練馬駅徒歩1分', '2路線利用可', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。西武池袋線「練馬駅」中央口、都営大江戸線「練馬駅」A2出口から徒歩1分です。少人数制マットとマシンピラティスのグループレッスン、プライベートレッスンを提供しています。全国150店舗以上で他店利用可能です。',
     access: '西武池袋線「練馬駅」中央口 / 都営大江戸線「練馬駅」A2出口 徒歩1分',
@@ -209,7 +209,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。練馬エリアのスタジオはほとんどが初心者歓迎です。Oluluは月2回5,500円〜と手頃な価格で始められ、zen placeは体験1,000円で試せます。',
+    answer: '問題ありません。練馬エリアのスタジオはほとんどが初心者歓迎です。Oluluは月2回5,500円〜と手頃な価格で始められ、zen placeはマットグループの体験500円（2027年1月のキャンペーン価格）で試せます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -229,7 +229,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円です。ピラティスミラーは体験0円です。各スタジオの公式サイトで確認してください。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。ピラティスミラーは体験0円です。各スタジオの公式サイトで確認してください。',
   },
   {
     question: '子連れで通えるスタジオはありますか？',
@@ -367,7 +367,7 @@ export default function NerimaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">0円〜3,300円（体験料金を公式で確認できた5店：ピラティスミラー・Pilates Mee・Rintosull 0円、zen place グループ体験 1,000円・マシングループ体験 3,000円、ELEMENT 3,300円。zen place のプライベート体験は 9,900円〜・2026年11月16日確認）</td>
+                    <td className="px-4 py-3">0円〜3,300円（体験料金を公式で確認できた5店：ピラティスミラー・Pilates Mee・Rintosull 0円、zen place マットグループ体験 500円・マシングループ体験 1,000円〔2027年1月のキャンペーン価格〕、ELEMENT 3,300円。zen place のプライベート体験は通常 9,900円・2027年1月のキャンペーン価格 5,000円・2026年11月16日確認、zen place は12月29日）</td>
                   </tr>
                 </tbody>
               </table>
@@ -589,7 +589,7 @@ export default function NerimaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 練馬スタジオが「グループ体験 1,000円」、ピラティスミラー 練馬が「体験レッスン 0円」、Pilates Mee 練馬店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 練馬スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、ピラティスミラー 練馬が「体験レッスン 0円」、Pilates Mee 練馬店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

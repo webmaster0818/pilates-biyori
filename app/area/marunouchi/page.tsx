@@ -25,8 +25,8 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
-    features: ['全国150店舗他店利用', 'マット&マシン対応', '男性利用可', '体験1,000円'],
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
+    features: ['全国150店舗他店利用', 'マット&マシン対応', '男性利用可', 'マットグループ体験500円（2027年1月のキャンペーン価格）'],
     description: '全国150店舗以上を展開する大手ピラティスブランド「zen place pilates」の八重洲スタジオです。日本橋駅A7・B3出口から徒歩3分、東京駅八重洲北口から徒歩5分、大手町駅B10出口から徒歩7分です。マットピラティスとマシンピラティスの両方に対応し、初心者から上級者まで幅広いレッスンを提供しています。全国の店舗を他店利用できるため、出張や旅行先でもレッスンを継続可能です。男性も歓迎で、ビジネスパーソンにも人気のスタジオです。',
     access: '日本橋駅 A7・B3出口 徒歩3分／東京駅 八重洲北口 徒歩5分／大手町駅 B10出口 徒歩7分',
     address: '東京都中央区日本橋2丁目3-21 八重洲セントラルビル 6階',
@@ -149,7 +149,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。丸の内エリアのスタジオはほとんどが初心者歓迎です。zen place pilatesはグループ体験1,000円で気軽にお試しできます。STUDIO IVYは完全パーソナルなので自分のペースで進められます。',
+    answer: '問題ありません。丸の内エリアのスタジオはほとんどが初心者歓迎です。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試しできます。STUDIO IVYは完全パーソナルなので自分のペースで進められます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -169,7 +169,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。the SILKは手ぶらで参加可能でウェア・タオルのレンタルがあります。the SILKは無料体験です。zen place pilatesはグループ体験1,000円で気軽にお試しできます。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。the SILKは手ぶらで参加可能でウェア・タオルのレンタルがあります。the SILKは無料体験です。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試しできます。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -228,7 +228,7 @@ export default function MarunouchiPage() {
         <section className="bg-white pt-6"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="border border-warm-300 bg-warm-50 px-4 py-3 text-sm text-warm-800 leading-relaxed">🔀 このページは<strong>丸の内・東京駅（八重洲側）</strong>から通うスタジオの比較です。<strong>大手町駅</strong>を最寄りに探す方は、大手町駅からの徒歩分・月額・体験を早見表にした<Link href="/area/otemachi/" className="underline decoration-warm-400 hover:text-warm-900 font-medium">大手町のピラティス比較（大手町駅基準）</Link>が詳しいです。</p></div></section>
         <section className="py-12 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">丸の内・東京駅から通える店の早見表（駅徒歩・体験・月額）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">「丸の内 ピラティス」で探す方向けに、東京駅から近い順に並べました。住所・徒歩分・体験料金・月額・営業時間は各スタジオの公式サイトの表記です（2026年12月26日確認・税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">最寄駅から</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額（代表的なプラン）</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 東京八重洲店（女性専用）</td><td className="px-4 py-3">日本橋駅 徒歩2分／東京駅 徒歩3分／大手町駅 徒歩5分</td><td className="px-4 py-3">マシングループ（50分）</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">月3回 13,280円・月4回 15,280円・平日デイ 19,280円・毎日1回 22,280円（施設利用料 月700円）</td><td className="px-4 py-3">7:30〜21:00（12月29日〜1月3日は休み）</td></tr>
-<tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 八重洲スタジオ（中央区日本橋2-3-21 八重洲セントラルビル6階）</td><td className="px-4 py-3">東京駅 八重洲北口 徒歩5分／日本橋駅 A7・B3出口 徒歩3分／大手町駅 B10出口 徒歩7分</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート／男女可</td><td className="px-4 py-3">初回体験キャンペーン マット1,000円・マシン3,000円（通常 3,300円〜・5,000円〜）／プライベート 9,900円</td><td className="px-4 py-3">GRADE 01：マットグループ 月4回 10,450円・リフォーマーグループ 月4回 15,400円（入会金 33,000円・体験当日の入会で0円）</td><td className="px-4 py-3">平日 7:30〜22:00・土日祝 8:00〜19:30（休館日は記載なし）</td></tr>
+<tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 八重洲スタジオ（中央区日本橋2-3-21 八重洲セントラルビル6階）</td><td className="px-4 py-3">東京駅 八重洲北口 徒歩5分／日本橋駅 A7・B3出口 徒歩3分／大手町駅 B10出口 徒歩7分</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート／男女可</td><td className="px-4 py-3">初回体験キャンペーン マット500円・マシン1,000円（通常 3,300円〜・5,000円〜）／プライベート 5,000円（通常9,900円）</td><td className="px-4 py-3">GRADE 01：マットグループ 月4回 10,450円・リフォーマーグループ 月4回 15,400円（入会金 33,000円・体験当日の入会で0円）</td><td className="px-4 py-3">平日 7:30〜22:00・土日祝 8:00〜19:30（休館日は記載なし）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 築地店（中央区築地7-6-7 松田ビル302）</td><td className="px-4 py-3">築地駅 徒歩3分／新富町駅 徒歩7分</td><td className="px-4 py-3">マシン（最大3名のセミパーソナル・パーソナル）</td><td className="px-4 py-3">0円（約60分）</td><td className="px-4 py-3">セミパーソナル 月4回 19,800円（月2回 11,000円〜・通い放題 37,500円）／パーソナル 月4回 39,600円</td><td className="px-4 py-3">9:00〜21:15・不定休</td></tr>
         </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">月4回で比べると、zen place のマットグループ 10,450円、the SILK 15,280円、zen place のリフォーマーグループ 15,400円、Pilates Mee のセミパーソナル 19,800円の順です。STUDIO IVY は公式の店舗一覧に東京駅・大手町・日本橋の店がなく（12月26日確認・中央区内は銀座新富町・人形町・勝どき）、表に含めていません。</p><p className="text-warm-500 leading-relaxed mt-2 text-xs">確認元（2026年12月26日）: <a href="https://www.zenplace.co.jp/studios/pilates-yaesu" target="_blank" rel="noopener" className="underline">zen place pilates 八重洲スタジオ</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://the-silk.co.jp/studios/tokyo/yaesu/" target="_blank" rel="noopener" className="underline">the SILK 東京八重洲店</a>／<a href="https://m-pilates.com/shop/tokyo/tsukiji/" target="_blank" rel="noopener" className="underline">Pilates Mee 築地店</a></p></div></section>
 
@@ -438,7 +438,7 @@ export default function MarunouchiPage() {
             <div className="bg-white rounded-lg p-8 border border-warm-200">
               <h3 className="text-xl font-bold text-warm-900 mb-4">ピラティス初心者の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">
-                週1〜2回からスタートするのがおすすめです。最低2〜3ヶ月継続することで効果を実感できます。zen place pilatesはグループ体験1,000円で気軽にお試し可能です。
+                週1〜2回からスタートするのがおすすめです。最低2〜3ヶ月継続することで効果を実感できます。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試し可能です。
               </p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイクが目的の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">
@@ -517,7 +517,7 @@ export default function MarunouchiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは無料体験です。zen place pilatesはグループ体験1,000円で気軽にお試し可能です。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
+                  the SILKは無料体験です。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試し可能です。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -563,7 +563,7 @@ export default function MarunouchiPage() {
               今回は丸の内エリアのおすすめピラティススタジオ4選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              丸の内は東京駅・大手町駅を中心とした日本屈指のビジネス街で、仕事帰りに通いやすいスタジオが充実しています。全国150店舗他店利用のzen place pilates（月4回10,450円〜・体験1,000円）、女性専用&音楽レッスンのthe SILK（月3回13,280円〜・体験無料）、セミパーソナル最大3名のPilates Mee（1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出）、完全パーソナルのSTUDIO IVY（月2回15,000円〜）と、それぞれ特徴の異なるスタジオが揃っています。
+              丸の内は東京駅・大手町駅を中心とした日本屈指のビジネス街で、仕事帰りに通いやすいスタジオが充実しています。全国150店舗他店利用のzen place pilates（月4回10,450円〜・マットグループの体験500円・2027年1月のキャンペーン価格）、女性専用&音楽レッスンのthe SILK（月3回13,280円〜・体験無料）、セミパーソナル最大3名のPilates Mee（1回あたり3,750円 ※37,500円の通い放題コースを月10回利用した場合・公式の算出）、完全パーソナルのSTUDIO IVY（月2回15,000円〜）と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               まずは無料体験ができるthe SILKから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。

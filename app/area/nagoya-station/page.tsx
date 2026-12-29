@@ -41,7 +41,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 10,450円／通い放題 16,940円（税込）',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-meieki', checkedAt: '2026-12-27' },
     features: ['マット&マシン', '名古屋駅ミヤコ2出口徒歩1分', '体験あり', '全国展開'],
     description: '全国100店舗以上を展開するzen placeの名駅スタジオです。名古屋駅ミヤコ地下街2番出口から徒歩1分の好立地で、マットピラティスとマシンピラティスの両方が受けられる総合型スタジオです。マットグループは月4回10,450円、マシングループは月4回15,400円です。経験豊富なエデュケーターが一人ひとりに合わせた丁寧な指導を提供します。',
@@ -104,7 +104,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。名古屋駅エリアのピラティススタジオのほとんどが初心者向けのレッスンを用意しています。zen place pilates 名駅のマットグループは初回体験1,000円、ルルト名駅店は理学療法士監修の完全マンツーマンで一人ひとりに合わせた丁寧な指導を受けられます。',
+    answer: '問題ありません。名古屋駅エリアのピラティススタジオのほとんどが初心者向けのレッスンを用意しています。zen place pilates 名駅のマットグループは初回体験500円（2027年1月のキャンペーン価格）、ルルト名駅店は理学療法士監修の完全マンツーマンで一人ひとりに合わせた丁寧な指導を受けられます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -179,7 +179,7 @@ export default function NagoyaStationPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">名古屋駅のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>名古屋駅のグループレッスン月4回は、<strong>Rintosull 名古屋駅前店の8,800円が最安</strong>です。zen place 名駅はマットが10,450円、マシンが15,400円です（税込）。</p><p>体験が無料なのは、Rintosull と 1to1 の2店です。マンツーマンは、1to1 の40分 6,600円（都度払い）、メルメイクの月4回 33,000円、ルルトの月4回 38,400円から選べます。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 名古屋駅前店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">地下鉄L2出入口 徒歩1分／月〜金 9:00〜22:20・土祝 7:30〜18:10・日曜と第4木曜休</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 名駅</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">ミヤコ地下街2番出口 徒歩1分／平日 7:00〜21:30・土日祝 8:00〜19:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 名駅</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">ミヤコ地下街2番出口 徒歩1分／平日 7:00〜21:30・土日祝 8:00〜19:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティス&amp;ジム 1to1 名古屋駅店</td><td className="px-4 py-3">0円（通常5,500円）</td><td className="px-4 py-3">40分 6,600円／60分 9,900円／80分 13,200円（税込・都度払い）</td><td className="px-4 py-3">マンツーマン・女性専用</td><td className="px-4 py-3">太閤通口 徒歩3分／7:00〜23:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">メルメイク 名古屋駅店</td><td className="px-4 py-3">7,700円（当日入会で0円）</td><td className="px-4 py-3">50分 月2回 17,300円／月4回 33,000円／月6回 47,100円（税込）</td><td className="px-4 py-3">個室のマンツーマン</td><td className="px-4 py-3">地下鉄名古屋駅 徒歩4分／24時間</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ルルト 名駅店</td><td className="px-4 py-3">平日 3,000円／土日祝 5,000円（45分）</td><td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円</td><td className="px-4 py-3">理学療法士監修のマンツーマン</td><td className="px-4 py-3">名古屋駅 徒歩5分／9:00〜21:00</td></tr>
@@ -267,7 +267,7 @@ export default function NagoyaStationPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料（1to1・Rintosull）〜7,700円（メルメイク・当日入会で0円）。zen place のマットは1,000円、ルルトは平日3,000円・土日祝5,000円</td>
+                    <td className="px-4 py-3">無料（1to1・Rintosull）〜7,700円（メルメイク・当日入会で0円）。zen place のマットは500円（2027年1月のキャンペーン価格）、ルルトは平日3,000円・土日祝5,000円</td>
                   </tr>
                 </tbody>
               </table>

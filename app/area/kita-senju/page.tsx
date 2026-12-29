@@ -58,7 +58,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン価格）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['北千住駅近', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。北千住駅の近くです。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。オンラインレッスンにも対応しています。男性も歓迎です。',
     access: 'JR・東武線「北千住駅」西口 徒歩7分 / 日比谷線・千代田線「北千住駅」1番出口 徒歩4分',
@@ -198,7 +198,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILK・Pilates Mee・24/7ピラティスは体験が無料です。zen placeはマット1,000円・マシン3,000円、ELEMENTは3,300円です。',
+    answer: 'the SILK・Pilates Mee・24/7ピラティスは体験が無料です。zen placeはマット500円・マシン1,000円（2027年1月のキャンペーン価格）、ELEMENTは3,300円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -244,7 +244,7 @@ export default function KitaSenjuPage() {
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">北千住のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>北千住で月額が最も安いのは <strong>zen place 北千住のマット月4回 10,450円</strong>です。マシンのグループは the SILK の月3回 13,280円・月4回 15,280円、zen place の月4回 15,400円です（税込）。</p><p>体験が無料なのは、the SILK・Pilates Mee・24/7ピラティスの3店です。マンツーマンの月4回は、ELEMENT（30分）22,000円、24/7ピラティス 27,000円、Pilates Mee 39,600円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 北千住</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">地下鉄1番出口 徒歩4分・JR西口 徒歩7分／平日 8:00〜21:00・土日祝 8:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 北千住</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">地下鉄1番出口 徒歩4分・JR西口 徒歩7分／平日 8:00〜21:00・土日祝 8:00〜18:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 北千住店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼の通い放題 19,280円／通い放題 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">北千住駅 徒歩6分／7:30〜21:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 北千住店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">3名までのセミパーソナル・個別・女性専用</td><td className="px-4 py-3">北千住駅 徒歩3分／9:00〜21:15</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ELEMENT 北千住店</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込）</td><td className="px-4 py-3">30分のマンツーマン・男女可</td><td className="px-4 py-3">北千住駅 徒歩3分／10:00〜22:00</td></tr>
@@ -555,7 +555,7 @@ export default function KitaSenjuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILK・Pilates Mee・24/7ピラティスは体験が無料です。zen placeのマットは1,000円で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
+                  the SILK・Pilates Mee・24/7ピラティスは体験が無料です。zen placeのマットは500円（2027年1月のキャンペーン価格）で体験可能です。体験レッスンで実際の雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

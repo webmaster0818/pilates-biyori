@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['全国150店舗他店利用', 'マシン豊富', '男性利用可', '駅徒歩2分'],
     description: '全国150店舗以上を展開するzen place pilatesの目黒スタジオです。JR山手線・東急目黒線・南北線・三田線「目黒駅」から徒歩2分の好立地です。リフォーマー、チェアなど豊富なマシンを完備し、グループレッスンからプライベートレッスンまで対応しています。全店舗他店利用が可能で、ライフスタイルに合わせて柔軟に通えます。男性も歓迎で幅広い層に人気です。',
     access: 'JR山手線・東急目黒線・南北線・三田線「目黒駅」徒歩2分',
@@ -218,7 +218,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilatesはグループ体験1,000円、the SILKは体験無料、ピラティスミラーは体験0円、STUDIO IVYは体験4,500円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）、the SILKは体験無料、ピラティスミラーは体験0円、STUDIO IVYは体験4,500円です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -558,7 +558,7 @@ export default function MeguroPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは体験無料、zen place pilatesはグループ体験1,000円と気軽にお試しできます。ピラティスミラーは0円、STUDIO IVYは4,500円です。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
+                  the SILKは体験無料、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）と気軽にお試しできます。ピラティスミラーは0円、STUDIO IVYは4,500円です。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -604,10 +604,10 @@ export default function MeguroPage() {
               今回は目黒エリアのおすすめピラティススタジオ7選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              目黒はJR山手線をはじめ複数路線が乗り入れるターミナル駅で、アクセス抜群のエリアです。全国150店舗他店利用のzen place pilates（月4回10,450円〜・グループ体験1,000円）、女性専用のthe SILK（体験無料）、コナミスポーツ運営のピラティスミラー（月6回12,100円・30分レッスン）、少人数制のPilates Legacy Studio（駅徒歩2分）、完全パーソナルのSTUDIO IVY（月2回15,000円〜・オーダーメイド）と、それぞれ特徴の異なるスタジオが揃っています。
+              目黒はJR山手線をはじめ複数路線が乗り入れるターミナル駅で、アクセス抜群のエリアです。全国150店舗他店利用のzen place pilates（月4回10,450円〜・マットグループ体験500円・2027年1月のキャンペーン価格）、女性専用のthe SILK（体験無料）、コナミスポーツ運営のピラティスミラー（月6回12,100円・30分レッスン）、少人数制のPilates Legacy Studio（駅徒歩2分）、完全パーソナルのSTUDIO IVY（月2回15,000円〜・オーダーメイド）と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              まずは無料体験ができるthe SILKや、1,000円で体験できるzen place pilatesから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
+              まずは無料体験ができるthe SILKや、500円（マットグループ・2027年1月のキャンペーン価格）で体験できるzen place pilatesから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
             </p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
@@ -618,7 +618,7 @@ export default function MeguroPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              the SILKは体験無料、zen place pilatesはグループ体験1,000円です。<br />
+              the SILKは体験無料、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

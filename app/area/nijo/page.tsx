@@ -88,7 +88,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['烏丸御池駅徒歩4分', 'マシンピラティス専門', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。烏丸御池駅から徒歩4分、二条エリアからもアクセス良好です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: '地下鉄烏丸線・東西線「烏丸御池駅」徒歩4分',
@@ -192,7 +192,7 @@ const studios = [
 const faqs = [
   {
     question: '二条エリアでピラティス初心者におすすめのスタジオは？',
-    answer: 'Rintosull京都四条烏丸店は87%以上が初心者で体験0円です。zen place京都は体験1,000円でグループレッスンを気軽に試せます。どちらも初心者に優しいスタジオです。',
+    answer: 'Rintosull京都四条烏丸店は87%以上が初心者で体験0円です。zen place京都はマットグループの体験500円（2027年1月のキャンペーン価格）でグループレッスンを気軽に試せます。どちらも初心者に優しいスタジオです。',
   },
   {
     question: '二条周辺のピラティスの料金相場は？',
@@ -212,7 +212,7 @@ const faqs = [
   },
   {
     question: '体験レッスンの料金は？',
-    answer: 'Rintosullは0円、zen placeはグループ体験1,000円〜です。STUDIO IVYも体験レッスンを実施しています。SOU PILATES 京都烏丸の体験は5,500円（約90分）です。まずは無料体験から試すのがおすすめです。',
+    answer: 'Rintosullは0円、zen placeはマットグループ体験500円〜（2027年1月のキャンペーン価格）です。STUDIO IVYも体験レッスンを実施しています。SOU PILATES 京都烏丸の体験は5,500円（約90分）です。まずは無料体験から試すのがおすすめです。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -502,7 +502,7 @@ export default function NijoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  Rintosullは0円で体験可能です。zen placeはグループ体験1,000円です。まずは気軽に体験に行くことをおすすめします。
+                  Rintosullは0円で体験可能です。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。まずは気軽に体験に行くことをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

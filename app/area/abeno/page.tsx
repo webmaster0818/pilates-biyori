@@ -56,7 +56,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['阿倍野橋駅徒歩3分', '男性利用可', '全国他店利用', 'ヨガも受講可'],
     description: 'ピラティス専門の大手スタジオです。大阪阿倍野橋駅から徒歩3分、JR天王寺駅南口から徒歩5分です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: 'JR「天王寺駅」南口 徒歩5分 / 大阪メトロ「天王寺駅」10番出口 徒歩5分 / 近鉄「大阪阿倍野橋駅」出口2 徒歩3分',
@@ -211,7 +211,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'スタジオバランスは無料体験があります。ピラティスKの体験レッスンとRintosullの体験会は0円です。zen placeはマットグループの体験が1,000円です（いずれも公式・2026年12月26日確認）。',
+    answer: 'スタジオバランスは無料体験があります。ピラティスKの体験レッスンとRintosullの体験会は0円です。zen placeはマットグループの体験が500円（2027年1月のキャンペーン価格・12月29日確認）です（いずれも公式・2026年12月26日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -558,7 +558,7 @@ export default function AbenoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、pilates K 天王寺店が「体験レッスン 0円」、zen place pilates 天王寺スタジオが「グループ体験 1,000円」、Rintosull天王寺店が「体験会 0円」、LAULE&apos;Aが「体験 90分 4,400円〜5,500円」、スタジオバランス あべの店が「無料体験あり」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、pilates K 天王寺店が「体験レッスン 0円」、zen place pilates 天王寺スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、Rintosull天王寺店が「体験会 0円」、LAULE&apos;Aが「体験 90分 4,400円〜5,500円」、スタジオバランス あべの店が「無料体験あり」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

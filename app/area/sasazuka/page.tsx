@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '\/images\/studios\/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円（初回・マットグループ）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['笹塚駅徒歩5分', '2023年オープン', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。京王線笹塚駅北口から徒歩5分です。2023年9月オープンの新しいスタジオです。マットグループ・マシングループ・プライベートの3タイプです。リフォーマー・キャデラック・チェアなどマシン完備です。全国150店舗以上で他店利用可能です。',
     access: '京王線「笹塚駅」北口 徒歩5分',
@@ -178,7 +178,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは30分のイントロクラスが無料、ELEMENTの体験トレーニングは3,300円です。zen placeは初回のマットグループ体験が1,000円です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは30分のイントロクラスが無料、ELEMENTの体験トレーニングは3,300円です。zen placeは初回のマットグループ体験が500円（2027年1月のキャンペーン価格）です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -190,7 +190,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'CLUB PILATES・ピラティスミラー・Pilates Mee笹塚店の体験が0円です（各公式・2026年12月27日確認）。ELEMENTの体験トレーニングは3,300円です。zen placeは初回のマットグループ体験が1,000円です。',
+    answer: 'CLUB PILATES・ピラティスミラー・Pilates Mee笹塚店の体験が0円です（各公式・2026年12月27日確認）。ELEMENTの体験トレーニングは3,300円です。zen placeは初回のマットグループ体験が500円（2027年1月のキャンペーン価格）です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -236,7 +236,7 @@ export default function SasazukaPage() {
 
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">笹塚のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスンは、<strong>zen place pilates の月4回10,450円から</strong>（マット・男女可）、ピラティスミラーの月額12,100円（30分・月6回まで・女性専用）、CLUB PILATES の月4回13,090円（男女可）が候補です。</p><p>セミパーソナルは Pilates Mee が月4回19,800円、30分のパーソナルは ELEMENT が<strong>月4回22,000円</strong>です。体験は CLUB PILATES・ピラティスミラー・Pilates Mee が0円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 笹塚</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">笹塚駅北口 徒歩5分／平日 10:00〜20:55・土日祝 10:00〜18:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 笹塚</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">笹塚駅北口 徒歩5分／平日 10:00〜20:55・土日祝 10:00〜18:15</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 笹塚</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月額 12,100円（月6回まで・7回目以降は1回 1,100円・税込）</td><td className="px-4 py-3">30分・最大6名のマシン・18歳以上の女性専用</td><td className="px-4 py-3">笹塚駅北口 徒歩4分／火曜休み</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 笹塚店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">笹塚駅 徒歩1分／平日 7:00〜21:00・土日 7:00〜18:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee笹塚店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">マシン・最大3名のセミパーソナルとパーソナル・女性専用</td><td className="px-4 py-3">笹塚駅 徒歩1分／9:00〜21:15</td></tr>
@@ -546,7 +546,7 @@ export default function SasazukaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 笹塚スタジオが「グループ体験 1,000円（初回・マットグループ）」、CLUB PILATES 笹塚店が「体験レッスン 無料（30分イントロクラス）」、ピラティスミラー 笹塚が「体験レッスン 0円」、ELEMENT 笹塚A1店が「体験トレーニング 3,300円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 笹塚スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格・初回）」、CLUB PILATES 笹塚店が「体験レッスン 無料（30分イントロクラス）」、ピラティスミラー 笹塚が「体験レッスン 0円」、ELEMENT 笹塚A1店が「体験トレーニング 3,300円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

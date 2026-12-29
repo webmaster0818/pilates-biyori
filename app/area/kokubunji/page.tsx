@@ -58,7 +58,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 9,625円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['全国展開大手', 'マット&マシン完備', '男女共用', 'ウェアレンタルあり'],
     description: '全国130店舗以上を展開する大手ピラティススタジオです。JR中央線・西武国分寺線「国分寺駅」北口徒歩3分です。マットグループ・マシングループ・プライベートレッスンに対応しています。解剖学に基づいた科学的アプローチと、経験豊富なエデュケーターの質の高い指導が特徴です。ウェアレンタルがあり手ぶらで通えます。',
     access: 'JR中央線・西武国分寺線「国分寺駅」北口徒歩3分',
@@ -202,7 +202,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。pilates K国分寺店は体験0円、Rintosullは体験無料キャンペーン中、zen placeは体験1,000円、ピラティスミラーは体験0円です。zen placeはウェアレンタルもあり手ぶらで参加可能です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。pilates K国分寺店は体験0円、Rintosullは体験無料キャンペーン中、zen placeはマットグループの体験500円（2027年1月のキャンペーン価格）、ピラティスミラーは体験0円です。zen placeはウェアレンタルもあり手ぶらで参加可能です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -546,7 +546,7 @@ export default function KokubunjiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  pilates K国分寺店は体験0円、Rintosullは体験無料キャンペーン中です。zen placeは体験1,000円、ピラティスミラーは体験0円です。まずは無料の体験から試してみることをおすすめします。
+                  pilates K国分寺店は体験0円、Rintosullは体験無料キャンペーン中です。zen placeはマットグループの体験500円（2027年1月のキャンペーン価格）、ピラティスミラーは体験0円です。まずは無料の体験から試してみることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

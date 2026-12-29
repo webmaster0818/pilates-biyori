@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 9,625円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['マシン完備', '初心者歓迎', '立川駅北口徒歩7分', 'エデュケーター養成'],
     description: '全国展開の大手ピラティススタジオです。立川駅北口から徒歩7分です。マットピラティスからマシンピラティスまで豊富なレッスンメニューです。多摩地区の中心都市・立川で、充実した商業施設に囲まれながらレッスンを受けられます。JR中央線・南武線・青梅線が利用可能でアクセス抜群です。経験豊富なエデュケーターが一人ひとりに合わせた丁寧な指導を提供します。',
     access: 'JR各線「立川駅」北口徒歩7分',
@@ -371,7 +371,7 @@ export default function TachikawaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月4回12,000円以下で通えるスタジオです。zen place pilates 立川はマットグループ月4回9,625円で、体験は初回1,000円です。費用を抑えたい方におすすめです。
+                  月4回12,000円以下で通えるスタジオです。zen place pilates 立川はマットグループ月4回9,625円で、マットグループの体験は500円（2027年1月のキャンペーン価格）です。費用を抑えたい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates 立川（マットグループ月4回 9,625円）</li>

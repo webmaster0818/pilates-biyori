@@ -25,7 +25,7 @@ const studios = [
     name: 'zen place pilates 高槻',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 148,
-    price: '月4回 9,625円〜', trial: 'グループ体験 1,000円',
+    price: '月4回 9,625円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['JR高槻駅徒歩2分', '阪急徒歩3分', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。JR高槻駅南口から徒歩2分、阪急高槻市駅から徒歩3分の好立地です。国際資格を持つ経験豊富なエデュケーターが在籍しています。マットグループ・マシングループ・プライベートの3タイプから選べます。',
     access: 'JR京都線「高槻駅」南口 徒歩2分 / 阪急京都線「高槻市駅」徒歩3分',
@@ -184,7 +184,7 @@ const faqs = [
   { question: '高槻のピラティスの料金相場は？', answer: 'グループ月4回で9,625円程度です。通い放題はURBAN CLASSICが月額12,980円（税込）とリーズナブルです。パーソナルは1回あたり7,200円〜約10,100円です（lulutoは月3回 29,700円＝1回9,900円、Dr.ピラティス 高槻店は60分を月4回で40,380円＝1回約10,100円）。大阪市内に比べてお手頃です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れたら週2〜3回に増やすと効果的です。URBAN CLASSICは予約不要で通い放題なので毎日でも気軽に通えます。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続で体の変化を実感される方が多くなっています。' },
-  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円で試せます（luluto 高槻店は公式の店舗一覧で体験受付停止中と表示）。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
+  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）で試せます（luluto 高槻店は公式の店舗一覧で体験受付停止中と表示）。靴下（グリップソックス推奨）も忘れずにご用意ください。' },
   { question: '男性でも通えるスタジオはありますか？', answer: 'zen place高槻、URBAN CLASSIC PILATES、SOELU、lulutoは男性も通えます。ピラティスミラーは女性専用です。' },
   { question: 'JR高槻と阪急高槻市、どちらが便利？', answer: '両駅は徒歩5分程度の距離で、zen placeやURBAN CLASSICはどちらからも徒歩圏内です。JR新快速停車駅なので大阪・京都方面からのアクセスも良好です。' },
   { question: '高槻は大阪と京都のどちらに近い？', answer: '高槻はJR京都線で大阪駅まで約15分、京都駅まで約12分とほぼ中間地点です。zen placeなら全国他店利用で大阪（梅田）や京都のスタジオにも通えます。' },
@@ -488,7 +488,7 @@ export default function TakatsukiPage() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span>
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">zen placeはグループ体験1,000円です（luluto 高槻店は公式の店舗一覧で体験受付停止中と表示）。まずは2-3スタジオの体験を受けて比較することをおすすめします。</p>
+                <p className="text-warm-600 leading-relaxed">zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です（luluto 高槻店は公式の店舗一覧で体験受付停止中と表示）。まずは2-3スタジオの体験を受けて比較することをおすすめします。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4">

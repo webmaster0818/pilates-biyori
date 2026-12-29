@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['用賀駅徒歩3分', 'BASI認定', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。用賀駅東口から徒歩3分です。BASIピラティス認定エデュケーターが在籍し、AIによる姿勢分析も導入しています。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: '東急田園都市線「用賀駅」東口 徒歩3分',
@@ -60,7 +60,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['駒沢大学駅徒歩4分', '駒沢公園近く', '男性利用可', '全国他店利用'],
     description: '駒沢大学駅駒沢公園口から徒歩4分のピラティス専門スタジオです。駒沢公園の近くで落ち着いた環境です。マットグループ・マシングループ・プライベートの3タイプのレッスンを提供しています。全国のzen place店舗で他店利用可能です。',
     access: '東急田園都市線「駒沢大学駅」駒沢公園口 徒歩4分',
@@ -215,7 +215,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。用賀・駒沢エリアのスタジオはほとんどが初心者歓迎です。zen placeは体験1,000円、ピラティススタジオnoaは月6,600円〜の手頃な価格で始められます。',
+    answer: '問題ありません。用賀・駒沢エリアのスタジオはほとんどが初心者歓迎です。zen placeはマットグループの体験500円（2027年1月のキャンペーン価格）、ピラティススタジオnoaは月6,600円〜の手頃な価格で始められます。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -235,7 +235,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはグループ体験1,000円、I_PILATESはパーソナル体験があります。各スタジオの公式サイトで詳細をご確認ください。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）、I_PILATESはパーソナル体験があります。各スタジオの公式サイトで詳細をご確認ください。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -247,7 +247,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'Pilates Mee 駒沢大学店は公式の店舗ページで「初回体験レッスン 0円」と表示しています。ELEMENT 駒沢大学店はカウンセリングのみなら無料（体験トレーニング付きは3,300円・当日入会で体験費用は免除・2027年1月の体験は無料。2026年12月27日確認）、zen place pilates 駒沢・用賀はマットグループの初回体験キャンペーンが1,000円です（各公式サイト・2026年10月25日確認）。',
+    answer: 'Pilates Mee 駒沢大学店は公式の店舗ページで「初回体験レッスン 0円」と表示しています。ELEMENT 駒沢大学店はカウンセリングのみなら無料（体験トレーニング付きは3,300円・当日入会で体験費用は免除・2027年1月の体験は無料。2026年12月27日確認）、zen place pilates 駒沢・用賀はマットグループの初回体験キャンペーンが500円です（各公式サイト・2026年10月25日確認）。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -294,10 +294,10 @@ export default function YogaKomazawaPage() {
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 駒沢大学店（駒沢1-4-14 4階）</td><td className="px-4 py-3">徒歩1分</td><td className="px-4 py-3">マシン（最大3名のセミパーソナル・パーソナル）</td><td className="px-4 py-3">初回体験レッスン 0円</td><td className="px-4 py-3">セミパーソナル 月4回 19,800円（月2回 11,000円〜・通い放題 37,500円）</td><td className="px-4 py-3">9:00〜21:15・不定休</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Floria（世田谷区上馬3-14-11 YSDビル7階）<br /><span className="text-xs text-warm-500">※下のカードには未掲載。住所は10月26日確認（11月9日の公式には住所の記載なし）</span></td><td className="px-4 py-3">東口 徒歩2分</td><td className="px-4 py-3">女性専用のパーソナル</td><td className="px-4 py-3">3,300円（通常 6,240円）</td><td className="px-4 py-3">月2回 15,840円・月4回 29,920円（入会金 17,600円）</td><td className="px-4 py-3">10:00〜21:00・定休日は記載なし</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオnoa 駒沢（上馬4-2-7 8F）</td><td className="px-4 py-3">西口 徒歩2分（公式ページ内に徒歩3分の表記もあり）</td><td className="px-4 py-3">マシン（女性専用）</td><td className="px-4 py-3">0円（通常3,850円・12/31までのキャンペーン・12月2日確認）</td><td className="px-4 py-3">月4回 11,000円（月2回 6,600円〜・月8回 16,700円）＋システム手数料 660円・マシン利用料 550円／月（入会金 16,500円→キャンペーン中 0円）</td><td className="px-4 py-3">店舗の営業時間・定休日は記載なし（電話受付 平日10:00〜23:00・土日10:00〜21:00）</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 駒沢スタジオ（目黒区東が丘2-12-20 B1階）</td><td className="px-4 py-3">駒沢公園口 徒歩4分</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート</td><td className="px-4 py-3">初回体験キャンペーン マット1,000円・マシン3,000円／プライベート9,900円〜</td><td className="px-4 py-3">GRADE 01：マットグループ 月4回 10,450円・リフォーマーグループ 月4回 15,400円＋設備運営管理費 550円／月（入会金 33,000円）</td><td className="px-4 py-3">平日 7:00〜21:30・土日祝 7:00〜19:00（休館日は記載なし）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 駒沢スタジオ（目黒区東が丘2-12-20 B1階）</td><td className="px-4 py-3">駒沢公園口 徒歩4分</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート</td><td className="px-4 py-3">初回体験キャンペーン マット500円・マシン1,000円（2027年1月のキャンペーン価格）／プライベート 5,000円（通常9,900円）</td><td className="px-4 py-3">GRADE 01：マットグループ 月4回 10,450円・リフォーマーグループ 月4回 15,400円＋設備運営管理費 550円／月（入会金 33,000円）</td><td className="px-4 py-3">平日 7:00〜21:30・土日祝 7:00〜19:00（休館日は記載なし）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ELEMENT 駒沢大学店（野沢4-22-11 アトラス駒沢大学 1F）</td><td className="px-4 py-3">東口 徒歩約5分（公式ページ内に徒歩8分の表記もあり）</td><td className="px-4 py-3">マシン（1回30分のマンツーマン）</td><td className="px-4 py-3">カウンセリング＋体験 3,300円（当日入会で免除・カウンセリングのみ無料・2027年1月の体験は無料）</td><td className="px-4 py-3">月4回フルタイム 22,000円（月4回ミックス 25,500円〜全日通い放題 55,000円）</td><td className="px-4 py-3">10:00〜22:00・定休日は記載なし</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">FLATTE パーソナルマシンピラティス 駒沢大学店（世田谷区駒沢2-6-16-101）<br /><span className="text-xs text-warm-500">※下のカードには未掲載</span></td><td className="px-4 py-3">徒歩分の記載なし</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">0円（約50分）</td><td className="px-4 py-3">月2回 17,600円・月4回 31,900円・月8回 61,600円（入会金 10,000円・税抜）</td><td className="px-4 py-3">営業時間の記載なし・不定休</td></tr>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 用賀スタジオ（世田谷区用賀4-3-3 ブァイデビル 3階）</td><td className="px-4 py-3">—（田園都市線で1駅・用賀駅 東口 徒歩3分）</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート</td><td className="px-4 py-3">初回体験キャンペーン マット1,000円・マシン3,000円／プライベート9,900円〜</td><td className="px-4 py-3">GRADE 01：駒沢スタジオと同じ</td><td className="px-4 py-3">平日 7:30〜20:15・土日祝 7:15〜17:30（休館日は記載なし）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 用賀スタジオ（世田谷区用賀4-3-3 ブァイデビル 3階）</td><td className="px-4 py-3">—（田園都市線で1駅・用賀駅 東口 徒歩3分）</td><td className="px-4 py-3">マットグループ・マシングループ（リフォーマー）・プライベート</td><td className="px-4 py-3">初回体験キャンペーン マット500円・マシン1,000円（2027年1月のキャンペーン価格）／プライベート 5,000円（通常9,900円）</td><td className="px-4 py-3">GRADE 01：駒沢スタジオと同じ</td><td className="px-4 py-3">平日 7:30〜20:15・土日祝 7:15〜17:30（休館日は記載なし）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 用賀店（世田谷区用賀4-12-5 Y&amp;Gパディオ202）<br /><span className="text-xs text-warm-500">※下のカードには未掲載</span></td><td className="px-4 py-3">—（田園都市線で1駅・用賀駅 徒歩3分）</td><td className="px-4 py-3">マシンのマンツーマン（男性も可）</td><td className="px-4 py-3">4,500円（通常 8,800円）</td><td className="px-4 py-3">月2回 15,000円・月4回 28,000円（月8回 52,000円・月12回 75,000円）</td><td className="px-4 py-3">8:00〜21:00・定休日は記載なし</td></tr>
         </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">駅からの行き方（各公式サイトの案内）: Pilates Mee 駒沢大学店は改札を出て駒沢公園口方面へ進み、国道246号沿いのビル4階です。zen place pilates 駒沢スタジオは東口を出て左へ進み、自由通りを駒沢公園方面へ直進します。I_PILATES（世田谷区深沢2-19-21 ガーデンハウス駒沢公園・8:00〜20:00）は公式サイトに駅からの徒歩分と料金の記載がなく（「駒沢公園から徒歩1分」の表記のみ・11月9日確認）、表に含めていません。</p><p className="text-warm-600 leading-relaxed mt-2 text-sm">駅のすぐそばでマシンを少人数で受けたい場合は Pilates Mee、女性専用のマシンスタジオなら noa、マットのグループで安く始めたい場合や早朝に通いたい場合は zen place、短時間のマンツーマンを高頻度で受けたい場合は ELEMENT が候補です。</p><p className="text-warm-500 leading-relaxed mt-2 text-xs">表の確認元（2026年11月9日）: <a href="https://m-pilates.com/shop/tokyo/komazawadaigaku/" target="_blank" rel="noopener" className="underline">Pilates Mee 駒沢大学店</a>／<a href="https://www.noapilates.jp/system/" target="_blank" rel="noopener" className="underline">noa 料金</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener" className="underline">zen place 料金</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/komazawadaigaku/" target="_blank" rel="noopener" className="underline">ELEMENT 駒沢大学店</a>／カード未掲載の3店: <a href="https://floria-pilates.jp/" target="_blank" rel="noopener" className="underline">Floria</a>／<a href="https://flatte.jp/location/komazawadaigaku-pilates/" target="_blank" rel="noopener" className="underline">FLATTE 駒沢大学店</a>／<a href="https://www.pilates-ivy.jp/studio/youga" target="_blank" rel="noopener" className="underline">STUDIO IVY 用賀店</a></p></div></section>
         <AreaConclusion studios={studios} areaName="用賀・駒沢" />
@@ -605,7 +605,7 @@ export default function YogaKomazawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 用賀スタジオが「グループ体験 1,000円」、zen place pilates 駒沢スタジオが「グループ体験 1,000円」、Pilates Mee 駒沢大学店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 用賀スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、zen place pilates 駒沢スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、Pilates Mee 駒沢大学店が「体験レッスン無料」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

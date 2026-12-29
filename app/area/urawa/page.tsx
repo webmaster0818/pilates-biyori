@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['浦和駅徒歩4分', 'グレード01', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。浦和駅中央改札西口から徒歩4分です。最上位グレード01で、リフォーマー・キャデラック・チェア・ラダーバレルなど充実のマシン設備です。2024年7月に拡張移転リニューアルオープンしています。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: 'JR京浜東北線・宇都宮線・高崎線「浦和駅」中央改札西口 徒歩4分',
@@ -244,7 +244,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'ピラティスK、the SILK、CLUB PILATESは無料体験があります。Pilates Meeも体験レッスン無料です。zen placeはグループ体験1,000円です。',
+    answer: 'ピラティスK、the SILK、CLUB PILATESは無料体験があります。Pilates Meeも体験レッスン無料です。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -597,7 +597,7 @@ export default function UrawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 浦和スタジオが「グループ体験 1,000円」、ピラティスK 浦和PARCO店が「体験レッスン 0円」、the SILK 浦和店が「体験レッスン 無料」、CLUB PILATES 浦和店が「体験レッスン 無料（30分イントロクラス）」、ルキナ 北浦和店が「体験レッスン 1,100円（税込）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 浦和スタジオが「マットグループ体験 500円（2027年1月のキャンペーン価格）」、ピラティスK 浦和PARCO店が「体験レッスン 0円」、the SILK 浦和店が「体験レッスン 無料」、CLUB PILATES 浦和店が「体験レッスン 無料（30分イントロクラス）」、ルキナ 北浦和店が「体験レッスン 1,100円（税込）」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

@@ -25,9 +25,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['全国150店舗他店利用', 'マット&マシン対応', '男性利用可', '駅徒歩1分'],
-    description: '全国150店舗以上を展開するzen place pilatesの武蔵小山スタジオです。東急目黒線「武蔵小山駅」東口から徒歩1分の好立地です。マットピラティスとマシンピラティスの両方に対応し、グループレッスンからプライベートレッスンまで幅広く提供しています。全国の系列店で他店利用が可能なので、出張先や旅行先でもレッスンを受けられます。男性も利用可能です。グループ体験1,000円で気軽にお試しできます。',
+    description: '全国150店舗以上を展開するzen place pilatesの武蔵小山スタジオです。東急目黒線「武蔵小山駅」東口から徒歩1分の好立地です。マットピラティスとマシンピラティスの両方に対応し、グループレッスンからプライベートレッスンまで幅広く提供しています。全国の系列店で他店利用が可能なので、出張先や旅行先でもレッスンを受けられます。男性も利用可能です。マットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試しできます。',
     access: '東急目黒線「武蔵小山駅」東口徒歩1分',
     address: '東京都品川区小山3丁目26-3 ハイツ武蔵小山 2階',
     popularPlan: {
@@ -169,7 +169,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilatesはグループ体験1,000円、ピラティスミラーは体験0円、STUDIO IVYは体験4,500円です。まずは体験レッスンへの参加をおすすめします。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）、ピラティスミラーは体験0円、STUDIO IVYは体験4,500円です。まずは体験レッスンへの参加をおすすめします。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -508,7 +508,7 @@ export default function MusashikoyamaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  zen place pilatesはグループ体験1,000円、ピラティスミラーは体験0円、STUDIO IVYは体験4,500円です。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
+                  zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）、ピラティスミラーは体験0円、STUDIO IVYは体験4,500円です。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -554,10 +554,10 @@ export default function MusashikoyamaPage() {
               今回は武蔵小山エリアのおすすめピラティススタジオ4選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              武蔵小山は東急目黒線で目黒まで約3分の好立地で、パルム商店街をはじめ活気ある街です。全国150店舗で他店利用可能なzen place pilates（体験1,000円・駅徒歩1分）、コナミスポーツ運営のピラティスミラー（月6回12,100円・30分レッスン）、完全パーソナルのSTUDIO IVY（月2回15,000円〜・オーダーメイド）、駅直結のアトリオドゥーエNext（少人数制・総合施設）、マシンピラティス専門のTwo Three（最大8名・正確な姿勢重視）と、それぞれ特徴の異なるスタジオが揃っています。
+              武蔵小山は東急目黒線で目黒まで約3分の好立地で、パルム商店街をはじめ活気ある街です。全国150店舗で他店利用可能なzen place pilates（マットグループの体験500円・2027年1月のキャンペーン価格・駅徒歩1分）、コナミスポーツ運営のピラティスミラー（月6回12,100円・30分レッスン）、完全パーソナルのSTUDIO IVY（月2回15,000円〜・オーダーメイド）、駅直結のアトリオドゥーエNext（少人数制・総合施設）、マシンピラティス専門のTwo Three（最大8名・正確な姿勢重視）と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              まずはzen place pilatesのグループ体験1,000円やピラティスミラーの体験0円から試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
+              まずはzen place pilatesのマットグループ体験500円（2027年1月のキャンペーン価格）やピラティスミラーの体験0円から試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
             </p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
@@ -568,7 +568,7 @@ export default function MusashikoyamaPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              zen place pilatesはグループ体験1,000円、ピラティスミラーは体験0円です。<br />
+              zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）、ピラティスミラーは体験0円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

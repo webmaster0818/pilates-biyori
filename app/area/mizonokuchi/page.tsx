@@ -24,7 +24,7 @@ const studios = [
     name: 'zen place pilates 溝の口スタジオ',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 168,
-    price: '月4回 10,450円〜', trial: 'グループ体験 1,000円',
+    price: '月4回 10,450円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['溝の口駅徒歩2分', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。溝の口駅から徒歩2分の好立地です。マットグループ・マシングループ・プライベートの3タイプから選べます。全国150店舗以上で他店利用可能です。BASIピラティスをベースにした本格指導しています。',
     access: '東急田園都市線「溝の口駅」徒歩2分 / JR南武線「武蔵溝ノ口駅」徒歩2分',
@@ -83,7 +83,7 @@ const faqs = [
   { question: '溝の口のピラティスの料金相場は？', answer: 'グループ月4回で10,450円〜13,420円程度です。通い放題はpilates K マンスリープレミアム（毎日2レッスンまで）18,920円、CLUB PILATES 通い放題 37,290円です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。通い放題プランなら好きなだけ通えます。' },
   { question: 'ピラティスで痩せますか？', answer: 'インナーマッスルを鍛えることで基礎代謝が上がり、太りにくい体質づくりにつながります。2〜3ヶ月の継続が大切です。' },
-  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。pilates K・CLUB PILATESは無料体験を実施しています。zen placeはグループ1,000円で体験できます。' },
+  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。pilates K・CLUB PILATESは無料体験を実施しています。zen placeはマットグループ500円（2027年1月のキャンペーン価格）で体験できます。' },
   { question: '男性でも通えるスタジオはありますか？', answer: 'zen place溝の口とCLUB PILATESは男性も通えます。pilates K・ピラティスミラーは女性専用です。' },
   { question: '溝の口駅からの所要時間は？', answer: 'zen placeが徒歩2分で最寄りです。pilates Kが徒歩3分、CLUB PILATESが徒歩4分です。全スタジオ駅から徒歩5分圏内です。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。最低2ヶ月は継続することをおすすめします。' },
@@ -424,7 +424,7 @@ export default function MizonokuchiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  pilates K・CLUB PILATESは無料体験を実施しています。zen placeは1,000円で体験可能です。まずは2-3スタジオ比較がおすすめです。
+                  pilates K・CLUB PILATESは無料体験を実施しています。zen placeのマットグループは500円（2027年1月のキャンペーン価格）で体験可能です。まずは2-3スタジオ比較がおすすめです。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

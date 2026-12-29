@@ -52,7 +52,7 @@ const studios = [
     name: 'zen place pilates たまプラーザ',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 148,
-    price: '月4回 10,450円〜', trial: 'グループ体験 1,000円',
+    price: '月4回 10,450円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男性利用可', 'マット&マシン', '全国他店利用', '2003年創業（公式）'],
     description: 'ピラティス専門の大手スタジオです。全国150店舗以上で他店利用可能です。マットグループ・マシングループ・プライベートの3タイプから選べます。BASIピラティスをベースにした本格指導しています。たまプラーザエリアからもアクセス良好です。',
     access: '東急田園都市線沿線（たまプラーザエリアからアクセス良好）',
@@ -319,7 +319,7 @@ export default function TamaPlazaPage() {
             <div className="space-y-8">
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、体幹強化など目的によって最適なスタジオは変わります。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">たまプラーザの料金相場はグループ月4回で8,800円〜10,450円です。通い放題は9,680円〜です。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">Rintosullは無料体験を実施しています。zen placeは1,000円で体験可能です。まずは2-3スタジオ比較がおすすめです。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">Rintosullは無料体験を実施しています。zen placeのマットグループは500円（2027年1月のキャンペーン価格）で体験可能です。まずは2-3スタジオ比較がおすすめです。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">たまプラーザは東急田園都市線の利便性が高く、ほとんどのスタジオが駅から徒歩5分圏内です。</p></div>
             </div>
           </div>

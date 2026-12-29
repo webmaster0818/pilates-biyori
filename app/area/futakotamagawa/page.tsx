@@ -50,7 +50,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月額 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-futako', checkedAt: '2026-11-12' },
     features: ['マシン完備', '男性利用可', '二子玉川駅徒歩6分', '全国他店利用可'],
     description: '全国150以上のスタジオを展開する国内最大級のピラティス専門スタジオです。二子玉川駅西口から徒歩6分です。1Fの開放的なスタジオでマットグループ・リフォーマーグループ・プライベートレッスンと豊富なレッスン形式です。男性も受講可能です。',
@@ -379,7 +379,7 @@ export default function FutakotamagawaPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,100円（BDC PILATES のキャンペーン価格・12/28まで）</td>
+                    <td className="px-4 py-3">無料〜1,100円（BDC PILATES のキャンペーン価格・1/31まで）</td>
                   </tr>
                 </tbody>
               </table>
@@ -673,7 +673,7 @@ export default function FutakotamagawaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスンは無料〜1,100円です（BDC PILATES のキャンペーン価格・12/28まで）。<br />
+              初回限定の体験レッスンは無料〜1,100円です（BDC PILATES のキャンペーン価格・1/31まで）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'マットグループ初回体験 1,000円／マシングループ初回体験 3,000円（キャンペーン）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['男女共用', '駅徒歩3分', '全国150店舗他店利用', '世界基準の資格'],
     description: '全国展開の大手ピラティススタジオです。JR中央線・総武線西荻窪駅北口から徒歩3分です。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあり、男性も可能です。日本トップの実績を持ち、世界基準の資格と豊富な経験を持つエデュケーターが在籍しています。豊富なレベルとレッスン数で最適なプランを提供します。全国150店舗がすべて利用可能で、出張先や旅行先でも継続できます。医療機関も推奨している質の高いレッスンでいつまでもアクティブに人生を愉しめます。',
     access: 'JR中央線・総武線「西荻窪駅」北口徒歩3分',
@@ -170,7 +170,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', '2024年11月拡張移転', '全国150店舗他店利用', '荻窪駅徒歩5分'],
     description: '全国展開の大手ピラティススタジオです。西荻窪から中央線で1駅の荻窪駅北口・西口から徒歩5分です。2024年11月30日に拡張移転し、大きな窓から光の入る開放的なスタジオになりました。10代から80代まで幅広い年齢層が通い、男性も可能です。マットグループ、マシン（リフォーマー）グループ、プライベートのレッスンがあります。全国150店舗がすべて利用可能で、西荻窪・荻窪・阿佐ヶ谷の各店舗を自由に使い分けられます。',
     access: 'JR中央線・総武線荻窪駅北口・西口徒歩5分（西荻窪から中央線で1駅）',
@@ -202,7 +202,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', '少人数制', '全国150店舗他店利用', '窓の外に欅の木'],
     description: '全国展開の大手ピラティススタジオです。西荻窪から中央線で2駅の阿佐ヶ谷駅近です（東京メトロ南阿佐ヶ谷駅2a・2b出口徒歩4分、JR阿佐ヶ谷駅南口徒歩8分）。窓の外に見える欅の木が美しい、緑いっぱいの明るく開放的なスタジオです。10代から80代まで幅広い年齢層が通い、男性も可能です。様々な流派の資格を持つエデュケーターが在籍しています。全国150店舗がすべて利用可能で、中央線沿線のスタジオ（西荻窪・荻窪・阿佐ヶ谷）を自由に使い分けられます。',
     access: '東京メトロ南阿佐ヶ谷駅2a・2b出口徒歩4分、JR阿佐ヶ谷駅南口徒歩8分（西荻窪から中央線で2駅）',
@@ -254,7 +254,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。マットやタオルは、スタジオでレンタルできる場合が一般的です。zen place pilatesの体験レッスンは1,000円で手軽に受けられます。',
+    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。マットやタオルは、スタジオでレンタルできる場合が一般的です。zen place pilatesのマットグループの体験レッスンは500円（2027年1月のキャンペーン価格）で手軽に受けられます。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -332,11 +332,11 @@ export default function NishiOgikuboAreaPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">西荻窪のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、西荻窪で月額が一番低いのは、駅から徒歩1分の <strong>マピラ西荻窪店で、マシンのグループが月4回 7,700円</strong>（税込）です。マットのグループは zen place pilates 西荻窪の月4回 9,625円（税込）です。</p><p>体験が0円と公式に書かれているのは Pilates Mee 西荻窪店です。マンツーマンは YOURBODY 西荻窪店が月2回 13,280円（モニター価格）、Pilates Mee が月2回 22,000円（税込）です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">マピラ 西荻窪店</td><td className="px-4 py-3">あり（当日入会で事務手数料が無料）</td><td className="px-4 py-3">月4回 7,700円／月8回 11,550円／平日18時まで 11,550円／全時間 14,300円（税込）。別に営業管理費 月980円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">西荻窪駅 徒歩1分／平日 9:00〜22:00・土日祝 8:00〜18:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 西荻窪</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円、プライベート 月4回 33,880円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">西荻窪駅 北口 徒歩3分／平日 10:00〜21:00・土日祝 9:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 西荻窪</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円、プライベート 月4回 33,880円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">西荻窪駅 北口 徒歩3分／平日 10:00〜21:00・土日祝 9:00〜18:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 西荻窪店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月2回 22,000円／月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナル、パーソナル・女性専用</td><td className="px-4 py-3">西荻窪駅 徒歩2分／9:00〜21:15</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">YOURBODY 西荻窪店</td><td className="px-4 py-3">3,300円（通常 8,800円）</td><td className="px-4 py-3">モニター価格 月2回 13,280円／月3回 18,960円／月4回 24,320円（通常 16,600円／23,700円／30,400円）、単発 8,800円（税込）</td><td className="px-4 py-3">マンツーマン（50分）・男女可</td><td className="px-4 py-3">西荻窪駅 徒歩4分</td></tr>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 荻窪</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">荻窪駅 徒歩5分／平日 8:00〜20:55・土日祝 8:00〜19:40</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 阿佐ヶ谷</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（初回キャンペーン）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円、プライベート 月4回 33,880円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">南阿佐ヶ谷駅 徒歩4分・阿佐ヶ谷駅 徒歩8分／平日 7:15〜21:35・土日祝 7:15〜20:55</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 荻窪</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">荻窪駅 徒歩5分／平日 8:00〜20:55・土日祝 8:00〜19:40</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 阿佐ヶ谷</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円、プライベート 月4回 33,880円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">南阿佐ヶ谷駅 徒歩4分・阿佐ヶ谷駅 徒歩8分／平日 7:15〜21:35・土日祝 7:15〜20:55</td></tr>
           </tbody></table></div>
           <p className="text-xs text-warm-500 mt-3 leading-relaxed">YOURBODY のモニター価格は先着10名です。YAPF は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://pilates-mapila.jp/nishiogikubo/" target="_blank" rel="noopener noreferrer" className="underline">マピラ西荻窪店</a>／<a href="https://www.zenplace.co.jp/studios/pilates-nishiogi" target="_blank" rel="noopener noreferrer" className="underline">zen place 西荻窪</a>／<a href="https://www.zenplace.co.jp/studios/pilates-ogikubo" target="_blank" rel="noopener noreferrer" className="underline">zen place 荻窪</a>／<a href="https://www.zenplace.co.jp/studios/pilates-asagaya" target="_blank" rel="noopener noreferrer" className="underline">zen place 阿佐ヶ谷</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://m-pilates.com/shop/tokyo/nishiogikubo/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 西荻窪店</a>／<a href="https://yourbody.jp/nishi-ogikubo" target="_blank" rel="noopener noreferrer" className="underline">YOURBODY 西荻窪店</a></p>
         </div></section>
@@ -649,7 +649,7 @@ export default function NishiOgikuboAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。zen place pilatesは体験レッスン1,000円、マピラ西荻窪店も体験レッスンありなので、体験レッスンをご利用ください。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、インストラクターとの相性、設備の充実度などは実際に行ってみないとわかりません。zen place pilatesはマットグループの体験レッスン500円（2027年1月のキャンペーン価格）、マピラ西荻窪店も体験レッスンありなので、体験レッスンをご利用ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

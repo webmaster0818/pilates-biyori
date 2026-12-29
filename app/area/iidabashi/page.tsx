@@ -29,7 +29,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-iidabashi', checkedAt: '2026-11-12' },
     features: ['飯田橋駅徒歩1分', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。飯田橋駅B4b出口から徒歩1分、JR西口から徒歩3分です。東西線・南北線・有楽町線・大江戸線の4路線利用可能です。マットグループ・マシングループ・プライベートの3タイプから選べます。全国150店舗以上で他店利用可能です。',
@@ -276,11 +276,11 @@ export default function IidabashiPage() {
         <AreaQuickAnswer areaName="飯田橋" rows={[
           { label: '店舗数', text: '飯田橋駅から通えるスタジオを6社掲載しています。駅徒歩1分はzen place pilates 飯田橋スタジオ（メトロB4b出口・JR西口は徒歩3分）とURBAN CLASSIC PILATES 飯田橋店。Dr.ピラティス 神楽坂・飯田橋店はB3出口から徒歩3分、ルルト 飯田橋・神楽坂店はB1出口から徒歩6分、CLUB PILATES 神楽坂店は東西線神楽坂駅1A出口から徒歩30秒です（各公式の表記）。' },
           { label: '料金', text: '月4回の目安は、URBAN CLASSIC PILATES 8,580円（税込・予約不要の30分サーキット）、zen place 10,450円〜（マットグループ）、Repilates・CLUB PILATES 14,190円。マンツーマンはDr.ピラティス 月4回29,700円（45分）、ルルト 月4回38,400円（税込）です。' },
-          { label: '体験', text: 'URBAN CLASSIC PILATES・CLUB PILATES（30分）・Repilates（期間限定・通常3,300円）・Dr.ピラティスが無料。zen placeはマットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）、ルルトは公式の店舗ページで「定員満了のため新規受付を停止」と表示されています（2026年11月23日確認）。' },
+          { label: '体験', text: 'URBAN CLASSIC PILATES・CLUB PILATES（30分）・Repilates（期間限定・通常3,300円）・Dr.ピラティスが無料。zen placeはマットグループ初回体験 500円（2027年1月のキャンペーン価格・通常3,300円〜）、ルルトは公式の店舗ページで「定員満了のため新規受付を停止」と表示されています（2026年11月23日確認）。' },
           { label: '神楽坂駅側', text: '東西線神楽坂駅・大江戸線牛込神楽坂駅の近く（the SILK 神楽坂店・Pilates Mee 神楽坂・飯田橋店など6社）は、神楽坂のピラティス比較ページで比べられます。' },
         ]} note="値は下の早見表・各スタジオカードと同じ公式サイトの表記（2026年11月23日確認）。" />
         <section className="py-8 bg-white" id="by-station"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">飯田橋のピラティス早見表（駅徒歩・形式・月額の下限・体験）</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">掲載6社を、飯田橋駅から近い順に並べました。徒歩分・月額・体験料金は各スタジオの公式サイトの表記です（2026年11月23日確認・特記のないものは税込）。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">飯田橋駅から</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">月額の下限</th><th className="px-4 py-3 text-left">体験</th></tr></thead><tbody>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 飯田橋スタジオ（揚場町1-1）</td><td className="px-4 py-3">B4b出口 徒歩1分／JR西口 徒歩3分</td><td className="px-4 py-3">マット・マシンのグループ、プライベート（男女可）</td><td className="px-4 py-3">マットグループ月4回 10,450円</td><td className="px-4 py-3">マットグループ 1,000円・マシングループ 3,000円（初回キャンペーン）</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 飯田橋スタジオ（揚場町1-1）</td><td className="px-4 py-3">B4b出口 徒歩1分／JR西口 徒歩3分</td><td className="px-4 py-3">マット・マシンのグループ、プライベート（男女可）</td><td className="px-4 py-3">マットグループ月4回 10,450円</td><td className="px-4 py-3">マットグループ 500円・マシングループ 1,000円（2027年1月のキャンペーン価格）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES 飯田橋店（揚場町2-16）</td><td className="px-4 py-3">徒歩1分</td><td className="px-4 py-3">マシン＋ファンクショナルの30分サーキット（予約不要）</td><td className="px-4 py-3">マンスリー4 8,580円（入会時に施設利用料2,200円）</td><td className="px-4 py-3">無料</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Dr.ピラティス 神楽坂・飯田橋店（神楽坂3-2-9）</td><td className="px-4 py-3">B3出口 徒歩3分／JR西口 徒歩5分</td><td className="px-4 py-3">マンツーマン（マシン・マット）</td><td className="px-4 py-3">月4回（45分）29,700円・入会金0円</td><td className="px-4 py-3">無料</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ルルト 飯田橋・神楽坂店</td><td className="px-4 py-3">B1出口 徒歩6分／JR東口 徒歩7分</td><td className="px-4 py-3">マンツーマン（理学療法士監修）</td><td className="px-4 py-3">月3回 29,700円</td><td className="px-4 py-3">定員満了のため新規受付停止中（公式の店舗ページ）</td></tr>

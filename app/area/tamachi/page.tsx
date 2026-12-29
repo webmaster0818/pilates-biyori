@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: 'マット体験 1,000円 / マシン体験 3,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&マシン', '三田駅直結', '田町駅徒歩1分', '男性利用可'],
     description: '全国100店舗以上展開の大手ピラティススタジオです。三田駅A3出口エレベーター直結、JR田町駅三田口から徒歩1分という田町エリア最高のアクセスです。マットグループ、マシングループ、プライベートレッスンと幅広いメニューです。',
     access: '都営三田線「三田駅」A3出口 エレベーター直結 / JR「田町駅」三田口 徒歩1分',
@@ -115,7 +115,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: 'マット体験 1,000円 / マシン体験 3,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['マット&マシン', '田町駅徒歩5分', '芝浦エリア', '男性利用可'],
     description: 'zen placeの田町エリア2店舗目です（芝浦側）。JR田町駅東口（芝浦口）から徒歩5分です。三田店と他店利用も可能です。マットグループ、マシングループ、プライベートレッスンに対応しています。',
     access: 'JR「田町駅」東口（芝浦口）徒歩5分',
@@ -334,8 +334,8 @@ export default function TamachiPage() {
         </section>
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">田町・三田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>田町駅・三田駅周辺のグループレッスン月4回は、<strong>zen place pilates の10,450円から</strong>（マット）、CLUB PILATES 田町店が14,190円、the SILK 田町店が15,280円です。品川駅まで1駅のRintosull 品川店は8,800円です。</p><p>パーソナルの月4回は、30分のELEMENTが<strong>22,000円</strong>、STUDIO IVY 三田店が28,000円、B&Bが39,600円からです。体験は the SILK・CLUB PILATES・Rintosull が0円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
-            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 三田</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">三田駅A3出口直結・田町駅 徒歩1分／平日 7:00〜21:30・土日祝 7:00〜18:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 田町</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">田町駅東口 徒歩5分／平日 7:30〜21:30・土日祝 7:30〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 三田</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">三田駅A3出口直結・田町駅 徒歩1分／平日 7:00〜21:30・土日祝 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 田町</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">月4回 10,450円〜（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">田町駅東口 徒歩5分／平日 7:30〜21:30・土日祝 7:30〜18:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 田町店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">ライト3 13,280円／月4回 15,280円／フル 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">田町駅 徒歩4分・三田駅 徒歩8分／7:30〜21:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CLUB PILATES 田町店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 14,190円／月8回 26,290円／通い放題 40,590円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">田町駅 徒歩6分／平日 7:00〜21:00・土日 7:00〜18:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ELEMENT 田町・三田店</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">30分 月4回 22,000円／月8回 40,000円／全日通い放題 55,000円（税込）</td><td className="px-4 py-3">マシンのパーソナル・男女可</td><td className="px-4 py-3">田町駅・三田駅 徒歩5分／10:00〜22:00</td></tr>
@@ -560,7 +560,7 @@ export default function TamachiPage() {
             <div className="space-y-8">
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ダイエット、姿勢改善、体幹強化など、目的によって最適なスタジオは変わります。マンツーマンで受けたい方はB&BやSTUDIO IVY、ELEMENT、グループで通いたい方はzen placeやthe SILK、CLUB PILATESが候補になります。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">予算を決める</h3></div><p className="text-warm-600 leading-relaxed">田町駅・三田駅周辺のグループは月4回10,450円〜15,280円、パーソナル通い放題のELEMENTは月額55,000円です。</p></div>
-              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">the SILKやCLUB PILATESは無料体験、zen placeは1,000円〜、STUDIO IVYは4,500円で体験できます。2〜3ヶ所比較するのがおすすめです。</p></div>
+              <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">the SILKやCLUB PILATESは無料体験、zen placeのマットグループは500円〜（2027年1月のキャンペーン価格）、STUDIO IVYは4,500円で体験できます。2〜3ヶ所比較するのがおすすめです。</p></div>
               <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">田町はJR山手線・京浜東北線が利用でき、三田駅（都営三田線・浅草線）も隣接しています。品川・東京方面からもアクセス良好です。港区のオフィス街なので仕事帰りにも通いやすく、再開発が進む芝浦エリアは新しいスタジオも増えています。</p></div>
             </div>
           </div>

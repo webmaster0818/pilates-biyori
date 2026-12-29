@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: '体験レッスン 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['マット&マシン完備', '各プラン最安価格帯', '薬院エリア', 'エデュケーター養成'],
     description: '全国130店舗以上を展開する大手ピラティススタジオの福岡薬院スタジオです。マットピラティスからマシンピラティスまで豊富なレッスンメニューを用意しています。各プランが最安価格帯で設定されており、コストパフォーマンスに優れています。解剖学に基づいた科学的なアプローチと経験豊富なエデュケーターによる質の高い指導が特徴です。初心者から経験者まで幅広いレベルに対応しています。',
     access: '西鉄天神大牟田線「薬院駅」から徒歩圏内',
@@ -164,7 +164,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilates福岡薬院は体験1,000円、CLUB PILATES福岡赤坂薬院店・edgy pilates studioも体験レッスンを実施中です。AR pilatesは初回カウンセリング付き体験があります。まずは体験レッスンで実際の雰囲気をご確認ください。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilates福岡薬院はマットグループの体験500円（2027年1月のキャンペーン価格）、CLUB PILATES福岡赤坂薬院店・edgy pilates studioも体験レッスンを実施中です。AR pilatesは初回カウンセリング付き体験があります。まずは体験レッスンで実際の雰囲気をご確認ください。',
   },
   {
     question: '女性専用のスタジオはありますか？',
@@ -507,7 +507,7 @@ export default function YakuinPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  zen place pilates福岡薬院は体験1,000円です。CLUB PILATES福岡赤坂薬院店・edgy pilates studioも体験レッスンを実施中です。AR pilatesは初回カウンセリング付き体験があります。まずは気軽に体験で雰囲気やインストラクターとの相性をご確認ください。
+                  zen place pilates福岡薬院はマットグループの体験500円（2027年1月のキャンペーン価格）です。CLUB PILATES福岡赤坂薬院店・edgy pilates studioも体験レッスンを実施中です。AR pilatesは初回カウンセリング付き体験があります。まずは気軽に体験で雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -556,7 +556,7 @@ export default function YakuinPage() {
               薬院は天神に隣接するおしゃれなカフェやレストランが並ぶ人気エリアで、西鉄天神大牟田線・地下鉄七隈線の2路線が利用できる交通至便な街です。全国展開のzen place pilates福岡薬院（月4回10,450円〜）、世界最大級チェーンのCLUB PILATES福岡赤坂薬院店（月4回 10,890〜17,050円・店舗により異なる）、女性専用・完全プライベートのAR pilates（都度利用8,800円〜）、マット・マシン・シルクサスペンション・パーソナルがあるedgy pilates studio（マットの月謝 月4回12,000円〜・税抜）と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              まずは体験1,000円のzen place pilates福岡薬院や、各スタジオの体験レッスンから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
+              まずはマットグループ体験500円（2027年1月のキャンペーン価格）のzen place pilates福岡薬院や、各スタジオの体験レッスンから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
             </p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
@@ -567,7 +567,7 @@ export default function YakuinPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              zen place pilates福岡薬院は体験1,000円です。<br />
+              zen place pilates福岡薬院はマットグループの体験500円（2027年1月のキャンペーン価格）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

@@ -38,7 +38,7 @@ const studios = [
     name: 'zen place pilates 蒲田スタジオ',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 178,
-    price: '月4回 10,450円〜', trial: 'グループ体験 1,000円',
+    price: '月4回 10,450円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['蒲田駅徒歩4分', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。蒲田駅東口から徒歩4分、京急蒲田駅西口から徒歩6分です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。男性も歓迎です。',
     access: 'JR「蒲田駅」東口 徒歩4分 / 京急本線「京急蒲田駅」西口 徒歩6分',
@@ -468,7 +468,7 @@ export default function KamataPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILK・Rintosull・CLUB PILATESは無料体験を実施しています。zen placeは1,000円で体験可能です。
+                  the SILK・Rintosull・CLUB PILATESは無料体験を実施しています。zen placeのマットグループは500円（2027年1月のキャンペーン価格）で体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

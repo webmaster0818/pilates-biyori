@@ -28,7 +28,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ体験 3,300円→初回キャンペーン 1,000円／マシングループ体験 5,000円→3,000円（公式・2026年12月24日確認）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['男女共用', 'マット・マシン・プライベート', '他店利用可', '南口徒歩3分'],
     description: '成城学園前駅の南口から徒歩3分、サンク成城ビル2階のスタジオです。マットグループ、リフォーマーを使うマシングループ（レベル別8種類）、プライベートから選べます。zen placeのグループ店は他店利用ができ、ピラティス・常温ヨガ・ホットヨガのレッスンを受けられます（店舗・レッスンにより差額あり）。スタジオページでは初心者向けに「32回パッケージ」とマットグループ通い放題（月額16,940円）を案内しています（公式スタジオページ・税込・2026年12月24日確認）。',
     access: '小田急小田原線「成城学園前駅」南口 徒歩3分',
@@ -338,7 +338,7 @@ export default function SeijoGakuenmaeAreaPage() {
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES（成城コルティ北棟2F）</td><td className="px-4 py-3">徒歩1分</td><td className="px-4 py-3">マシン・グループ／男女可</td><td className="px-4 py-3">月4回 13,090円</td><td className="px-4 py-3">30分 無料</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Evolv 成城学園前店</td><td className="px-4 py-3">南口 徒歩2分</td><td className="px-4 py-3">EMS×マシン・20分</td><td className="px-4 py-3">月4回 21,780円（通常）</td><td className="px-4 py-3">500円→0円</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">PILATES YOGA &amp;a 成城学園前店</td><td className="px-4 py-3">北口 徒歩1分</td><td className="px-4 py-3">マンツーマン／男性可</td><td className="px-4 py-3">平日昼 月3回 26,400円（回数券は4回券 36,300円）</td><td className="px-4 py-3">12,000円（当日入会で5,500円）</td></tr>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 成城学園前</td><td className="px-4 py-3">南口 徒歩3分</td><td className="px-4 py-3">マット／マシン・グループ、プライベート</td><td className="px-4 py-3">マット月4回 10,450円</td><td className="px-4 py-3">マット 1,000円・マシン 3,000円（初回キャンペーン）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 成城学園前</td><td className="px-4 py-3">南口 徒歩3分</td><td className="px-4 py-3">マット／マシン・グループ、プライベート</td><td className="px-4 py-3">マット月4回 10,450円</td><td className="px-4 py-3">マット 500円・マシン 1,000円（2027年1月のキャンペーン価格）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスミラー 成城学園前</td><td className="px-4 py-3">北口 徒歩4分</td><td className="px-4 py-3">マシン・30分・女性専用</td><td className="px-4 py-3">月6回まで 12,100円</td><td className="px-4 py-3">0円</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">STUDIO IVY 成城学園前</td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">1対1のパーソナル／男性可</td><td className="px-4 py-3">月2回 15,000円</td><td className="px-4 py-3">4,500円</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilasuru 成城学園前店（成城6-13-6）</td><td className="px-4 py-3">北口側（公式に徒歩分数の記載なし）</td><td className="px-4 py-3">マシン・グループ最大3人／プライベート</td><td className="px-4 py-3">公式に料金掲載なし</td><td className="px-4 py-3">あり</td></tr>
@@ -657,7 +657,7 @@ export default function SeijoGakuenmaeAreaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、指導者との相性、設備などは実際に行ってみないとわかりません。CLUB PILATESは30分の無料体験、zen placeはマットグループの初回体験が1,000円、ピラティスミラーは0円、STUDIO IVYは4,500円です。
+                  気になるスタジオを2-3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。スタジオの雰囲気、指導者との相性、設備などは実際に行ってみないとわかりません。CLUB PILATESは30分の無料体験、zen placeはマットグループの初回体験が500円（2027年1月のキャンペーン価格）、ピラティスミラーは0円、STUDIO IVYは4,500円です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

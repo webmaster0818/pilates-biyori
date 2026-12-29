@@ -60,7 +60,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: '体験レッスン 1,000円〜',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['マット&マシン', '東京駅徒歩5分', '男性利用可', 'AI背骨解析'],
     description: '全国135店舗以上展開の大手ピラティススタジオです。東京駅八重洲北口から徒歩5分、日本橋駅A7出口から徒歩3分、大手町駅B10出口から徒歩7分です。マットグループ、マシングループ、プライベートに対応しています。世界初のAI「背骨ムーブメント解析」導入です。',
     access: '日本橋駅A7出口 徒歩3分 / 東京駅八重洲北口 徒歩5分 / 大手町駅B10出口 徒歩7分',
@@ -173,7 +173,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ 月4回 10,450円〜',
-    trial: '体験レッスン 1,000円〜',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['マット&マシン', '銀座一丁目駅徒歩1分', '男女共用', '早朝レッスンあり'],
     description: '全国135店舗以上のzen placeの銀座スタジオです。銀座一丁目駅10番出口から徒歩1分、東銀座駅A7出口から徒歩2分です。八重洲スタジオと他店利用可能で、通勤ルートに合わせて使い分けができます。早朝レッスンも開講しています。',
     access: '有楽町線「銀座一丁目駅」10番出口 徒歩1分 / 都営浅草線「東銀座駅」A7出口 徒歩2分 / 「銀座駅」A13出口 徒歩4分',
@@ -351,11 +351,11 @@ export default function TokyoStationPage() {
         <section className="py-12 bg-white" id="by-station"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">東京駅からの徒歩分・乗り換えで比べる早見表</h2><p className="text-warm-600 leading-relaxed mb-6 text-sm">東京駅から近い順に並べました。東京駅から歩いて行けるのは、八重洲地下街にある駅直結の Hain pilates 東京駅店（徒歩2分）と、八重洲側の2店（徒歩3〜5分）です。銀座の各店は丸ノ内線またはJRで1駅です。徒歩分・体験料金・営業時間・定休日は各スタジオの公式ページの表記です（2026年10月25日確認・Hain pilates は10月26日確認・税込）。公式ページに記載がない項目は「記載なし」としています。</p><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ（住所）</th><th className="px-4 py-3 text-left">東京駅から</th><th className="px-4 py-3 text-left">ほかの最寄駅</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">営業時間・定休日</th></tr></thead><tbody>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Hain pilates 東京駅店（中央区八重洲2-1 八重洲地下街B2階）<br /><span className="text-xs text-warm-500">※下のカードには未掲載（2026年10月26日追加）</span></td><td className="px-4 py-3">JR東京駅直結 徒歩2分</td><td className="px-4 py-3">大手町駅 徒歩1分・有楽町駅 徒歩6分</td><td className="px-4 py-3">30分のパーソナル（女性専用）／月4回22,000円・月6回31,350円・月8回39,600円・通い放題44,000円</td><td className="px-4 py-3">2,200円</td><td className="px-4 py-3">平日 10:00〜21:00・土祝 9:00〜20:00／日曜定休</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 東京八重洲店（中央区八重洲1-5-9 八重洲加藤ビルディング5階）</td><td className="px-4 py-3">徒歩3分（八重洲北口から徒歩5分）</td><td className="px-4 py-3">日本橋駅 徒歩2分・大手町駅 徒歩5分</td><td className="px-4 py-3">マシンのグループ（女性限定）</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">7:30〜21:00（年末年始 12/29〜1/3 休み）</td></tr>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 八重洲（中央区日本橋2-3-21 八重洲セントラルビル6階）</td><td className="px-4 py-3">八重洲北口 徒歩5分</td><td className="px-4 py-3">日本橋駅A7・B3出口 徒歩3分・大手町駅B10出口 徒歩7分</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">初回キャンペーン マット1,000円・マシン3,000円／プライベート9,900円〜</td><td className="px-4 py-3">平日 7:30〜22:00・土日祝 8:00〜19:30（定休日は記載なし）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 八重洲（中央区日本橋2-3-21 八重洲セントラルビル6階）</td><td className="px-4 py-3">八重洲北口 徒歩5分</td><td className="px-4 py-3">日本橋駅A7・B3出口 徒歩3分・大手町駅B10出口 徒歩7分</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">初回キャンペーン マット500円・マシン1,000円（2027年1月のキャンペーン価格）／プライベート9,900円〜</td><td className="px-4 py-3">平日 7:30〜22:00・土日祝 8:00〜19:30（定休日は記載なし）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">BDC PILATES 銀座（中央区銀座4-2-1 銀座教会堂ビル7F）</td><td className="px-4 py-3">丸ノ内線で1駅（銀座駅C8出口 徒歩30秒）</td><td className="px-4 py-3">—</td><td className="px-4 py-3">少人数のマシングループ・プライベート</td><td className="px-4 py-3">グループ 1,100円（12/28までのキャンペーン・通常4,070円・12月1日確認）</td><td className="px-4 py-3">店舗ページに記載なし（電話受付 平日10〜20時・土日10〜17時）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 銀座店（中央区銀座5-9-12 ダイヤモンドビル3階）</td><td className="px-4 py-3">丸ノ内線で1駅（銀座駅 徒歩2分）</td><td className="px-4 py-3">東銀座駅 徒歩3分・新橋駅 徒歩10分</td><td className="px-4 py-3">マシンのグループ（女性限定）</td><td className="px-4 py-3">0円（50分・期間限定）</td><td className="px-4 py-3">7:30〜21:00（年末年始 12/29〜1/3 休み）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ルルト 銀座店（中央区銀座2-11-9 三和産工ビル6F）</td><td className="px-4 py-3">丸ノ内線で1駅（銀座駅 徒歩約4分）</td><td className="px-4 py-3">銀座一丁目駅 徒歩1分</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">新規の体験受付は停止中（定員満了）</td><td className="px-4 py-3">9:00〜21:00（定休日は記載なし）</td></tr>
-          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 銀座二丁目（中央区銀座2-11-15 SF銀座ビル2階）</td><td className="px-4 py-3">丸ノ内線で1駅（銀座駅A13出口 徒歩4分）</td><td className="px-4 py-3">銀座一丁目駅10番出口 徒歩1分・東銀座駅A7出口 徒歩2分</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">初回キャンペーン マット1,000円・マシン3,000円／プライベート9,900円〜</td><td className="px-4 py-3">平日 7:00〜21:00・土日祝 7:30〜17:00（定休日は記載なし）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 銀座二丁目（中央区銀座2-11-15 SF銀座ビル2階）</td><td className="px-4 py-3">丸ノ内線で1駅（銀座駅A13出口 徒歩4分）</td><td className="px-4 py-3">銀座一丁目駅10番出口 徒歩1分・東銀座駅A7出口 徒歩2分</td><td className="px-4 py-3">マット・マシンのグループ・プライベート（男女共用）</td><td className="px-4 py-3">初回キャンペーン マット500円・マシン1,000円（2027年1月のキャンペーン価格）／プライベート9,900円〜</td><td className="px-4 py-3">平日 7:00〜21:00・土日祝 7:30〜17:00（定休日は記載なし）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスK 銀座店（中央区銀座1-6-10 上一ビルディング7F）</td><td className="px-4 py-3">丸ノ内線で1駅（銀座駅C8出口 徒歩5分）</td><td className="px-4 py-3">銀座一丁目駅6番出口 徒歩1分・有楽町駅京橋口 徒歩6分</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">平日 9:30〜16:00・17:30〜22:00／土日祝 9:30〜20:00（第1月曜定休）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 銀座一丁目店（中央区銀座1-5-8 Ginza Willow Avenue BLDG. 4階）</td><td className="px-4 py-3">JRで1駅（有楽町駅 徒歩5分）</td><td className="px-4 py-3">銀座一丁目駅 徒歩1分・京橋駅 徒歩4分</td><td className="px-4 py-3">マシンのグループ・パーソナル（女性限定）</td><td className="px-4 py-3">グループ 0円（50分・期間限定）</td><td className="px-4 py-3">7:30〜21:00（年末年始 12/29〜1/3 休み）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Studio excel 日本橋店（中央区・馬喰町駅前）</td><td className="px-4 py-3">JR総武快速線で2駅（馬喰町駅 徒歩1分）</td><td className="px-4 py-3">馬喰横山駅 徒歩1分・東日本橋駅 徒歩4分・小伝馬町駅 徒歩5分</td><td className="px-4 py-3">マシンのグループ（女性専用）</td><td className="px-4 py-3">0円（約2時間）</td><td className="px-4 py-3">火〜金 9:30〜22:30・土日祝 8:30〜18:30（月曜定休）</td></tr>
@@ -404,7 +404,7 @@ export default function TokyoStationPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">0円〜（the SILK・ピラティスK・excel は0円、zen place はマット1,000円）</td>
+                    <td className="px-4 py-3">0円〜（the SILK・ピラティスK・excel は0円、zen place はマット500円・2027年1月のキャンペーン価格）</td>
                   </tr>
                 </tbody>
               </table>
@@ -633,7 +633,7 @@ export default function TokyoStationPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  0円〜4,500円で体験できるスタジオが多いので、2〜3件は体験してから決めることをおすすめします。the SILKは無料体験キャンペーン、zen placeは1,000円から体験可能です。
+                  0円〜4,500円で体験できるスタジオが多いので、2〜3件は体験してから決めることをおすすめします。the SILKは無料体験キャンペーン、zen placeのマットグループは500円（2027年1月のキャンペーン価格）から体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

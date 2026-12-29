@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'マットグループ体験 1,000円（キャンペーン・通常2,200円〜）／マシングループ体験 3,000円（キャンペーン・通常5,000円〜）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常2,200円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['府中駅徒歩4分', '男性利用可', '全国他店利用', 'マット&マシン'],
     description: 'ピラティス専門の大手スタジオです。京王線府中駅南口から徒歩4分です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。リフォーマーを使ったマシングループレッスンも充実しています。',
     access: '京王線「府中駅」南口 徒歩4分',
@@ -162,7 +162,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは無料イントロクラスがあります。zen placeは1,000円で体験可能です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは無料イントロクラスがあります。zen placeのマットグループは500円（2027年1月のキャンペーン価格）で体験可能です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -174,7 +174,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'CLUB PILATESは無料体験があります。zen placeはグループ体験1,000円です。studio 6senseも体験1,000円です。',
+    answer: 'CLUB PILATESは無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。studio 6senseも体験1,000円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -220,7 +220,7 @@ export default function FuchuPage() {
 
         <AreaQuickAnswer areaName="府中" rows={[
           { label: '料金', text: 'クラブピラティス（CLUB PILATES）府中店の料金は、月4回 13,090円／月8回 24,090円／通い放題 37,290円です（公式の店舗ページ・税表記なし）。入会金 5,500円（税込）と事務手数料 2,200円（税込）が別途かかります。12月入会限定で、体験当日の入会なら入会金0円です（レッスン開始月から6ヶ月の契約必須期間あり）。' },
-          { label: '体験', text: 'CLUB PILATES 府中店は30分の体験レッスンが無料です。zen place pilates 府中はマットグループ1,000円・マシングループ3,000円（2026年12月1日〜28日に体験した方が対象の初回体験キャンペーン）です。' },
+          { label: '体験', text: 'CLUB PILATES 府中店は30分の体験レッスンが無料です。zen place pilates 府中はマットグループ500円・マシングループ1,000円（2027年1月1日〜31日の体験予約が対象の初回体験キャンペーン）です。' },
           { label: '場所', text: 'CLUB PILATES 府中店は府中市宮町2-16-7 NSビル1F（京王線府中駅 徒歩4分）、zen place pilates 府中は宮町2-15-13 第15三ツ木ビル 9F（府中駅南口 徒歩4分）です。' },
           { label: '月4回', text: 'zen place 府中（グレード02）のマットグループ月4回は9,625円（税込・別途設備運営管理費 月550円）で、CLUB PILATES の月4回より安い料金です。マットだけなら studio 6sense が月額6,000円で通い放題です。' },
           { label: '個人指導', text: 'マンツーマンは女性専用の PERSONAL TRAINING STUDIO U 府中（府中駅 徒歩3分）で、月2回 22,000円／月4回 39,600円／月8回 70,400円（1回あたり 8,800円〜11,000円・税込）、体験は50分 5,500円です。入会金 33,000円は体験当日の入会で0円になります。' },
@@ -307,7 +307,7 @@ export default function FuchuPage() {
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,000円（グループ。zen place のマシングループ体験 3,000円を含む）／パーソナル 5,500円（STUDIO U）</td>
+                    <td className="px-4 py-3">無料〜1,000円（グループ。zen place のマシングループ体験 1,000円〔2027年1月のキャンペーン価格〕を含む）／パーソナル 5,500円（STUDIO U）</td>
                   </tr>
                 </tbody>
               </table>
@@ -528,7 +528,7 @@ export default function FuchuPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates 府中スタジオが「マットグループ体験 1,000円・マシングループ体験 3,000円（2026年12月1日〜28日の体験が対象のキャンペーン）」、CLUB PILATES 府中店が「体験レッスン 無料（30分イントロクラス）」、studio 6sense（スタジオシックスセンス）が「体験レッスン 1,000円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates 府中スタジオが「マットグループ体験 500円・マシングループ体験 1,000円（2027年1月1日〜31日の体験予約が対象のキャンペーン）」、CLUB PILATES 府中店が「体験レッスン 無料（30分イントロクラス）」、studio 6sense（スタジオシックスセンス）が「体験レッスン 1,000円」です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -598,7 +598,7 @@ export default function FuchuPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              体験料金は無料〜5,500円です（2026年11月17日に公式で確認した範囲。zen place のプライベート体験 8,250円〜を除く）。<br />
+              体験料金は無料〜5,500円です（2026年11月17日に公式で確認した範囲。zen place のプライベート体験 通常8,250円を除く）。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

@@ -21,7 +21,7 @@ const studios = [
   {
     name: 'zen place pilates 藤が丘', image: '/images/studios/zen-place-pilates.webp', rating: 4.7, reviewCount: 30,
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
-    price: '月4回 10,450円〜（税込）', trial: 'マットグループ体験 1,000円／マシングループ体験 3,000円（初回体験キャンペーン）', features: ['藤が丘駅徒歩2分','男性利用可','全国他店利用','マット＆マシン'],
+    price: '月4回 10,450円〜（税込）', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認', features: ['藤が丘駅徒歩2分','男性利用可','全国他店利用','マット＆マシン'],
     description: '藤が丘駅1出口から徒歩2分です。マットグループ・マシングループ・プライベートの3タイプのレッスンです。全国150店舗以上で他店利用可能',
     access: '名古屋市営地下鉄東山線「藤が丘駅」1番出口 徒歩2分',
     address: '愛知県名古屋市名東区明が丘124-2 ami ami annex 3階',
@@ -94,7 +94,7 @@ const faqs = [
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。靴下（滑り止め付き推奨）も用意しておくと安心です。' },
   { question: 'ピラティスとヨガの違いは何ですか？', answer: 'ピラティスは体幹強化・姿勢改善に特化しています。ヨガは柔軟性とリラックス重視です。目的に合わせてお選びください。' },
   { question: '男性でも通えるスタジオはありますか？', answer: '藤が丘エリアには男性利用可のスタジオもあります。各スタジオの詳細は公式サイトでご確認ください。' },
-  { question: '無料で体験できるスタジオは？', answer: 'Excel 藤が丘店（トライアルレッスン0円）とPilates Mee 名古屋藤が丘店（体験0円）です。zen place 藤が丘はマットグループ1,000円、Pilates Nag 星が丘テラス店は1,100円です（公式・2026年12月23日確認）。' },
+  { question: '無料で体験できるスタジオは？', answer: 'Excel 藤が丘店（トライアルレッスン0円）とPilates Mee 名古屋藤が丘店（体験0円）です。zen place 藤が丘はマットグループ500円（2027年1月のキャンペーン価格・12月29日確認）、Pilates Nag 星が丘テラス店は1,100円です（公式・2026年12月23日確認）。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '2ヶ月を過ぎた頃から効果を実感される方が多くなっています。最低2ヶ月は継続することをおすすめします。' },
 ]
 
@@ -117,13 +117,13 @@ export default function FujigaokaPage() {
             <h2 className="text-xl md:text-2xl font-bold text-warm-900 mb-3">藤が丘（藤が丘駅・星ヶ丘駅）のピラティス 料金・体験の早見表</h2>
             <p className="text-warm-600 text-sm leading-relaxed mb-4">掲載5店の駅からの徒歩分・月額の下限・体験料金・入会時の費用を、各スタジオの公式サイトで確認しました。藤が丘駅から徒歩2分以内は Excel（1分）と zen place（2分）です。マシンピラティスはこの5店すべてで受けられます。</p>
             <p className="text-warm-700 text-sm leading-relaxed mb-4"><strong>マシンピラティスに月4回通うと毎月いくら？</strong> グループは Pilates Nag 星が丘テラス店 11,880円、Excel 13,640円（月会費13,200円＋施設運営費440円）、zen place 15,950円（15,400円＋設備運営管理費550円）です。最大3名の少人数では、スタジオアクセのマシングループ 19,200円（1回4,800円・税表記なし）と Pilates Mee のセミパーソナル 19,800円があります。Pilates Nag は入会後6ヵ月間は退会・休会ができないと公式の料金ページに書かれています。</p>
-            <p className="text-warm-700 text-sm leading-relaxed mb-4"><strong>年末年始</strong>：Pilates Nag 星が丘テラス店は12月30日〜1月2日がレッスン休業で、1月3日から土日の営業が19:00までに変わります（11月5日・12月7日の公式のお知らせ）。zen place の初回体験キャンペーンは12月28日までに体験した方が対象です。</p>
+            <p className="text-warm-700 text-sm leading-relaxed mb-4"><strong>年末年始</strong>：Pilates Nag 星が丘テラス店は12月30日〜1月2日がレッスン休業で、1月3日から土日の営業が19:00までに変わります（11月5日・12月7日の公式のお知らせ）。zen place の初回体験キャンペーンは、2027年1月1日〜31日に体験を予約した方が対象です。</p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
                 <thead><tr className="bg-warm-800 text-white"><th className="px-3 py-3 text-left">スタジオ</th><th className="px-3 py-3 text-left">駅からの徒歩分</th><th className="px-3 py-3 text-left">月額の下限</th><th className="px-3 py-3 text-left">体験料金</th><th className="px-3 py-3 text-left">入会時・別途の費用</th></tr></thead>
                 <tbody>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">Excel（エクセル）藤が丘店（女性専用）</td><td className="px-3 py-3">藤が丘駅 北改札口 徒歩1分</td><td className="px-3 py-3">マンスリー4（月4回）13,200円（税込）</td><td className="px-3 py-3">0円（約2時間）</td><td className="px-3 py-3">入会金 2,200円・登録料 3,300円・施設使用料 2,750円、施設運営費 月440円（税込）</td></tr>
-                <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">zen place pilates 藤が丘</td><td className="px-3 py-3">藤が丘駅 1出口 徒歩2分</td><td className="px-3 py-3">マット月4回 10,450円／マシン月4回 15,400円（税込）</td><td className="px-3 py-3">マット 1,000円・マシン 3,000円（12/28までの体験が対象）</td><td className="px-3 py-3">入会金 33,000円（体験当日の入会で無料）・設備運営管理費 月550円</td></tr>
+                <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">zen place pilates 藤が丘</td><td className="px-3 py-3">藤が丘駅 1出口 徒歩2分</td><td className="px-3 py-3">マット月4回 10,450円／マシン月4回 15,400円（税込）</td><td className="px-3 py-3">マット 500円・マシン 1,000円（2027年1月の体験予約が対象）</td><td className="px-3 py-3">入会金 33,000円（体験当日の入会で無料）・設備運営管理費 月550円</td></tr>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">スタジオアクセ 藤が丘店（女性専用）</td><td className="px-3 py-3">藤が丘駅 徒歩8分</td><td className="px-3 py-3">マシングループ 月1回 5,600円・月4回 19,200円／パーソナル 月1回 9,300円・月4回 34,000円（税表記なし）</td><td className="px-3 py-3">パーソナル 6,500円／マシングループ 4,000円／マット 2,000円</td><td className="px-3 py-3">公式に記載なし</td></tr>
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">Pilates Mee 名古屋藤が丘店（女性専用）</td><td className="px-3 py-3">公式に徒歩分の記載なし（無料駐車場3台）</td><td className="px-3 py-3">セミパーソナル 月2回 11,000円・月4回 19,800円（税込）</td><td className="px-3 py-3">0円（入店から退店まで約60分）</td><td className="px-3 py-3">入会金は店舗ページに記載なし</td></tr>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">Pilates Nag Studio 星が丘テラス店</td><td className="px-3 py-3">星ヶ丘駅 6番出入口 徒歩1分</td><td className="px-3 py-3">ライト会員 月4回 11,880円（税込）</td><td className="px-3 py-3">1,100円（税込）</td><td className="px-3 py-3">入会金 5,500円・登録料 5,500円・施設利用料 2,200円（税込）</td></tr>

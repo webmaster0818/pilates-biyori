@@ -144,7 +144,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 9,625円〜（税込・グレード02）',
-    trial: 'マットグループ初回 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['男女共用', '他店利用可', 'グレード02スタジオ', '南森町駅4B出口徒歩1分'],
     description: '北浜駅から堺筋線で1駅の南森町駅、4B出口から徒歩1分です。zen placeの料金はスタジオのグレードで異なり、南森町はグレード02です（マットグループ月4回 9,625円・フリー 14,960円・入会金 22,000円・税込）。グループ店は他店利用可能です。体験当日の入会で入会金が無料になります（公式スタジオページ・料金ページ・2026年10月16日確認）。',
     access: '谷町線・堺筋線、JR東西線「南森町駅」4B出口 徒歩1分（北浜駅から堺筋線で1駅）',
@@ -256,7 +256,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはマットグループの初回体験が1,000円、Ua pilatesは初回体験13,000円（12月30日まで・先着30名は3,300円）です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen placeはマットグループの初回体験が500円（2027年1月のキャンペーン価格）、Ua pilatesは初回体験13,000円（12月30日まで・先着30名は3,300円）です。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -318,7 +318,7 @@ export default function KitahamaPage() {
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">MIKOTO pilates studio（江戸堀1-8-17 アール肥後橋5F）</td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">肥後橋駅 6番出口 徒歩1分</td><td className="px-4 py-3">マットピラティス中心の少人数制グループ・プライベート</td><td className="px-4 py-3">ライト（月4回）4,980円</td><td className="px-4 py-3">無料</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Bodywork Studio（伏見町2-3-9 TAG北浜ビル2F）</td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">北浜駅 徒歩1分</td><td className="px-4 py-3">リフォーマーのグループ・プライベート</td><td className="px-4 py-3">ライト4（月4回）11,000円</td><td className="px-4 py-3">12月キャンペーン（12月31日まで）：グループ 1,000円・プライベート 5,500円</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオ進化（北浜1-1-20 北浜三ツ星ビル8F）</td><td className="px-4 py-3">公式に記載なし</td><td className="px-4 py-3">北浜駅 26番出口 徒歩3分</td><td className="px-4 py-3">リフォーマーのグループ（女性限定）</td><td className="px-4 py-3">月2回 9,900円（税表記なし）</td><td className="px-4 py-3">7,700円（2回分）</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 南森町（天神橋2-3-16）</td><td className="px-4 py-3">—（北浜駅から堺筋線で1駅）</td><td className="px-4 py-3">南森町駅 4B出口 徒歩1分</td><td className="px-4 py-3">マットグループ・プライベート</td><td className="px-4 py-3">マットグループ月4回 9,625円（ほかに設備運営管理費 月550円）</td><td className="px-4 py-3">マットグループ 1,000円</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 南森町（天神橋2-3-16）</td><td className="px-4 py-3">—（北浜駅から堺筋線で1駅）</td><td className="px-4 py-3">南森町駅 4B出口 徒歩1分</td><td className="px-4 py-3">マットグループ・プライベート</td><td className="px-4 py-3">マットグループ月4回 9,625円（ほかに設備運営管理費 月550円）</td><td className="px-4 py-3">マットグループ 500円（2027年1月のキャンペーン価格）</td></tr>
         </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">月額をいちばん抑えられるのは MIKOTO（ライト 月4回 4,980円）で、淀屋橋駅のすぐそばでリフォーマーのグループに通いたい場合は Pilates Bodywork Studio（ライト4 月4回 11,000円）、マンツーマンなら ビーキューブ・Ua pilates・PILATES STUDIO JOODY が候補です。zen place 南森町は北浜駅から堺筋線で1駅のため、マットグループを続けたい方向けです。</p><p className="text-warm-600 leading-relaxed mt-2 text-sm">12月中に申し込む場合は、Ua pilates（12月30日まで・先着30名）が入会金0円、MIKOTO が12月30日までの体験で入会金19,800円→0円（6か月の継続が条件）、Pilates Bodywork Studio（12月31日まで）が入会金0円・グループ月謝2か月半額（6か月の継続が条件）です（各公式サイト・2026年12月26日確認）。</p></div></section>
         <AreaConclusion studios={studios} areaName="北浜・淀屋橋" />
 
@@ -662,7 +662,7 @@ export default function KitahamaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  zen placeはマットグループ初回1,000円、ビーキューブは無料コンサルティング、ピラティススタジオ進化は2回分7,700円、Ua pilatesは初回体験13,000円（12月30日まで・先着30名は3,300円）です。
+                  zen placeはマットグループ初回500円（2027年1月のキャンペーン価格）、ビーキューブは無料コンサルティング、ピラティススタジオ進化は2回分7,700円、Ua pilatesは初回体験13,000円（12月30日まで・先着30名は3,300円）です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -732,7 +732,7 @@ export default function KitahamaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              体験はzen placeのマット1,000円や、ビーキューブの無料コンサルティングからです。<br />
+              体験はzen placeのマット500円（2027年1月のキャンペーン価格）や、ビーキューブの無料コンサルティングからです。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

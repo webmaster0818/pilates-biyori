@@ -61,7 +61,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ体験 1,000円（キャンペーン・通常3,300円）／マシングループ体験 3,000円（キャンペーン・通常5,000円）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['三田駅直結', '男性利用可', 'マット&マシン', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。三田駅A3出口直結（エレベーター利用可）、田町駅から徒歩1分です。マットグループ・マシングループ・プライベートの3タイプから選べます。公式サイトの表記では全国150店舗で他店利用ができます。男性も歓迎です。',
     access: '都営浅草線・三田線「三田駅」A3出口 直結 / JR「田町駅」徒歩1分',
@@ -92,7 +92,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'マットグループ体験 1,000円（キャンペーン・通常3,300円）／マシングループ体験 3,000円（キャンペーン・通常5,000円）',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     features: ['田町駅徒歩5分', '男性利用可', 'マシングループ', '三田店と併用可'],
     description: 'zen place pilatesの田町スタジオです。田町駅東口（芝浦口）から徒歩5分です。マットグループ・マシングループ・プライベートレッスンに対応しています。三田スタジオとの併用も可能で、スケジュールに合わせた通い方ができます。',
     access: 'JR「田町駅」東口（芝浦口） 徒歩5分',
@@ -288,7 +288,7 @@ export default function HamamatsuchoPage() {
 
         <AreaQuickAnswer areaName="浜松町・大門" rows={[
           { label: '無料体験', text: '掲載6店のうち無料は2店です。the SILK 大門浜松町店（大門駅徒歩1分・初回50分・期間限定）と CLUB PILATES 田町店（田町駅徒歩6分・30分）です。' },
-          { label: '有料体験', text: 'zen place pilates 三田・田町はマット1,000円／マシン3,000円（2026年12月1日〜28日に体験した方が対象の初回体験キャンペーン）、Pilates Studio B&B 田町店は5,500円（50分）、heso TOKYOはプライベート10,000円です。' },
+          { label: '有料体験', text: 'zen place pilates 三田・田町はマット500円／マシン1,000円（2027年1月1日〜31日の体験予約が対象の初回体験キャンペーン）、Pilates Studio B&B 田町店は5,500円（50分）、heso TOKYOはプライベート10,000円です。' },
           { label: '駅から', text: '大門駅に近いのは the SILK（徒歩1分）と heso TOKYO（徒歩2分）です。zen place・B&B・CLUB PILATES は田町駅・三田駅側です（大門駅・浜松町駅から1駅）。' },
           { label: '月4回', text: 'グループは zen place マット10,450円・マシン15,400円（税込・別途設備運営管理費 月550円）、CLUB PILATES 14,190円（税表記なし）、the SILK 15,280円＋施設利用料 月700円（税込）です。マンツーマンは B&B 39,600円、heso TOKYOは4回チケット44,000円です（税込）。' },
           { label: '毎月の総額', text: 'マシンのグループに月4回通うときに毎月かかる額（税込・入会時の費用を除く）は、the SILK 15,980円（15,280円＋施設利用料700円）、zen place 三田・田町 15,950円（15,400円＋設備運営管理費550円）、CLUB PILATES 田町店 14,190円（税表記なし）です。ほぼ毎日通うなら the SILK の Full（1日1回）が22,980円（22,280円＋700円）、CLUB PILATES の通い放題が40,590円です。' },
@@ -309,8 +309,8 @@ export default function HamamatsuchoPage() {
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">the SILK 大門浜松町店</td><td className="px-3 py-3">大門駅 徒歩1分／浜松町駅 徒歩2分</td><td className="px-3 py-3">0円（初回50分・期間限定）</td><td className="px-3 py-3">Light3（月3回）13,280円／Standard4（月4回）15,280円／Full（1日1回）22,280円</td><td className="px-3 py-3">グループは施設利用料 月700円。入会金（通常10,000円）・登録手数料（通常1,000円）は同じ期間0円</td><td className="px-3 py-3">女性専用・グループのみ。体験者の8割がピラティス初心者。手ぶらで体験可</td></tr>
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">heso TOKYO（STOTT PILATES®）</td><td className="px-3 py-3">大門駅 徒歩2分／浜松町駅 徒歩5分</td><td className="px-3 py-3">プライベート 10,000円（通常12,000円）</td><td className="px-3 py-3">プライベート4回チケット 44,000円（有効2ヶ月）／グループ（最大4名）都度5,000円</td><td className="px-3 py-3">入会金・事務手数料・年会費なし</td><td className="px-3 py-3">マンツーマンか最大4名の少人数</td></tr>
                 <tr className="bg-warm-100"><td colSpan={6} className="px-3 py-2 font-bold text-warm-900">田町駅・三田駅側（大門駅・浜松町駅から1駅）</td></tr>
-                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">zen place pilates 三田スタジオ</td><td className="px-3 py-3">三田駅A3出口 直結／田町駅 徒歩1分</td><td className="px-3 py-3">マット 1,000円・マシン 3,000円（12月1日〜28日の体験が対象）・プライベート 9,900円〜</td><td className="px-3 py-3">マット月4回 10,450円／マシン月4回 15,400円</td><td className="px-3 py-3">設備運営管理費 月550円。入会金33,000円（体験当日の入会で0円・最低継続期間あり）</td><td className="px-3 py-3">男女共用。マットとマシンを選べる</td></tr>
-                <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">zen place pilates 田町スタジオ</td><td className="px-3 py-3">田町駅 東口（芝浦口）徒歩5分</td><td className="px-3 py-3">マット 1,000円・マシン 3,000円（12月1日〜28日の体験が対象）・プライベート 9,900円〜</td><td className="px-3 py-3">マット月4回 10,450円／マシン月4回 15,400円</td><td className="px-3 py-3">設備運営管理費 月550円。入会金33,000円（体験当日の入会で0円・最低継続期間あり）</td><td className="px-3 py-3">男女共用。マットとマシンを選べる</td></tr>
+                <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">zen place pilates 三田スタジオ</td><td className="px-3 py-3">三田駅A3出口 直結／田町駅 徒歩1分</td><td className="px-3 py-3">マット 500円・マシン 1,000円（2027年1月1日〜31日の体験予約が対象）・プライベート 5,000円（通常9,900円）</td><td className="px-3 py-3">マット月4回 10,450円／マシン月4回 15,400円</td><td className="px-3 py-3">設備運営管理費 月550円。入会金33,000円（体験当日の入会で0円・最低継続期間あり）</td><td className="px-3 py-3">男女共用。マットとマシンを選べる</td></tr>
+                <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">zen place pilates 田町スタジオ</td><td className="px-3 py-3">田町駅 東口（芝浦口）徒歩5分</td><td className="px-3 py-3">マット 500円・マシン 1,000円（2027年1月1日〜31日の体験予約が対象）・プライベート 5,000円（通常9,900円）</td><td className="px-3 py-3">マット月4回 10,450円／マシン月4回 15,400円</td><td className="px-3 py-3">設備運営管理費 月550円。入会金33,000円（体験当日の入会で0円・最低継続期間あり）</td><td className="px-3 py-3">男女共用。マットとマシンを選べる</td></tr>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">Pilates Studio B&B 田町店</td><td className="px-3 py-3">田町駅 芝浦口 徒歩4分</td><td className="px-3 py-3">5,500円（50分）</td><td className="px-3 py-3">パーソナル月4回 39,600円（平日スタンダード）</td><td className="px-3 py-3">入会金 11,000円</td><td className="px-3 py-3">マンツーマン。新規入会は毎月3〜5名ほどの枠</td></tr>
                 <tr className="border-b border-warm-200 bg-warm-50"><td className="px-3 py-3 font-medium">CLUB PILATES 田町店</td><td className="px-3 py-3">田町駅 徒歩6分</td><td className="px-3 py-3">0円（30分の体験レッスン）</td><td className="px-3 py-3">EFT4（月4回）14,190円／EFT8（月8回）26,290円／通い放題 40,590円</td><td className="px-3 py-3">入会金 5,500円</td><td className="px-3 py-3">最大12名のグループ</td></tr>
                 </tbody>
@@ -664,7 +664,7 @@ export default function HamamatsuchoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKとCLUB PILATESは無料体験、zen placeはマットグループ1,000円・マシングループ3,000円（キャンペーン）、B&B田町店は5,500円、heso TOKYOはプライベート10,000円です（公式・2026年10月20日確認）。体験レッスンで実際の雰囲気をご確認ください。
+                  the SILKとCLUB PILATESは無料体験、zen placeはマットグループ500円・マシングループ1,000円（2027年1月のキャンペーン価格・12月29日確認）、B&B田町店は5,500円、heso TOKYOはプライベート10,000円です（公式・2026年10月20日確認）。体験レッスンで実際の雰囲気をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

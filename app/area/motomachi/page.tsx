@@ -172,7 +172,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['花時計前駅徒歩1分', 'ピラティス専門', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。地下鉄海岸線「三宮・花時計前」4番出口から徒歩1分です。元町エリアからもアクセス良好です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: '地下鉄海岸線「三宮・花時計前駅」4番出口 徒歩1分 / JR「元町駅」東口 徒歩10分',
@@ -231,7 +231,7 @@ const faqs = [
   },
   {
     question: '体験レッスンの料金は？',
-    answer: 'zen place三宮はグループ体験1,000円〜です。TOKI PILATESは体験3,500円です。各スタジオで体験内容・料金が異なるので公式サイトでご確認ください。',
+    answer: 'zen place三宮はマットグループ体験500円〜（2027年1月のキャンペーン価格）です。TOKI PILATESは体験3,500円です。各スタジオで体験内容・料金が異なるので公式サイトでご確認ください。',
   },
   {
     question: '元町と三宮どちらのスタジオに通うべき？',
@@ -516,7 +516,7 @@ export default function MotomachiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  zen placeはグループ体験1,000円〜です。TOKI PILATESは3,500円で体験可能です。複数のスタジオを体験して比較することをおすすめします。
+                  zen placeはマットグループ体験500円〜（2027年1月のキャンペーン価格）です。TOKI PILATESは3,500円で体験可能です。複数のスタジオを体験して比較することをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

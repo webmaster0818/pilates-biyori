@@ -58,7 +58,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['西宮北口駅徒歩2分', '男性利用可', '全国他店利用', '大手の安心感'],
     description: 'ピラティス専門の大手スタジオです。西宮北口駅北西口から徒歩2分です。全国150店舗以上で他店利用可能です。マットグループ・マシングループ・プライベートの3タイプです。体験当日入会で入会金無料です。',
     access: '阪急神戸線「西宮北口駅」北西口 徒歩2分',
@@ -269,7 +269,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKは無料体験があります。zen placeはグループ体験1,000円、Movement Plusはマット体験1,650円です。CLUB PILATESは無料イントロクラスがあります。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。ピラティスKは無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）、Movement Plusはマット体験1,650円です。CLUB PILATESは無料イントロクラスがあります。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -281,7 +281,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'ピラティスK・CLUB PILATES・Dr.ピラティスは無料体験があります。zen placeはグループ体験1,000円です。Movement Plusはマット体験1,650円です。',
+    answer: 'ピラティスK・CLUB PILATES・Dr.ピラティスは無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。Movement Plusはマット体験1,650円です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -683,7 +683,7 @@ export default function NishinomiyaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  ピラティスK・CLUB PILATES・Dr.ピラティスは無料体験を実施しています。zen placeは1,000円、Movement Plusはマット体験1,650円で体験可能です。
+                  ピラティスK・CLUB PILATES・Dr.ピラティスは無料体験を実施しています。zen placeのマットグループは500円（2027年1月のキャンペーン価格）、Movement Plusはマット体験1,650円で体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

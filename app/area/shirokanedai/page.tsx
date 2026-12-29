@@ -83,7 +83,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zenplace.webp',
     price: 'マットグループ月4回 10,450円/フリープラン 16,940円（グレード01・税込）',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-12-28公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-takanawa', checkedAt: '2026-12-28' },
     features: ['マット＋マシン（リフォーマー）', 'グループ＋プライベート', '男性も利用可'],
     description: '全国100店舗以上を展開するピラティス専門スタジオです。マットグループ・マシン（リフォーマー）グループ・プライベートを提供し、男性も利用可能です。全国の系列スタジオを他店利用できます。都営浅草線「泉岳寺駅」A2出口から徒歩4分、JR「高輪ゲートウェイ駅」から徒歩6分です。',
@@ -171,10 +171,10 @@ export default function ShirokanedaiPage() {
           </div>
         </section>
 
-        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">白金高輪・高輪のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>白金高輪駅から徒歩5分の <strong>Habit Pilates studio 白金高輪店は月2回 9,800円・月4回 18,000円（税込）</strong>です。最大5名のマシンのグループで、都度払いは1回 5,500円です。体験は、公式で期間限定の0円（通常 1,980円）と案内されています。</p><p>マットのグループなら、zen place pilates 高輪が月4回 10,450円（税込）です。体験はマットのグループが1,000円、マシンのグループが3,000円です（キャンペーン価格）。</p></div>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">白金高輪・高輪のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>白金高輪駅から徒歩5分の <strong>Habit Pilates studio 白金高輪店は月2回 9,800円・月4回 18,000円（税込）</strong>です。最大5名のマシンのグループで、都度払いは1回 5,500円です。体験は、公式で期間限定の0円（通常 1,980円）と案内されています。</p><p>マットのグループなら、zen place pilates 高輪が月4回 10,450円（税込）です。体験はマットのグループが500円、マシンのグループが1,000円です（キャンペーン価格）。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Habit Pilates studio 白金高輪店</td><td className="px-4 py-3">0円（期間限定・通常 1,980円）</td><td className="px-4 py-3">月2回 9,800円／月4回 18,000円／デイタイム通い放題 24,980円／通い放題 29,800円／1回 5,500円（税込）</td><td className="px-4 py-3">マシンのグループ（最大5名）。パーソナル 8,980円</td><td className="px-4 py-3">白金高輪駅 徒歩5分（三田5-11-14）／月〜土 9:00〜21:00・日祝 9:00〜18:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 高輪</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">泉岳寺駅A2出口 徒歩4分・高輪ゲートウェイ駅 徒歩6分／平日 10:00〜21:10・土日祝 9:30〜18:10</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 高輪</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">泉岳寺駅A2出口 徒歩4分・高輪ゲートウェイ駅 徒歩6分／平日 10:00〜21:10・土日祝 9:30〜18:10</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Premium Machine Pilates 白金高輪駅前店</td><td className="px-4 py-3">5,500円（50分）</td><td className="px-4 py-3">月2回 22,110円／月3回 31,570円／月4回 40,150円／月8回 77,550円、1回 12,650円（税込）。入会金 11,000円</td><td className="px-4 py-3">マシンのマンツーマン・完全個室・男性可</td><td className="px-4 py-3">白金高輪駅 徒歩1分（高輪1-2-16）／月〜土 9:00〜21:00・日祝 9:00〜20:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">SOU PILATES STUDIO 高輪台</td><td className="px-4 py-3">5,500円（約90分）</td><td className="px-4 py-3">月1回 11,000円／月2回 20,900円／月4回 37,400円、都度 11,000円（55分・税込）。入会金 11,000円</td><td className="px-4 py-3">マシンのマンツーマン・男性歓迎</td><td className="px-4 py-3">高輪台駅 徒歩1分（白金台2-26-10）／平日 9:00〜21:00・土日 9:00〜19:00</td></tr>
           </tbody></table></div>
@@ -436,7 +436,7 @@ export default function ShirokanedaiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  Habit Pilates は期間限定で0円、zen place 高輪はマットのグループが1,000円で体験できます。
+                  Habit Pilates は期間限定で0円、zen place 高輪はマットのグループが500円（2027年1月のキャンペーン価格）で体験できます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -506,7 +506,7 @@ export default function ShirokanedaiPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              体験は Habit Pilates が0円（期間限定）、zen place 高輪のマットが1,000円です。<br />
+              体験は Habit Pilates が0円（期間限定）、zen place 高輪のマットが500円（2027年1月のキャンペーン価格）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

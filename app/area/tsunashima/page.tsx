@@ -22,7 +22,7 @@ const studios = [
     name: 'zen place pilates 綱島',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 135,
-    price: 'マットグループ月4回 10,450円〜', trial: '体験レッスン 1,000円',
+    price: 'マットグループ月4回 10,450円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['全国展開大手', 'マット&マシン完備', '2025年拡張移転', '綱島駅徒歩2分'],
     description: '全国130店舗以上を展開する大手ピラティススタジオです。2025年5月に拡張移転し、綱島駅北口徒歩2分の新スタジオに移転しました。マットグループ・マシングループ・プライベートの3形態に対応しています。解剖学ベースの科学的アプローチが特徴です。',
     access: '東急東横線「綱島駅」北口徒歩2分',
@@ -78,7 +78,7 @@ const faqs = [
   { question: '綱島のピラティスの料金相場は？', answer: 'pilates Kは月4回13,420円、zen placeはマットグループ月4回10,450円〜です。STUDIO TTは体験1,100円です。東横線沿線ではリーズナブルな水準です。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。pilates K綱島店のマンスリープレミアムメンバー（月18,920円）なら毎日2レッスンまで受講できます。最低2〜3ヶ月は継続することをおすすめします。' },
   { question: 'ピラティスで痩せますか？', answer: 'はい、インナーマッスルを鍛えて基礎代謝が上がります。FlexFitのピラティス×ウェイト複合プログラムなら効率的にボディメイクが可能です。' },
-  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物です。pilates K綱島店は体験0円、zen placeは体験1,000円、STUDIO TTは体験1,100円です。' },
+  { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物です。pilates K綱島店は体験0円、zen placeはマットグループの体験500円（2027年1月のキャンペーン価格）、STUDIO TTは体験1,100円です。' },
   { question: '男性でも通えるスタジオはありますか？', answer: 'zen place pilates綱島、FlexFit綱島、STUDIO TT綱島店は男性利用可能です。pilates Kは女性専用です。' },
   { question: '綱島駅からのアクセスは？', answer: '綱島駅は東急東横線の急行停車駅で、渋谷まで約25分です。FlexFitは駅徒歩30秒、zen placeは徒歩2分と駅近スタジオが充実しています。' },
   { question: 'パーソナルレッスンを受けたいのですが？', answer: 'FlexFit綱島はパーソナル対応です。zen placeもプライベートレッスン（1回9,900円〜）を提供しています。STUDIO TTもプライベートレッスンがあります。' },
@@ -137,7 +137,7 @@ export default function TsunashimaPage() {
         <section className="py-16 bg-warm-50" id="how-to-choose"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">失敗しないスタジオの選び方</h2><div className="space-y-8">
           <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span><h3 className="text-xl font-bold text-warm-900">目的を明確にする</h3></div><p className="text-warm-600 leading-relaxed">ボディメイクならFlexFit、本格ピラティスならzen placeです。</p></div>
           <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span><h3 className="text-xl font-bold text-warm-900">レッスン形式を選ぶ</h3></div><p className="text-warm-600 leading-relaxed">グループ（pilates K）、複合型（FlexFit）、本格派です（zen place）。好みでお選びください。</p></div>
-          <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">pilates K綱島店は体験0円、zen placeは1,000円です。まずは無料体験から始めることをおすすめします。</p></div>
+          <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">3</span><h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3></div><p className="text-warm-600 leading-relaxed">pilates K綱島店は体験0円、zen placeのマットグループは500円（2027年1月のキャンペーン価格）です。まずは無料体験から始めることをおすすめします。</p></div>
           <div className="bg-white rounded-lg p-6 border border-warm-200"><div className="flex items-center mb-4"><span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span><h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3></div><p className="text-warm-600 leading-relaxed">FlexFitは駅徒歩30秒、zen placeは徒歩2分です。駅近スタジオが充実しているエリアです。</p></div>
         </div></div></section>
 

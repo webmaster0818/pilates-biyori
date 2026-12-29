@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['駅徒歩1分', '全国150店舗他店利用', '男性利用可', 'マット&マシン対応'],
     description: '全国150店舗以上を展開するzen place pilatesの武蔵小杉店です。JR武蔵小杉駅北口から徒歩1分の好立地です。マットピラティスとマシンピラティスの両方に対応し、グループレッスンからプライベートレッスンまで幅広く提供しています。月4回10,450円〜のリーズナブルな料金設定で、全国の系列店を他店利用できるのも大きな魅力です。男性も利用可能です。',
     access: 'JR南武線「武蔵小杉駅」北口 徒歩1分 / 東急線「武蔵小杉駅」中央口1 徒歩4分',
@@ -149,7 +149,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは体験0円です（30分）。zen place pilatesはグループ体験1,000円、STUDIO IVYの初回体験は1月31日まで無料（通常4,500円）です。Lucioは1,100円（45分）です。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。CLUB PILATESは体験0円です（30分）。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）、STUDIO IVYの初回体験は1月31日まで無料（通常4,500円）です。Lucioは1,100円（45分）です。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -207,7 +207,7 @@ export default function MusashikosugiPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">武蔵小杉のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>武蔵小杉駅から徒歩1分の <strong>CLUB PILATES 武蔵小杉店は月4回 14,190円</strong>（公式に税表記なし）で、体験は無料です。</p><p>マットのグループなら zen place pilates 武蔵小杉の月4回 10,450円（税込）が、下の4店の月4回で一番低い料金です。マンツーマンは、Lucio 武蔵小杉店が月4回 26,400円、STUDIO IVY 武蔵小杉店が月4回 28,000円です（税込）。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 武蔵小杉店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 14,190円／月8回 26,290円／通い放題 40,590円。入会金 5,500円（以上は税表記なし）・事務手数料 2,200円（税込）</td><td className="px-4 py-3">マシンのグループ</td><td className="px-4 py-3">武蔵小杉駅 中央2出口 徒歩1分／月〜金 7:00〜21:00・土 7:00〜18:00・日 7:30〜18:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 武蔵小杉</td><td className="px-4 py-3">マット 1,000円／マシン 3,000円（キャンペーン）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">南武線 北口 徒歩1分・東急線 中央口1 徒歩4分／平日 10:00〜21:00・土日祝 9:30〜17:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 武蔵小杉</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシン 月4回 15,400円、プライベート 月4回 38,280円（税込）。別に設備運営管理費 月550円</td><td className="px-4 py-3">マット・マシンのグループ、プライベート</td><td className="px-4 py-3">南武線 北口 徒歩1分・東急線 中央口1 徒歩4分／平日 10:00〜21:00・土日祝 9:30〜17:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 武蔵小杉店</td><td className="px-4 py-3">0円（50分・1月31日まで・通常 4,500円）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン・男女可</td><td className="px-4 py-3">武蔵小杉駅 徒歩5分（新丸子町755-4）／8:00〜21:00</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Lucio 武蔵小杉店</td><td className="px-4 py-3">1,100円（45分・公式で「今だけ」の価格）</td><td className="px-4 py-3">月2回 14,300円／月4回 26,400円／月8回 48,400円（税込）。入会金 11,000円（体験当日の入会で0円）</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">武蔵小杉駅 徒歩3分（新丸子東3-946-17）</td></tr>
           </tbody></table></div>
@@ -498,7 +498,7 @@ export default function MusashikosugiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  CLUB PILATESは体験0円です（30分）。zen place pilatesはグループ体験1,000円です。まずは気軽に体験して、雰囲気やインストラクターとの相性をご確認ください。
+                  CLUB PILATESは体験0円です（30分）。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）です。まずは気軽に体験して、雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

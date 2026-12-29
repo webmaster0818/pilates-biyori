@@ -25,7 +25,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['吉祥寺駅近', '男性利用可', 'マシン充実', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。リフォーマー・キャデラック・チェア・ラダーバレルなど多彩なマシンを完備しています。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。男性も歓迎です。',
     access: 'JR中央線・京王井の頭線「吉祥寺駅」周辺',
@@ -314,7 +314,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILKは手ぶらで無料体験可能です。Dr.ピラティスも体験トレーニング無料です。zen placeはグループ体験1,000円です。',
+    answer: 'the SILKは手ぶらで無料体験可能です。Dr.ピラティスも体験トレーニング無料です。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -662,7 +662,7 @@ export default function KichijojiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKとDr.ピラティスは無料体験を実施しています。zen placeは1,000円、ピラティスKは0円、ピラティスミラーは0円で体験可能です。
+                  the SILKとDr.ピラティスは無料体験を実施しています。zen placeのマットグループは500円（2027年1月のキャンペーン価格）、ピラティスKは0円、ピラティスミラーは0円で体験可能です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

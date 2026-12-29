@@ -27,7 +27,7 @@ const studios = [
     name: 'zen place pilates 渋谷',
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp', reviewCount: 14,
-    price: '月4回 10,450円〜', trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
+    price: '月4回 10,450円〜', trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-shibuya', checkedAt: '2026-11-12' },
     features: ['マットグループ', 'MIYASHITA PARK正面5F', '男性利用可', '全国140スタジオ他店利用可'],
     description: '全国140スタジオ以上を展開するzen placeの渋谷スタジオです。MIYASHITA PARK正面5Fに位置し、マットピラティスとマシンピラティスの両方が受けられる総合型スタジオです。男性も利用可能で、月4回10,450円〜とリーズナブルです。全国のzen placeスタジオを他店利用できるのも大きな魅力です。',
@@ -543,7 +543,7 @@ export default function ShibuyaPage() {
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
                 <h3 className="font-bold text-warm-900 mb-3">入会金・体験レッスン費用</h3>
-                <p className="text-sm text-warm-600">入会金は5,000円〜33,000円が相場ですが、キャンペーン期間中は無料になるスタジオもあります。体験レッスンは、the SILK・Dr.ピラティス・24/7ピラティスが無料、zen place がマットグループ初回1,000円（今だけ）です（2026年10月25日公式確認）。まずは体験レッスンで雰囲気を確認するのがおすすめです。</p>
+                <p className="text-sm text-warm-600">入会金は5,000円〜33,000円が相場ですが、キャンペーン期間中は無料になるスタジオもあります。体験レッスンは、the SILK・Dr.ピラティス・24/7ピラティスが無料、zen place がマットグループ初回500円（2027年1月のキャンペーン価格・12月29日確認）です（2026年10月25日公式確認）。まずは体験レッスンで雰囲気を確認するのがおすすめです。</p>
               </div>
             </div>
           </div>

@@ -25,9 +25,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 10,450円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['キッズルーム併設', 'balanced body製マシン', '男性利用可', '全国150店舗他店利用'],
-    description: 'zen placeで唯一キッズルームを併設した門前仲町スタジオです。balanced body製のリフォーマー・チェア・バレルなどマシン各種を完備し、本格的なマシンピラティスを提供しています。マットグループは月4回10,450円、マシンのリフォーマーグループは月4回15,400円（いずれも税込・リフォーマーグループの開催はスタジオにより異なります）で、グループ体験は1,000円と気軽にお試し可能です。男性も利用可能です。全国150店舗以上を他店利用でき、ライフスタイルに合わせて柔軟に通えます。',
+    description: 'zen placeで唯一キッズルームを併設した門前仲町スタジオです。balanced body製のリフォーマー・チェア・バレルなどマシン各種を完備し、本格的なマシンピラティスを提供しています。マットグループは月4回10,450円、マシンのリフォーマーグループは月4回15,400円（いずれも税込・リフォーマーグループの開催はスタジオにより異なります）で、マットグループ体験は500円（2027年1月のキャンペーン価格）と気軽にお試し可能です。男性も利用可能です。全国150店舗以上を他店利用でき、ライフスタイルに合わせて柔軟に通えます。',
     access: '東京メトロ東西線・都営大江戸線「門前仲町駅」周辺',
     address: '東京都江東区門前仲町1丁目14-3 オフィスプラネット仲町ビル 6階',
     popularPlan: {
@@ -168,7 +168,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilatesはグループ体験1,000円で気軽にお試しできます。',
+    answer: '動きやすい服装と飲み物があれば問題ありません。zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）で気軽にお試しできます。',
   },
   {
     question: '男性でも通えるスタジオはありますか？',
@@ -506,7 +506,7 @@ export default function MonzenNakachoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  zen place pilatesはグループ体験1,000円と気軽にお試しできます。まずは体験レッスンで雰囲気やインストラクターとの相性をご確認ください。
+                  zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）と気軽にお試しできます。まずは体験レッスンで雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -552,10 +552,10 @@ export default function MonzenNakachoPage() {
               今回は門前仲町エリアのおすすめピラティススタジオ4選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              門前仲町は深川不動堂や富岡八幡宮など歴史ある下町情緒が魅力の街で、東京メトロ東西線・都営大江戸線で大手町まで約5分という好立地です。キッズルーム完備のzen place pilates（グループ体験1,000円）、完全パーソナルのピラティススタジオDIVA（駅徒歩3分）、40種類以上のプログラムを持つYARD清澄白河、カフェ併設のスタジオプラス清澄白河と、それぞれ特徴の異なるスタジオが揃っています。
+              門前仲町は深川不動堂や富岡八幡宮など歴史ある下町情緒が魅力の街で、東京メトロ東西線・都営大江戸線で大手町まで約5分という好立地です。キッズルーム完備のzen place pilates（マットグループ体験500円・2027年1月のキャンペーン価格）、完全パーソナルのピラティススタジオDIVA（駅徒歩3分）、40種類以上のプログラムを持つYARD清澄白河、カフェ併設のスタジオプラス清澄白河と、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              まずは1,000円で体験できるzen place pilatesから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
+              まずは500円（マットグループ・2027年1月のキャンペーン価格）で体験できるzen place pilatesから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。
             </p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
@@ -566,7 +566,7 @@ export default function MonzenNakachoPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              zen place pilatesはグループ体験1,000円です。<br />
+              zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

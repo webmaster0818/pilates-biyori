@@ -42,7 +42,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: '月4回 9,625円〜',
-    trial: 'グループ体験 1,000円',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常最大3,300円）／2026-12-29公式確認',
     features: ['船橋駅徒歩3分', '船橋最大級', '男性利用可', '全国他店利用'],
     description: 'ピラティス専門の大手スタジオです。京成船橋駅西口から徒歩3分、JR船橋駅南口から徒歩4分です。船橋最大級のスタジオで充実した設備と質の高いエデュケーター陣です。マットグループ・マシングループ・プライベートの3タイプです。全国150店舗以上で他店利用可能です。',
     access: '京成線「船橋駅」西口改札 徒歩3分 / JR総武線「船橋駅」南口 徒歩4分',
@@ -255,7 +255,7 @@ const faqs = [
   },
   {
     question: '無料で体験できるスタジオは？',
-    answer: 'the SILKは無料体験があります。zen placeはグループ体験1,000円です。Rintosullは体験1,000円です。URBAN CLASSIC PILATESも体験レッスンがあります。',
+    answer: 'the SILKは無料体験があります。zen placeはマットグループ体験500円（2027年1月のキャンペーン価格）です。Rintosullは体験1,000円です。URBAN CLASSIC PILATESも体験レッスンがあります。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -609,7 +609,7 @@ export default function FunabashiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは無料体験を実施しています。zen placeは1,000円、Rintosullは1,000円で体験可能です。まずは気になるスタジオで体験してみることをおすすめします。
+                  the SILKは無料体験を実施しています。zen placeのマットグループは500円（2027年1月のキャンペーン価格）、Rintosullは1,000円で体験可能です。まずは気になるスタジオで体験してみることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

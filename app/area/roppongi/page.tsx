@@ -26,7 +26,7 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=T98993.1.K142573W.U1357808',
     image: '/images/studios/zen-place-pilates.webp',
     price: 'マットグループ月4回 10,450円〜（税込）',
-    trial: 'マットグループ初回体験 1,000円（キャンペーン価格・通常3,300円〜）／マシングループ初回体験 3,000円（通常5,000円〜）／2026-11-12公式確認',
+    trial: 'マットグループ初回体験 500円（2027年1月の体験キャンペーン・通常3,300円〜）／マシングループ初回体験 1,000円（通常5,000円）／2026-12-29公式確認',
     trialSource: { url: 'https://www.zenplace.co.jp/studios/pilates-roppongi', checkedAt: '2026-11-12' },
     features: ['マット&マシン', '六本木駅徒歩2分', '男性利用可', '全国他店利用'],
     description: '全国150店舗以上展開の大手ピラティススタジオです。六本木駅2番出口から徒歩2分の好立地です。マットグループ、マシン（リフォーマー）グループ、プライベートレッスンに対応しています。全国の店舗で他店利用が可能で、出張先や旅行先でもレッスンを受けられます。男性も利用可能です。',
@@ -345,7 +345,7 @@ export default function RoppongiPage() {
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
                 <h3 className="font-bold text-warm-900 mb-3">体験レッスン費用</h3>
-                <p className="text-sm text-warm-600">体験レッスンはSTUDIO IVYが4,500円、All Present Pilates・BLC Personal Gymが5,500円程度です。zen placeは1,000円〜で体験可能です。パーソナル専門スタジオの体験はやや高めですが、マンツーマンで自分の体の状態を詳しく診てもらえるため、投資する価値があります。</p>
+                <p className="text-sm text-warm-600">体験レッスンはSTUDIO IVYが4,500円、All Present Pilates・BLC Personal Gymが5,500円程度です。zen placeのマットグループは500円〜（2027年1月のキャンペーン価格）で体験可能です。パーソナル専門スタジオの体験はやや高めですが、マンツーマンで自分の体の状態を詳しく診てもらえるため、投資する価値があります。</p>
               </div>
             </div>
           </div>
