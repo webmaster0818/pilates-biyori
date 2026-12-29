@@ -118,7 +118,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。祐天寺のスタジオは初心者歓迎です。URBAN CLASSIC PILATESは無料体験があり、NATURAglamは月4回5,280円（税込）〜で気軽に始められます。zen placeもマットグループ体験500円（2027年1月のキャンペーン価格）からです。',
+    answer: '問題ありません。祐天寺のスタジオは初心者歓迎です。URBAN CLASSIC PILATESは無料体験があり、NATURAglamは月4回5,280円（税込）〜で気軽に始められます。zen placeはマットグループの体験が500円（2027年1月のキャンペーン価格）です。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -575,7 +575,7 @@ export default function YutenjiPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              URBAN CLASSIC PILATESは無料体験、zen place・NATURAglamのマットグループは500円〜（2027年1月のキャンペーン価格）です。<br />
+              URBAN CLASSIC PILATESは無料体験、zen placeのマットグループは500円（2027年1月のキャンペーン価格）、NATURAglamは1,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

@@ -550,7 +550,7 @@ export default function NishiNipporiPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  URBAN CLASSIC・Rintosull・ソエルスタジオは無料、zen place 千駄木は初回500円（2027年1月のキャンペーン価格・マット）、YUZUは500円（税込）で体験できます。
+                  URBAN CLASSIC・Rintosull・ソエルスタジオは無料、zen place 千駄木は初回マットグループ500円（2027年1月のキャンペーン価格）、YUZUは500円（税込）で体験できます。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -602,7 +602,7 @@ export default function NishiNipporiPage() {
               今回は西日暮里エリアのおすすめピラティススタジオをご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              西日暮里は山手線・千代田線が利用でき、日暮里駅徒歩1分のURBAN CLASSICはマンスリー4が税込8,580円で無料体験があり、千駄木のzen placeは初回体験500円（2027年1月のキャンペーン価格・マット）から始められます。
+              西日暮里は山手線・千代田線が利用でき、日暮里駅徒歩1分のURBAN CLASSICはマンスリー4が税込8,580円で無料体験があり、千駄木のzen placeは初回体験マットグループ500円（2027年1月のキャンペーン価格）から始められます。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               本ページの情報を、スタジオ選びにお役立てください。
