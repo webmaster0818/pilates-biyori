@@ -87,18 +87,14 @@ const studios = [
     name: 'Pilates Mee 駒沢大学店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=F10273P.1.9146255O.U1357808',
     image: '/images/studios/pilates-mee.webp',
-    price: '月2回 11,000円〜',
+    price: 'セミパーソナル月4回 19,800円 / パーソナル月4回 39,600円（税込）',
     priceList: ['体験レッスン無料', 'セミパーソナル：月2回 11,000円／月4回 19,800円／通い放題 37,500円（税込）', 'パーソナル：月2回 22,000円／月4回 39,600円／月8回 70,400円（税込）'],
     trial: '体験レッスン無料',
     features: ['女性専用', 'マシンピラティス専門', '最大3名セミパーソナル＋完全パーソナル'],
     description: '最大3名までの少人数セミパーソナル形式のマシンピラティススタジオです。インストラクターが一人ひとりに十分に対応できる環境で、当日予約・当日キャンセル可能という柔軟なシステムが魅力です。月2回11,000円〜で、体験レッスンは無料です。',
     access: '駒沢大学駅 徒歩1分',
     address: '〒154-0012 東京都世田谷区駒沢1丁目4-14　4階',
-    popularPlan: {
-      name: '月4回プラン',
-      description: '最大3名のセミパーソナルでマシンピラティスレッスンです。',
-      price: '月4回プラン（税込）',
-    },
+    popularPlan: { name: '月4回プラン', description: '最大3名のセミパーソナルでマシンピラティスレッスンです。', price: '月4回 19,800円（税込）' },
     userProfile: {
       ageRange: '20代〜40代が中心',
       genderRatio: '女性100%（女性専用）',
@@ -114,17 +110,13 @@ const studios = [
   {
     name: 'I PILATES（アイピラティス）駒沢公園',
     image: '/images/studios/i-pilates.webp',
-    price: 'プライベートレッスン 要問合せ',
-    trial: '体験レッスンあり',
+    price: 'プライベート 1回 8,800円〜12,000円（担当により異なる）',
+    trial: '体験 8,000円〜11,000円（担当により異なる）',
     features: ['駒沢公園横', '管理栄養士在籍', '臨床心理士在籍', 'プライベートレッスン'],
     description: '駒沢公園横に位置し、大きな窓から木々の緑を眺められる自然豊かなロケーションが魅力のピラティススタジオです。管理栄養士による栄養相談や臨床心理士によるカウンセリングも行っており、心身両面からのトータルケアが特徴です。プライベートレッスンで一人ひとりに合わせたオーダーメイドプログラムを提供しています。',
     access: '東急田園都市線「駒沢大学駅」徒歩14分（駒沢公園横）',
-    address: '東京都世田谷区駒沢公園近く',
-    popularPlan: {
-      name: 'プライベートレッスン',
-      description: '駒沢公園の緑を眺めながらマンツーマンでピラティスレッスンです。',
-      price: '料金は店舗にお問い合わせください',
-    },
+    address: '東京都世田谷区深沢2-19-21 ガーデンハウス駒沢公園',
+    popularPlan: { name: 'プライベートレッスン', description: '駒沢公園の緑を眺めながらのマンツーマンレッスンです。', price: '1回 8,800円〜／10回券 85,000円〜' },
     options: [
       'プライベートレッスン',
       '管理栄養士による栄養相談',
@@ -135,7 +127,7 @@ const studios = [
       purpose: ['心身の健康', '姿勢改善', 'リハビリ', 'ストレスケア'],
     },
     basicInfo: {
-      hours: '店舗にお問い合わせください',
+      hours: '8:00〜20:00',
       closed: '店舗にお問い合わせください',
       facilities: ['ロッカー', 'マシン完備', '駒沢公園ビュー'],
     },
@@ -145,9 +137,9 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
     price: '月4回 22,000円',
-    trial: '体験レッスン 3,300円',
+    trial: '体験レッスン 通常3,300円（2027年1月は0円）',
     features: ['マンツーマン30分', '月4回 22,000円', '体験3,300円', '駒沢大学駅東口 徒歩約5分'],
-    description: 'マシンピラティス専門のパーソナルジムです。1回30分の短時間マンツーマンレッスンで、忙しい方でも効率的にトレーニングが可能です。月4回22,000円とパーソナルの中ではリーズナブルな料金設定です。体験レッスンは3,300円です。マシンピラティスの専門トレーナーが正しいフォームで効果的に指導します。',
+    description: 'マシンピラティス専門のパーソナルジムです。1回30分のマンツーマンで、月4回22,000円、月8回40,000円、通い放題55,000円（税込）です。体験は通常3,300円で、2027年1月は0円です。入会金は33,000円で、体験後の入会は16,500円です。',
     access: '駒沢大学駅 東口 徒歩約5分',
     address: '東京都世田谷区野沢4-22-11 アトラス駒沢大学 1F',
     popularPlan: {
@@ -155,11 +147,7 @@ const studios = [
       description: 'マシンピラティス専門トレーナーによる30分マンツーマンレッスンです。',
       price: '月4回 22,000円（税込）',
     },
-    options: [
-      '月4回プラン（22,000円）',
-      '体験レッスン（3,300円）',
-      '30分マンツーマンレッスン',
-    ],
+    options: ['月8回 40,000円（デイ 36,000円）', '通い放題 55,000円', '入会金 33,000円（体験後の入会は16,500円）'],
     userProfile: {
       ageRange: '20代〜40代が中心',
       purpose: ['ボディメイク', '体幹強化', '姿勢改善', '運動不足解消'],
@@ -179,7 +167,7 @@ const faqs = [
   },
   {
     question: '駒沢のピラティススタジオの料金相場はどのくらいですか？',
-    answer: '駒沢エリアのグループレッスン料金相場は、月4回で10,450円〜11,000円程度です。パーソナルレッスンはELEMENTが月4回22,000円です。セミパーソナルのPilates Meeは月2回11,000円〜です。PILATES STUDIO noaは月2回6,600円〜と始めやすい料金設定です。体験レッスンは無料〜3,300円が一般的です。',
+    answer: '月4回の料金は、zen place pilatesのマットが10,450円、マシングループが15,400円、Pilates Meeのセミパーソナルが19,800円、ELEMENTの30分パーソナルが22,000円です。I PILATESのプライベートは1回8,800円からです（2026年12月30日に各公式ページで確認）。',
   },
   {
     question: '駒沢公園近くでピラティスができるスタジオはありますか？',
@@ -230,7 +218,7 @@ export default function KomazawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス駒沢おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -250,6 +238,15 @@ export default function KomazawaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">駒沢のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月30日に各公式ページで確認）</p><p>駒沢大学駅で月4回通うなら、<strong>zen place pilates のマットが10,450円</strong>、マシングループが15,400円、Pilates Mee のセミパーソナル（最大3名）が19,800円です。</p><p>パーソナルの月4回は、<strong>30分の ELEMENT が22,000円</strong>、zen place pilates が38,280円、Pilates Mee が39,600円です（税込）。体験は Pilates Mee が0円、ELEMENT が2027年1月は0円（通常3,300円）です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 駒沢</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシングループ 月4回 15,400円、プライベート 月4回 38,280円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">駒沢大学駅駒沢公園口 徒歩4分（東が丘2-12-20）</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee 駒沢大学店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナルとパーソナル（マシン）・女性専用</td><td className="px-4 py-3">駒沢大学駅 徒歩1分／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ELEMENT 駒沢大学店</td><td className="px-4 py-3">2027年1月は0円（通常3,300円）</td><td className="px-4 py-3">30分 月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込）。入会金 33,000円（体験後の入会は16,500円）</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">駒沢大学駅 徒歩6分（野沢4-22-11）</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">I PILATES</td><td className="px-4 py-3">8,000円〜11,000円</td><td className="px-4 py-3">1回 8,800円〜12,000円（担当により異なる）／10回券 85,000円〜</td><td className="px-4 py-3">プライベート</td><td className="px-4 py-3">深沢2-19-21（駒沢公園横）／8:00〜20:00</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">PILATES STUDIO noa 駒沢は、当サイトで公式の料金を確認できなかったため、表に入れていません。出典：<a href="https://www.zenplace.co.jp/studios/pilates-komazawa" target="_blank" rel="noopener noreferrer" className="underline">zen place 駒沢</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.zenplace.co.jp/campaign" target="_blank" rel="noopener noreferrer" className="underline">zen place 体験キャンペーン</a>／<a href="https://m-pilates.com/shop/tokyo/komazawadaigaku/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 駒沢大学店</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/komazawadaigaku/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 駒沢大学店</a>／<a href="https://ipilates.jp/pages/i_method" target="_blank" rel="noopener noreferrer" className="underline">I PILATES 料金</a>（いずれも2026年12月30日確認）</p></div></section>
 
         <TableOfContents areaName="駒沢" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -369,19 +366,19 @@ export default function KomazawaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜10,890円</td>
+                    <td className="px-4 py-3">マット 10,450円／マシン 15,400円（zen place）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
-                    <td className="px-4 py-3 font-medium">セミパーソナル（月2回〜）</td>
-                    <td className="px-4 py-3">6,600円〜11,000円</td>
+                    <td className="px-4 py-3 font-medium">セミパーソナル（最大3名）</td>
+                    <td className="px-4 py-3">月2回 11,000円／月4回 19,800円（Pilates Mee）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン（月4回）</td>
-                    <td className="px-4 py-3">22,000円〜</td>
+                    <td className="px-4 py-3">22,000円（ELEMENT・30分）〜39,600円（Pilates Mee）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜3,300円</td>
+                    <td className="px-4 py-3">0円〜11,000円（I PILATESは8,000円から）</td>
                   </tr>
                 </tbody>
               </table>
@@ -485,7 +482,7 @@ export default function KomazawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  駒沢エリアの料金相場は、グループ月4回で10,450円〜10,890円、セミパーソナル月2回で6,600円〜11,000円、パーソナル月4回で22,000円〜です。無理なく継続できる予算を決めることをおすすめします。
+                  駒沢エリアの料金相場は、グループ月4回がマット10,450円・マシン15,400円、セミパーソナル月2回が11,000円、パーソナル月4回が22,000円からです。無理なく継続できる予算を決めることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -494,7 +491,7 @@ export default function KomazawaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  気になるスタジオを2〜3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。駒沢エリアでは無料〜3,300円で体験レッスンが受けられます。スタジオの雰囲気やインストラクターとの相性は実際に行かないとわかりません。
+                  気になるスタジオを2〜3つピックアップしたら、必ず体験レッスンに行くことをおすすめします。体験はPilates Meeが0円、ELEMENTが2027年1月は0円（通常3,300円）、zen placeのマットが500円（2027年1月のキャンペーン価格）です。スタジオの雰囲気やインストラクターとの相性は実際に行かないとわかりません。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -564,7 +561,7 @@ export default function KomazawaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,300円です。<br />
+              体験レッスンはPilates Meeが0円、ELEMENTが2027年1月は0円（通常3,300円）です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link

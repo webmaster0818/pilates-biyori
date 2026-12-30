@@ -21,19 +21,19 @@ export const metadata = {
 const faqs = [
   {
     question: '京成立石でピラティス、いくらから始められる？',
-    answer: '京成立石エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'HITOTOKIなら1回4,000円、3回券11,500円で始められます。月額ではPilates Meeのセミパーソナルが月2回11,000円、月4回19,800円です（2026年12月30日に各公式ページで確認）。',
   },
   {
     question: '京成立石の駅近でおすすめのスタジオは？',
-    answer: '京成立石エリアでは京成立石駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '京成立石駅から、HITOTOKIは徒歩2分（東立石4-49-7）、Pilates Meeは徒歩4分（立石7-3-4）です。',
   },
   {
     question: '京成立石でマシンピラティスができるスタジオは？',
-    answer: 'はい、京成立石にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'Pilates Mee 京成立石店がマシンピラティス専門です。最大3名のセミパーソナルとパーソナルから選べます。女性専用です。',
   },
   {
     question: '京成立石に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Pilates Mee 京成立石店の体験は0円です。HITOTOKIのグループ初回体験は3,500円です。',
   },
   {
     question: '京成立石近隣のエリアは？',
@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス京成立石おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -83,6 +83,13 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">京成立石のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月30日に各公式ページで確認）</p><p>京成立石駅で月4回通うなら、<strong>Pilates Mee のセミパーソナル（最大3名）が19,800円</strong>、パーソナルが39,600円です。月2回なら11,000円からです。</p><p>回数券で通うなら、<strong>HITOTOKI の3回券11,500円</strong>、1回4,000円です（いずれも税込）。体験は Pilates Mee が0円、HITOTOKI が3,500円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee 京成立石店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナルとパーソナル（マシン）・女性専用</td><td className="px-4 py-3">京成立石駅 徒歩4分（立石7-3-4）／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">HITOTOKI yoga &amp; pilates</td><td className="px-4 py-3">3,500円（グループの初回体験）</td><td className="px-4 py-3">1回 4,000円／3回券 11,500円／5回券 18,000円／10回券 31,500円。初回メンバー登録料 5,500円（体験当日のチケット購入で0円）</td><td className="px-4 py-3">ヨガとピラティスのグループ（マット）</td><td className="px-4 py-3">京成立石駅 徒歩2分（東立石4-49-7 2F）</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">HITOTOKIの回数券は公式で6周年記念の期間限定価格と案内されています。出典：<a href="https://m-pilates.com/shop/tokyo/keisei-tateishi/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 京成立石店</a>／<a href="https://hitotoki-tokyo.com/yoga-pilates-fee/" target="_blank" rel="noopener noreferrer" className="underline">HITOTOKI 料金</a>／<a href="https://hitotoki-tokyo.com/access/" target="_blank" rel="noopener noreferrer" className="underline">HITOTOKI アクセス</a>（いずれも2026年12月30日確認）</p></div></section>
 
         <TableOfContents areaName="京成立石" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 

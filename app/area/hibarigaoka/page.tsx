@@ -21,19 +21,19 @@ export const metadata = {
 const faqs = [
   {
     question: 'ひばりヶ丘でピラティス、いくらから始められる？',
-    answer: 'ひばりヶ丘エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'RENOの月2回9,900円がいちばん低い月額です。月4回ではRENOが15,400円、Pilates Meeのセミパーソナルが19,800円、exeedの50分パーソナルが32,000円です（2026年12月30日に各公式ページで確認）。',
   },
   {
     question: 'ひばりヶ丘の駅近でおすすめのスタジオは？',
-    answer: 'ひばりヶ丘エリアではひばりヶ丘駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: 'ひばりヶ丘駅から、Pilates Meeは徒歩1分、RENOは徒歩2分、exeedは徒歩4分です。掲載している3店はすべて駅から徒歩4分以内です。',
   },
   {
     question: 'ひばりヶ丘でマシンピラティスができるスタジオは？',
-    answer: 'はい、ひばりヶ丘にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: '掲載している3店はすべてマシンピラティスに対応しています。Pilates Meeは最大3名のセミパーソナルとパーソナル、RENOは最大5名のグループ、exeedは完全個室のパーソナルです。',
   },
   {
     question: 'ひばりヶ丘に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Pilates Meeの体験は0円です。RENOは通常3,300円の体験が、2026年12月末まで先着20名0円です。exeedの体験は5,500円で、公式サイトに毎月5名限定の無料の案内があります。',
   },
   {
     question: 'ひばりヶ丘近隣のエリアは？',
@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティスひばりヶ丘おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -83,6 +83,14 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">ひばりヶ丘のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月30日に各公式ページで確認）</p><p>ひばりヶ丘駅のグループ・少人数レッスン月4回は、<strong>RENOの15,400円</strong>、Pilates Mee（最大3名）の19,800円です。個室のパーソナルは、exeedの月4回32,000円（50分）、Pilates Meeの39,600円です（いずれも税込）。</p><p>体験は Pilates Mee が0円、RENO が2026年12月末まで先着20名0円（通常3,300円）、exeed が5,500円です。3店とも駅から徒歩4分以内です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee ひばりヶ丘店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円／月4回 19,800円／通い放題 37,500円、パーソナル 月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナルとパーソナル（マシン）・女性専用</td><td className="px-4 py-3">ひばりヶ丘駅 徒歩1分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオRENO</td><td className="px-4 py-3">0円（2026年12月末まで・先着20名。通常3,300円）</td><td className="px-4 py-3">月2回 9,900円／月4回 15,400円／月8回 22,000円／通い放題 29,800円（税込）</td><td className="px-4 py-3">最大5名のグループ（マシン）・女性専用</td><td className="px-4 py-3">ひばりヶ丘駅 徒歩2分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">exeed Pilates studio ひばりヶ丘店</td><td className="px-4 py-3">5,500円（毎月5名は無料の案内あり）</td><td className="px-4 py-3">50分 1回 8,800円／月2回 16,500円／月4回 32,000円、25分 月4回 16,500円</td><td className="px-4 py-3">完全個室のパーソナル（マシン）</td><td className="px-4 py-3">ひばりヶ丘駅 徒歩4分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や事務手数料は別にかかる店があります。出典：<a href="https://m-pilates.com/shop/tokyo/hibarigaoka/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee ひばりヶ丘店</a>／<a href="https://pilates-studio-reno.com/" target="_blank" rel="noopener noreferrer" className="underline">ピラティススタジオRENO</a>／<a href="https://www.exeed-pilates-hibarigaoka.com/" target="_blank" rel="noopener noreferrer" className="underline">exeed Pilates studio</a>（いずれも2026年12月30日確認）</p></div></section>
 
         <TableOfContents areaName="ひばりヶ丘" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 

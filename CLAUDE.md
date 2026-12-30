@@ -2166,3 +2166,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 🚨金沢の Hirameki は「ブリービクス」の教室で、公式はピラティスと案内していない（注記で残した。外すかは判断待ち）。ルルト長野店は定員に達し新規受付停止中。Two Three 明石は最寄りが朝霧駅。
 - ピラティスミラー（練馬・武蔵小山）は月6回 12,100円。11,000円は入会金。
 - 🔁見直し：anella 明石の体験0円（12/30 まで）、AND STUDIO の入会金0円、LYFE の初回5,000円は終了日の表示なし。
+
+## 2026-12-30 16時 エリア8頁に早見表・記事3本を出典つきに
+- エリア（h1直下に早見表を新設、カード・FAQ・相場表・予算別を公式 12/30 の値へ）：shimbashi・hibarigaoka・keisei-tateishi・oyama・tanashi・machida・komazawa・mita。新橋は IVY・ELEMENT・URBAN の店舗が公式一覧に無いため「最寄り店」と明記（カードは残した＝判断待ち）、CALDO は GINZA9（新橋駅 徒歩1分）の値。町田は掲載していないアスウェルの記述、新橋は未確認の chocoZAP の記述を外した。
+- 記事：pilates-seirichu・pilates-nekoze-makigata（題名の「根本から治す」を外す）・mat-machine-difference を PubMed／ヘルスケアラボの出典つきに。
+- 🔁1/1：RENO ひばりヶ丘の体験0円は 12月末まで（data/area-studios.ts と /area/hibarigaoka/ の表・答え・FAQ）。🔁2/1：zen place 1月体験、ELEMENT 駒沢大学 1月体験0円。
+- AreaMarketComparison は price の最初の「n円」を月額として拾う＝1回料金を先頭に書かない。

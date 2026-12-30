@@ -37,7 +37,7 @@ const studios = [
     },
     options: [
       'グループレッスン（月4回 10,450円〜）',
-      'グループ体験レッスン 1,000円',
+      'マットグループ体験 500円（2027年1月のキャンペーン価格）',
       '全国150店舗他店利用可能',
       'プライベートレッスンあり',
     ],
@@ -92,7 +92,7 @@ const studios = [
     features: ['世界最大級チェーン', '15種類の器具', '男性利用可', '体験0円'],
     description: '世界最大級のマシンピラティスブランド「CLUB PILATES」の田町店です。最大12名の少人数グループレッスンで、リフォーマー・スプリングボード・TRX・チェアなど15種類の器具を完備しています。8つのプログラムと4段階のレベル分けで、初心者から上級者まで対応しています。インストラクター全員が500時間以上の研修を受けた有資格者です。体験レッスンは0円（30分）で気軽にお試し可能です。田町駅徒歩6分です。',
     access: 'JR「田町駅」徒歩6分',
-    address: '東京都港区田町エリア（詳細は公式サイトでご確認ください）',
+    address: '東京都港区芝浦3-14-15 タチバナビル2F',
     popularPlan: {
       name: 'グループレッスン月4回',
       description: '最大12名の少人数制です。15種類の器具を使った本格グループレッスンです。4段階のレベル分けで初心者も安心です。',
@@ -112,24 +112,14 @@ const studios = [
   {
     name: 'Pilates Studio B&B 田町店',
     image: '/images/studios/pilates-bb.webp',
-    price: 'パーソナル 1回 8,250円〜',
-    trial: '体験レッスンあり',
+    price: '月4回 39,600円〜（平日）／44,000円〜（全日）',
+    trial: '体験 50分 5,500円',
     features: ['パーソナル専門', 'キッズスペース完備', '産前産後ケア', '少人数制'],
-    description: '田町駅東口から徒歩4分のパーソナルピラティススタジオです。1回8,250円〜のパーソナルレッスンで、一人ひとりの体の状態に合わせたオーダーメイドの指導を提供しています。キッズスペース完備で子連れママも安心です。産前産後ケアに対応しており、マタニティピラティスも受けられます。少人数制で質の高い指導が特徴です。',
-    access: 'JR「田町駅」東口徒歩4分',
-    address: '東京都港区田町エリア（詳細は公式サイトでご確認ください）',
-    popularPlan: {
-      name: 'パーソナルレッスン',
-      description: 'マンツーマンの丁寧な指導です。産前産後ケアにも対応しています。キッズスペース完備で子連れ可能です。',
-      price: '1回 8,250円〜（税込）',
-    },
-    options: [
-      'パーソナルレッスン（1回 8,250円〜）',
-      '回数券あり（詳細は公式サイト参照）',
-      'キッズスペース完備',
-      '産前産後ケア対応',
-      '少人数グループレッスンあり',
-    ],
+    description: '田町駅芝浦口（東口）から徒歩4分のパーソナルピラティススタジオです。平日スタンダードは月4回39,600円（1回9,900円）、全日プレミアムは月4回44,000円です。入会金は11,000円です。産前産後ケアに対応し、キッズスペースがあります。',
+    access: 'JR「田町駅」芝浦口（東口）徒歩4分',
+    address: '東京都港区芝浦3-11-8',
+    popularPlan: { name: '平日スタンダード 月4回', description: 'マンツーマンのパーソナルレッスンです。', price: '月4回 39,600円（1回 9,900円）' },
+    options: ['全日プレミアム 月4回 44,000円', '入会金 11,000円', 'キッズスペース', '産前産後ケア対応'],
     userProfile: {
       ageRange: '20代〜40代が中心（産前産後ママも多数）',
       purpose: ['産前産後ケア', '姿勢改善', 'ボディメイク', 'リハビリ'],
@@ -143,17 +133,13 @@ const studios = [
   {
     name: 'ピラティススタジオhibi',
     image: '/images/studios/pilates-hibi-mita.webp',
-    price: 'パーソナル専門（詳細は公式サイト参照）',
-    trial: '体験レッスンあり',
+    price: 'パーソナル 1回 50分 11,000円',
+    trial: '体験 50分 7,700円',
     features: ['完全プライベート', 'パーソナル専門', '駅徒歩4分', '完全予約制'],
     description: '田町駅・三田駅から徒歩4分の完全プライベートピラティススタジオです。パーソナル専門で、一人ひとりの体の状態や目標に合わせたオーダーメイドのレッスンを提供しています。完全予約制のプライベート空間で、周りの目を気にせず集中してトレーニングに取り組めます。初心者から経験者まで幅広く対応しています。',
     access: 'JR「田町駅」/ 都営三田線・浅草線「三田駅」徒歩4分',
     address: '東京都港区三田エリア（詳細は公式サイトでご確認ください）',
-    popularPlan: {
-      name: 'パーソナルレッスン',
-      description: '完全プライベート空間でのマンツーマンレッスンです。完全予約制で待ち時間はありません。',
-      price: '詳細は公式サイト参照',
-    },
+    popularPlan: { name: 'パーソナルレッスン', description: '完全プライベート空間でのマンツーマンレッスンです。', price: '1回 50分 11,000円' },
     options: [
       'パーソナルレッスン（完全予約制）',
       '完全プライベートスタジオ',
@@ -183,7 +169,7 @@ const faqs = [
   },
   {
     question: '三田のピラティスの料金相場は？',
-    answer: 'zen place pilatesは月4回10,450円〜、the SILKは月3回13,280円〜、CLUB PILATESは月4回 14,190円、Pilates Studio B&Bはパーソナル1回8,250円〜です。目的と頻度に合わせてお選びください。',
+    answer: 'グループの月4回は、zen placeのマットが10,450円、CLUB PILATESが14,190円、the SILKが15,280円です。パーソナルの月4回は、zen placeが38,280円、B&Bが39,600円からです（2026年12月30日に各公式ページで確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -199,7 +185,7 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'zen place pilates三田スタジオとCLUB PILATES田町店は男性も通えます。the SILKは女性専用です。Pilates Studio B&Bとピラティススタジオhibiについては公式サイトでご確認ください。',
+    answer: 'zen place pilates三田スタジオとCLUB PILATES田町店は男性も通えます。the SILKとピラティススタジオhibiは女性専用です。B&Bについては公式サイトでご確認ください。',
   },
   {
     question: '子連れで通えるスタジオはありますか？',
@@ -229,7 +215,7 @@ export default function MitaPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス三田おすすめ5選
               <br className="hidden md:block" />
@@ -250,6 +236,16 @@ export default function MitaPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">三田のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月30日に各公式ページで確認）</p><p>三田駅・田町駅のグループレッスン月4回は、<strong>zen place pilates の10,450円</strong>（マット）、CLUB PILATES 田町店の14,190円、the SILK 田町店の15,280円です。</p><p>パーソナルの月4回は、zen place pilates が38,280円、ピラティススタジオB&amp;B 田町が39,600円からです。体験は CLUB PILATES と the SILK が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 三田</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 10,450円／通い放題 16,940円、マシングループ 月4回 15,400円、プライベート 月4回 38,280円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">三田駅A3出口直結・田町駅 徒歩1分（芝5-31-7）</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">the SILK 田町店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／フル 22,280円（税込）。別に施設利用料 月700円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">田町駅 徒歩4分（芝浦3-13-12）</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 田町店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 14,190円／月8回 26,290円／通い放題 40,590円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">田町駅 徒歩6分（芝浦3-14-15）</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオB&amp;B 田町</td><td className="px-4 py-3">50分 5,500円</td><td className="px-4 py-3">平日 月4回 39,600円／全日 月4回 44,000円。入会金 11,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">田町駅芝浦口 徒歩4分（芝浦3-11-8）</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオhibi</td><td className="px-4 py-3">50分 7,700円</td><td className="px-4 py-3">1回 50分 11,000円</td><td className="px-4 py-3">パーソナル・女性専用</td><td className="px-4 py-3">三田駅 徒歩4分</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">hibiの料金は2026年12月27日に公式ページで確認した値です。出典：<a href="https://www.zenplace.co.jp/studios/pilates-mita" target="_blank" rel="noopener noreferrer" className="underline">zen place 三田</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.zenplace.co.jp/campaign" target="_blank" rel="noopener noreferrer" className="underline">zen place 体験キャンペーン</a>／<a href="https://the-silk.co.jp/studios/tokyo/tamachi/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 田町店</a>／<a href="https://clubpilates.co.jp/studio/tamachi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 田町店</a>／<a href="https://www.pilates-bb.com/menu-price/" target="_blank" rel="noopener noreferrer" className="underline">B&amp;B 料金</a>（いずれも2026年12月30日確認）</p></div></section>
 
         <TableOfContents areaName="三田" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -325,21 +321,21 @@ export default function MitaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,250円〜14,190円</td>
+                    <td className="px-4 py-3">10,450円〜15,280円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,250円〜</td>
+                    <td className="px-4 py-3">月4回 38,280円〜44,000円／1回 11,000円（hibi）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">無料〜1,000円</td>
+                    <td className="px-4 py-3">0円〜7,700円</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              三田はビジネス街としての性格が強く、仕事帰りの利用を想定した夜間プランや回数券プランが充実しています。賃料が高めのエリアのため料金は全体的にやや高い傾向ですが、法人契約や福利厚生割引に対応しているスタジオもあるのでご確認ください。近隣の田町エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              三田はビジネス街としての性格が強く、仕事帰りに通いやすい駅近のスタジオが中心です。近隣の田町エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
             </p>
           </div>
         </section>
@@ -435,7 +431,7 @@ export default function MitaPage() {
                 <p className="text-warm-600 text-sm mb-4">マンツーマンで丁寧な指導です。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• ピラティススタジオhibi（完全プライベート）</li>
-                  <li className="text-warm-700">• Pilates Studio B&B（1回 8,250円〜）</li>
+                  <li className="text-warm-700">• Pilates Studio B&B（月4回 39,600円〜）</li>
                   <li className="text-warm-700">• zen place pilates（プライベートレッスンあり）</li>
                 </ul>
               </div>
@@ -463,7 +459,7 @@ export default function MitaPage() {
               </p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイクが目的の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">
-                週2〜3回が目安です。3〜6ヶ月で目に見える変化を実感できます。Pilates Studio B&Bのパーソナルレッスン（1回8,250円〜）なら、自分の体に合わせた効率的なトレーニングが可能です。
+                週2〜3回が目安です。Pilates Studio B&Bのパーソナルレッスン（月4回39,600円〜）なら、自分の体に合わせた効率的なトレーニングが可能です。
               </p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">体型維持・健康管理</h3>
               <p className="text-warm-600 leading-relaxed">
@@ -498,12 +494,12 @@ export default function MitaPage() {
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 8,250円〜/回</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 38,000円〜/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
                 <p className="text-sm text-warm-600 mb-4">本気で結果を出したい方におすすめです。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• Pilates Studio B&B（8,250円〜/回）</li>
-                  <li>• ピラティススタジオhibi（要問合せ）</li>
+                  <li>• Pilates Studio B&B（月4回 39,600円〜）</li>
+                  <li>• ピラティススタジオhibi（1回 11,000円）</li>
                 </ul>
               </div>
             </div>
@@ -585,7 +581,7 @@ export default function MitaPage() {
               今回は三田・田町エリアのおすすめピラティススタジオ5選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              三田は都営三田線・浅草線とJR田町駅が利用でき、品川まで1駅・東京駅まで約10分という都心アクセス抜群のエリアです。駅直結のzen place pilates（月4回10,450円〜・全国150店舗他店利用）、女性専用のthe SILK（体験無料・手ぶらで参加可能）、世界最大級チェーンのCLUB PILATES（体験0円）、キッズスペース完備のPilates Studio B&B（パーソナル1回8,250円〜）、完全プライベートのピラティススタジオhibiと、それぞれ特徴の異なるスタジオが揃っています。
+              三田は都営三田線・浅草線とJR田町駅が利用でき、品川まで1駅・東京駅まで約10分という都心アクセス抜群のエリアです。駅直結のzen place pilates（月4回10,450円〜・全国150店舗他店利用）、女性専用のthe SILK（体験無料・手ぶらで参加可能）、世界最大級チェーンのCLUB PILATES（体験0円）、キッズスペース完備のPilates Studio B&B（パーソナル月4回39,600円〜）、完全プライベートのピラティススタジオhibiと、それぞれ特徴の異なるスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               まずは無料体験ができるCLUB PILATESやthe SILKから試してみるのがおすすめです。本ページの情報を、スタジオ選びにお役立てください。

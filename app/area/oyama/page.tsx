@@ -21,19 +21,19 @@ export const metadata = {
 const faqs = [
   {
     question: '小山でピラティス、いくらから始められる？',
-    answer: '小山エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'マシンピラティスでは、Pilates Mee Life 小山店の月2回8,800円がいちばん低い月額です。月4回は14,800円です。ホットヨガとピラティスのクラスがあるloIve 小山店は月4回8,910円です（2026年12月30日に各公式ページで確認）。',
   },
   {
     question: '小山の駅近でおすすめのスタジオは？',
-    answer: '小山エリアでは小山駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: 'loIve 小山店は小山駅西口から徒歩1分（ロブレ2F）、Pilates Mee Life 小山店は徒歩9分です。loIveは利用者の駐車場料金が無料です。ピラカツ小山店は西城南にあります。',
   },
   {
     question: '小山でマシンピラティスができるスタジオは？',
-    answer: 'はい、小山にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'Pilates Mee Life 小山店（最大5名）、ピラカツ小山店（パーソナル）、Personal pilates Sui.（パーソナル）です。loIve 小山店はホットヨガとピラティスのグループです。',
   },
   {
     question: '小山に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Pilates Mee Life 小山店とloIve 小山店の体験は0円です。ピラカツ小山店は通常8,500円の体験が、限定枠で2,980円です。',
   },
   {
     question: '小山近隣のエリアは？',
@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス小山おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -83,6 +83,15 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">小山のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月30日に各公式ページで確認）</p><p>小山駅で月4回通うなら、<strong>loIve 小山店が8,910円</strong>（ホットヨガ中心・ピラティスのクラスあり）、<strong>Pilates Mee Life 小山店が14,800円</strong>（マシン・最大5名）です。月2回ならPilates Mee Lifeが8,800円です（税込）。</p><p>個室のパーソナルは、ピラカツ小山店が1回30分8,500円、月4回26,000円です。体験は loIve と Pilates Mee Life が0円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Mee Life 小山店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月2回 8,800円／月4回 14,800円／月8回 22,000円／通い放題 24,600円（税込）</td><td className="px-4 py-3">最大5名の少人数（マシン）・女性専用</td><td className="px-4 py-3">小山駅 徒歩9分（駅東通り2-8-1）／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">loIve（ロイブ）小山店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,910円／デイタイム 10,450円／フルタイム 12,320円（税込）。別に施設維持費 825円</td><td className="px-4 py-3">ホットヨガとホットピラティスのグループ・女性専用</td><td className="px-4 py-3">小山駅西口 徒歩1分（ロブレ2F）／月曜定休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラカツ 小山店</td><td className="px-4 py-3">2,980円（限定枠。通常8,500円）</td><td className="px-4 py-3">30分 1回 8,500円／月4回 26,000円／月8回 52,000円／4回券 32,000円。入会金 30,000円（体験当日の入会は15,000円）</td><td className="px-4 py-3">マシンのパーソナル・男女可</td><td className="px-4 py-3">西城南1-35-18／10:00〜21:00・土曜は17:00まで・日祝休み</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Personal pilates Sui.</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">マシンのパーソナル・完全個室</td><td className="px-4 py-3">駅東通り2-20-13</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">Sui. は公式ページの料金を当サイトで読み取れなかったため、金額を載せていません。出典：<a href="https://m-pilates.com/shop/tochigi/oyama/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee Life 小山店</a>／<a href="https://www.hotyoga-loive.com/studio/oyama/price_oyama" target="_blank" rel="noopener noreferrer" className="underline">loIve 小山店 料金</a>／<a href="https://pilakatu.oyama-gymkatu.com/" target="_blank" rel="noopener noreferrer" className="underline">ピラカツ小山店</a>（いずれも2026年12月30日確認）</p></div></section>
 
         <TableOfContents areaName="小山" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 

@@ -16,7 +16,7 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/shimbashi/' },
   title: 'ピラティス新橋おすすめ5選料金・体験レッスン・マシン対応を比較',
-  description: '新橋・銀座エリアのおすすめピラティススタジオ5選を比較しています。マシンピラティス、パーソナル、24時間セルフまで網羅しています。料金相場・体験レッスン・選び方を詳しくご案内します。JR新橋駅・銀座線・都営浅草線沿線で仕事帰りに通えるスタジオが見つかります。',
+  description: '新橋・銀座エリアのおすすめピラティススタジオ5選を比較しています。新橋駅徒歩1分のCALDO GINZA9（体験0円）、徒歩4分のCREA（月2回22,000円〜）の料金・体験・場所を早見表にまとめました。JR新橋駅・銀座線・都営浅草線沿線で仕事帰りに通えるスタジオが見つかります。',
   keywords: 'ピラティス,新橋,銀座,港区,スタジオ,おすすめ,マシンピラティス,パーソナル,体験レッスン,料金,比較',
 }
 
@@ -24,28 +24,21 @@ const studios = [
   {
     name: 'CREA パーソナルピラティス 新橋・銀座店',
     image: '/images/studios/crea-pilates-shimbashi.webp',
-    price: '1回 3,300円〜',
-    trial: '体験レッスン実施中',
-    features: ['パーソナル専門', '1回3,300円〜', '新橋・銀座エリア', 'オーダーメイド'],
-    description: 'パーソナルピラティス専門スタジオです。新橋・銀座エリアに位置し、一人ひとりの体型と目標に合わせたオーダーメイドのパーソナルトレーニングを提供しています。1回3,300円〜と良心的な価格設定が魅力です。',
-    access: 'JR「新橋駅」・銀座線「銀座駅」から好アクセス',
-    address: '東京都港区（新橋・銀座エリア）',
-    popularPlan: {
-      name: 'パーソナルレッスン',
-      description: 'マンツーマンのマシンピラティスです。一人ひとりに合わせたオーダーメイドプログラムです。',
-      price: '1回 3,300円（税込）〜',
-    },
-    options: [
-      'パーソナルレッスン（1回 3,300円〜）',
-      '回数券プラン（お問い合わせ）',
-    ],
+    price: '月2回 22,000円／月4回 38,500円／月8回 70,400円（60分・税込）',
+    trial: '初回体験 3,300円（90分・通常12,100円）',
+    features: ['パーソナル専門', '完全個室', '女性専用', '新橋駅 徒歩4分'],
+    description: '完全個室・女性専用のパーソナルピラティススタジオです。60分のレッスンで、月2回22,000円、月4回38,500円、月8回70,400円（税込）です。入会金は通常55,000円で、毎月先着5名は0円です。別に施設利用料3,300円がかかります。',
+    access: '新橋駅 徒歩4分・内幸町駅 徒歩4分・銀座駅 徒歩6分',
+    address: '東京都中央区銀座7-2-14 第26ポールスタービルB1階A室',
+    popularPlan: { name: '月4回プラン', description: '60分のマンツーマンレッスンです。', price: '月4回 38,500円（税込）' },
+    options: ['月2回 22,000円', '月8回 70,400円', '8回券 87,120円〜', '入会金 55,000円（毎月先着5名は0円）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
-      genderRatio: 'お問い合わせください',
+      genderRatio: '女性専用',
       purpose: ['ボディメイク', '姿勢改善', 'ダイエット', '美しいボディライン'],
     },
     basicInfo: {
-      hours: 'お問い合わせください',
+      hours: '8:00〜20:00',
       closed: '不定休',
       facilities: ['マシン完備', 'パーソナル専門'],
     },
@@ -55,21 +48,17 @@ const studios = [
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
     price: '月2回 15,000円〜',
-    trial: '体験レッスン実施中',
+    trial: '体験 4,500円（銀座新富町店）',
     features: ['完全個室', 'パーソナル専門', '月2回から', '高品質指導'],
-    description: '完全個室のパーソナルピラティス専門スタジオです。新橋エリアからアクセスしやすい立地です。月2回 15,000円〜のプランで、一人ひとりの身体の状態に合わせたオーダーメイドのレッスンを提供しています。',
-    access: 'JR「新橋駅」から近隣エリア',
-    address: '東京都港区（新橋近隣）',
+    description: '完全個室のパーソナルピラティス専門スタジオです。公式の店舗一覧に新橋の店舗はなく（2026年12月30日時点）、最寄りは銀座新富町店です。月2回15,000円、月4回28,000円、月8回52,000円、月12回75,000円です。',
+    access: '最寄りは銀座新富町店：新富町駅 徒歩2分・東銀座駅 徒歩8分',
+    address: '東京都中央区新富2-5-4 アソシエイトタワー4F（銀座新富町店）',
     popularPlan: {
       name: '月2回プラン',
       description: '完全個室のパーソナルマシンピラティスです。月2回から始められます。',
       price: '月2回 15,000円（税込）〜',
     },
-    options: [
-      '月2回プラン（15,000円〜）',
-      '月4回プラン',
-      '月8回プラン',
-    ],
+    options: ['月4回 28,000円', '月8回 52,000円', '月12回 75,000円'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       genderRatio: 'お問い合わせください',
@@ -86,11 +75,11 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
     price: '月4回 22,000円',
-    trial: '体験レッスン実施中',
+    trial: '体験レッスン 3,300円（田町・三田店）',
     features: ['マンツーマン', '30分レッスン', '忙しい方向け', '効率的'],
-    description: 'マンツーマン30分のパーソナルピラティス専門スタジオです。忙しいビジネスパーソンに最適な短時間集中型レッスンです。新橋はサラリーマンの街として知られ、仕事帰りや昼休みに効率よくトレーニングできます。',
-    access: 'JR「新橋駅」から近隣エリア',
-    address: '東京都港区（新橋近隣）',
+    description: 'マンツーマン30分のパーソナルピラティス専門スタジオです。公式の店舗一覧に新橋の店舗はなく（2026年12月30日時点）、最寄りは田町・三田店です。月4回22,000円（税込）です。',
+    access: '最寄りは田町・三田店：田町駅 徒歩5分',
+    address: '東京都港区三田3-3-2 2F（田町・三田店）',
     popularPlan: {
       name: '月4回プラン',
       description: 'マンツーマン30分のパーソナルピラティスです。月4回プランです。',
@@ -115,22 +104,14 @@ const studios = [
     name: 'URBAN CLASSIC PILATES 新橋（近隣）',
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
     image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 9,680円',
+    price: '月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込）',
     trial: '体験レッスン実施中',
     features: ['予約不要', '30分レッスン', '割安', '気軽に通える'],
-    description: '予約不要で30分のマシンピラティスレッスンが受けられるスタジオです。月4回 9,680円というリーズナブルな価格設定と予約不要の手軽さが魅力です。忙しいビジネスパーソンが多い新橋エリアに適しています。',
-    access: 'JR「新橋駅」から近隣エリア',
-    address: '東京都港区（新橋近隣）',
-    popularPlan: {
-      name: '月4回プラン',
-      description: '予約不要30分のマシンピラティスレッスンです。月4回プランです。',
-      price: '月4回 9,680円（税込）',
-    },
-    options: [
-      '月4回プラン（9,680円）',
-      '月8回プラン',
-      '通い放題プラン',
-    ],
+    description: '予約不要で30分のマシンピラティスを受けられるスタジオです。公式の店舗一覧に新橋の店舗はなく（2026年12月30日時点）、中央区では月島と水天宮にあります。料金は全店共通で月4回8,580円（税込）です。',
+    access: '新橋駅の近くに店舗なし（中央区は月島・水天宮）',
+    address: '東京都中央区（月島・水天宮）',
+    popularPlan: { name: '月4回プラン', description: '予約不要30分のマシンピラティスレッスンです。', price: '月4回 8,580円（税込）' },
+    options: ['月8回 10,780円', '通い放題 12,980円'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       genderRatio: 'お問い合わせください',
@@ -145,30 +126,22 @@ const studios = [
   {
     name: 'CALDO 新橋（近隣）',
     image: '/images/studios/caldo.webp',
-    price: 'お問い合わせください',
-    trial: '体験レッスン実施中',
-    features: ['ホットヨガ&ピラティス', '施設充実', '大手ブランド', '多彩なプログラム'],
-    description: 'ホットヨガスタジオとして知られるCALDOのピラティスプログラムです。ホットヨガとピラティスの両方を楽しめるのが魅力です。新橋近隣エリアで大手ならではの充実した施設環境です。',
-    access: 'JR「新橋駅」から近隣エリア',
-    address: '東京都港区（新橋近隣）',
-    popularPlan: {
-      name: 'ピラティスプログラム',
-      description: 'ホットヨガ&ピラティスの多彩なプログラムです。',
-      price: 'お問い合わせください',
-    },
-    options: [
-      'ホットヨガ&ピラティス',
-      '各種月額プラン',
-      '体験レッスン実施中',
-    ],
+    price: 'プレミアム 24,200円／プラチナ 31,900円（税込・マシンピラティスを含むプラン）',
+    trial: '体験 0円',
+    features: ['ホットヨガ＋マシンピラティス', '24時間ジム・サウナ', '男女可', '新橋駅 徒歩1分'],
+    description: '新橋駅3番出口から徒歩1分の「CALDO GINZA9」です。ホットヨガとマシンピラティスを受けられ、24時間ジムとサウナもあります。マシンピラティスを含むのはプレミアム（1日1本）24,200円とプラチナ（受け放題）31,900円です。月4回14,850円とフルタイム18,700円はホットヨガのみのプランです。別に営業管理費が月980円かかります。',
+    access: '新橋駅3番出口 徒歩1分',
+    address: '東京都中央区銀座8-7 銀座ナイン2号館2F（CALDO GINZA9）',
+    popularPlan: { name: 'プレミアム', description: 'ホットヨガに加えてマシンピラティスを1日1本受けられます。', price: '月額 24,200円（税込）' },
+    options: ['プラチナ（受け放題）31,900円', 'フルタイム（ホットヨガのみ）18,700円', 'マンスリー4（ホットヨガのみ）14,850円', '営業管理費 月980円'],
     userProfile: {
       ageRange: '20代〜40代が中心',
-      genderRatio: '店舗により異なる',
+      genderRatio: '男女可',
       purpose: ['ダイエット', 'デトックス', '姿勢改善', 'リラックス'],
     },
     basicInfo: {
-      hours: '平日 10:00〜22:30 / 土日祝 10:00〜20:00',
-      closed: '月に数回不定休',
+      hours: '火・木 7:00〜22:30／月・水・金 9:30〜22:30／土 7:30〜22:00／日・祝 7:30〜20:00',
+      closed: '毎月5日・15日・25日・月末',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'ホットスタジオ'],
     },
   },
@@ -185,7 +158,7 @@ const faqs = [
   },
   {
     question: '新橋エリアのピラティススタジオの料金相場は？',
-    answer: '新橋エリアのピラティススタジオの料金相場は、グループレッスン月4回で9,680円〜程度です。パーソナルレッスンは1回3,300円〜22,000円と幅があります。chocoZAPのセルフマシンなら月額3,278円と、リーズナブルな選択肢も豊富です。',
+    answer: '新橋駅から歩いて通えるスタジオでは、CALDO GINZA9のマシンピラティスを含むプランが月24,200円と31,900円、CREAのパーソナルが月2回22,000円・月4回38,500円です（税込・2026年12月30日に公式で確認）。隣のエリアまで広げると、STUDIO IVY 銀座新富町店が月2回15,000円、ELEMENT 田町・三田店が月4回22,000円です。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -213,7 +186,7 @@ const faqs = [
   },
   {
     question: 'パーソナルとグループ、どちらがおすすめですか？',
-    answer: 'それぞれに利点があります。パーソナル（CREA、STUDIO IVY、ELEMENTなど）は一人ひとりに合わせた指導で効果が出やすく、短期間で結果を出したい方におすすめです。グループは料金が安く、仲間と楽しく続けられるのが魅力です。まずは体験レッスンで両方を試すことをおすすめします。',
+    answer: '一対一で動きを見てほしい方はパーソナル、受けられる回数を増やしたい方はグループが向いています。新橋駅の近くでは、CREAが完全個室のパーソナル、CALDO GINZA9がグループです。体験はCALDOが0円、CREAが3,300円（初回限定）なので、両方試して決められます。',
   },
 ]
 
@@ -231,7 +204,7 @@ export default function ShimbashiPage() {
       <main className="pt-20 bg-white">
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス新橋おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -251,6 +224,16 @@ export default function ShimbashiPage() {
           </div>
         </section>
 
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">新橋のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月30日に各公式ページで確認）</p><p>新橋駅から歩いて通えるのは、<strong>CALDO GINZA9（3番出口 徒歩1分）</strong>と<strong>CREA（徒歩4分）</strong>です。CALDOでマシンピラティスを受けられるプランは月24,200円から、体験は0円です。CREAは個室のパーソナルで月2回22,000円から、体験は初回限定3,300円です。</p><p>STUDIO IVY・ELEMENT・URBAN CLASSIC PILATES は、公式の店舗一覧に新橋の店舗がありません（2026年12月30日時点）。下の表には最寄りの店舗を載せています。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CALDO GINZA9</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">プレミアム（ホットヨガ＋マシンピラティス1日1本）24,200円／プラチナ（受け放題）31,900円（税込）。別に営業管理費 月980円</td><td className="px-4 py-3">ホットヨガとマシンピラティス・24時間ジム・男女可</td><td className="px-4 py-3">新橋駅3番出口 徒歩1分（銀座8-7 銀座ナイン2号館2F）</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">CREA 新橋・銀座店</td><td className="px-4 py-3">3,300円（90分・初回限定。通常12,100円）</td><td className="px-4 py-3">60分 月2回 22,000円／月4回 38,500円／月8回 70,400円（税込）。別に施設利用料 3,300円</td><td className="px-4 py-3">マシンのパーソナル・完全個室・女性専用</td><td className="px-4 py-3">新橋駅 徒歩4分・内幸町駅 徒歩4分・銀座駅 徒歩6分（銀座7-2-14）</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 銀座新富町店（最寄り）</td><td className="px-4 py-3">4,500円</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">新富町駅 徒歩2分・東銀座駅 徒歩8分</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ELEMENT 田町・三田店（最寄り）</td><td className="px-4 py-3">3,300円</td><td className="px-4 py-3">30分 月4回 22,000円（税込）</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">田町駅 徒歩5分</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">URBAN CLASSIC PILATES（中央区は月島・水天宮）</td><td className="px-4 py-3">公式の店舗ページを確認</td><td className="px-4 py-3">月4回 8,580円／月8回 10,780円／通い放題 12,980円（税込・全店共通）</td><td className="px-4 py-3">マシンのグループ 30分</td><td className="px-4 py-3">新橋駅の近くに店舗なし</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">入会金や事務手数料は別にかかる店があります。出典：<a href="https://www.hotyoga-caldo.com/ginza9/" target="_blank" rel="noopener noreferrer" className="underline">CALDO GINZA9</a>／<a href="https://crea.blue/plan/" target="_blank" rel="noopener noreferrer" className="underline">CREA 料金</a>／<a href="https://www.pilates-ivy.jp/studio/ginzashintomicho" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 銀座新富町店</a>／<a href="https://www.pilates-ivy.jp/studio" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 店舗一覧</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/tamachi-mita/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 田町・三田店</a>／<a href="https://element-gym.com/element-top/pilates/pilates-all/" target="_blank" rel="noopener noreferrer" className="underline">ELEMENT 店舗一覧</a>／<a href="https://urbanclassic.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">URBAN CLASSIC 料金</a>（いずれも2026年12月30日確認）</p></div></section>
+
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">本ページでは、新橋エリア（港区）でおすすめのピラティススタジオ5選をまとめました。JR山手線・京浜東北線・東海道線新橋駅、東京メトロ銀座線、都営浅草線、ゆりかもめ沿線で通えるスタジオを厳選しています。</p>
@@ -261,7 +244,7 @@ export default function ShimbashiPage() {
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>仕事帰りに通えるスタジオがいい</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>体験レッスンが安いスタジオを知りたい</span></li>
-                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>パーソナル・グループ・セルフの料金プランを比較したい</span></li>
+                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>パーソナルとグループの料金プランを比較したい</span></li>
               </ul>
             </div>
             <p className="text-warm-600 leading-relaxed">以下では、各スタジオの料金・体験レッスン・特徴をご紹介します。</p>
@@ -299,22 +282,22 @@ export default function ShimbashiPage() {
                 </thead>
                 <tbody>
                   <tr className="border-b border-warm-200">
-                    <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">9,680円〜</td>
+                    <td className="px-4 py-3 font-medium">グループレッスン（月額）</td>
+                    <td className="px-4 py-3">24,200円〜31,900円（CALDO GINZA9・マシンピラティスを含むプラン）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 3,300円〜22,000円</td>
+                    <td className="px-4 py-3">月2回 22,000円／月4回 38,500円（CREA）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">500円〜</td>
+                    <td className="px-4 py-3">0円（CALDO）・3,300円（CREA・初回限定）</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              新橋は商業施設やオフィスが集まる繁華街エリアのため、駅近の好立地スタジオが多く、やや高めの料金設定が目立ちます。一方で大手チェーンの進出も多いため、キャンペーンや月額通い放題プランを上手に活用すれば、実質的なコストを抑えることも可能です。近隣の有楽町エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              上の表は新橋駅から歩いて通える2店の公式料金です（2026年12月30日確認）。月2万円より抑えたい場合は、近隣エリアのスタジオもあわせてご確認ください。
             </p>
           </div>
         </section>
@@ -397,19 +380,18 @@ export default function ShimbashiPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
-                <p className="text-warm-600 text-sm mb-4">月額1万円以下から通えるスタジオです。グループレッスンやセルフマシンで気軽に始められます。</p>
+                <p className="text-warm-600 text-sm mb-4">新橋駅の近くに店舗はありませんが、中央区内で月額1万円以下から通えます。</p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• chocoZAP 新橋（月額 3,278円）</li>
-                  <li className="text-warm-700">• URBAN CLASSIC PILATES（月4回 9,680円）</li>
+                  <li className="text-warm-700">• URBAN CLASSIC PILATES（月4回 8,580円・月島／水天宮）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">パーソナル重視</h3>
                 <p className="text-warm-600 text-sm mb-4">マンツーマンの個別指導です。短期間で結果を出したい方におすすめです。</p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• CREA（1回 3,300円〜）</li>
-                  <li className="text-warm-700">• STUDIO IVY（月2回 15,000円〜・完全個室）</li>
-                  <li className="text-warm-700">• ELEMENT（マンツーマン30分）</li>
+                  <li className="text-warm-700">• CREA（月2回 22,000円〜・新橋駅 徒歩4分）</li>
+                  <li className="text-warm-700">• STUDIO IVY（月2回 15,000円〜・銀座新富町店）</li>
+                  <li className="text-warm-700">• ELEMENT（マンツーマン30分・田町・三田店）</li>
                 </ul>
               </div>
             </div>
@@ -425,7 +407,7 @@ export default function ShimbashiPage() {
               <h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイクが目的の方</h3>
               <p className="text-warm-600 leading-relaxed mb-6">週2〜3回（月8〜12回）がおすすめです。3〜6ヶ月継続すると、周りからも「痩せた？」と言われるレベルの変化が期待できます。</p>
               <h3 className="text-xl font-bold text-warm-900 mb-4">体型維持・健康管理が目的の方</h3>
-              <p className="text-warm-600 leading-relaxed">週1回（月4回）のペースで継続するのがおすすめです。無理なく長く続けられる頻度が理想です。chocoZAPなら24時間いつでも通えるので、不規則な勤務の方にも便利です。</p>
+              <p className="text-warm-600 leading-relaxed">週1回（月4回）のペースで継続するのがおすすめです。無理なく長く続けられる頻度が理想です。</p>
             </div>
           </div>
         </section>
@@ -437,10 +419,9 @@ export default function ShimbashiPage() {
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">お手軽</p>
-                <p className="text-sm text-warm-600 mb-4">セルフマシンやマットグループで気軽に始められます。</p>
+                <p className="text-sm text-warm-600 mb-4">グループレッスンです。新橋駅の近くに店舗はありません。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• chocoZAP（月額 3,278円）</li>
-                  <li>• URBAN CLASSIC PILATES（月4回 9,680円）</li>
+                  <li>• URBAN CLASSIC PILATES（月4回 8,580円・月島／水天宮）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -457,9 +438,9 @@ export default function ShimbashiPage() {
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
                 <p className="text-sm text-warm-600 mb-4">マンツーマンの個別指導です。完全個室のスタジオもあります。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• CREA（1回 3,300円〜）</li>
-                  <li>• STUDIO IVY（月2回 15,000円〜）</li>
-                  <li>• ELEMENT（月4回 22,000円）</li>
+                  <li>• CREA（月2回 22,000円〜）</li>
+                  <li>• STUDIO IVY（月2回 15,000円〜・銀座新富町店）</li>
+                  <li>• ELEMENT（月4回 22,000円・田町・三田店）</li>
                 </ul>
               </div>
             </div>
@@ -482,7 +463,7 @@ export default function ShimbashiPage() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">新橋エリアの料金相場は、セルフマシン月額3,278円〜、グループレッスン月4回9,680円〜程度、パーソナルは1回3,300円〜22,000円と幅広い選択肢があります。無理なく継続できる予算を決めることをおすすめします。</p>
+                <p className="text-warm-600 leading-relaxed">新橋駅の近くでは、CALDO GINZA9のマシンピラティスを含むプランが月24,200円から、CREAのパーソナルが月2回22,000円からです。無理なく継続できる予算を決めることをおすすめします。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-4">
@@ -496,7 +477,7 @@ export default function ShimbashiPage() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span>
                   <h3 className="text-xl font-bold text-warm-900">通いやすさを確認する</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">新橋はJR山手線・京浜東北線・東海道線、東京メトロ銀座線、都営浅草線、ゆりかもめと多くの路線が利用でき、銀座エリアも徒歩圏内です。サラリーマンの街として知られる港区新橋エリアは、仕事帰りに立ち寄りやすい環境が整っています。chocoZAPなら24時間営業なので、深夜や早朝でも利用可能です。</p>
+                <p className="text-warm-600 leading-relaxed">新橋はJR山手線・京浜東北線・東海道線、東京メトロ銀座線、都営浅草線、ゆりかもめと多くの路線が利用でき、銀座エリアも徒歩圏内です。サラリーマンの街として知られる港区新橋エリアは、仕事帰りに立ち寄りやすい環境が整っています。CALDO GINZA9は火・木曜が朝7時から、CREAは毎日8時から営業しています。</p>
               </div>
             </div>
           </div>
@@ -527,7 +508,7 @@ export default function ShimbashiPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">本ページでは、新橋エリア（港区）のおすすめピラティススタジオ5選についてご紹介しました。</p>
-            <p className="text-warm-600 leading-relaxed mb-6">新橋はJR山手線・京浜東北線・東海道線、東京メトロ銀座線、都営浅草線、ゆりかもめと多くの路線が利用でき、銀座エリアも徒歩圏内という抜群のアクセスです。月額3,278円のセルフマシンから、パーソナル専門、24時間営業まで、多彩なスタジオが揃っています。</p>
+            <p className="text-warm-600 leading-relaxed mb-6">新橋はJR山手線・京浜東北線・東海道線、東京メトロ銀座線、都営浅草線、ゆりかもめと多くの路線が利用でき、銀座エリアも徒歩圏内という抜群のアクセスです。駅の近くではCALDO GINZA9とCREAに通えます。STUDIO IVY・ELEMENT・URBAN CLASSIC PILATESは隣のエリアの店舗が最寄りです。</p>
             <p className="text-warm-600 leading-relaxed mb-6">本ページの情報を、スタジオ選びにお役立てください。</p>
             <p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p>
           </div>
