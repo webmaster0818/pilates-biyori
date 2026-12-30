@@ -2152,3 +2152,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 店の変化：秋田 STUDIO CAMAKURA→anella 秋田スタジオ、浅草橋 MAKOTO は 2026年10月末で閉店（カードに明記・一覧から外すかは判断待ち）、YARD は浅草に店舗なし（最寄りは蔵前）
 - 公式ページが見つからない店（早見表に「公式ページを確認できず」）：NARERU、Pilates butterfly 奈良、DIVA 門前仲町、スタジオプラス 清澄白河、Pilasuru、Star Pilates
 - 期限：zen place の体験キャンペーン（マット500円・マシン1,000円）は 2027/1/31 まで → 2/1 に tama-center・asakusa・monzen-nakacho の早見表も通常料金へ戻す。anella の体験は 12/30 までキャンペーン0円、本文は通常3,000円で記載済み
+
+## 2026-12-30 ①朝ルーチン：新宿 11→8選・高田馬場 8→6選（src 25a1e42a／deploy 5ff9c107b2）
+- 公式の店舗一覧に無い店を外した：新宿＝ELEMENT・URBAN CLASSIC・NATURAglam、高田馬場＝URBAN CLASSIC・NATURAglam。felmat のカード3枚が減り、全体で felmat 1314→1308。
+- 🚨ELEMENT 高田馬場店は公式一覧と店舗頁に実在する（残した）。IVY 新宿は公式名「新宿曙橋店」。CALDO 高田馬場店は公式の東京都一覧に無い＝カードに「確認できません」と明記して残した（外すかは判断待ち）。
+- sitemap の prebuild はブランド頁などの lastmod をまとめて当日にする。今回は変えた7頁だけに直した。
+- 🔁2/1：IVY 高田馬場の体験0円（1/4〜1/31）を外す。
