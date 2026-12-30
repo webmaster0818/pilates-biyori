@@ -293,16 +293,6 @@
       "areaName": "下北沢"
     },
     {
-      "name": "ELEMENT 新宿",
-      "price": "月4回 22,000円",
-      "trial": "体験レッスンあり",
-      "officialUrl": "https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808",
-      "address": "東京都新宿区新宿（新宿駅近く）",
-      "access": "JR「新宿駅」徒歩圏内",
-      "areaSlug": "shinjuku",
-      "areaName": "新宿"
-    },
-    {
       "name": "ELEMENT 神楽坂・飯田橋店",
       "price": "パーソナル通い放題 月額 39,800円〜",
       "trial": "体験レッスンあり",
@@ -314,11 +304,11 @@
     },
     {
       "name": "ELEMENT 高田馬場店",
-      "price": "月4回 22,000円〜",
-      "trial": "体験レッスンあり",
+      "price": "月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込・30分のマンツーマン）",
+      "trial": "体験トレーニング 3,300円（体験当日に入会すると体験料なし・公式の店舗ページ・2026年12月30日確認）",
       "officialUrl": "https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808",
-      "address": "東京都新宿区高田馬場（高田馬場駅徒歩圏内）",
-      "access": "JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内",
+      "address": "東京都新宿区高田馬場4-10-16 本吉ビル1F",
+      "access": "「高田馬場駅」徒歩2分",
       "areaSlug": "takadanobaba",
       "areaName": "高田馬場"
     },
@@ -780,16 +770,6 @@
       "areaName": "下北沢"
     },
     {
-      "name": "URBAN CLASSIC PILATES 新宿",
-      "price": "月4回 9,680円",
-      "trial": "体験レッスンあり",
-      "officialUrl": "https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808",
-      "address": "東京都新宿区新宿（新宿駅近く）",
-      "access": "JR「新宿駅」徒歩圏内",
-      "areaSlug": "shinjuku",
-      "areaName": "新宿"
-    },
-    {
       "name": "URBAN CLASSIC PILATES 巣鴨",
       "price": "マンスリー4プランあり",
       "trial": "体験会あり（要予約）",
@@ -808,16 +788,6 @@
       "access": "JR・東京メトロ・都営大江戸線「飯田橋駅」徒歩1分 / 水道橋からJR総武線で1駅",
       "areaSlug": "suidobashi",
       "areaName": "水道橋"
-    },
-    {
-      "name": "URBAN CLASSIC PILATES 高田馬場店",
-      "price": "月4回 9,680円〜",
-      "trial": "体験レッスンあり",
-      "officialUrl": "https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808",
-      "address": "東京都新宿区高田馬場（高田馬場駅徒歩圏内）",
-      "access": "JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内",
-      "areaSlug": "takadanobaba",
-      "areaName": "高田馬場"
     },
     {
       "name": "URBAN CLASSIC PILATES 高槻店",
@@ -8609,22 +8579,22 @@
       "areaName": "品川"
     },
     {
-      "name": "STUDIO IVY 新宿",
-      "price": "月2回 15,000円〜",
-      "trial": "体験レッスンあり",
+      "name": "STUDIO IVY 新宿曙橋店",
+      "price": "月2回 15,000円／月4回 28,000円／月8回 52,000円（税込・50分のマンツーマン）",
+      "trial": "初回体験レッスン 4,500円（税込・公式の店舗ページ・2026年12月30日確認）",
       "officialUrl": "https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623",
-      "address": "東京都新宿区新宿（新宿駅近く）",
-      "access": "JR「新宿駅」徒歩圏内",
+      "address": "東京都新宿区市谷仲之町3-17 ARK RESIDENCE 市谷仲之町201",
+      "access": "都営新宿線「曙橋駅」徒歩6分",
       "areaSlug": "shinjuku",
       "areaName": "新宿"
     },
     {
       "name": "STUDIO IVY 高田馬場店",
-      "price": "1回 6,250円〜",
-      "trial": "体験レッスンあり",
+      "price": "月2回 15,000円／月4回 28,000円／月8回 52,000円（税込・50分のマンツーマン）",
+      "trial": "初回体験レッスン 4,500円（税込・2027年1月4日〜31日は0円のキャンペーン・公式の店舗ページ・2026年12月30日確認）",
       "officialUrl": "https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623",
-      "address": "東京都新宿区高田馬場（高田馬場駅徒歩圏内）",
-      "access": "JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内",
+      "address": "東京都新宿区高田馬場3-16-21 クロノス高田馬場101",
+      "access": "JR山手線「高田馬場駅」徒歩7分",
       "areaSlug": "takadanobaba",
       "areaName": "高田馬場"
     }

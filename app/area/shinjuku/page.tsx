@@ -116,127 +116,34 @@ const studios = [
     },
   },
   {
-    name: 'STUDIO IVY 新宿',
+    name: 'STUDIO IVY 新宿曙橋店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月2回 15,000円〜',
-    trial: '初回体験レッスン 4,500円（税込・公式の料金ページの通常料金・2026年12月26日確認）',
-    features: ['完全個室パーソナル', 'オーダーメイドプログラム', '男性利用可', 'プライベート空間'],
-    description: '完全個室のパーソナルピラティススタジオです。一人ひとりの身体の状態や目標に合わせたオーダーメイドプログラムを提供しています。月2回15,000円からスタートでき、パーソナルレッスンとしてはリーズナブルです。プライベートな空間で集中してトレーニングできるので、人目が気になる方にもおすすめです。',
-    access: 'JR「新宿駅」徒歩圏内',
-    address: '東京都新宿区新宿（新宿駅近く）',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込・50分のマンツーマン）',
+    trial: '初回体験レッスン 4,500円（税込・公式の店舗ページ・2026年12月30日確認）',
+    features: ['マンツーマン', '完全プライベート空間', 'オーダーメイドプログラム', '男性利用可', '曙橋駅徒歩6分'],
+    description: 'マンツーマン専門のマシンピラティススタジオです。最寄り駅は新宿駅ではなく、都営新宿線の曙橋駅（徒歩6分）です。1回50分で、一人ひとりの悩みに合わせたオーダーメイドのプログラムを受けられます。公式のよくある質問では、男性もレッスンを受けられると案内されています。',
+    access: '都営新宿線「曙橋駅」徒歩6分',
+    address: '東京都新宿区市谷仲之町3-17 ARK RESIDENCE 市谷仲之町201',
     popularPlan: {
-      name: 'パーソナル月2回プラン',
-      description: '完全個室でのマンツーマンレッスンです。身体の状態に合わせたオーダーメイドプログラムです。',
-      price: '月2回 15,000円（税込）〜',
+      name: '月2回コース',
+      description: '50分のマンツーマンレッスンを月2回受けるコースです（1回あたり7,500円）。',
+      price: '月2回 15,000円（税込）',
     },
     options: [
-      'パーソナル月2回（15,000円〜）',
-      'パーソナル月4回プラン',
-      'パーソナル月8回プラン',
-      '完全個室・マンツーマン指導',
+      '月2回 15,000円（1回あたり7,500円）',
+      '月4回 28,000円（1回あたり7,000円）',
+      '月8回 52,000円（1回あたり6,500円）',
+      '月12回 75,000円（1回あたり6,250円）',
     ],
     userProfile: {
-      ageRange: '30代〜50代が中心',
-      purpose: ['姿勢改善', '腰痛・肩こり改善', 'ボディメイク', '健康維持'],
+      genderRatio: '男女とも利用可（公式のよくある質問に記載）',
+      purpose: ['姿勢改善', '腰痛・肩こりのケア', 'ボディメイク', '運動不足の解消'],
     },
     basicInfo: {
-      hours: '平日 8:00〜21:00 / 土日祝 8:00〜19:00',
-      closed: '不定休',
-      facilities: ['完全個室', 'ロッカー', 'タオル貸出', 'ウォーターサービス'],
-    },
-  },
-  {
-    name: 'ELEMENT 新宿',
-    officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
-    image: '/images/studios/element.webp',
-    price: '月4回 22,000円',
-    trial: '体験レッスンあり',
-    features: ['マンツーマン30分', '短時間集中', '手ぶらで参加可能', '男性利用可'],
-    description: '1回30分のマンツーマンピラティスレッスンが特徴のパーソナルスタジオです。忙しいビジネスパーソンでも無理なく通える短時間集中型です。月4回22,000円でプロのインストラクターによる個別指導を受けられます。手ぶらで通える環境が整っているので、仕事帰りにも気軽に立ち寄れます。',
-    access: 'JR「新宿駅」徒歩圏内',
-    address: '東京都新宿区新宿（新宿駅近く）',
-    popularPlan: {
-      name: 'マンツーマン月4回プラン',
-      description: '1回30分のマンツーマンレッスンです。短時間集中で効率的にボディメイクを目指せます。',
-      price: '月4回 22,000円（税込）',
-    },
-    options: [
-      'マンツーマン月4回（22,000円）',
-      'マンツーマン月8回プラン',
-      '手ぶらセット（ウェア・タオル貸出）',
-      '30分集中レッスン',
-    ],
-    userProfile: {
-      ageRange: '20代〜40代が中心',
-      purpose: ['時短トレーニング', 'ボディメイク', '体幹強化', '健康維持'],
-    },
-    basicInfo: {
-      hours: '平日 7:00〜22:00 / 土日祝 8:00〜20:00',
-      closed: '不定休',
-      facilities: ['ロッカー', 'ウェアレンタル', 'タオル貸出', 'シャワー'],
-    },
-  },
-  {
-    name: 'NATURAglam 新宿（近隣）',
-    image: '/images/studios/naturaglam.webp',
-    price: 'リーズナブルな料金設定',
-    trial: '体験レッスンあり',
-    features: ['女性専用', 'ヨガ&ピラティス', 'アットホーム', '少人数制'],
-    description: '女性専用のヨガ&ピラティススタジオです。アットホームな雰囲気の中、少人数制で丁寧な指導を受けられます。ヨガとピラティスの両方を提供しているので、気分や目的に合わせてレッスンを選べるのが魅力です。リーズナブルな料金設定で長く続けやすいスタジオです。',
-    access: '新宿エリア近隣',
-    address: '東京都新宿区（新宿近隣）',
-    popularPlan: {
-      name: '月会費プラン',
-      description: 'ヨガとピラティスの両方が受けられるお得な月会費プランです。少人数制で丁寧な指導です。',
-      price: '詳細は店舗にお問い合わせください',
-    },
-    options: [
-      'ヨガレッスン',
-      'ピラティスレッスン',
-      '月会費プラン',
-      '回数券プランあり',
-    ],
-    userProfile: {
-      ageRange: '20代〜50代が中心',
-      genderRatio: '女性100%（女性専用）',
-      purpose: ['リラックス', '柔軟性向上', '体幹強化', 'ストレス解消'],
-    },
-    basicInfo: {
-      hours: '平日 10:00〜21:00 / 土日 9:00〜18:00',
-      closed: '祝日・不定休',
-      facilities: ['ロッカー', 'パウダールーム', '女性専用', 'アットホーム空間'],
-    },
-  },
-  {
-    name: 'URBAN CLASSIC PILATES 新宿',
-    officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
-    image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 9,680円',
-    trial: '体験レッスンあり',
-    features: ['予約不要30分', '割安', '気軽に通える', '男性利用可'],
-    description: '予約不要で1回30分のマシンピラティスレッスンが受けられるスタジオです。「いつでも気軽に」がコンセプトで、思い立ったらすぐに通えるのが最大の魅力です。月4回9,680円とリーズナブルな価格設定で、ピラティスを気軽に始めたい方に適しています。',
-    access: 'JR「新宿駅」徒歩圏内',
-    address: '東京都新宿区新宿（新宿駅近く）',
-    popularPlan: {
-      name: '月4回プラン',
-      description: '予約不要の30分マシンピラティスレッスンです。好きなタイミングで通えるお手軽プランです。',
-      price: '月4回 9,680円（税込）',
-    },
-    options: [
-      '月4回プラン（9,680円）',
-      '月8回プラン',
-      '通い放題プラン',
-      '予約不要・30分レッスン',
-    ],
-    userProfile: {
-      ageRange: '20代〜40代が中心',
-      purpose: ['時短トレーニング', '体幹強化', 'ダイエット', '気軽にピラティス'],
-    },
-    basicInfo: {
-      hours: '平日 7:00〜22:00 / 土日祝 8:00〜20:00',
-      closed: '不定休',
-      facilities: ['ロッカー', '更衣室', 'Wi-Fi'],
+      hours: '8:00〜21:00',
+      closed: '公式サイトに記載なし',
+      facilities: ['完全プライベート空間', '更衣室', 'ウォーターサーバー'],
     },
   },
   {
@@ -246,8 +153,8 @@ const studios = [
     trial: '体験レッスンあり',
     features: ['ホットヨガ&ピラティス', 'リーズナブル', '新宿駅近', '多彩なプログラム'],
     description: '全国展開のホットヨガ&ピラティススタジオです。ホットヨガをメインに、ピラティスプログラムも充実しています。暖かいスタジオでのピラティスは、筋肉がほぐれやすく柔軟性もアップです。リーズナブルな月額料金で多彩なプログラムを楽しめるのが魅力です。新宿駅から好アクセスです。',
-    access: 'JR「新宿駅」徒歩圏内',
-    address: '東京都新宿区新宿（新宿駅近く）',
+    access: '東京メトロ丸ノ内線・副都心線「新宿三丁目駅」E6出口直結',
+    address: '東京都新宿区新宿4-2-23 新四curumuビルB2F',
     popularPlan: {
       name: 'マンスリー4メンバー',
       description: '月4回の好きなレッスンを受けられるプランです。ホットヨガもピラティスも選べます。',
@@ -263,8 +170,8 @@ const studios = [
       purpose: ['デトックス', 'ダイエット', '柔軟性向上', 'リラックス'],
     },
     basicInfo: {
-      hours: '平日 10:00〜22:30 / 土日祝 8:30〜19:30',
-      closed: '毎月11日・22日・月末最終日',
+      hours: '平日 10:00〜22:30 / 土日 8:30〜19:30 / 祝日 10:00〜19:30',
+      closed: '毎月1日・6日・16日・26日',
       facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'ホットスタジオ'],
     },
   },
@@ -333,7 +240,7 @@ const faqs = [
   },
   {
     question: '新宿のピラティススタジオの料金相場は？',
-    answer: '新宿エリアのピラティススタジオの料金相場は、グループレッスン月4回で9,680円〜15,000円程度です。パーソナルレッスンはSTUDIO IVYの月2回15,000円からELEMENTの月4回22,000円など、スタジオにより異なります。体験レッスンは、ピラティスK・Rintosull・Dr.ピラティス・the SILK・Dee Pilatesが0円、zen placeのマットグループが500円（2027年1月のキャンペーン価格・12月29日確認）、STUDIO IVYが通常4,500円です（公式・2026年12月26日確認）。',
+    answer: '新宿エリアのピラティススタジオの料金相場は、グループレッスン月4回で10,450円〜15,400円程度です。パーソナルレッスンは、STUDIO IVY 新宿曙橋店が月2回15,000円・月4回28,000円、Dee Pilatesが月4回33,600円など、スタジオにより異なります。体験レッスンは、ピラティスK・Rintosull・Dr.ピラティス・the SILK・Dee Pilatesが0円、zen placeのマットグループが500円（2027年1月のキャンペーン価格・12月29日確認）、STUDIO IVYが通常4,500円です（公式・2026年12月26日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -345,7 +252,7 @@ const faqs = [
   },
   {
     question: '体験レッスンは何を持っていけばいいですか？',
-    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。マットやタオルは、スタジオでレンタルできる場合が一般的です。ELEMENTなど手ぶらで通えるスタジオもあります。詳細は各スタジオの体験レッスン案内でご確認ください。',
+    answer: '基本的には、動きやすい服装（Tシャツ、レギンスなど）と飲み物があれば問題ありません。マットやタオルは、スタジオでレンタルできる場合が一般的です。詳細は各スタジオの体験レッスン案内でご確認ください。',
   },
   {
     question: 'ピラティスとヨガの違いは何ですか？',
@@ -353,7 +260,7 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: '新宿エリアではzen place pilates、STUDIO IVY、ELEMENT、URBAN CLASSIC PILATESなどが男性も利用可能です。ピラティスK、Rintosull、the SILK、NATURAglam は女性専用スタジオとなっています。男性の方はまず体験レッスンから始めてみるのがおすすめです。',
+    answer: '新宿エリアではzen place pilates、STUDIO IVY、Dee Pilatesなどが男性も利用可能です。ピラティスK、Rintosull、the SILK は女性専用スタジオとなっています。男性の方はまず体験レッスンから始めてみるのがおすすめです。',
   },
   {
     question: 'ピラティスで肩こりや腰痛は改善しますか？',
@@ -380,9 +287,9 @@ export default function ShinjukuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス新宿おすすめ11選<br className="hidden md:block" />
+              ピラティス新宿おすすめ8選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
           </div>
@@ -407,10 +314,10 @@ export default function ShinjukuPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-4">
-              新宿は、JR山手線・中央線・小田急線・京王線・東京メトロ丸ノ内線・副都心線・都営大江戸線・都営新宿線など多数の路線が集まる日本最大のターミナル駅です。仕事帰りや買い物のついでにも通いやすいエリアです。新宿区内にはマシンピラティス専門、女性専用、パーソナル、予約不要など、多彩なスタジオが集結しています。
+              新宿は、JR山手線・中央線・小田急線・京王線・東京メトロ丸ノ内線・副都心線・都営大江戸線・都営新宿線など多数の路線が集まる日本最大のターミナル駅です。仕事帰りや買い物のついでにも通いやすいエリアです。新宿区内にはマシンピラティス専門、女性専用、パーソナルなど、多彩なスタジオが集結しています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、新宿エリアでおすすめのピラティススタジオ11選をまとめました。
+              本ページでは、新宿エリアでおすすめのピラティススタジオ8選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -454,7 +361,7 @@ export default function ShinjukuPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              新宿のおすすめピラティススタジオ11選
+              新宿のおすすめピラティススタジオ8選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -478,7 +385,6 @@ export default function ShinjukuPage() {
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• zen place pilates（月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• URBAN CLASSIC PILATES（月4回 9,680円）</li>
                   <li className="text-warm-700">• ピラティスK（月4回 13,420円）</li>
                 </ul>
               </div>
@@ -491,7 +397,6 @@ export default function ShinjukuPage() {
                   <li className="text-warm-700">• ピラティスK（音楽×マシン）</li>
                   <li className="text-warm-700">• the SILK（音楽×ピラティス）</li>
                   <li className="text-warm-700">• Rintosull（LAVA系列・通い放題）</li>
-                  <li className="text-warm-700">• NATURAglam（ヨガ&ピラティス）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -500,8 +405,8 @@ export default function ShinjukuPage() {
                   マンツーマンで集中してトレーニングです。効率的に結果を出したい方におすすめです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• STUDIO IVY（完全個室・月2回15,000円〜）</li>
-                  <li className="text-warm-700">• ELEMENT（30分マンツーマン）</li>
+                  <li className="text-warm-700">• STUDIO IVY 新宿曙橋店（月2回15,000円〜）</li>
+                  <li className="text-warm-700">• Dee Pilates（50分マンツーマン・月4回33,600円）</li>
                 </ul>
               </div>
             </div>
@@ -519,13 +424,13 @@ export default function ShinjukuPage() {
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
-                <h3 className="text-xl font-bold text-warm-900 mb-4">予約不要・手軽さ</h3>
+                <h3 className="text-xl font-bold text-warm-900 mb-4">男性も利用できる</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  思い立ったらすぐ通える、気軽さ重視のスタジオです。
+                  公式サイトで男性の利用を案内しているスタジオです。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• URBAN CLASSIC PILATES（予約不要30分）</li>
-                  <li className="text-warm-700">• ELEMENT（30分の短時間集中）</li>
+                  <li className="text-warm-700">• STUDIO IVY 新宿曙橋店（マンツーマン50分）</li>
+                  <li className="text-warm-700">• Dee Pilates（マンツーマン50分）</li>
                 </ul>
               </div>
             </div>
@@ -570,8 +475,6 @@ export default function ShinjukuPage() {
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• zen place pilates（月4回 10,450円〜）</li>
-                  <li>• URBAN CLASSIC PILATES（月4回 9,680円）</li>
-                  <li>• ピラティスK（月4回 13,420円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -582,8 +485,9 @@ export default function ShinjukuPage() {
                   パーソナルやマシン専門スタジオで本格的にボディメイクを目指せます。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• STUDIO IVY（月2回 15,000円〜）</li>
-                  <li>• ELEMENT（月4回 22,000円）</li>
+                  <li>• STUDIO IVY 新宿曙橋店（月2回 15,000円）</li>
+                  <li>• ピラティスK（月4回 13,420円）</li>
+                  <li>• the SILK（月4回 15,280円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
@@ -596,7 +500,6 @@ export default function ShinjukuPage() {
                   <li>• Rintosull（LAVA系列・通い放題）</li>
                   <li>• the SILK Full（通い放題プラン）</li>
                   <li>• CALDO（ホットヨガ&ピラティス）</li>
-                  <li>• URBAN CLASSIC PILATES（通い放題プラン）</li>
                 </ul>
               </div>
             </div>
@@ -625,7 +528,7 @@ export default function ShinjukuPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  新宿エリアの料金相場は、グループレッスン月4回で9,680円〜15,000円程度です。パーソナルレッスンは月額15,000円〜22,000円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
+                  新宿エリアの料金相場は、グループレッスン月4回で10,450円〜15,400円程度です。パーソナルレッスンは月2回15,000円から、月4回28,000円〜39,600円程度です。無理なく継続できる予算を決めることをおすすめします。料金だけでなく、入会金やレンタル料などもご確認ください。長く続けるためには、金銭的な負担が少ないことも大切です。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -663,13 +566,13 @@ export default function ShinjukuPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">グループレッスン（月4回）</h3>
-                  <p className="text-3xl font-bold text-warm-800 mb-2">9,680円〜15,280円</p>
-                  <p className="text-sm text-warm-600">zen place pilatesのマット月4回10,450円〜が最安クラスです。ピラティスKは13,420円です。</p>
+                  <p className="text-3xl font-bold text-warm-800 mb-2">10,450円〜15,400円</p>
+                  <p className="text-sm text-warm-600">zen place pilatesのマット月4回10,450円〜が最安です。ピラティスKは13,420円、zen placeのリフォーマーは15,400円〜です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
-                  <h3 className="font-bold text-warm-900 mb-3">パーソナルレッスン</h3>
-                  <p className="text-3xl font-bold text-warm-800 mb-2">15,000円〜22,000円</p>
-                  <p className="text-sm text-warm-600">STUDIO IVYは完全個室で月2回15,000円〜です。ELEMENTは30分マンツーマン月4回22,000円です。個室・時間・頻度でお選びください。</p>
+                  <h3 className="font-bold text-warm-900 mb-3">パーソナルレッスン（月4回）</h3>
+                  <p className="text-3xl font-bold text-warm-800 mb-2">28,000円〜39,600円</p>
+                  <p className="text-sm text-warm-600">STUDIO IVY 新宿曙橋店は50分で月4回28,000円（月2回は15,000円）、Dee Pilatesは50分で月4回33,600円、Dr.ピラティスは45分29,700円〜・60分39,600円〜です。時間と頻度でお選びください。</p>
                 </div>
               </div>
               <div className="bg-white rounded-lg p-5 border border-warm-200">
@@ -784,13 +687,13 @@ export default function ShinjukuPage() {
               まとめ
             </h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              本ページでは、新宿のおすすめピラティススタジオ11選をご紹介しました。
+              本ページでは、新宿のおすすめピラティススタジオ8選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              新宿はJR山手線・中央線・小田急線・京王線・東京メトロ丸ノ内線・副都心線・都営大江戸線など、多数の路線が集まる日本最大のターミナル駅です。大手チェーンから女性専用スタジオ、完全個室パーソナル、予約不要のカジュアルスタジオまで、多彩なスタジオが集まるエリアです。
+              新宿はJR山手線・中央線・小田急線・京王線・東京メトロ丸ノ内線・副都心線・都営大江戸線など、多数の路線が集まる日本最大のターミナル駅です。大手チェーンから女性専用スタジオ、マンツーマン専門のスタジオまで、多彩なスタジオが集まるエリアです。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              料金重視ならzen place pilatesやURBAN CLASSIC PILATES、女性専用ならピラティスKやthe SILK、パーソナルならSTUDIO IVYやELEMENT、ヨガも楽しみたいならRintosullやCALDOと、目的や予算に合わせて選んでみてください。
+              料金重視ならzen place pilates、女性専用ならピラティスKやthe SILK、パーソナルならSTUDIO IVY 新宿曙橋店やDee Pilates、ヨガも楽しみたいならRintosullやCALDOと、目的や予算に合わせて選んでみてください。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               本ページの情報を、スタジオ選びにお役立てください。

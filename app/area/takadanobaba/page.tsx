@@ -121,154 +121,73 @@ const studios = [
     name: 'STUDIO IVY 高田馬場店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '1回 6,250円〜',
-    trial: '初回体験レッスン 4,500円（税込・公式・2026年12月26日確認）',
-    features: ['パーソナル専門', 'マシンピラティス', '高田馬場駅近', '完全個室'],
-    description: '全国展開のパーソナルマシンピラティス専門スタジオです。高田馬場駅から徒歩圏内です。月謝制で1レッスン6,250円〜とパーソナルとしてはリーズナブルな価格設定です。完全プライベート空間でオーダーメイドのプログラムを提供しています。一人ひとりの目標や身体の状態に合わせた指導が魅力です。',
-    access: 'JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内',
-    address: '東京都新宿区高田馬場（高田馬場駅徒歩圏内）',
+    price: '月2回 15,000円／月4回 28,000円／月8回 52,000円（税込・50分のマンツーマン）',
+    trial: '初回体験レッスン 4,500円（税込・2027年1月4日〜31日は0円のキャンペーン・公式の店舗ページ・2026年12月30日確認）',
+    features: ['マンツーマン', 'マシンピラティス', '高田馬場駅徒歩7分', '完全プライベート空間', '男性利用可'],
+    description: 'マンツーマン専門のマシンピラティススタジオです。JR山手線の高田馬場駅から徒歩7分です。1回50分で、一人ひとりの悩みに合わせたオーダーメイドのプログラムを受けられます。公式のよくある質問では、男性もレッスンを受けられると案内されています。',
+    access: 'JR山手線「高田馬場駅」徒歩7分',
+    address: '東京都新宿区高田馬場3-16-21 クロノス高田馬場101',
     popularPlan: {
-      name: 'パーソナルレッスン（月4回）',
-      description: '完全プライベートのマシンピラティスレッスンです。オーダーメイドプログラムで効率的にボディメイクを目指せます。',
-      price: '月4回 25,000円（税込）〜（1回あたり6,250円〜）',
+      name: '月4回コース',
+      description: '50分のマンツーマンレッスンを月4回受けるコースです（1回あたり7,000円）。',
+      price: '月4回 28,000円（税込）',
     },
     options: [
-      'パーソナル月2回（15,000円〜）',
-      'パーソナル月4回（25,000円〜）',
-      'パーソナル月8回（46,000円〜）',
-      '体験レッスンあり',
+      '月2回 15,000円（1回あたり7,500円）',
+      '月4回 28,000円（1回あたり7,000円）',
+      '月8回 52,000円（1回あたり6,500円）',
+      '月12回 75,000円（1回あたり6,250円）',
     ],
     userProfile: {
-      ageRange: '20代〜50代が中心',
-      purpose: ['ボディメイク', '姿勢改善', '腰痛・肩こり改善', 'パフォーマンス向上'],
+      genderRatio: '男女とも利用可（公式のよくある質問に記載）',
+      purpose: ['ボディメイク', '姿勢改善', '腰痛・肩こりのケア', 'パフォーマンス向上'],
     },
     basicInfo: {
-      hours: '7:00〜22:00',
-      closed: '不定休',
-      facilities: ['完全個室', 'ロッカー', 'パウダールーム', 'ウォーターサーバー'],
+      hours: '8:00〜21:00',
+      closed: '公式サイトに記載なし',
+      facilities: ['完全プライベート空間', '更衣室', 'ウォーターサーバー'],
     },
   },
   {
     name: 'ELEMENT 高田馬場店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=U11199J.1.V154352I.U1357808',
     image: '/images/studios/element.webp',
-    price: '月4回 22,000円〜',
-    trial: '体験トレーニング 3,300円（体験当日に入会すると体験料なし・公式・2026年12月26日確認）',
-    features: ['パーソナル', '30分レッスン', '手ぶらで参加可能', '高田馬場駅近'],
-    description: '30分の短時間集中パーソナルピラティス＆トレーニングスタジオです。高田馬場駅から徒歩圏内です。ウェア・タオル・シューズ無料レンタルで手ぶら通い可能です。ピラティスと筋トレを組み合わせたオリジナルメニューで効率的にボディメイクを目指せます。忙しい方にもおすすめです。',
-    access: 'JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内',
-    address: '東京都新宿区高田馬場（高田馬場駅徒歩圏内）',
+    price: '月4回 22,000円／月8回 40,000円／通い放題 55,000円（税込・30分のマンツーマン）',
+    trial: '体験トレーニング 3,300円（体験当日に入会すると体験料なし・公式の店舗ページ・2026年12月30日確認）',
+    features: ['マンツーマン', '1回30分', '手ぶらで参加可能', '高田馬場駅徒歩2分'],
+    description: 'マンツーマンのマシンピラティススタジオです。高田馬場駅から徒歩2分のビルの1階にあります。1回30分からで、ウェア・シューズ・ドリンク・プロテインを無料で利用できます。全日通い放題プランの契約者は、月2回までパーソナルトレーニングも利用できます。',
+    access: '「高田馬場駅」徒歩2分',
+    address: '東京都新宿区高田馬場4-10-16 本吉ビル1F',
     popularPlan: {
-      name: 'パーソナル（月4回）',
-      description: '30分の短時間集中パーソナルレッスンです。ピラティス×筋トレで効率的にボディメイクを目指せます。',
-      price: '月4回 22,000円（税込）〜',
+      name: '月4回フルタイムプラン',
+      description: '1回30分のマンツーマンレッスンを月4回受けるプランです。',
+      price: '月4回 22,000円（税込）',
     },
     options: [
-      'パーソナル月4回（22,000円〜）',
-      'パーソナル月8回（40,000円〜）',
-      '通い放題プラン',
-      'ウェア・タオル・シューズ無料レンタル',
+      '月4回ミックス 25,500円（30分×3回＋50分×1回）',
+      '月6回ミックス 40,000円（30分×4回＋50分×2回）',
+      '月8回フルタイム 40,000円（デイプラン 36,000円）',
+      '全日通い放題 55,000円（1日1回）',
+      '入会金 33,000円（初回体験後の入会で16,500円）',
     ],
     userProfile: {
-      ageRange: '20代〜40代が中心',
-      purpose: ['ダイエット', 'ボディメイク', '体幹強化', '時短トレーニング'],
+      purpose: ['ボディメイク', '姿勢改善', '柔軟性向上', '運動習慣づくり'],
     },
     basicInfo: {
       hours: '10:00〜22:00',
-      closed: '不定休',
-      facilities: ['完全個室', 'ロッカー', 'ウェア無料レンタル', 'タオル無料レンタル'],
-    },
-  },
-  {
-    name: 'URBAN CLASSIC PILATES 高田馬場店',
-    officialUrl: 'https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808',
-    image: '/images/studios/urban-classic-pilates.webp',
-    price: '月4回 9,680円〜',
-    trial: '体験レッスンあり',
-    features: ['予約不要', '30分サーキット', '割安', '高田馬場駅近'],
-    description: '予約不要・30分のサーキット形式マシンピラティススタジオです。高田馬場駅から徒歩圏内です。リフォーマーを使った30分のサーキットトレーニングで、思い立ったらすぐ通える気軽さが魅力です。月4回9,680円〜とリーズナブルです。忙しい方や学生にもおすすめです。',
-    access: 'JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内',
-    address: '東京都新宿区高田馬場（高田馬場駅徒歩圏内）',
-    popularPlan: {
-      name: 'マンスリー4（月4回）',
-      description: '月4回・予約不要のマシンピラティスサーキットプランです。30分で効率よく全身を鍛えられます。',
-      price: '月4回 9,680円（税込）',
-    },
-    options: [
-      'マンスリー4（月4回 9,680円）',
-      'マンスリー8（月8回）',
-      '通い放題プラン',
-      '予約不要・30分サーキット',
-    ],
-    userProfile: {
-      ageRange: '20代〜40代が中心',
-      purpose: ['時短トレーニング', 'ダイエット', '体幹強化', '運動習慣づくり'],
-    },
-    basicInfo: {
-      hours: '平日 10:00〜21:00 / 土日祝 10:00〜19:00',
-      closed: '不定休',
-      facilities: ['ロッカー', 'パウダールーム', 'ウォーターサーバー'],
+      closed: '公式サイトに定休日の記載なし（2026年12月28日〜2027年1月3日は休業）',
+      facilities: ['ウェア・シューズ・タオルの無料レンタル', 'プロテイン・ドリンク無料'],
     },
   },
   {
     name: 'CALDO 高田馬場店',
     image: '/images/studios/caldo.webp',
-    price: '月4回 9,900円〜',
-    trial: '体験レッスンあり',
-    features: ['ホットヨガ&ピラティス', '大型施設', '予約不要', '高田馬場駅近'],
-    description: '全国展開のホットヨガ＆ピラティススタジオです。高田馬場駅から徒歩圏内です。ホットヨガをメインにピラティスプログラムも充実しています。大型施設でシャワー・アメニティも完備しています。予約不要で気軽に通えるスタイルが魅力です。初心者から経験者まで幅広いプログラムを用意しています。',
-    access: 'JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内',
-    address: '東京都新宿区高田馬場（高田馬場駅徒歩圏内）',
-    popularPlan: {
-      name: 'マンスリー4（月4回）',
-      description: 'ホットヨガ・ピラティスのグループレッスンが月4回受けられるベーシックプランです。',
-      price: '月4回 9,900円（税込）〜',
-    },
-    options: [
-      'マンスリー4（月4回 9,900円〜）',
-      'デイタイム（平日昼間通い放題）',
-      'フルタイム（通い放題）',
-      'プレミアム（全営業時間利用可能）',
-    ],
-    userProfile: {
-      ageRange: '20代〜50代が中心',
-      purpose: ['ダイエット', 'デトックス', '姿勢改善', 'リフレッシュ'],
-    },
-    basicInfo: {
-      hours: '平日 10:00〜22:30 / 土日祝 10:00〜20:00',
-      closed: '月末最終日',
-      facilities: ['シャワー', 'ロッカー', 'パウダールーム', 'アメニティ完備'],
-    },
-  },
-  {
-    name: 'NATURAglam 高田馬場スタジオ',
-    image: '/images/studios/naturaglam.webp',
-    price: '月4回 8,800円〜',
-    trial: '体験レッスンあり',
-    features: ['少人数制', 'アットホーム', 'ヨガ&ピラティス', '高田馬場駅近'],
-    description: '少人数制のアットホームなヨガ＆ピラティススタジオです。高田馬場駅から徒歩圏内です。マットピラティスを中心にヨガクラスも開催しています。少人数制で丁寧な指導が魅力です。月4回8,800円〜のリーズナブルな料金で、初心者にも安心して通えるスタジオです。',
-    access: 'JR山手線・西武新宿線・東京メトロ東西線「高田馬場駅」徒歩圏内',
-    address: '東京都新宿区高田馬場（高田馬場駅徒歩圏内）',
-    popularPlan: {
-      name: 'レギュラー会員（月4回）',
-      description: '月4回のマットピラティス・ヨガレッスンが受けられるベーシックプランです。',
-      price: '月4回 8,800円（税込）〜',
-    },
-    options: [
-      'レギュラー会員（月4回 8,800円〜）',
-      'フリー会員（通い放題）',
-      'ドロップイン（1回 3,300円〜）',
-      '体験レッスンあり',
-    ],
-    userProfile: {
-      ageRange: '20代〜40代が中心',
-      purpose: ['リラックス', '姿勢改善', '柔軟性向上', '健康維持'],
-    },
-    basicInfo: {
-      hours: '平日 10:00〜21:00 / 土日 10:00〜18:00',
-      closed: '不定休',
-      facilities: ['ロッカー', 'マットレンタル', 'アットホームな空間'],
-    },
+    price: '確認できません（公式の店舗一覧に掲載なし）',
+    trial: '確認できません（公式の店舗一覧に掲載なし）',
+    features: ['ホットヨガ&ピラティス', '公式の店舗一覧に高田馬場の掲載なし'],
+    description: '全国展開のホットヨガ＆ピラティススタジオです。2026年12月30日の時点で、公式の東京都の店舗一覧に高田馬場の店舗は掲載されていません。ご利用の前に公式サイトで店舗をご確認ください。新宿の店舗（CALDO新宿）は、新宿三丁目駅のE6出口直結と案内されています。',
+    access: '確認できません（公式の店舗一覧に高田馬場の店舗の掲載なし・2026年12月30日確認）',
+    address: '確認できません（公式の店舗一覧に掲載なし・2026年12月30日確認）',
   },
 ]
 
@@ -283,7 +202,7 @@ const faqs = [
   },
   {
     question: '高田馬場エリアの料金相場は？',
-    answer: 'グループレッスン月4回で8,800円〜15,400円程度が相場です。パーソナルはSTUDIO IVYの1回6,250円〜などです。chocoZAPなら月額3,278円でセルフ利用も可能です。体験レッスンは、the SILKとピラティスKが0円、zen placeのマットグループが500円（2027年1月のキャンペーン価格・12月29日確認）、ELEMENTが3,300円、STUDIO IVYが4,500円です（公式・2026年12月26日確認）。',
+    answer: 'グループレッスン月4回で10,450円〜15,400円程度が相場です。パーソナルは月4回で、ELEMENTが22,000円（30分）、STUDIO IVYが28,000円（50分）です。chocoZAPなら月額3,278円でセルフ利用も可能です。体験レッスンは、the SILKとピラティスKが0円、zen placeのマットグループが500円（2027年1月のキャンペーン価格・12月29日確認）、ELEMENTが3,300円、STUDIO IVYが4,500円（2027年1月4日〜31日は0円のキャンペーン）です（ELEMENTとSTUDIO IVYは公式・2026年12月30日確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -299,7 +218,7 @@ const faqs = [
   },
   {
     question: 'ピラティスとヨガの違いは？',
-    answer: 'ピラティスは体幹（インナーマッスル）の強化が中心で、身体の機能改善に重点を置きます。ヨガは柔軟性向上とリラックス・精神面のケアが中心です。CALDOでは両方受けられます。',
+    answer: 'ピラティスは体幹（インナーマッスル）の強化が中心で、身体の機能改善に重点を置きます。ヨガは柔軟性向上とリラックス・精神面のケアが中心です。',
   },
   {
     question: '肩こりや腰痛は改善しますか？',
@@ -329,9 +248,9 @@ export default function TakadanobabaPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
-              ピラティス高田馬場おすすめ8選<br className="hidden md:block" />
+              ピラティス高田馬場おすすめ6選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
             </h1>
           </div>
@@ -358,7 +277,7 @@ export default function TakadanobabaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">
-              本ページでは、高田馬場駅を中心に早稲田・目白・新大久保など近隣エリアも含めたおすすめピラティススタジオ8選をまとめました。
+              本ページでは、高田馬場駅を中心に早稲田・目白・新大久保など近隣エリアも含めたおすすめピラティススタジオ6選をまとめました。
             </p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8">
               <h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2>
@@ -380,7 +299,7 @@ export default function TakadanobabaPage() {
         <section className="py-16 bg-warm-50" id="studios">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">
-              高田馬場のおすすめピラティススタジオ8選
+              高田馬場のおすすめピラティススタジオ6選
             </h2>
             <div className="space-y-8">
               {[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (
@@ -409,15 +328,15 @@ export default function TakadanobabaPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">8,800円〜15,400円</td>
+                    <td className="px-4 py-3">10,450円〜15,400円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
-                    <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 6,250円〜25,000円</td>
+                    <td className="px-4 py-3 font-medium">パーソナルレッスン（月4回）</td>
+                    <td className="px-4 py-3">22,000円（30分）〜28,000円（50分）</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">0円〜4,500円（2026年12月26日に公式サイトで体験料を確認できた掲載店の金額）</td>
+                    <td className="px-4 py-3">0円〜4,500円（公式サイトで体験料を確認できた掲載店の金額）</td>
                   </tr>
                 </tbody>
               </table>
@@ -509,13 +428,11 @@ export default function TakadanobabaPage() {
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
                 <p className="text-warm-600 text-sm mb-4">
-                  月額1万円以下から始められるスタジオです。
+                  月額1万円前後までで始められます。
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• chocoZAP（月額3,278円・24時間）</li>
-                  <li className="text-warm-700">• NATURAglam（月4回 8,800円〜）</li>
                   <li className="text-warm-700">• zen place（マット月4回 10,450円〜）</li>
-                  <li className="text-warm-700">• URBAN CLASSIC PILATES（月4回 9,680円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -524,8 +441,8 @@ export default function TakadanobabaPage() {
                   マンツーマンで効果的にボディメイクを目指せます。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• STUDIO IVY（1回6,250円〜）</li>
-                  <li className="text-warm-700">• ELEMENT（30分パーソナル）</li>
+                  <li className="text-warm-700">• STUDIO IVY（50分・月4回28,000円）</li>
+                  <li className="text-warm-700">• ELEMENT（30分・月4回22,000円）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -573,17 +490,14 @@ export default function TakadanobabaPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜10,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">グループ月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
                   割安なグループレッスンでピラティスデビューです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• chocoZAP（月額 3,278円）</li>
-                  <li>• NATURAglam（月4回 8,800円〜）</li>
                   <li>• zen place（マット月4回 10,450円〜）</li>
-                  <li>• URBAN CLASSIC PILATES（月4回 9,680円）</li>
-                  <li>• CALDO（月4回 9,900円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
@@ -606,8 +520,8 @@ export default function TakadanobabaPage() {
                   プライベートレッスンで効果を目指せます。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• ELEMENT（月4回 22,000円〜）</li>
-                  <li>• STUDIO IVY（月4回 25,000円〜）</li>
+                  <li>• ELEMENT（月4回 22,000円）</li>
+                  <li>• STUDIO IVY（月4回 28,000円）</li>
                 </ul>
               </div>
             </div>
@@ -636,7 +550,7 @@ export default function TakadanobabaPage() {
                   <h3 className="text-xl font-bold text-warm-900">予算を決める</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  高田馬場エリアの料金相場は、グループレッスン月4回で8,800円〜15,400円程度です。パーソナルレッスンは1回6,250円〜、月額15,000円〜25,000円程度です。chocoZAPなら月額3,278円で始められます。無理なく継続できる予算を決めることをおすすめします。入会金やレンタル料などもご確認ください。
+                  高田馬場エリアの料金相場は、グループレッスン月4回で10,450円〜15,400円程度です。パーソナルレッスンは月4回で22,000円（30分）〜28,000円（50分）です。chocoZAPなら月額3,278円で始められます。無理なく継続できる予算を決めることをおすすめします。入会金やレンタル料などもご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -694,13 +608,13 @@ export default function TakadanobabaPage() {
               まとめ
             </h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              本ページでは、高田馬場のおすすめピラティススタジオ8選をご紹介しました。
+              本ページでは、高田馬場のおすすめピラティススタジオ6選をご紹介しました。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               高田馬場はJR山手線・西武新宿線・東京メトロ東西線の3路線が利用でき、新宿まで2駅・池袋まで3駅という好アクセスです。早稲田大学が近く学生の街としても知られるこのエリアには、月額3,278円のchocoZAPから本格パーソナルのSTUDIO IVYまで、幅広い価格帯のスタジオが揃っています。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
-              料金重視ならNATURAglam、女性専用ならthe SILKやピラティスK、パーソナルならSTUDIO IVYやELEMENT、予約不要の気軽さならURBAN CLASSIC PILATESやchocoZAPと、目的や予算に合わせて選んでみてください。
+              料金重視ならzen place、女性専用ならthe SILKやピラティスK、パーソナルならSTUDIO IVYやELEMENT、セルフで気軽に始めるならchocoZAPと、目的や予算に合わせて選んでみてください。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               本ページの情報を、スタジオ選びにお役立てください。
