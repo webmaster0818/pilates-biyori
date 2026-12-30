@@ -70,24 +70,24 @@ const studios = [
   {
     name: 'exeed pilates studio 草加店',
     image: '/images/studios/exeed-pilates-yoyogi.webp',
-    price: 'パーソナルレッスン（公式サイトで確認）',
-    trial: '体験レッスンあり',
+    price: '月2回 16,500円 / 月3回 24,500円 / 月4回 32,000円（税込）',
+    trial: '体験レッスン 無料',
     features: ['完全個室パーソナル', 'フルアイテム完備', 'お子様連れ可', '500種以上のエクササイズ'],
     description: '完全個室パーソナルです。リフォーマー・チェア・タワーなどフルアイテム完備です。500種類以上のエクササイズからオーダーメイドです。お子様連れ可能です。',
-    access: '東武スカイツリーライン「草加駅」から徒歩圏内',
-    address: '埼玉県草加市（詳細は公式サイトでご確認ください）',
+    access: '東武スカイツリーライン「草加駅」徒歩2分',
+    address: '埼玉県草加市高砂2-18-51-2 KYビルⅢ 1階',
     popularPlan: {
       name: '完全個室パーソナルプラン',
       description: '完全個室パーソナルです。リフォーマー・チェア・タワーなどフルアイテム完備です。500種類以上のエクササイズからオーダーメイドです。お',
-      price: 'パーソナルレッスン（公式サイトで確認）',
+      price: '月2回 16,500円（税込・1回50分）',
     },
-    options: ['完全個室パーソナル', 'フルアイテム完備', 'お子様連れ可', '500種以上のエクササイズ', '体験レッスンあり'],
+    options: ['完全個室パーソナル', 'フルアイテム完備', 'お子様連れ可', '入会金 0円', '回数券 5回 43,000円／10回 84,000円／20回 165,000円（税込・有効期限なし）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '平日 8:00〜23:00／土日 8:00〜20:00',
       closed: '不定休',
       facilities: ['リフォーマー', '更衣室', 'ロッカー'],
     },
@@ -120,18 +120,18 @@ const studios = [
     name: 'La pilates 草加店',
     officialUrl: 'https://t.afi-b.com/visit.php?a=816076W-u518546p&p=E9887623',
     image: '/images/studios/la-pilates.webp',
-    price: 'レッスン料は公式サイトでご確認ください',
-    trial: '体験レッスンあり',
+    price: '月2回 22,000円 / 月4回 40,000円 / 月6回 54,000円（税込）',
+    trial: '90分のお試し体験 3,000円（税込・通常14,000円）',
     features: ['整体×ピラティス', '駅徒歩3分', '根本改善', '体の不調対応'],
     description: '整体×ピラティスの独自アプローチです。草加駅徒歩3分です。体の不調の根本改善を目指すスタジオです。',
     access: '東武スカイツリーライン「草加駅」から徒歩3分',
-    address: '埼玉県草加市（詳細は公式サイトでご確認ください）',
+    address: '埼玉県草加市氷川町2146-1 グロウビル2F',
     popularPlan: {
       name: '整体×ピラティスプラン',
       description: '整体×ピラティスの独自アプローチです。草加駅徒歩3分です。体の不調の根本改善を目指すスタジオです。',
-      price: 'レッスン料は公式サイトでご確認ください',
+      price: '月2回 22,000円（税込・月払い）',
     },
-    options: ['整体×ピラティス', '駅徒歩3分', '根本改善', '体の不調対応', '体験レッスンあり'],
+    options: ['整体×ピラティス', '駅徒歩3分', '根本改善', '月1回 12,000円／1回のみ 14,000円（税込）'],
     userProfile: {
       ageRange: '20代〜50代が中心',
       purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'],
@@ -147,7 +147,7 @@ const studios = [
 const faqs = [
   { question: 'ピラティス初心者でも大丈夫ですか？', answer: '問題ありません。草加エリアのスタジオは初心者歓迎がほとんどです。Rintosull 草加店は女性専用のため安心して通えます。まずは体験レッスンから始めてみることをおすすめします。' },
   { question: 'マットピラティスとマシンピラティスの違いは？', answer: 'マットは自重エクササイズ、マシンはリフォーマーなどの専用マシンを使います。マシンはバネで負荷調整ができ初心者にもおすすめです。草加エリアではマシンピラティス対応スタジオが充実しています。' },
-  { question: '草加のピラティスの料金相場は？', answer: 'Rintosull 草加店は4・フルタイム 月8,800円〜（税込・店舗により異なる）、系列全店通い放題のプレミアム フリー・フルタイムは月16,800円（税込）です。目的と頻度に合わせてお選びください。' },
+  { question: '草加のピラティスの料金相場は？', answer: 'Rintosull 草加店は4・フルタイム 月8,800円〜（税込・店舗により異なる）、系列全店通い放題のプレミアム フリー・フルタイムは月16,800円（税込）です。マンツーマンは、exeed 草加店が月2回16,500円・月4回32,000円、La pilates 草加店が月2回22,000円・月4回40,000円です（税込・2026年12月30日に公式で確認）。' },
   { question: 'どのくらいの頻度で通えばいいですか？', answer: '初心者は週1〜2回がおすすめです。慣れてきたら週2〜3回が目安です。最低2〜3ヶ月は継続することをおすすめします。' },
   { question: 'ピラティスで痩せますか？', answer: 'はい、インナーマッスルを鍛えて基礎代謝が上がり、太りにくい体質に変わります。2〜3ヶ月の継続で効果を実感される方が多くなっています。' },
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。Rintosull 草加店は体験無料キャンペーン実施中です。' },
@@ -168,7 +168,7 @@ export default function SokaPage() {
         { name: '草加', url: 'https://biyori-pilates.com/area/soka/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス草加おすすめ5選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス草加おすすめ5選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">草加</span></nav></div></section>
         <TableOfContents areaName="草加" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
         <section className="py-12 bg-white">
@@ -185,7 +185,7 @@ export default function SokaPage() {
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">草加のピラティス料金相場</h2>
-            <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">種別</th><th className="px-4 py-3 text-left">料金相場</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">8,800円〜13,200円</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">月2回 22,000円〜（Pilates Meeのパーソナル・税込）</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料〜2,200円</td></tr></tbody></table></div>
+            <div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">種別</th><th className="px-4 py-3 text-left">料金相場</th></tr></thead><tbody><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">グループレッスン（月4回）</td><td className="px-4 py-3">8,800円〜（Rintosull 草加店・税込）</td></tr><tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">パーソナルレッスン</td><td className="px-4 py-3">月2回 16,500円〜（exeed 草加店・税込）</td></tr><tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">体験レッスン</td><td className="px-4 py-3">無料〜3,000円</td></tr></tbody></table></div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">草加エリアは都心と比較して料金がリーズナブルな傾向です。近隣の<a href="/area/koshigaya/">越谷</a>や<a href="/area/kita-senju/">北千住</a>エリアと合わせて検討するのもおすすめです。</p>
           </div>
         </section>

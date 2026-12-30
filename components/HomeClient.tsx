@@ -348,7 +348,7 @@ export function HomeClient() {
                         <time dateTime="2026-03-30" className="text-warm-300 text-xs">2026.3.30</time>
                       </div>
                       <h4 className="text-sm font-medium text-warm-800 leading-relaxed group-hover:text-warm-600 transition-colors mb-2 line-clamp-2">
-                        ピラティスの姿勢改善効果【猫背・反り腰を2週間で改善】
+                        ピラティスの姿勢改善効果【猫背・反り腰の研究結果】
                       </h4>
                     </div>
                   </div>

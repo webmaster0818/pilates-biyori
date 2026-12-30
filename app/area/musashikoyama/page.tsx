@@ -64,10 +64,10 @@ const studios = [
     popularPlan: {
       name: '月6回プラン',
       description: '天井ミラー付きスタジオで30分のマシンピラティスレッスンです。レッスン前20分のセルフトレーニング付きです。',
-      price: '月6回 11,000円（税込）',
+      price: '月6回 12,100円（税込）',
     },
     options: [
-      '月6回プラン（11,000円/月）',
+      '月6回プラン（12,100円/月・追加は1回1,100円）',
       '30分レッスン',
       'レッスン前20分セルフトレーニング可',
       '体験レッスン 2,200円',
@@ -448,7 +448,7 @@ export default function MusashikoyamaPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">予算別の料金相場</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜11,000円/月</h3>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜12,100円/月</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">月4〜6回</p>
                 <p className="text-sm text-warm-600 mb-4">手軽に始めたい方に適しています。</p>
                 <ul className="text-sm text-warm-700 space-y-1">

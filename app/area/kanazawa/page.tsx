@@ -57,20 +57,21 @@ const studios = [
   {
     name: 'ウェルネス・ラボ 金沢駅西',
     image: '/images/studios/wellness-lab-kanazawa.webp',
-    price: '月額 8,778円（税込）〜',
-    trial: '見学・体験あり',
+    price: '月4回 8,778円 / 通い放題 10,978円（税込）',
+    trial: '60分の体験 無料',
     features: ['24時間営業', '駐車場無料', 'AI×ピラティス', 'サーキット型'],
     description: 'AIフィットネスとマシンピラティスを融合した新感覚スタジオです。24時間営業で自分のペースで通えます。お手本動画を見ながらマシンピラティスとストレッチを交互に行うサーキット型で、1回30分で全身を効率的にトレーニングです。',
-    access: '金沢駅西口から車で約10分・無料駐車場完備',
-    address: '石川県金沢市鞍月（詳細は公式サイトでご確認ください）',
+    access: '金沢市鞍月5丁目・無料駐車場完備',
+    address: '石川県金沢市鞍月5-66',
     popularPlan: {
       name: '通い放題プラン',
-      description: 'マシンピラティス＆AIフィットネスが24時間使い放題です。',
-      price: '月額 8,778円（税込）',
+      description: 'マシンピラティスを24時間利用できます（1日最大2コマ・1コマ30分）。AIフィットネスジムとの併用プランは14,278円です。',
+      price: '月額 10,978円（税込）',
     },
     options: [
-      'ピラティスDAY会員（平日10:00〜17:00 月額8,778円）',
-      '通い放題プラン（月額8,778円〜）',
+      '月4回 8,778円／DAY会員（平日10:00〜17:00 通い放題）8,778円',
+      '通い放題 10,978円／通い放題＋AIフィットネスジム 14,278円',
+      'スクール（ビジター利用）1回 3,300円',
       '無料駐車場完備',
       '見学随時受付',
     ],
@@ -87,12 +88,12 @@ const studios = [
   {
     name: 'LYFE（ライフ）金沢',
     image: '/images/studios/lyfe-kanazawa.webp',
-    price: '月2回 13,200円〜',
-    trial: '体験レッスンあり',
+    price: '月2回 13,200円 / 月4回 26,400円（税込）',
+    trial: '初回体験 5,000円（税込・通常7,700円）',
     features: ['女性専用', 'パーソナル専門', '経験豊富な講師', 'ヨガも可能'],
     description: '女性専用のプライベートマシンピラティススタジオです。経験10年以上の女性インストラクター4名が在籍しています。リフォーマーを使ったパーソナルレッスンに加え、ヨガ・コンディショニング・マインドフルネスなど多彩なプログラムを提供しています。',
     access: '金沢市新保本エリア',
-    address: '石川県金沢市新保本5-157',
+    address: '石川県金沢市新保本5-157-B',
     popularPlan: {
       name: '月4回プラン',
       description: '女性専用プライベートマシンピラティスです。経験豊富なインストラクターによるマンツーマン指導しています。',
@@ -101,8 +102,9 @@ const studios = [
     options: [
       '月2回プラン（13,200円）',
       '月4回プラン（26,400円）',
-      '月5回プラン',
-      '体験レッスン受付中',
+      '5回チケット（35,000円・4ヶ月以内）',
+      'ドロップイン（7,700円）',
+      '指名料 2,200円',
     ],
     userProfile: {
       ageRange: '30代〜50代が中心',
@@ -117,21 +119,21 @@ const studios = [
   },
   {
     name: 'AND STUDIO（アンドスタジオ）金沢',
-    price: '月額 8,680円〜',
-    trial: '体験レッスンあり',
-    features: ['通い放題あり', '20名の講師', 'ヨガ＆ピラティス', '最安級'],
-    description: '20名の経験豊かなインストラクターが在籍する総合スタジオです。ヨガ・ホットヨガ・エアリアルヨガ・ピラティスなど多彩なプログラムを提供しています。金沢では唯一の通い放題システムで、月会費8,680円からとリーズナブルです。',
-    access: '金沢市内（詳細は公式サイトでご確認ください）',
-    address: '石川県金沢市（詳細は公式サイトでご確認ください）',
+    price: '月額 9,700円〜（税込）',
+    trial: '体験 1,100円〜（税込）',
+    features: ['通い放題あり', '20名の講師', 'ヨガ＆ピラティス', '駐車場25台'],
+    description: '20名の経験豊かなインストラクターが在籍する総合スタジオです。ヨガ・ホットヨガ・エアリアルヨガ・ピラティスなど多彩なプログラムを提供しています。通い放題は平日17時までの DAYTIME が月9,700円、時間制限のない FREE が月11,000円です。',
+    access: '金沢市新保本町・スタジオ前に駐車場25台',
+    address: '石川県金沢市新保本町5-157',
     popularPlan: {
-      name: '通い放題プラン',
-      description: 'ヨガ・ピラティス・エアリアルヨガなど全プログラムが通い放題です。',
-      price: '月額 8,680円〜（税込）',
+      name: '通い放題FREE',
+      description: '回数や時間の制限なく通えるプランです。',
+      price: '月額 11,000円（税込）',
     },
     options: [
-      '通い放題プラン（8,680円〜）',
-      'ドロップイン（都度払い）',
-      '体験レッスン受付中',
+      '通い放題DAYTIME（平日17時まで）9,700円／通い放題FREE 11,000円／平日ナイト 9,980円',
+      'ドロップイン 1回 3,300円／5回チケット 12,000円',
+      '入会金 5,500円・事務手数料 1,100円',
       'エアリアルヨガも受講可能',
     ],
     userProfile: {
@@ -145,17 +147,17 @@ const studios = [
     },
   },
   {
-    name: 'ピラティス教室Hirameき',
-    price: '料金は公式サイトでご確認ください',
-    trial: '体験レッスンあり',
+    name: 'ブリービクス教室 -Hirameki-（ヒラメキ）',
+    price: '月謝 6,000円（4回）',
+    trial: '体験レッスンあり（料金は公式サイトに記載なし）',
     features: ['少人数制8名', '入会金なし', 'アットホーム'],
-    description: '金沢市駅西新町にある少人数制ピラティス教室です。各クラス最大8名の少人数制で丁寧な指導です。入会金・年会費なしの月謝制です。初心者から経験者まで幅広く対応しています。',
-    access: '金沢駅西新町エリア',
-    address: '石川県金沢市駅西新町（詳細は公式サイトでご確認ください）',
+    description: '呼吸と姿勢を整える体操「ブリービクス」の教室です。公式サイトではピラティスとは案内していないため、ピラティスを受けたい方はご注意ください。各クラス8名までの少人数制で、入会金・年会費のない月謝制です。',
+    access: '金沢市駅西（場所の詳細は問い合わせ後に案内）',
+    address: '石川県金沢市駅西',
     popularPlan: {
       name: '月4回プラン',
       description: '少人数制グループレッスンです。入会金・年会費なしのシンプルな月謝制です。',
-      price: '料金は公式サイトでご確認ください',
+      price: '月4回 6,000円',
     },
     options: [
       '入会金・年会費なし',
@@ -169,7 +171,7 @@ const studios = [
     basicInfo: {
       hours: '公式サイトでご確認ください',
       closed: '不定休',
-      facilities: ['マット', 'ピラティス器具', '更衣スペース'],
+      facilities: ['マット（無料貸し出し）', '駐車場（月1,000円）'],
     },
   },
   {
@@ -206,7 +208,7 @@ const studios = [
 const faqs = [
   {
     question: 'ピラティス初心者でも大丈夫ですか？',
-    answer: '問題ありません。金沢エリアのスタジオはほとんどが初心者歓迎です。DEPは理学療法士が在籍し初心者にも丁寧に指導しています。Hirameきは少人数制で安心です。',
+    answer: '問題ありません。金沢エリアのスタジオはほとんどが初心者歓迎です。DEPは理学療法士または作業療法士が担当します。ウェルネス・ラボは動画を見ながら自分で動く形式で、60分の無料体験があります。',
   },
   {
     question: 'マットピラティスとマシンピラティスの違いは？',
@@ -214,7 +216,7 @@ const faqs = [
   },
   {
     question: '金沢のピラティスの料金相場は？',
-    answer: '通い放題は月額8,680円〜、パーソナルはDEP 金沢店が月2回17,000円〜（税込・2026年11月13日に公式で確認）です。グループレッスンの月4回料金は店舗により異なるため、各スタジオの公式サイトでご確認ください。',
+    answer: '動画を見ながら行うマシンピラティスのウェルネス・ラボが月4回8,778円・通い放題10,978円、ヨガ中心のAND STUDIOの通い放題が月9,700円〜です。マンツーマンの月4回は、LYFEが26,400円、24/7ピラティスが27,000円〜、DEPが32,000円です（税込・2026年12月30日に公式で確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -234,11 +236,11 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'DEP金沢店、ウェルネス・ラボ、AND STUDIO、Hirameきは男性も通えます。LYFEは女性専用です。',
+    answer: 'ウェルネス・ラボとAND STUDIOは、公式サイトで男性の利用も案内しています。LYFEと24/7ピラティス 金沢店は女性専用です。ほかのスタジオは予約時にご確認ください。',
   },
   {
     question: '駐車場はありますか？',
-    answer: 'ウェルネス・ラボは無料駐車場完備です。金沢は車社会なので、多くのスタジオが駐車場を用意しています。',
+    answer: 'ウェルネス・ラボは無料駐車場、AND STUDIOとLYFEはスタジオ前に25台分の駐車場があります。DEP 近岡スタジオにも駐車場があります。',
   },
   {
     question: 'ピラティスはどのくらいで効果が出ますか？',
@@ -261,7 +263,7 @@ export default function KanazawaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス金沢おすすめ6選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -281,6 +283,17 @@ export default function KanazawaPage() {
             </nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">金沢のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月30日に各公式ページで確認）</p><p><strong>マシンピラティスに月4回通う場合、最も安いのはウェルネス・ラボ 金沢駅西の8,778円</strong>（税込）です。動画を見ながら自分で行う1回30分の形式で、通い放題は10,978円です。</p><p>指導者とのマンツーマンは、LYFE が月4回 26,400円、24/7ピラティスが27,000円、DEP が32,000円です。体験はウェルネス・ラボと24/7ピラティスが無料です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[640px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left">スタジオ</th><th className="px-4 py-3 text-left">体験</th><th className="px-4 py-3 text-left">月額・回数の料金</th><th className="px-4 py-3 text-left">形式</th><th className="px-4 py-3 text-left">場所</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ウェルネス・ラボ 金沢駅西</td><td className="px-4 py-3">無料（60分）</td><td className="px-4 py-3">月4回 8,778円／通い放題 10,978円<br />平日10〜17時の通い放題 8,778円</td><td className="px-4 py-3">動画を見ながら行うマシン（1回30分・24時間）</td><td className="px-4 py-3">金沢市鞍月5-66<br />無料駐車場あり</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">AND STUDIO</td><td className="px-4 py-3">1,100円〜</td><td className="px-4 py-3">通い放題 11,000円／平日17時まで 9,700円／平日ナイト 9,980円<br />1回 3,300円・5回券 12,000円</td><td className="px-4 py-3">ヨガ中心のグループ（ピラティスのクラスあり）</td><td className="px-4 py-3">金沢市新保本町5-157<br />駐車場25台</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">LYFE</td><td className="px-4 py-3">5,000円（通常 7,700円）</td><td className="px-4 py-3">月2回 13,200円／月4回 26,400円<br />1回 7,700円・5回券 35,000円</td><td className="px-4 py-3">マシンの個別指導（女性専用）</td><td className="px-4 py-3">金沢市新保本5-157-B<br />駐車場25台（AND STUDIOと共用）</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">24/7ピラティス 金沢店</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">月2回 14,500円〜／月4回 27,000円〜／月8回 52,000円〜<br />入会金なし</td><td className="px-4 py-3">マシンの個別指導（女性専用・個室）</td><td className="px-4 py-3">バス停「香林坊」徒歩2分</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">DEP 金沢店 近岡スタジオ</td><td className="px-4 py-3">2,980円（LINE予約限定・通常 9,900円）</td><td className="px-4 py-3">月2回 17,000円／月4回 32,000円／月7回 54,600円<br />1回 12,000円</td><td className="px-4 py-3">マシンの個別指導（理学療法士・作業療法士）</td><td className="px-4 py-3">金沢市近岡町428-1 3階<br />日曜・12/29〜1/3休</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ブリービクス教室 -Hirameki-</td><td className="px-4 py-3">あり（料金の記載なし）</td><td className="px-4 py-3">月4回 6,000円<br />入会金・年会費なし</td><td className="px-4 py-3">呼吸と姿勢の体操「ブリービクス」のグループ（8名まで）。公式サイトではピラティスとは案内していない</td><td className="px-4 py-3">金沢市駅西（詳細は問い合わせ後に案内）</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://pilatesstudio.jp/" target="_blank" rel="noopener noreferrer" className="underline">ウェルネス・ラボ</a>／<a href="https://and-studio.net/" target="_blank" rel="noopener noreferrer" className="underline">AND STUDIO</a>／<a href="https://lyfe-andstudio.jp/" target="_blank" rel="noopener noreferrer" className="underline">LYFE</a>／<a href="https://247-sports.jp/pilates/studio/hokuetsu/ishikawa/kanazawa.html" target="_blank" rel="noopener noreferrer" className="underline">24/7ピラティス 金沢店</a>／<a href="https://dep-pilates.com/price/" target="_blank" rel="noopener noreferrer" className="underline">DEP 料金</a>／<a href="https://dep-pilates.com/shop/" target="_blank" rel="noopener noreferrer" className="underline">DEP 店舗一覧</a>／<a href="https://www.breabics-hirameki.com/lesson" target="_blank" rel="noopener noreferrer" className="underline">ブリービクス教室</a>（いずれも2026年12月30日確認）。ブリービクス教室は税の記載がなく、ほかは税込です。AND STUDIO は入会金5,500円（確認日は0円キャンペーン中）と事務手数料1,100円、LYFE は指名料2,200円が別にかかります。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p>
+        </div></section>
         <AreaConclusion studios={studios} areaName="金沢" />
 
 
@@ -357,22 +370,22 @@ export default function KanazawaPage() {
                 </thead>
                 <tbody>
                   <tr className="border-b border-warm-200">
-                    <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">店舗により異なります</td>
+                    <td className="px-4 py-3 font-medium">マシンのセルフ形式（月4回）</td>
+                    <td className="px-4 py-3">8,778円（ウェルネス・ラボ・動画を見ながら行う形式）</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
                     <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 8,680円〜26,400円</td>
+                    <td className="px-4 py-3">月4回 26,400円〜32,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
-                    <td className="px-4 py-3">2,980円〜</td>
+                    <td className="px-4 py-3">無料〜5,000円</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              金沢エリアでは全国チェーンのスタジオに加え、地元密着型のスタジオも選べます。冬場は通いづらくなりがちなため、駅直結や駅近のスタジオを選ぶと継続率がアップします。月額制なら冬場の運動不足解消にも効果的です。近隣の名古屋エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              金沢エリアでは全国チェーンのスタジオに加え、地元密着型のスタジオも選べます。掲載店には車で通う立地のスタジオが多いため、駐車場の有無と、雪の日の通いやすさを確認しておくと安心です。
             </p>
           </div>
         </section>
@@ -387,7 +400,7 @@ export default function KanazawaPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">金沢駅からのルートは事前に確認を</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  金沢エリアのスタジオは金沢駅周辺が中心です。駅の出口によってスタジオまでの距離が変わることがあるため、初めて訪れる際はGoogleマップで経路を確認し、余裕を持って到着できるようにすることをおすすめします。
+                  掲載店は、鞍月・近岡町・新保本・香林坊など、金沢駅から離れた場所にあります。初めて訪れる際は地図で経路と駐車場を確認し、余裕を持って到着できるようにすることをおすすめします。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
@@ -462,8 +475,8 @@ export default function KanazawaPage() {
                   月額2万円未満で通えるスタジオです（店舗カードの料金）。
                 </p>
                 <ul className="space-y-2 text-sm">
-                  <li className="text-warm-700">• AND STUDIO（アンドスタジオ）金沢（月額 8,680円〜）</li>
-                  <li className="text-warm-700">• ウェルネス・ラボ 金沢駅西（月額 8,778円（税込）〜）</li>
+                  <li className="text-warm-700">• ウェルネス・ラボ 金沢駅西（月4回 8,778円）</li>
+                  <li className="text-warm-700">• AND STUDIO（アンドスタジオ）金沢（月額 9,700円〜）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -521,36 +534,38 @@ export default function KanazawaPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 〜13,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">月3〜4回</p>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月4回〜通い放題</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  グループレッスンが中心です。
+                  セルフ形式のマシンと、ヨガ中心のグループです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• ウェルネス・ラボ 金沢駅西（月額 8,778円〜）</li>
-                  <li>• AND STUDIO 金沢（月額 8,680円〜）</li>
+                  <li>• ウェルネス・ラボ 金沢駅西（月4回 8,778円）</li>
+                  <li>• AND STUDIO 金沢（通い放題 9,700円〜）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-500 rounded-lg p-6 text-center bg-warm-50">
                 <div className="inline-block bg-warm-800 text-white text-xs px-3 py-1 rounded-full mb-2">人気</div>
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜15,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 13,000〜17,000円</h3>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月2回</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  マシン専門スタジオです。
+                  マンツーマンのマシンピラティスです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
-                  <li>• LYFE 金沢（月2回 13,200円〜）</li>
+                  <li>• LYFE 金沢（月2回 13,200円）</li>
                   <li>• 24/7ピラティス 金沢店（月2回 14,500円〜）</li>
-                  <li>• ピラティススタジオDEP 金沢店（月2回 17,000円〜）</li>
+                  <li>• ピラティススタジオDEP 金沢店（月2回 17,000円）</li>
                 </ul>
               </div>
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
-                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 16,000〜29,000円</h3>
-                <p className="text-3xl font-bold text-warm-800 mb-4">通い放題</p>
+                <h3 className="text-lg font-bold text-warm-900 mb-2">予算 26,000〜32,000円</h3>
+                <p className="text-3xl font-bold text-warm-800 mb-4">月4回</p>
                 <p className="text-sm text-warm-600 mb-4">
-                  毎日通いたい方向けです。
+                  マンツーマンを週1回受けたい方向けです。
                 </p>
                 <ul className="text-sm text-warm-700 space-y-1">
+                  <li>• LYFE 金沢（月4回 26,400円）</li>
                   <li>• 24/7ピラティス 金沢店（月4回 27,000円〜）</li>
+                  <li>• ピラティススタジオDEP 金沢店（月4回 32,000円）</li>
                 </ul>
               </div>
             </div>
@@ -658,7 +673,7 @@ export default function KanazawaPage() {
               体験レッスンのご予約
             </h2>
             <p className="text-warm-200 mb-8 leading-relaxed">
-              初回限定の体験レッスン無料〜3,850円です。<br />
+              掲載店の体験は無料〜5,000円です。<br />
               まずは体験レッスンへの参加をおすすめします。
             </p>
             <Link
