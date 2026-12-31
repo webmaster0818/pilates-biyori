@@ -2192,3 +2192,7 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 記事 jiritsu-shinkei・asa-yoru・biyou・semi-personal：冒頭に答えの表。論文（Europe PMC で要旨を確認）・厚労省の睡眠ガイド・公式料金を出典にし、共通図 MorningNightDiagram・GroupVsPersonalDiagram・PostureDiagram はこの4頁から外した（部品は未変更）。
 - 共通図 BreathingDiagram（breathing・jiritsu-shinkei・suimin・yoga-difference の4頁）の「交感神経が優位」「副交感神経が優位」を、動きの説明だけにした。hie-mukumi の「男性18人の研究」に過体重・肥満の条件を追記。
 - 🔁見直し：Lume の12月キャンペーンは載せていない。zen place の体験 500円は 2027年1月末まで＝2/1 に両エリアの早見表を通常料金へ。
+
+## 2027-01-01 0:00 受け皿強化①：12/31 で切れた特典の差し替え・店舗数の訂正
+- 🚨title・店舗頁の【YYYY年M月】はビルド日の自動表記をやめた（確認していない頁まで新しい月に見えるため）。ブランド頁＝`updatedAt` の月。公式と照合せずに直したときは `titleMonth` で月を止める（kasane）。店舗頁（BrandAreaReceiver）＝`MONTH_CHECKED` に入れた店だけ進む。
+- 期限つきの特典は `data/brands.ts` の 🔁 コメントに次に外す日を書いた（`grep -n "🔁2027" data/brands.ts`）。
