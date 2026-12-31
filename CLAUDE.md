@@ -2172,3 +2172,10 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 記事：pilates-seirichu・pilates-nekoze-makigata（題名の「根本から治す」を外す）・mat-machine-difference を PubMed／ヘルスケアラボの出典つきに。
 - 🔁1/1：RENO ひばりヶ丘の体験0円は 12月末まで（data/area-studios.ts と /area/hibarigaoka/ の表・答え・FAQ）。🔁2/1：zen place 1月体験、ELEMENT 駒沢大学 1月体験0円。
 - AreaMarketComparison は price の最初の「n円」を月額として拾う＝1回料金を先頭に書かない。
+
+## 2026-12-31 ①朝ルーチン：東広島 3→6店・Lucina 東久留米・期限切れ2頁
+- /area/higashi-hiroshima/：pilates K ゆめタウン東広島店・ELEMENT 西条店・La pilates 東広島店を公式店舗頁の値で追加（リンクは公式の通常リンク＝計測リンクにするかは運営判断）。PILATES STUDIO HAKU 西条店は公式ページが見つからず未追加。🔁1/4 以降：ELEMENT 西条店の説明にある年末年始休業（〜1/3）を外す。
+- /area/higashikurume/：Lucina の felmat リンク1本 → 公式の店舗頁（felmat 1/1 集客停止）。2027年2月末で営業終了の告知はそのまま。
+- /area/akashi/：anella の「12/30までの入会キャンペーン0円」を外した（公式の期間 12/1〜12/30）。/area/kitahama/：Ua pilates・MIKOTO の 12/30 までのキャンペーンを外し、Ua の体験は通常 13,000円。🔁1/1：同頁の Pilates Bodywork Studio「12月31日まで」（説明・早見表の下・選び方）を外す。
+- /area/soka/ の NeBoMo「男性可」：公式サイトが見つからず未確認（文は未変更）。
+- 比較表の「1回」の幅は、月額制の店の都度料金（K 3,850円・La pilates 14,000円）も含めて書く。
