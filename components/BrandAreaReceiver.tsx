@@ -18,9 +18,15 @@ import { storePageOf } from "@/lib/storePages";
 // ブランド×エリア受け皿。指名クエリ「{ブランド} ピラティス {エリア}」の受け皿。
 // 実店舗データ（brands-aggregate.json一致）＋ブランド編集データ＋ブランド/エリアへの三角リンク。
 // brandSlug でBDC以外のブランド（club-pilates等）にも汎用対応。
-// 月表記は自動更新（手動更新は陳腐化するため）
-const _now = new Date()
-const MONTH_TAG = `【${_now.getFullYear()}年${_now.getMonth() + 1}月】`
+// 月表記は、中身を公式と照合して直した店舗だけ手で進める（2027-01-01 変更: ビルド日の自動表記だと、確認していない頁まで新しい月に見えるため）
+const MONTH_DEFAULT = "2026年12月";
+const MONTH_CHECKED: Record<string, string> = {
+  "rintosull-oji": "2027年1月",
+  "rintosull-honatsugi": "2027年1月",
+  "rintosull-katsura": "2027年1月",
+  "club-pilates-toyosu": "2027年1月",
+  "club-pilates-kagurazaka": "2027年1月",
+};
 const LABEL_GEO = "2026年12月15日・17日"
 
 export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStore; brandSlug?: string }) {
@@ -169,7 +175,7 @@ export function BrandAreaReceiver({ store, brandSlug = "bdc" }: { store: BdcStor
           <h1 className="text-2xl md:text-3xl font-light text-warm-900 tracking-tight mb-3">
             {store.h1Text ?? <>{store.areaQuery}の{brandName}{store.nameAlias ? `（${store.nameAlias}）` : ""}｜{store.h1Words ?? ""}料金・体験・{store.hours ? "営業時間・" : ""}アクセス</>}
             <span className="block text-base text-warm-500 mt-2 font-light">
-              マシンピラティス専門「{store.storeName}」の情報を当サイトの掲載データにもとづいて掲載しています{MONTH_TAG}
+              マシンピラティス専門「{store.storeName}」の情報を当サイトの掲載データにもとづいて掲載しています{`【${MONTH_CHECKED[store.urlSlug] ?? MONTH_DEFAULT}】`}
             </span>
           </h1>
           )}

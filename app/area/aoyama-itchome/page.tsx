@@ -281,7 +281,7 @@ const studios = [
       'チケット 4回 48,400円（有効3ヶ月）〜16回 140,800円（有効6ヶ月）',
       'インストラクター指名料 1回550円〜3,300円（指名なしは追加料金なし）',
       '入会時の費用は無料体験のときに案内（公式サイトに金額の記載なし）',
-      '12月31日までのキャンペーン：月1〜4回コースは初月の会費が無料（年末特大キャンペーン・公式 2026年12月24日確認）',
+      '入会時は初月分と翌月分の会費を先払い（初月会費無料のキャンペーンは2026年12月31日まで。公式の表示は12月31日までのまま・2027年1月1日確認）',
     ],
     userProfile: {
       genderRatio: '男女とも利用可（公式に「男性のお客様も多数」と記載）',
@@ -352,7 +352,7 @@ export default function AoyamaItchomePage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月24日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス青山・青山一丁目おすすめ9選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -407,7 +407,7 @@ export default function AoyamaItchomePage() {
               </table>
             </div>
             <p className="text-warm-600 leading-relaxed mt-4 text-sm"><strong>マシンピラティスに月4回通うと毎月いくら？</strong> 月会費に、毎月かかる施設維持費などを足した額で比べます。グループは、Sky Pilates Tokyo 表参道店が4回券12,000円（1か月有効・月会費なし）、ピラティスK 表参道店が14,245円（月会費13,420円＋施設維持費825円。東京23区内は2027年2月度の会費から施設維持費が1,210円に変わり14,630円）、zen place pilates 六本木が15,950円（15,400円＋設備運営管理費550円）、BDC PILATES 表参道が17,050円（16,280円＋施設維持費770円）です。Pilates KASANE 表参道店は月会費15,400円（11月22日確認・毎月の別費用は未確認）です。マンツーマンは、Dee Pilates が33,600円、Viel Aoyama（女性）が50,000円、B&B南青山が4回券50,000円（1年有効）です。</p>
-            <p className="text-warm-600 leading-relaxed mt-4 text-sm"><strong>体験と入会特典の期限</strong>：BDC PILATES のグループ体験1,100円は1月31日まで・限定15名です。zen place の体験・入会キャンペーンは、2027年1月1日〜31日に体験を予約した初めての方が対象です。Dee Pilates は12月31日まで、月1〜4回コースの初月会費が無料です。</p>
+            <p className="text-warm-600 leading-relaxed mt-4 text-sm"><strong>体験と入会特典の期限</strong>：BDC PILATES のグループ体験1,100円は1月31日まで・限定15名です。zen place の体験・入会キャンペーンは、2027年1月1日〜31日に体験を予約した初めての方が対象です。Dee Pilates の初月会費無料（月1〜4回コース）は2026年12月31日までの案内で、公式サイトの表示も12月31日までのままです（2027年1月1日確認）。</p>
             <p className="text-warm-600 leading-relaxed mt-4 text-sm">青山一丁目駅から徒歩5分以内で通えるのは、掲載スタジオではDee Pilates・Viel Aoyama・B&B南青山の3つで、すべてマンツーマンです。月4回で1回あたりに直すと、Dee Pilates が8,400円、Viel Aoyama（女性）と B&B南青山が12,500円です。月1万円台のグループレッスンで探すなら、銀座線で2駅の表参道側（ピラティスK・BDC PILATES・Pilates KASANE など）まで広げると選択肢が増えます。</p>
             <p className="text-warm-600 leading-relaxed mt-3 text-sm">男性が通えるのは、Dee Pilates 青山一丁目店・Viel Aoyama（男性料金あり）・BDC PILATES 表参道スタジオ（女性専用は恵比寿店のみ）・Pilates KASANE 表参道店・zen place pilates 六本木（男女共用）です。ピラティスK 表参道店と a.pilates は女性専用です。B&B南青山と Sky Pilates Tokyo は、公式サイトで男女の利用条件の記載を確認できませんでした（2026年12月24日確認）。</p>
             <p className="text-warm-600 leading-relaxed mt-3 text-sm">Viel Aoyama の料金は、女性が体験8,800円（60分）・都度13,200円・月2回26,000円・月4回50,000円・月8回98,000円、男性が都度22,000円・月4回88,000円、入会金33,000円です（公式の料金ページ・2026年12月24日確認）。口コミは Google マップに投稿があり、公式サイトのトップにもその Google の口コミ（2023年5〜6月の投稿5件）が表示されています。ホットペッパービューティーなどの口コミサイトへの掲載は見当たりませんでした（2026年11月11日確認）。</p>

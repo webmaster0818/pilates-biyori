@@ -60,7 +60,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月28日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス西田辺おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -168,7 +168,7 @@ export default function Page() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-warm-500 text-xs mt-4">※ トトヤセの入会金は33,000円で、今月中の入会なら無料と案内されています（2026年12月28日確認）。</p>
+              <p className="text-warm-500 text-xs mt-4">※ トトヤセの入会金は33,000円で、今月中の入会なら無料と案内されています（2027年1月1日確認）。</p>
             </div>
           </div>
         </section>

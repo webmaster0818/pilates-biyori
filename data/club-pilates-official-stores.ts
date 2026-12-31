@@ -3,6 +3,7 @@
 // 2026-11-22: 公式一覧（88店・URL 完全一致）と全88店舗ページを取り直して照合。差はみなとみらい店に料金が載ったことだけ（月4回14,190円／月8回26,290円／通い放題40,590円）→その1行のみ更新、asOf を11/22に。
 // 2026-12-03: 公式一覧（88店・URL 完全一致）と全88店舗ページを取り直して照合。差はおおたかの森店の月8回（24,090円→19,910円）だけ→その1行のみ更新、asOf を12/3に。
 // 2026-12-23: 公式一覧（88店・URL 完全一致）と全88店舗ページを取り直して照合。月会費・入会金とも差なし→asOf のみ12/23に。
+// 2027-01-01: 市川店の通い放題 18,590→20,790円（店舗ページで確認・この1行だけ更新。asOf は据え置き）。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261028.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
@@ -27,7 +28,7 @@ export const CLUB_PILATES_OFFICIAL: OfficialStoreList = {
     { pref: "千葉県", name: "CLUB PILATES おおたかの森店", access: "流山おおたかの森駅より徒歩1分", address: "千葉県流山市おおたかの森西1丁目2-5 pipito2F", url: "https://clubpilates.co.jp/studio/ootakanomori/", extra: "月4回 13,090円／月8回 19,910円／通い放題 37,290円" },
     { pref: "千葉県", name: "CLUB PILATES 千葉店", access: "JR総武線 千葉駅より徒歩2分", address: "千葉市中央区新千葉2-3-3 グラディス千葉駅前 1階", url: "https://clubpilates.co.jp/studio/chiba/", extra: "月4回 11,990円／月8回 15,290円／通い放題 18,590円" },
     { pref: "千葉県", name: "CLUB PILATES 津田沼店", access: "津田沼駅より徒歩2分", address: "千葉県習志野市谷津７丁目７−１ Loharu津田沼 B館1F", url: "https://clubpilates.co.jp/studio/tsudanuma/", extra: "月4回 11,990円／月8回 15,290円／通い放題 18,590円" },
-    { pref: "千葉県", name: "CLUB PILATES 市川店", access: "JR市川駅より徒歩 1分", address: "千葉県市川市市川1-6-14 カネコビル2F", url: "https://clubpilates.co.jp/studio/ichikawa/", extra: "月4回 11,990円／月8回 15,290円／通い放題 18,590円" },
+    { pref: "千葉県", name: "CLUB PILATES 市川店", access: "JR市川駅より徒歩 1分", address: "千葉県市川市市川1-6-14 カネコビル2F", url: "https://clubpilates.co.jp/studio/ichikawa/", extra: "月4回 11,990円／月8回 15,290円／通い放題 20,790円" },
     { pref: "東京都", name: "CLUB PILATES 田町店", access: "田町駅 徒歩6分", address: "東京都港区芝浦3丁目14−15 タチバナビル2F", url: "https://clubpilates.co.jp/studio/tamachi/", extra: "月4回 14,190円／月8回 26,290円／通い放題 40,590円" },
     { pref: "東京都", name: "CLUB PILATES 神楽坂店", access: "東西線神楽坂駅 1A出口より徒歩30秒", address: "東京都新宿区神楽坂６丁目４８ トモスビル 2F", url: "https://clubpilates.co.jp/studio/kagurazaka/", extra: "月4回 14,190円／月8回 26,290円／通い放題 40,590円" },
     { pref: "東京都", name: "CLUB PILATES 西新宿店", access: "大江戸線西新宿５丁目駅から徒歩5分", address: "東京都新宿区西新宿6-20-7 コンシェリア西新宿 TOWER&#039;S WEST 1F", url: "https://clubpilates.co.jp/studio/nishishinjuku/", extra: "月4回 13,090円／月8回 24,090円／通い放題 37,290円" },

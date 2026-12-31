@@ -4407,7 +4407,7 @@ export const areaStudios: Record<string, AreaData> = {
         name: 'ピラティススタジオRENO',
         officialUrl: 'https://pilates-studio-reno.com/',
         price: '月2回 9,900円／月4回 15,400円／月8回 22,000円／通い放題 29,800円（税込）',
-        trial: '体験 通常3,300円（2026年12月末まで先着20名0円）',
+        trial: '体験 通常3,300円（税込）',
         features: ['マシンピラティス', '最大5名少人数グループ', '女性専用'],
         description: '女性専用のマシンピラティススタジオです。最大5名の少人数制グループレッスンです。ひばりヶ丘駅徒歩2分です。',
         access: 'ひばりヶ丘駅徒歩2分',

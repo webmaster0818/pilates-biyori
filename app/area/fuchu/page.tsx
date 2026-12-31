@@ -197,7 +197,7 @@ export default function FuchuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス府中おすすめ4選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -219,7 +219,7 @@ export default function FuchuPage() {
         </section>
 
         <AreaQuickAnswer areaName="府中" rows={[
-          { label: '料金', text: 'クラブピラティス（CLUB PILATES）府中店の料金は、月4回 13,090円／月8回 24,090円／通い放題 37,290円です（公式の店舗ページ・税表記なし）。入会金 5,500円（税込）と事務手数料 2,200円（税込）が別途かかります。12月入会限定で、体験当日の入会なら入会金0円です（レッスン開始月から6ヶ月の契約必須期間あり）。' },
+          { label: '料金', text: 'クラブピラティス（CLUB PILATES）府中店の料金は、月4回 13,090円／月8回 24,090円／通い放題 37,290円です（公式の店舗ページ・税表記なし）。入会金 5,500円（税込）と事務手数料 2,200円（税込）が別途かかります。体験当日の入会で入会金0円になる特典は、公式の表示が「12月入会限定」のままです（2027年1月1日確認）。1月の特典は店舗にご確認ください。' },
           { label: '体験', text: 'CLUB PILATES 府中店は30分の体験レッスンが無料です。zen place pilates 府中はマットグループ500円・マシングループ1,000円（2027年1月1日〜31日の体験予約が対象の初回体験キャンペーン）です。' },
           { label: '場所', text: 'CLUB PILATES 府中店は府中市宮町2-16-7 NSビル1F（京王線府中駅 徒歩4分）、zen place pilates 府中は宮町2-15-13 第15三ツ木ビル 9F（府中駅南口 徒歩4分）です。' },
           { label: '月4回', text: 'zen place 府中（グレード02）のマットグループ月4回は9,625円（税込・別途設備運営管理費 月550円）で、CLUB PILATES の月4回より安い料金です。マットだけなら studio 6sense が月額6,000円で通い放題です。' },

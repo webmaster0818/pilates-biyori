@@ -86,7 +86,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '月4回 8,800円〜',
-    trial: '無料体験会（当日登録で3ヶ月 月額2,980円のキャンペーン・12月末まで）',
+    trial: '無料体験会（当日登録で3ヶ月 月額1,980円のキャンペーン・2027年2月末まで）',
     features: ['女性専用', 'LAVA系列', '江坂駅徒歩1分', '割安'],
     description: 'ホットヨガLAVA系列のマシンピラティス専門スタジオです。江坂駅4番出口から徒歩1分です。月4回8,800円とリーズナブルです。2店舗通い放題プラン13,800円やプレミアムフリーフルタイム16,800円でLAVA等系列店も利用可能です。',
     access: '御堂筋線・北大阪急行「江坂駅」4番出口 徒歩1分',
@@ -100,7 +100,7 @@ const studios = [
       '2店舗通い放題プラン（月額13,800円）',
       'プレミアムフリーフルタイム（月額16,800円・LAVA等全店利用可）',
       '運営管理費 毎月680円',
-      '新規入会キャンペーン（3ヶ月 月額2,980円・12月末まで）',
+      '新規入会キャンペーン（系列全店通い放題が3ヶ月 月額1,980円・2027年2月末まで・終了後12ヶ月の継続が条件）',
     ],
     userProfile: {
       ageRange: '20代〜40代が中心',
@@ -324,7 +324,7 @@ export default function EsakaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス江坂おすすめ8選<br className="hidden md:block" />
               人気スタジオの料金プランの比較

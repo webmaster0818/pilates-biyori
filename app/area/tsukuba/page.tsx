@@ -164,7 +164,7 @@ const studios = [
     officialUrl: 'http://studio-remore.com',
     image: '/images/studios/remore.webp',
     price: 'パーソナル 4回 36,000円（税込）',
-    trial: '体験レッスン 3,000円（通常5,000円・12月末までのオープンキャンペーン）',
+    trial: '体験レッスン 5,000円（3,000円のオープンキャンペーンは2026年12月31日の申込まで・公式 2027年1月1日確認）',
     features: ['女性専用', '完全個室', 'マンツーマン', '駐車場あり'],
     description: '2026年9月10日に流山市からつくば市へ移転オープンした女性専用のマシンピラティススタジオです。完全個室・完全予約制で、インストラクターとマンツーマンのオーダーメイド指導を受けられます。つくば駅・研究学園駅から車で10分、洞峰公園から徒歩5分です。駐車場・駐輪場があります。',
     access: 'つくば駅・研究学園駅から車で10分／洞峰公園から徒歩5分',
@@ -252,7 +252,7 @@ export default function TsukubaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティスつくばおすすめ6選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -280,7 +280,7 @@ export default function TsukubaPage() {
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">モナピラティス</td><td className="px-4 py-3">1,100円</td><td className="px-4 py-3">月4回 7,920円／月6回 10,450円／月8回 12,100円（税込）</td><td className="px-4 py-3">マット・リフォーマー・ヨガのグループ・女性専用</td><td className="px-4 py-3">つくば市みどりの（駐車場あり）</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates つくば</td><td className="px-4 py-3">マット 500円／マシン 1,000円（2027年1月のキャンペーン価格）</td><td className="px-4 py-3">マット 月4回 9,625円／通い放題 14,960円、マシン 月4回 15,400円（税込）</td><td className="px-4 py-3">マット・マシンのグループ、プライベート・男女可</td><td className="px-4 py-3">つくば駅 徒歩5分／平日 9:00〜19:30・土日祝 8:30〜17:00</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES つくば店</td><td className="px-4 py-3">0円（30分）</td><td className="px-4 py-3">月4回 11,990円／月8回 21,890円／通い放題 36,190円（税表記なし）</td><td className="px-4 py-3">マシンのグループ・男女可</td><td className="px-4 py-3">つくば駅 徒歩3分（クレオ3F）／平日 7:00〜21:00・土日 7:00〜17:00</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ReMore（リモア）</td><td className="px-4 py-3">3,000円（通常5,000円・12月末まで）</td><td className="px-4 py-3">4回 36,000円／8回 68,000円／12回 96,000円（税込）</td><td className="px-4 py-3">個室のマンツーマン・女性専用</td><td className="px-4 py-3">つくば駅から車で約10分・洞峰公園 徒歩5分（駐車場あり）／9:30〜19:30</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ReMore（リモア）</td><td className="px-4 py-3">5,000円（3,000円のキャンペーンは2026年12月31日の申込まで・2027年1月1日確認）</td><td className="px-4 py-3">4回 36,000円／8回 68,000円／12回 96,000円（税込）</td><td className="px-4 py-3">個室のマンツーマン・女性専用</td><td className="px-4 py-3">つくば駅から車で約10分・洞峰公園 徒歩5分（駐車場あり）／9:30〜19:30</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">La pilates つくば店</td><td className="px-4 py-3">90分 3,000円（通常14,000円）</td><td className="px-4 py-3">月1回 12,000円／月2回 22,000円／月4回 40,000円（税込）</td><td className="px-4 py-3">整体＋マシンのマンツーマン・女性専用</td><td className="px-4 py-3">竹園ショッピングセンターE棟2F（駐車場あり）／9:00〜21:00</td></tr>
           </tbody></table></div>
           <p className="text-xs text-warm-500 mt-3 leading-relaxed">Pilates KASANE つくば店は今回公式ページを確認していないため、表に入れていません。入会金は別にかかる店があります。出典：<a href="https://www.monapila.com/membership.html" target="_blank" rel="noopener noreferrer" className="underline">モナピラティス 会費</a>／<a href="https://www.zenplace.co.jp/studios/pilates-tsukuba" target="_blank" rel="noopener noreferrer" className="underline">zen place つくば</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://clubpilates.co.jp/studio/tsukuba/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES つくば店</a>／<a href="https://studio-remore.com/service/" target="_blank" rel="noopener noreferrer" className="underline">ReMore 料金</a>／<a href="https://la-pilates.jp/studio/tsukuba/" target="_blank" rel="noopener noreferrer" className="underline">La pilates つくば店</a></p>
@@ -590,7 +590,7 @@ export default function TsukubaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、zen place pilates つくばスタジオがマットグループ 500円・マシングループ 1,000円（2027年1月のキャンペーン価格）、CLUB PILATES つくば店が「体験レッスン 無料（30分イントロクラス）」、Pilates KASANE つくば店が「体験レッスン 無料」、モナピラティス（MONA PILATES）が「体験レッスン 1,100円」、La pilates つくば店とReMoreが3,000円です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、zen place pilates つくばスタジオがマットグループ 500円・マシングループ 1,000円（2027年1月のキャンペーン価格）、CLUB PILATES つくば店が「体験レッスン 無料（30分イントロクラス）」、Pilates KASANE つくば店が「体験レッスン 無料」、モナピラティス（MONA PILATES）が「体験レッスン 1,100円」、La pilates つくば店が3,000円、ReMoreが5,000円です（店舗カードの記載）。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

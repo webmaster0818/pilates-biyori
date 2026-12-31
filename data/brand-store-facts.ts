@@ -258,12 +258,12 @@ const CP_STORES: Record<string, { path: string; eft4: number; eft8: number; unl:
   "club-pilates-nakano-sakaue": { path: "nakanosakaue", eft4: 13090, eft8: 24090, unl: 37290, fee: true },
   "club-pilates-toyosu": {
     path: "toyosu", eft4: 14190, eft8: 26290, unl: 40590,
-    campaign: "2026年12月開催の無料体験レッスン当日に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります・公式の店舗ページ 2026年12月1日確認）",
+    campaign: "2027年1月開催の無料体験レッスンに参加し、1月中に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります・公式の店舗ページ 2027年1月1日確認）",
   },
   "club-pilates-tamachi": { path: "tamachi", eft4: 14190, eft8: 26290, unl: 40590, annual: true },
   "club-pilates-kagurazaka": {
     path: "kagurazaka", eft4: 14190, eft8: 26290, unl: 40590,
-    campaign: "2026年12月中の無料体験レッスンに参加し、当日に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります・公式の店舗ページ 2026年12月1日確認）",
+    campaign: "2027年1月中の無料体験レッスンに参加し、1月中に入会した方は0円（店舗のキャンペーン。キャンペーンを適用した入会には3か月間の契約必須期間があります・公式の店舗ページ 2027年1月1日確認）",
   },
   "club-pilates-tsujido": { path: "tsujido", eft4: 14190, eft8: 26290, unl: 40590 },
   "club-pilates-fukuoka-nishijin": { path: "fukuokanishijin", eft4: 13090, eft8: 24090, unl: 37290 },
@@ -342,7 +342,7 @@ function bdc(urlSlug: string): ResolvedStoreFacts | null {
   return {
     checkedAt: CHECKED,
     price: {
-      lead: st.month3 ? "この店舗の公式ページに掲載されている料金です。グループの月3回コースがあるのは、BDC PILATESの8店舗のうち二子玉川・池袋・吉祥寺の3店舗です。" : "この店舗の公式ページに掲載されている料金です。グループの月3回コースはこの店舗にはありません（二子玉川・池袋・吉祥寺のみ）。",
+      lead: st.month3 ? "この店舗の公式ページに掲載されている料金です。グループの月3回コースがあるのは、BDC PILATESの8店舗のうち二子玉川・池袋・吉祥寺・大宮の4店舗です（大宮は2027年1月から）。" : "この店舗の公式ページに掲載されている料金です。グループの月3回コースはこの店舗にはありません（二子玉川・池袋・吉祥寺・大宮のみ）。",
       rows,
       sources: [storeSrc],
     },

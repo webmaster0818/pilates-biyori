@@ -121,7 +121,7 @@ const studios = [
     price: 'ライト 月2回 17,000円〜（税込）',
     trial: '初回体験 2,980円（税込・通常9,900円・LINE予約限定）',
     features: ['理学療法士・作業療法士が担当', '50分パーソナル', '駐車場5台', '料金エリアB'],
-    description: 'ピラティススタジオDEP（株式会社DEP・公式の店舗一覧に全国58店舗）の高松店です。理学療法士または作業療法士の国家資格を持つインストラクターが担当する50分のパーソナルマシンピラティスで、初回は90〜120分かけてカウンセリングと身体評価を行います（DEP公式）。月額は料金エリアB（ライト月2回 17,000円〜）です。',
+    description: 'ピラティススタジオDEP（株式会社DEP・公式の店舗一覧に全国57店舗）の高松店です。理学療法士または作業療法士の国家資格を持つインストラクターが担当する50分のパーソナルマシンピラティスで、初回は90〜120分かけてカウンセリングと身体評価を行います（DEP公式）。月額は料金エリアB（ライト月2回 17,000円〜）です。',
     access: 'ことでん伏石駅から2.6km・車で6分（最寄りのバス停「労住協不動産センタービル」から徒歩1分・公式の店舗ページ）',
     address: '香川県高松市松縄町1022-4 ビューティーリゾートアイリス2F',
     popularPlan: {
@@ -235,7 +235,7 @@ export default function TakamatsuPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス高松おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較

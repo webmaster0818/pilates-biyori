@@ -1,11 +1,12 @@
 // ピラティススタジオDEP 公式「店舗一覧・ご予約」（https://dep-pilates.com/shop/）の全店と、各店舗ページの「アクセス」・月額（料金エリア）
 // 2026-10-29 に公式から取得（57店舗）。2026-11-13 公式の「月額プラン エリア案内」と全58店舗ページの月額で料金エリアを取り直し（28店のエリアが変更）、恵比寿西口店を追加。2026-11-23 公式一覧に町田店（エリアS）が増えたため1行追加（他58店は URL・エリアとも 11/13 と一致を確認）。都道府県は公式一覧の見出し（または住所）による。
 // 2026-12-23: 公式一覧（58店）と「月額プラン エリア案内」（A16・B28・S14）を取り直して照合。鳥栖店が一覧から消え店舗ページも404→行を削除。福井店・高松店はエリア案内と店舗ページの月額（月2回17,000円）でエリアB→2行のみ更新。他56店は店舗名・エリアとも 11/23 と一致。
+// 2027-01-01: 公式一覧（57店・URL を全店照合）から埼玉店が消え店舗ページも404→行を削除。閉店の告知は見ていない。
 // ⚠️ 値を手で書き足さない。更新するときは公式一覧を取り直して丸ごと置き換える（scripts/gen-official-store-lists-20261029.py の手順）。
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const DEP_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月23日',
+  asOf: '2027年1月1日',
   sourceLabel: "DEP公式 店舗一覧と各店舗ページ",
   sourceUrl: "https://dep-pilates.com/shop/",
   extraLabel: "料金エリア（店舗ページの月額）",
@@ -24,7 +25,6 @@ export const DEP_OFFICIAL: OfficialStoreList = {
     { pref: "福島県", name: "ピラティススタジオDEP 郡山店", access: "JR郡山駅西口から 約3km、車で11分程", address: "福島県郡山市桑野1-15-3 MY第一ビル503", url: "https://dep-pilates.com/shop/tohoku/koriyama/", extra: "エリアA（月2回 14,800円〜）" },
     { pref: "栃木県", name: "ピラティススタジオDEP 宇都宮店", access: "JR宇都宮駅東口の一般乗降場から 2.1km、車で7分", address: "栃木県宇都宮市峰1-15-6 渡辺ビル2階", url: "https://dep-pilates.com/shop/kanto/utsunomiya/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "群馬県", name: "ピラティススタジオDEP 高崎店", access: "高崎駅東口から １km、車で4分、徒歩で12分程度", address: "群馬県高崎市北双葉町9-10 林ビル2階", url: "https://dep-pilates.com/shop/kanto/takasaki/", extra: "エリアB（月2回 17,000円〜）" },
-    { pref: "埼玉県", name: "ピラティススタジオDEP 埼玉店", access: "東武野田線 東岩槻駅から 徒歩1分", address: "埼玉県さいたま市岩槻区東岩槻1丁目9-29 駅前ビル 2F", url: "https://dep-pilates.com/shop/kanto/saitama/", extra: "エリアS（月2回 19,200円〜）" },
     { pref: "千葉県", name: "ピラティススタジオDEP 千葉店 Schritt", access: "京成千葉線千葉中央駅改札出口から 約350m、徒歩3分", address: "千葉県千葉市中央区中央3-18-3 加瀬ビル158 404号室", url: "https://dep-pilates.com/shop/kanto/chiba-schritt/", extra: "エリアB（月2回 17,000円〜）" },
     { pref: "東京都", name: "ピラティススタジオDEP 恵比寿東口店", access: "JR恵比寿駅東口から 350m、徒歩で約5分", address: "東京都渋谷区恵比寿1丁目22-10グランデュオ恵比寿III 3Ｆ", url: "https://dep-pilates.com/shop/kanto/ebisu-east/", extra: "エリアS（月2回 19,200円〜）" },
     { pref: "東京都", name: "ピラティススタジオDEP 恵比寿西口店", access: "JR恵比寿駅西口から 約300m、徒歩5分", address: "東京都渋谷区恵比寿西1丁目17-1 恵比寿第一ビル 8階", url: "https://dep-pilates.com/shop/kanto/ebisu-west/", extra: "エリアS（月2回 19,200円〜）" },

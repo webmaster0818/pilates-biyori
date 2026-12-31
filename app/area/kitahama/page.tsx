@@ -57,7 +57,7 @@ const studios = [
     officialUrl: 'https://www.butterfly-jp.net/price',
     image: '/images/studios/pilates-bodywork-kitahama.webp',
     price: '月4回 11,000円（ライト4）〜／グループ1回券 3,850円（税込）',
-    trial: 'グループ体験 1,000円・プライベート体験 5,500円（公式トップの2026年12月キャンペーン・12月31日まで。入会金0円とグループ月謝2か月半額〔6か月の継続が条件〕も同じ期限。料金ページの通常のプライベート体験は指名50分と同じ8,800円・税込・2026年12月26日確認）',
+    trial: 'プライベート体験 8,800円（指名50分と同じ・税込）。グループ体験の通常料金は公式の料金ページに記載なし。入会金は通常3,300円（グループ体験1,000円・プライベート体験5,500円・入会金0円の12月キャンペーンは12月31日まで。公式の表示は12月分のまま・2027年1月1日確認）',
     features: ['北浜駅徒歩3分', 'グループ・プライベート', '月謝プランは全店共通価格', '東京・京都・名古屋にも店舗'],
     description: '北浜駅から徒歩3分、TAG北浜ビル2階のマシンピラティススタジオです。リフォーマーのグループレッスンとプライベートレッスン（50分）があります。月謝プランは東京・大阪・京都・名古屋の全店共通価格で、ライト4（月4回）11,000円・ライト6 12,980円・スタンダード（1日1回まで）15,290円・プラチナ（完全Free）19,800円などです。プラン登録料は3,300円、契約回数を超えた分は1回2,000円です（公式料金ページ・税込・2026年10月16日確認）。',
     access: '地下鉄「北浜駅」徒歩1分 / Osaka Metro御堂筋線「淀屋橋駅」徒歩5分（公式アクセスページ。料金ページ等では北浜3分・淀屋橋6分の表記もあり）',
@@ -291,7 +291,7 @@ export default function KitahamaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月31日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス北浜・淀屋橋おすすめ7選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較
@@ -316,10 +316,10 @@ export default function KitahamaPage() {
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Ua pilates 北浜（平野町2-2-8 イシモトビル9F）</td><td className="px-4 py-3">徒歩約5分</td><td className="px-4 py-3">北浜駅 徒歩約5分</td><td className="px-4 py-3">パーソナル・セミパーソナル</td><td className="px-4 py-3">ショートパーソナル（30分）月2回 11,000円</td><td className="px-4 py-3">13,000円</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">PILATES STUDIO JOODY 本町（平野町4-8-5）</td><td className="px-4 py-3">13号出口 徒歩5分</td><td className="px-4 py-3">肥後橋駅 6号出口 徒歩5分</td><td className="px-4 py-3">パーソナル・ペアのセミパーソナル（女性専用）</td><td className="px-4 py-3">セミパーソナル マンスリー2 10,560円（1名）</td><td className="px-4 py-3">パーソナル 7,920円〜／セミパーソナル 5,280円〜（1名）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">MIKOTO pilates studio（江戸堀1-8-17 アール肥後橋5F）</td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">肥後橋駅 6番出口 徒歩1分</td><td className="px-4 py-3">マットピラティス中心の少人数制グループ・プライベート</td><td className="px-4 py-3">ライト（月4回）4,980円</td><td className="px-4 py-3">無料</td></tr>
-          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Bodywork Studio（伏見町2-3-9 TAG北浜ビル2F）</td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">北浜駅 徒歩1分</td><td className="px-4 py-3">リフォーマーのグループ・プライベート</td><td className="px-4 py-3">ライト4（月4回）11,000円</td><td className="px-4 py-3">12月キャンペーン（12月31日まで）：グループ 1,000円・プライベート 5,500円</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Bodywork Studio（伏見町2-3-9 TAG北浜ビル2F）</td><td className="px-4 py-3">徒歩5分</td><td className="px-4 py-3">北浜駅 徒歩1分</td><td className="px-4 py-3">リフォーマーのグループ・プライベート</td><td className="px-4 py-3">ライト4（月4回）11,000円</td><td className="px-4 py-3">プライベート 8,800円（グループの通常料金は記載なし。1,000円の12月キャンペーンは終了）</td></tr>
           <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオ進化（北浜1-1-20 北浜三ツ星ビル8F）</td><td className="px-4 py-3">公式に記載なし</td><td className="px-4 py-3">北浜駅 26番出口 徒歩3分</td><td className="px-4 py-3">リフォーマーのグループ（女性限定）</td><td className="px-4 py-3">月2回 9,900円（税表記なし）</td><td className="px-4 py-3">7,700円（2回分）</td></tr>
           <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 南森町（天神橋2-3-16）</td><td className="px-4 py-3">—（北浜駅から堺筋線で1駅）</td><td className="px-4 py-3">南森町駅 4B出口 徒歩1分</td><td className="px-4 py-3">マットグループ・プライベート</td><td className="px-4 py-3">マットグループ月4回 9,625円（ほかに設備運営管理費 月550円）</td><td className="px-4 py-3">マットグループ 500円（2027年1月のキャンペーン価格）</td></tr>
-        </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">月額をいちばん抑えられるのは MIKOTO（ライト 月4回 4,980円）で、淀屋橋駅のすぐそばでリフォーマーのグループに通いたい場合は Pilates Bodywork Studio（ライト4 月4回 11,000円）、マンツーマンなら ビーキューブ・Ua pilates・PILATES STUDIO JOODY が候補です。zen place 南森町は北浜駅から堺筋線で1駅のため、マットグループを続けたい方向けです。</p><p className="text-warm-600 leading-relaxed mt-2 text-sm">12月31日までに申し込む場合は、Pilates Bodywork Studio が入会金0円・グループ月謝2か月半額（6か月の継続が条件）です（各公式サイト・2026年12月26日確認）。</p></div></section>
+        </tbody></table></div><p className="text-warm-600 leading-relaxed mt-4 text-sm">月額をいちばん抑えられるのは MIKOTO（ライト 月4回 4,980円）で、淀屋橋駅のすぐそばでリフォーマーのグループに通いたい場合は Pilates Bodywork Studio（ライト4 月4回 11,000円）、マンツーマンなら ビーキューブ・Ua pilates・PILATES STUDIO JOODY が候補です。zen place 南森町は北浜駅から堺筋線で1駅のため、マットグループを続けたい方向けです。</p><p className="text-warm-600 leading-relaxed mt-2 text-sm">Pilates Bodywork Studio の入会金0円・グループ月謝2か月半額は12月31日までのキャンペーンでした。公式の表示は12月分のままで、1月分はまだ載っていません（2027年1月1日確認）。</p></div></section>
         <AreaConclusion studios={studios} areaName="北浜・淀屋橋" />
 
 
@@ -468,7 +468,7 @@ export default function KitahamaPage() {
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">入会キャンペーンの条件と最低契約期間を確認</h3>
                 <p className="text-warm-600 leading-relaxed">
-                  入会金が体験当日の入会で無料・半額になるスタジオ（zen place・JOODY）や、12月31日までの期間限定で0円になるスタジオ（Pilates Bodywork Studio）があります。キャンペーンの条件や期限は変わるので、申し込む前に公式サイトでご確認ください。
+                  入会金が体験当日の入会で無料・半額になるスタジオ（zen place・JOODY）があります。Pilates Bodywork Studio の入会金0円は12月31日までのキャンペーンで、通常は3,300円です。キャンペーンの条件や期限は変わるので、申し込む前に公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

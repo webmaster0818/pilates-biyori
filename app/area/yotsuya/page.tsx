@@ -61,7 +61,7 @@ const studios = [
       'チケット 4回 48,400円（有効3ヶ月）〜16回 140,800円（有効6ヶ月）',
       'インストラクター指名料 1回550円〜3,300円（指名なしは追加料金なし）',
       '入会時の費用は無料体験のときに案内（公式サイトに金額の記載なし）',
-      '12月31日までのキャンペーン：月1〜4回コースは初月の会費が無料（年末特大キャンペーン・公式 2026年12月1日確認）',
+      '入会時は初月分と翌月分の会費を先払い（初月会費無料のキャンペーンは2026年12月31日まで。公式の表示は12月31日までのまま・2027年1月1日確認）',
     ],
     userProfile: {
       genderRatio: '男女とも利用可（公式に「男性のお客様も多数」と記載）',
@@ -132,7 +132,7 @@ export default function YotsuyaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月26日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス四ツ谷おすすめ3選<br className="hidden md:block" />
               人気スタジオの料金プランの比較

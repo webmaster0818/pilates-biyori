@@ -60,7 +60,7 @@ const studios = [
     officialUrl: 'https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683',
     image: '/images/studios/rintosull.webp',
     price: '月4回 8,800円〜',
-    trial: 'キャンペーン価格あり（3ヶ月 月額2,980円・12月末まで）',
+    trial: '無料体験会 0円（当日登録で通い放題が3ヶ月 月額1,980円のキャンペーン・2027年2月末まで）',
     features: ['女性専用', 'LAVA系列', '秋葉原駅徒歩1分', '割安'],
     description: 'ホットヨガLAVA系列のマシンピラティス専門スタジオです。秋葉原駅A1出口から徒歩1分の好立地です。月4回8,800円とマシンピラティスとしてはリーズナブルな料金設定です。2店舗通い放題プラン13,800円やプレミアムフリーフルタイム16,800円でLAVA等の系列店も利用可能です。新規入会キャンペーンでは3ヶ月間月額1,980円の特別価格も設定されています。',
     access: '秋葉原駅 A1出口 徒歩1分',
@@ -300,7 +300,7 @@ export default function AkihabaraPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス秋葉原おすすめ7選<br className="hidden md:block" />
               料金・体験レッスン・マシン対応を比較

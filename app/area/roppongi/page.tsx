@@ -238,8 +238,8 @@ const studios = [
     officialUrl: 'https://t.felmat.net/fmcl?ak=Z11979O.1.Z164554L.U1357808',
     image: '/images/studios/dr-pilates.webp',
     price: '都度払い 45分 9,600円／60分 12,800円／90分 19,200円（税込）',
-    priceList: ['都度払い：45分 9,600円／60分 12,800円／90分 19,200円', '回数券（60分）：16回 198,400円／24回 288,000円／32回 371,200円', '月額プランの記載なし', '入会金 35,600円', '税込・公式の料金ページ・2026年12月25日確認。店舗ページには料金表の記載なし'],
-    trial: '体験トレーニング 無料（入会金は35,600円・公式の店舗ページ表示・2026年10月23日確認）',
+    priceList: ['都度払い：45分 9,600円／60分 12,800円／90分 19,200円', '回数券（60分）：16回 198,400円／24回 288,000円／32回 371,200円', '月額プランの記載なし', '入会金 通常35,600円（キャンペーン中は0円・公式の店舗ページ・2027年1月1日確認）', '税込・公式の料金ページ・2026年12月25日確認。店舗ページには料金表の記載なし'],
+    trial: '体験トレーニング 無料（入会金は通常35,600円がキャンペーン中で0円・公式の店舗ページ・2027年1月1日確認）',
     features: ['マンツーマン（パーソナル）', 'マシン・マット両対応', '医師推奨パーソナルジムNo.1受賞'],
     description: '医師推奨のパーソナルジム受賞歴を持つDr.トレーニング系列のパーソナルピラティススタジオです。マシン・マット両対応のマンツーマン指導で、姿勢改善やボディメイクを目指せます。六本木エリアです（詳細は公式サイト参照）。',
     access: '六本木エリア（詳細は公式サイト参照）',
@@ -264,7 +264,7 @@ const studios = [
       'チケット 4回 48,400円（有効3ヶ月）〜16回 140,800円（有効6ヶ月）',
       'インストラクター指名料 1回550円〜3,300円（指名なしは追加料金なし）',
       '入会時の費用は無料体験のときに案内（公式サイトに金額の記載なし）',
-      '12月31日までのキャンペーン：月1〜4回コースは初月の会費が無料（年末特大キャンペーン・公式 2026年12月1日確認）',
+      '入会時は初月分と翌月分の会費を先払い（初月会費無料のキャンペーンは2026年12月31日まで。公式の表示は12月31日までのまま・2027年1月1日確認）',
     ],
     userProfile: {
       genderRatio: '男女とも利用可（公式に「男性のお客様も多数」と記載）',
@@ -303,7 +303,7 @@ export default function RoppongiPage() {
         { name: '六本木', url: 'https://biyori-pilates.com/area/roppongi/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月25日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス六本木おすすめ9選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス六本木おすすめ9選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">六本木</span></nav></div></section>
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-600 leading-relaxed mb-8">本ページでは、東京メトロ日比谷線・都営大江戸線「六本木駅」周辺でおすすめのピラティススタジオ9選をまとめました。六本木ヒルズや東京ミッドタウンに近い港区の国際色豊かなエリアで、パーソナル専門からグループレッスン、女性専用スタジオまで、自分に合ったスタジオを見つけることをおすすめします。</p>

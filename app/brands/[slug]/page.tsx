@@ -60,7 +60,7 @@ const OFFICIAL_STORE_LISTS: Record<string, { list: OfficialStoreList; heading: s
     heading: '全店舗一覧（公式・都道府県別{n}店舗と営業時間）',
     button: '公式の全{n}店舗（住所・営業時間つき）へ移動 ↓',
     intro: 'Repilates公式の店舗一覧に載っている営業中の全{n}店舗を、都道府県ごとに店舗名・営業時間・住所で掲載しています（{asOf}確認）。公式の一覧には最寄駅の表記がなく、イオンモール・イオンタウンなど商業施設内の店舗が多いため、住所の施設名で場所を確認できます。',
-    note: '館山・銚子・湘南モールフィルの3店は2026年11月1日、西武立川店（アクロスプラザ昭島店2F）とイオン浜松西店は11月4日に公式の店舗ページでグランドオープンと表示されており、営業中に含めています。日生中央サピエ店・イオンモールとなみ店は、公式のお知らせ（2026年12月1日・12月4日）で2026年12月にグランドオープンしたと案内されたため営業中に含めています。公式の一覧には、このほかオープン予定の13店が載っています（この表には含めていません・2026年12月23日確認）：「オープン予定店舗」欄の9店（2027年2月＝イオンモール三川店、3月＝イオン高岡江尻店〈公式のお知らせで内覧会を2027年2月13日〜28日に延期〉、4月＝イオンモール新小松店・コーナン京葉船橋インター店・イオン釧路店・ゆめタウン博多店、5月＝イオンタウンふじみ野・イオンモール日吉津店、ほかに鹿嶋チェリオ店〈公式の表示は「2026年2月新店舗OPEN」〉）と、店舗ページが「2027年 新店舗オープン予定」の4店（イオンモール加西北条店・ヤオコー岩槻本丸店・リーフウォーク稲沢店・トライアル南アルプス店。12月13日は2027年1月と表示）。料金は全店共通の公式トップページの表記で、特定商取引法の表記には「価格は店舗により異なる」とあります。',
+    note: '館山・銚子・湘南モールフィルの3店は2026年11月1日、西武立川店（アクロスプラザ昭島店2F）とイオン浜松西店は11月4日に公式の店舗ページでグランドオープンと表示されており、営業中に含めています。日生中央サピエ店・イオンモールとなみ店は、公式のお知らせ（2026年12月1日・12月4日）で2026年12月にグランドオープンしたと案内されたため営業中に含めています。公式の一覧には、このほかオープン予定の13店が載っています（この表には含めていません・2026年12月23日確認、加西北条・岩槻本丸・稲沢・南アルプスの4店は2027年1月1日確認）：「オープン予定店舗」欄の9店（2027年2月＝イオンモール三川店、3月＝イオン高岡江尻店〈公式のお知らせで内覧会を2027年2月13日〜28日に延期〉、4月＝イオンモール新小松店・コーナン京葉船橋インター店・イオン釧路店・ゆめタウン博多店、5月＝イオンタウンふじみ野・イオンモール日吉津店、ほかに鹿嶋チェリオ店〈公式の表示は「2026年2月新店舗OPEN」〉）と、店舗ページで無料体験レッスンの予約を受け付けている4店（イオンモール加西北条店・ヤオコー岩槻本丸店・リーフウォーク稲沢店・トライアル南アルプス店。開業日の記載はなく、グランドオープンのお知らせも出ていないため、営業中には含めていません）。料金は全店共通の公式トップページの表記で、特定商取引法の表記には「価格は店舗により異なる」とあります。',
   },
   luluto: {
     list: LULUTO_OFFICIAL,
@@ -175,9 +175,12 @@ const STORES: Record<string, Store[]> = brandStores as Record<string, Store[]>
 const PREF_OF: Record<string, { pref: string; order: number }> = {}
 prefectureAreas.forEach((p, i) => p.areas.forEach((a) => { if (!PREF_OF[a.slug]) PREF_OF[a.slug] = { pref: p.prefecture, order: i } }))
 
-// 月表記は自動更新（手動更新は陳腐化するため）
-const _now = new Date()
-const MONTH_TAG = `【${_now.getFullYear()}年${_now.getMonth() + 1}月】`
+// 月表記は最終更新日（updatedAt）の月（2027-01-01 変更: ビルド日で自動で進めると、確認していない頁まで新しい月に見えるため）
+const monthTag = (updatedAt?: string, fixed?: string) => {
+  if (fixed) return `【${fixed}】`
+  const m = (updatedAt ?? '2026-12-01').match(/^(\d{4})-(\d{2})/)!
+  return `【${m[1]}年${Number(m[2])}月】`
+}
 
 export function generateStaticParams() {
   return BRANDS.map((b) => ({ slug: b.slug }))
@@ -200,7 +203,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       : brand.useHyoban ? '店舗一覧・料金・評判' : '店舗一覧・料金・体験') +
     (brand.reviewThemes ? (!hasOfficialCount && brand.useHyoban ? '・口コミ' : '・口コミ評判') : '')) // 「評判・口コミ評判」の重複回避（2026-10-09 BDC で発生）
   return {
-    title: `${brand.name}${brand.nameKana ? `（${brand.nameKana}）` : ''}の${kw}${MONTH_TAG}${brand.titleSuffix ?? `｜掲載${brand.titleStoreCount ?? stores.length}店舗を比較`}`,
+    title: `${brand.name}${brand.nameKana ? `（${brand.nameKana}）` : ''}の${kw}${monthTag(brand.updatedAt, brand.titleMonth)}${brand.titleSuffix ?? `｜掲載${brand.titleStoreCount ?? stores.length}店舗を比較`}`,
     description: brand.metaDescription ?? `${brand.name}の店舗一覧${brand.officialStores && brand.officialStores.count >= stores.length ? `（${brand.officialStores.asOf}時点で全国${brand.officialStores.count}店舗${brand.officialStores.approx ? '以上' : ''}）` : ''}・料金プラン・体験レッスンを、掲載データにもとづいて掲載しています。${brand.tagline}。当サイトに掲載している${stores.length}店舗を、エリア別のリンクとあわせて掲載しています。`,
     alternates: { canonical: `https://biyori-pilates.com/brands/${slug}/` },
   }

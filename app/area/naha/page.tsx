@@ -119,7 +119,7 @@ const studios = [
     name: 'ピラティスAXE（アクス）那覇新都心店',
     image: '/images/studios/pilates-axe.webp',
     price: '月4回 10,780円〜',
-    trial: 'グループ体験 1,000円（12月29日までのキャンペーン・通常2,750円）／パーソナル体験 4,400円（税込・公式 2026年12月27日確認）',
+    trial: 'グループ体験 通常2,750円（1,000円のキャンペーンは2026年12月29日まで）／パーソナル体験 4,400円（税込・公式 2027年1月1日確認）',
     features: ['おもろまち駅徒歩8分', 'グループ＆パーソナル', 'ビジター利用可', '乗り換え割'],
     description: 'グループとパーソナルの両方を提供するマシンピラティススタジオです。おもろまち駅から徒歩8分です。グループスタジオとパーソナルスタジオを別棟で運営しています。1回ごとのビジター料金（グループ 4,180円・パーソナル 10,450円・税込）もあります（公式店舗ページ・2026年11月12日確認）。',
     access: 'ゆいレール「おもろまち駅」徒歩8分',
@@ -230,7 +230,7 @@ export default function NahaPage() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月27日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス那覇おすすめ5選<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -254,7 +254,7 @@ export default function NahaPage() {
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">那覇のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月27日に各公式ページで確認）</p><p>グループレッスンの月4回は、<strong>Rintosull 那覇新都心店の8,800円</strong>（女性専用・税込）、ピラティスAXE 那覇新都心店の10,780円（グループは女性限定）です。どちらもおもろまち駅から歩けます。</p><p>パーソナルは<strong>月2回16,500円</strong>のピラティスAXE（男女とも対象）、18,000円の Pilates isM、20,000円のヒーレストピラティスが候補です。体験は Rintosull が0円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 那覇新都心店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,800円／2店舗通い放題 13,800円／全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">おもろまち駅 徒歩3分／月〜金 8:30〜22:20・土祝 8:00〜19:50</td></tr>
-            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスAXE 那覇新都心店</td><td className="px-4 py-3">グループ 1,000円（12月29日まで・通常2,750円）／パーソナル 4,400円</td><td className="px-4 py-3">グループ 月4回 10,780円／月8回 18,400円、パーソナル 月2回 16,500円／月4回 30,800円／月8回 52,800円（税込）</td><td className="px-4 py-3">グループ（女性限定）・パーソナル（男女）</td><td className="px-4 py-3">おもろまち駅 徒歩8分／月曜休み</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスAXE 那覇新都心店</td><td className="px-4 py-3">グループ 通常2,750円（1,000円のキャンペーンは2026年12月29日まで・1月1日確認）／パーソナル 4,400円</td><td className="px-4 py-3">グループ 月4回 10,780円／月8回 18,400円、パーソナル 月2回 16,500円／月4回 30,800円／月8回 52,800円（税込）</td><td className="px-4 py-3">グループ（女性限定）・パーソナル（男女）</td><td className="px-4 py-3">おもろまち駅 徒歩8分／月曜休み</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates isM 那覇店</td><td className="px-4 py-3">1,000円（沖縄県民限定・通常5,000円）</td><td className="px-4 py-3">月2回 18,000円／月4回 30,000円／月8回 57,000円／1回 15,000円</td><td className="px-4 py-3">マシンのパーソナル</td><td className="px-4 py-3">県庁前駅 徒歩2分・6分（2か所）</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ヒーレストピラティス</td><td className="px-4 py-3">55分 1,980円（毎月先着5名・通常5,000円）</td><td className="px-4 py-3">月2回 20,000円／月3回 30,000円／月4回 40,000円</td><td className="px-4 py-3">マシンのパーソナル・個室</td><td className="px-4 py-3">儀保駅 徒歩7分・無料駐車場2台／月〜金 10:00〜21:00・土 〜19:00、日祝休み</td></tr>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオ ルキナ那覇新都心</td><td className="px-4 py-3">公式の店舗ページに記載なし</td><td className="px-4 py-3">公式の店舗ページに記載なし</td><td className="px-4 py-3">マシン・コラーゲンスタジオ・女性専用</td><td className="px-4 py-3">おもろまち駅 車で5分／月曜休み</td></tr>
@@ -562,7 +562,7 @@ export default function NahaPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  体験料金は、Rintosull 那覇新都心店が無料体験会 0円、ピラティスAXE 那覇新都心店がグループ1,000円（12月29日までのキャンペーン・通常2,750円）・パーソナル4,400円、Pilates isM 那覇店が1,000円（沖縄県民限定・通常5,000円）、ヒーレストピラティスが55分1,980円（毎月先着5名・通常5,000円）です（2026年12月27日 各公式）。ルキナ那覇新都心は公式の店舗ページに体験料金の記載がありません。最新の条件は各公式サイトでご確認ください。
+                  体験料金は、Rintosull 那覇新都心店が無料体験会 0円、ピラティスAXE 那覇新都心店がグループ通常2,750円（1,000円のキャンペーンは2026年12月29日まで）・パーソナル4,400円、Pilates isM 那覇店が1,000円（沖縄県民限定・通常5,000円）、ヒーレストピラティスが55分1,980円（毎月先着5名・通常5,000円）です（2026年12月27日 各公式）。ルキナ那覇新都心は公式の店舗ページに体験料金の記載がありません。最新の条件は各公式サイトでご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

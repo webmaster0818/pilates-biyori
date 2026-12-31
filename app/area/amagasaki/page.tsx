@@ -29,7 +29,7 @@ const studios = [
     access: '阪神「尼崎駅」西口 徒歩2分',
     address: '兵庫県尼崎市神田中通2丁目27‐47 阪神ONOビル 8F',
     popularPlan: { name: '４・フルタイム（月4回）', description: '女性専用のマシンピラティス月4回です。', price: '月4回 8,800円（税込）' },
-    options: ['ライト・フルタイム 13,800円／プレミアムフリー・フルタイム 16,800円（税込）', '運営管理費 月680円（税込）', '体験当日の入会で入会金・マンスリーメンバー登録金（各5,000円）が0円', '全店通い放題コースが3ヶ月間 月2,980円（12月末まで・特別価格終了後12ヶ月の継続など条件あり・公式 2026年12月1日確認）'],
+    options: ['ライト・フルタイム 13,800円／プレミアムフリー・フルタイム 16,800円（税込）', '運営管理費 月680円（税込）', '体験当日の入会で入会金・マンスリーメンバー登録金（各5,000円）が0円', '全店通い放題コースが3ヶ月間 月1,980円（2027年2月末まで・特別価格終了後12ヶ月の継続など条件あり・公式 2027年1月1日確認）'],
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '月〜金 9:00〜22:20／土・祝 7:30〜18:20（公式・2026年11月14日確認）', closed: '毎週日曜・第4水曜', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
@@ -90,7 +90,7 @@ export default function AmagasakiPage() {
         { name: '尼崎', url: 'https://biyori-pilates.com/area/amagasaki/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス尼崎おすすめ4選<br className="hidden md:block" />料金・体験レッスン・マシン対応を比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス尼崎おすすめ4選<br className="hidden md:block" />料金・体験レッスン・マシン対応を比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">尼崎</span></nav></div></section>
         {/* 早見表（2026-11-14 公式照合） */}
         <section className="py-8 bg-white" id="by-station">
