@@ -22,11 +22,11 @@ export const metadata = {
 const faqs = [
   {
     question: '南森町でピラティス、いくらから始められる？',
-    answer: '南森町エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '月4回の料金は、zen place 南森町のマットが9,625円、CLUB PILATES 南森町店のマシンが13,090円、Pilates Mee南森町店のセミパーソナルが19,800円、DEP 南森町店のパーソナルが32,000円です（2026年12月31日に各公式ページで確認）。',
   },
   {
     question: '南森町の駅近でおすすめのスタジオは？',
-    answer: '南森町エリアでは南森町駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: '駅から近いのは、zen place 南森町（4B出口 徒歩1分）とCLUB PILATES 南森町店（9番出口 徒歩1分）です。DEP 南森町店は3番出口から徒歩3分、Pilates Mee南森町店は徒歩5分です。',
   },
   {
     question: '南森町でマシンピラティスができるスタジオは？',
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: '南森町に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'CLUB PILATES 南森町店（30分）とPilates Mee南森町店の体験は無料です。DEP 南森町店の初回体験は2,980円（LINE予約限定）です（2026年12月31日に各公式ページで確認）。',
   },
   {
     question: '南森町近隣のエリアは？',
@@ -61,7 +61,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月31日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス南森町おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -84,6 +84,16 @@ export default function Page() {
             </nav>
           </div>
         </section>
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">南森町のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月31日に各公式ページで確認）</p><p>月4回で通う場合、<strong>マットのグループはzen place 南森町が9,625円、マシンのグループはCLUB PILATESが13,090円</strong>です。最大3名のセミパーソナルは、Pilates Meeの19,800円です。</p><p>マンツーマンの月4回は、DEP 南森町店が32,000円、zen placeが33,880円、Pilates Meeが39,600円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">CLUB PILATES 南森町店</td><td className="px-4 py-3">無料（30分）</td><td className="px-4 py-3">月4回 13,090円／月8回 24,090円／通い放題 37,290円。入会金 5,500円・事務手数料 2,200円</td><td className="px-4 py-3">マシンのグループ（最大12名）・プライベート</td><td className="px-4 py-3">大阪天満宮・南森町駅9番出口 徒歩1分（東天満2-6-8 2F）／平日 7:00〜21:00・土 7:00〜18:30・日 7:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee南森町店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円・月4回 19,800円・通い放題 37,500円／パーソナル 月2回 22,000円・月4回 39,600円（税込）</td><td className="px-4 py-3">最大3名のマシン・パーソナル・女性専用</td><td className="px-4 py-3">南森町駅 徒歩5分（天満橋1-3-3 3F東）／9:00〜21:15・不定休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 南森町</td><td className="px-4 py-3">マット 500円（2027年1月のキャンペーン。通常は2,200円〜）</td><td className="px-4 py-3">マット 月4回 9,625円・通い放題 14,960円／プライベート 月4回 33,880円。別に設備運営管理費 毎月550円（税込）</td><td className="px-4 py-3">マットのグループ・プライベート（マシンのグループは注を参照）</td><td className="px-4 py-3">南森町駅4B出口 徒歩1分（天神橋2-3-16 4階）／平日 9:00〜21:30・土日祝 7:00〜16:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティススタジオDEP 南森町店 Espoir</td><td className="px-4 py-3">2,980円（通常9,900円・LINE予約限定・税込）</td><td className="px-4 py-3">月2回 17,000円／月4回 32,000円／月7回 54,600円。1回 9,900円</td><td className="px-4 py-3">理学療法士か作業療法士によるパーソナル（50分）</td><td className="px-4 py-3">南森町駅・大阪天満宮駅3番出口 徒歩3分（東天満2-10-31 201号）／月 9:00〜19:00・火〜金 9:00〜20:00・土日 9:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Pilates Studio Leben</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">マシンのグループ・パーソナル・女性専用</td><td className="px-4 py-3">天神橋3-8-9 8階802</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">zen place 南森町の公式ページには、マシンのグループの体験料金と「マシングループはありません」という記載の両方があります。マシンのグループを希望する方は、予約の前にスタジオへご確認ください。Leben は公式の料金ページを今回確認できなかったため、表に金額を載せていません。出典：<a href="https://clubpilates.co.jp/studio/minamimorimachi/" target="_blank" rel="noopener noreferrer" className="underline">CLUB PILATES 南森町店</a>／<a href="https://m-pilates.com/price/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 料金</a>／<a href="https://m-pilates.com/shop/osaka/minamimorimachi/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee 南森町店</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.zenplace.co.jp/studios/pilates-minamimorimachi" target="_blank" rel="noopener noreferrer" className="underline">zen place 南森町</a>／<a href="https://dep-pilates.com/price/" target="_blank" rel="noopener noreferrer" className="underline">DEP 料金</a>／<a href="https://dep-pilates.com/shop/" target="_blank" rel="noopener noreferrer" className="underline">DEP 店舗一覧</a>（いずれも2026年12月31日確認）</p></div></section>
+
         <AreaConclusion studios={studios} areaName="南森町" />
 
 

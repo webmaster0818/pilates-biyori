@@ -36,8 +36,8 @@ const studios = [
       price: '月4回 10,450円〜（税込）',
     },
     options: [
-      'グループレッスン月4回（10,450円〜）',
-      'グループ体験レッスン 1,000円',
+      'マットグループ月4回（10,450円）',
+      'マシングループ月4回（15,400円）', 'プライベート月4回（38,280円）',
       '全国150店舗他店利用可能',
       '男性利用可',
     ],
@@ -55,11 +55,11 @@ const studios = [
     name: 'the SILK 赤坂見附店',
     officialUrl: 'https://t.felmat.net/fmcl?ak=X10489B.1.E162842X.U1357808',
     image: '/images/studios/the-silk.webp',
-    price: '月3回 13,280円〜（別途施設利用料 月700円・税込）',
+    price: '月3回 13,280円／月4回 15,280円（別途施設利用料 月700円・税込）',
     trial: '体験レッスン 無料（手ぶらで参加可能）',
     features: ['女性専用', '駅徒歩30秒', '音楽レッスン', '体験無料・手ぶらで参加可能'],
-    description: '女性専用のマシンピラティススタジオ「the SILK」赤坂見附店です。赤坂見附駅10番出口から徒歩わずか30秒という抜群の立地です。音楽に合わせた独自のレッスンスタイルが特徴で、楽しみながら効果的にボディメイクできます。月3回13,280円〜のプランがあり、体験レッスンは無料で手ぶらで参加可能です。女性専用なので安心して通えます。',
-    access: '東京メトロ「赤坂見附駅」10番出口徒歩30秒',
+    description: '女性専用のマシンピラティススタジオ「the SILK」赤坂見附店です。赤坂見附駅から徒歩30秒です。音楽に合わせた独自のレッスンスタイルが特徴で、楽しみながら効果的にボディメイクできます。月3回13,280円〜のプランがあり、体験レッスンは無料で手ぶらで参加可能です。女性専用なので安心して通えます。',
+    access: '東京メトロ「赤坂見附駅」徒歩30秒 / 「赤坂駅」徒歩6分 / 「溜池山王駅」徒歩9分',
     address: '東京都港区赤坂3丁目8-1 赤坂アルトビル 7F',
     popularPlan: {
       name: '月3回プラン',
@@ -116,19 +116,19 @@ const studios = [
   {
     name: 'Lume（ルーメ）赤坂',
     image: '/images/studios/lume-akasaka.webp',
-    price: '公式サイトでご確認ください',
+    price: 'グループ月4回 24,000円／パーソナル月4回 48,000円（税込）',
     trial: '体験レッスンあり',
-    features: ['少人数制', '赤坂駅徒歩30秒', 'タワーリフォーマー完備', '複数駅利用可'],
+    features: ['最大4名のグループ（女性限定）','パーソナル', '赤坂駅徒歩30秒', 'タワーリフォーマー完備', '複数駅利用可'],
     description: '赤坂駅から徒歩30秒の少人数制マシンピラティススタジオ「Lume（ルーメ）」です。赤坂見附駅から徒歩5分、溜池山王駅から徒歩6分と複数路線利用可能です。タワーリフォーマーを完備しており、通常のリフォーマーに加えてより多彩なエクササイズが可能です。少人数制ならではの丁寧な指導で、一人ひとりの体の状態に合わせたレッスンを提供しています。',
     access: '東京メトロ「赤坂駅」徒歩30秒 / 「赤坂見附駅」徒歩5分 / 「溜池山王駅」徒歩6分',
-    address: '東京都港区赤坂エリア（詳細は公式サイトでご確認ください）',
+    address: '東京都港区赤坂3-13-3 赤坂セントラルビル3F',
     popularPlan: {
       name: '少人数グループレッスン',
-      description: 'タワーリフォーマー完備の少人数制レッスンです。パーソナルに近い丁寧な指導です。',
-      price: '公式サイトでご確認ください',
+      description: 'タワーリフォーマー完備の少人数制レッスンです。定員は最大4名で、女性限定です。',
+      price: '月4回 24,000円（税込）',
     },
     options: [
-      '少人数制グループレッスン',
+      'グループ 月2回 13,000円／通い放題 44,000円', 'パーソナル 月2回 25,000円／1回券 14,000円', '2名制（Duo） 1回券 16,000円',
       'タワーリフォーマー完備',
       '3駅利用可能（赤坂・赤坂見附・溜池山王）',
       '体験レッスンあり',
@@ -138,7 +138,7 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', '体幹強化', '柔軟性向上'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '平日 9:00〜22:00 / 土日祝 10:00〜18:00',
       closed: '不定休',
       facilities: ['タワーリフォーマー', 'リフォーマー', '更衣室', 'ロッカー'],
     },
@@ -147,19 +147,19 @@ const studios = [
     name: 'STUDIO IVY 赤坂エリア',
     officialUrl: 'https://t.afi-b.com/visit.php?a=u15511L-8504149a&p=E9887623',
     image: '/images/studios/studio-ivy.webp',
-    price: '月2回 15,000円〜',
+    price: '月2回 15,000円／月4回 28,000円（税込）',
     trial: '体験レッスン 4,500円',
     features: ['完全パーソナル', '完全プライベート空間', 'オーダーメイド', '月2回15,000円〜'],
     description: '完全パーソナルのマシンピラティススタジオ「STUDIO IVY」赤坂エリアです。完全プライベート空間でのマンツーマン指導により、一人ひとりの体の状態・目的に合わせたオーダーメイドのプログラムを提供しています。月2回15,000円〜のプランから始められ、体験レッスンは4,500円です。人目を気にせず集中してレッスンを受けたい方、効率よく成果を出したい方におすすめです。',
-    access: '東京都港区赤坂エリア（詳細は公式サイトでご確認ください）',
-    address: '東京都港区赤坂エリア（詳細は公式サイトでご確認ください）',
+    access: '赤坂店：銀座線・丸ノ内線「赤坂見附駅」徒歩3分 / 赤坂ANNEX店：千代田線「赤坂駅」徒歩3分',
+    address: '東京都港区赤坂4-2-12 エスセナーリオ赤坂WEST 011（赤坂店）',
     popularPlan: {
       name: 'パーソナルレッスン月2回',
       description: '完全プライベート空間でのオーダーメイドマンツーマンレッスンです。',
       price: '月2回 15,000円〜（税込）',
     },
     options: [
-      '月2回プラン（15,000円〜）',
+      '月2回 15,000円・月4回 28,000円', '月8回 52,000円・月12回 75,000円',
       '体験レッスン 4,500円',
       '完全プライベート空間',
       'オーダーメイドプログラム',
@@ -169,7 +169,7 @@ const studios = [
       purpose: ['ボディメイク', '姿勢改善', 'パフォーマンス向上', 'リハビリ'],
     },
     basicInfo: {
-      hours: '公式サイトでご確認ください',
+      hours: '8:00〜21:00',
       closed: '不定休',
       facilities: ['リフォーマーマシン', '完全個室', '更衣室'],
     },
@@ -183,7 +183,7 @@ const faqs = [
   },
   {
     question: '永田町・赤坂エリアのピラティスの料金相場は？',
-    answer: 'zen place pilatesは月4回10,450円〜、the SILKは月3回13,280円〜、STUDIO IVYは月2回15,000円〜（完全パーソナル）です。グループレッスンなら月1万円台から始められます。目的と頻度に合わせてお選びください。',
+    answer: '月4回の料金は、zen place pilates 赤坂がマット10,450円・マシン15,400円、the SILK 赤坂見附店が15,280円、Lumeのグループが24,000円です。マンツーマンの月4回は、STUDIO IVYが28,000円、Lumeが48,000円です（いずれも税込・2026年12月31日に各公式ページで確認）。',
   },
   {
     question: 'どのくらいの頻度で通えばいいですか？',
@@ -199,7 +199,7 @@ const faqs = [
   },
   {
     question: '男性でも通えるスタジオはありますか？',
-    answer: 'zen place pilates赤坂は男性も通えます。STUDIO IVY赤坂エリアも男性利用可能です。the SILKは女性専用スタジオです。ピラティススタジオnoaやLumeについては公式サイトでご確認ください。',
+    answer: 'zen place pilates赤坂は男性も通えます。STUDIO IVY赤坂エリアも男性利用可能です。the SILKは女性専用スタジオです。Lumeのグループは女性限定です。ピラティススタジオnoaについては公式サイトでご確認ください。',
   },
   {
     question: '永田町駅から近いスタジオはどこですか？',
@@ -225,7 +225,7 @@ export default function NagatachoPage() {
         {/* Hero */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月31日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス永田町おすすめ5選
               <br className="hidden md:block" />
@@ -246,6 +246,16 @@ export default function NagatachoPage() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">永田町・赤坂見附のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月31日に各公式ページで確認）</p><p>月4回で通う場合、<strong>マットのグループはzen place 赤坂が10,450円、マシンのグループはthe SILK 赤坂見附店が15,280円、zen place 赤坂が15,400円</strong>です。最大4名のグループは、Lumeの24,000円です。</p><p>マンツーマンは、STUDIO IVYが月4回 28,000円（1回あたり7,000円）、Lumeが月4回 48,000円です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">the SILK 赤坂見附店</td><td className="px-4 py-3">0円（50分）</td><td className="px-4 py-3">月3回 13,280円／月4回 15,280円／平日昼の通い放題 19,280円／通い放題 22,280円。別に施設利用料 毎月700円（税込）</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">赤坂見附駅 徒歩30秒（赤坂3-8-1 7F）／7:30〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">zen place pilates 赤坂</td><td className="px-4 py-3">マット 500円・マシン 1,000円（2027年1月のキャンペーン。通常は最大3,300円・5,000円）</td><td className="px-4 py-3">マット 月4回 10,450円・通い放題 16,940円／マシン 月4回 15,400円・月8回 25,300円／プライベート 月4回 38,280円。別に設備運営管理費 毎月550円（税込）</td><td className="px-4 py-3">マットとマシンのグループ・プライベート</td><td className="px-4 py-3">赤坂見附駅10番出口 徒歩3分（赤坂3-7-13 5階）／平日 7:45〜21:00・土日祝 9:00〜16:30</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">STUDIO IVY 赤坂店</td><td className="px-4 py-3">4,500円（50分）</td><td className="px-4 py-3">月2回 15,000円／月4回 28,000円／月8回 52,000円／月12回 75,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン・男性も可</td><td className="px-4 py-3">赤坂見附駅 徒歩3分（赤坂4-2-12）／8:00〜21:00</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Lume（ルーメ）赤坂</td><td className="px-4 py-3">あり（公式ページに料金の記載なし）</td><td className="px-4 py-3">グループ 月2回 13,000円・月4回 24,000円・通い放題 44,000円／パーソナル 月2回 25,000円・月4回 48,000円・1回券 14,000円（税込）</td><td className="px-4 py-3">最大4名のグループ（女性限定）・マンツーマン・2名制</td><td className="px-4 py-3">赤坂見附駅 徒歩5分・赤坂駅 徒歩30秒（赤坂3-13-3 3F）／平日 9:00〜22:00・土日祝 10:00〜18:00</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティススタジオnoa 赤坂</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">マシン</td><td className="px-4 py-3">赤坂駅1番出口 徒歩30秒</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">永田町駅は、赤坂見附駅と連絡通路でつながっています。noa は公式ページを当サイトで確認できなかったため、金額を載せていません。Lume の最低利用期間は3か月です。出典：<a href="https://the-silk.co.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 料金</a>／<a href="https://the-silk.co.jp/studios/tokyo/akasakamitsuke/" target="_blank" rel="noopener noreferrer" className="underline">the SILK 赤坂見附店</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.zenplace.co.jp/campaign" target="_blank" rel="noopener noreferrer" className="underline">zen place 体験キャンペーン</a>／<a href="https://www.zenplace.co.jp/studios/pilates-akasaka" target="_blank" rel="noopener noreferrer" className="underline">zen place 赤坂</a>／<a href="https://www.pilates-ivy.jp/studio/akasaka" target="_blank" rel="noopener noreferrer" className="underline">STUDIO IVY 赤坂店</a>／<a href="https://lume-pilates.com/" target="_blank" rel="noopener noreferrer" className="underline">Lume</a>（いずれも2026年12月31日確認）</p></div></section>
 
         <TableOfContents areaName="永田町" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -321,11 +331,11 @@ export default function NagatachoPage() {
                 <tbody>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">グループレッスン（月4回）</td>
-                    <td className="px-4 py-3">10,450円〜15,000円</td>
+                    <td className="px-4 py-3">10,450円〜24,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200 bg-warm-50">
-                    <td className="px-4 py-3 font-medium">パーソナルレッスン</td>
-                    <td className="px-4 py-3">1回 15,000円〜</td>
+                    <td className="px-4 py-3 font-medium">パーソナルレッスン（月4回）</td>
+                    <td className="px-4 py-3">28,000円〜48,000円</td>
                   </tr>
                   <tr className="border-b border-warm-200">
                     <td className="px-4 py-3 font-medium">体験レッスン</td>
@@ -335,7 +345,7 @@ export default function NagatachoPage() {
               </table>
             </div>
             <p className="text-warm-600 mt-4 text-sm leading-relaxed">
-              永田町はビジネス街としての性格が強く、仕事帰りの利用を想定した夜間プランや回数券プランが充実しています。賃料が高めのエリアのため料金は全体的にやや高い傾向ですが、法人契約や福利厚生割引に対応しているスタジオもあるのでご確認ください。近隣の虎ノ門エリアと比較検討する方も多いので、両エリアの体験レッスンを受けてみるのも賢い選び方です。
+              グループの下限はzen place 赤坂のマット、上限はLumeの最大4名のグループです。月額とは別に、the SILKは施設利用料が毎月700円、zen placeは設備運営管理費が毎月550円かかります（いずれも税込・2026年12月31日に各公式ページで確認）。
             </p>
           </div>
         </section>
@@ -431,7 +441,7 @@ export default function NagatachoPage() {
                 <p className="text-warm-600 text-sm mb-4">マンツーマンや少人数で丁寧な指導です。</p>
                 <ul className="space-y-2 text-sm">
                   <li className="text-warm-700">• STUDIO IVY（完全パーソナル）</li>
-                  <li className="text-warm-700">• Lume（少人数制）</li>
+                  <li className="text-warm-700">• Lume（最大4名のグループ・パーソナル）</li>
                 </ul>
               </div>
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
@@ -535,7 +545,7 @@ export default function NagatachoPage() {
                   <h3 className="text-xl font-bold text-warm-900">体験レッスンに行く</h3>
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  the SILKは体験無料で手ぶらで参加可能、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）と気軽にお試し可能です。STUDIO IVYは体験4,500円で丁寧なカウンセリング付きです。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
+                  the SILKは体験無料で手ぶらで参加可能、zen place pilatesはマットグループ体験500円（2027年1月のキャンペーン価格）と気軽にお試し可能です。STUDIO IVYは体験4,500円で、レッスンの前にカウンセリングがあります。まずは体験で雰囲気やインストラクターとの相性をご確認ください。
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">

@@ -2186,3 +2186,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 記事 back-pain・shoulder-pain・yoga-difference・hie-mukumi：出典のない改善期間の表・「実例」・「最も効果的」・交感神経の説明を外し、PubMed の論文・日本整形外科学会・日本血管外科学会・厚労省の資料を出典にした。kubire は冒頭に論文の答えがあり変更なし。
 - 肩こりの5番目の種目は、動作の説明に合わせて「チェストオープナー」→「スレッド・ザ・ニードル」に改名。
 - 早見表が未設置の oimachi・nakano・nerima・akabane・nagoya・hiyoshi・saginuma は 12/22 以降に変更があるため見送り。
+
+## 2026-12-31 16時 遅れ挽回ルーチン①：エリア2頁に早見表・記事4本を出典つきに
+- 早見表（`id="quick-table"`）を新設：nagatacho・minamimorimachi。公式を確認できない店は「公式サイトを確認」と記載（noapilates.jp は robots.txt が403、Pilates Studio Leben は公式の料金ページが見つからない）。zen place 南森町の公式頁は、マシングループの案内と「マシングループはありません」が両方載っている。
+- 記事 jiritsu-shinkei・asa-yoru・biyou・semi-personal：冒頭に答えの表。論文（Europe PMC で要旨を確認）・厚労省の睡眠ガイド・公式料金を出典にし、共通図 MorningNightDiagram・GroupVsPersonalDiagram・PostureDiagram はこの4頁から外した（部品は未変更）。
+- 共通図 BreathingDiagram（breathing・jiritsu-shinkei・suimin・yoga-difference の4頁）の「交感神経が優位」「副交感神経が優位」を、動きの説明だけにした。hie-mukumi の「男性18人の研究」に過体重・肥満の条件を追記。
+- 🔁見直し：Lume の12月キャンペーンは載せていない。zen place の体験 500円は 2027年1月末まで＝2/1 に両エリアの早見表を通常料金へ。

@@ -408,7 +408,7 @@ export function BreathingDiagram() {
             <path d="M110 52 l-6 -3 v6 Z" fill={ACCENT} />
           </svg>
           <div className="text-sm font-semibold" style={{ color: ACCENT }}>胸式呼吸（ピラティス）</div>
-          <div className="text-xs text-warm-600 text-center leading-snug">肋骨を左右に広げる。お腹は引き締めたまま → 体幹が働く・交感神経が優位で活動的に</div>
+          <div className="text-xs text-warm-600 text-center leading-snug">肋骨を左右に広げて吸う。お腹は軽く引き締めたままにする</div>
         </div>
         {/* 腹式 */}
         <div className="rounded-lg border border-warm-100 bg-warm-50 p-4 flex flex-col items-center gap-2">
@@ -421,7 +421,7 @@ export function BreathingDiagram() {
             <path d="M70 88 l-3 -6 h6 Z" fill={SUB} />
           </svg>
           <div className="text-sm font-semibold text-warm-600">腹式呼吸（ヨガ等）</div>
-          <div className="text-xs text-warm-600 text-center leading-snug">横隔膜を下げお腹をふくらませる → リラックス・副交感神経が優位に</div>
+          <div className="text-xs text-warm-600 text-center leading-snug">横隔膜を下げ、お腹をふくらませて吸う。吐くとお腹が戻る</div>
         </div>
       </div>
     </Figure>
