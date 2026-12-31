@@ -20,19 +20,19 @@ export const metadata = {
 const faqs = [
   {
     question: '平塚でピラティス、いくらから始められる？',
-    answer: '平塚エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '月4回で比べると、Rintosull 平塚店が8,800円、Pilates Mee平塚店のセミパーソナルが19,800円、Studio U.のマンツーマンが26,000円です。月2回なら、Pilates Meeが11,000円、Studio U.が14,000円です（2026年12月31日に各公式ページで確認）。',
   },
   {
     question: '平塚の駅近でおすすめのスタジオは？',
-    answer: '平塚エリアではJR平塚駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    answer: 'Rintosull 平塚店は北口から徒歩2分、Pilates Mee平塚店は徒歩3分、Studio U.は南口から徒歩5分です。',
   },
   {
     question: '平塚でマシンピラティスができるスタジオは？',
-    answer: 'はい、平塚にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'Rintosull 平塚店（グループ・女性専用）、Pilates Mee平塚店（最大3名のセミパーソナルとパーソナル・女性専用）、Studio U.（マンツーマン）、ピラティスKASANE 平塚店です。Studio U.は、紹介の方に限り男性も利用できます。',
   },
   {
     question: '平塚に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Rintosull 平塚店の体験会と、Pilates Mee平塚店の体験レッスンは0円です。Studio U.の初回体験は7,500円（60分）です。',
   },
   {
     question: '平塚近隣のエリアは？',
@@ -59,7 +59,7 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2026年12月31日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス平塚おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
@@ -82,6 +82,15 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">平塚のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月31日に各公式ページで確認）</p><p>平塚駅で月4回通う場合、<strong>Rintosull 平塚店が8,800円</strong>（マシンのグループ。別に運営管理費680円）、<strong>Pilates Mee平塚店が19,800円</strong>（最大3名）です（税込）。</p><p>マンツーマンの月4回は、Studio U.が26,000円、Pilates Mee平塚店が39,600円です。体験が0円なのは、RintosullとPilates Meeです。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 平塚店</td><td className="px-4 py-3">体験会 0円</td><td className="px-4 py-3">月4回 8,800円／通い放題 13,800円（1店舗追加可）・16,800円（系列全店）。別に運営管理費 毎月680円（税込）</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">平塚駅北口 徒歩2分（紅谷町4-3）／日曜・第4木曜休み</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">Pilates Mee平塚店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">セミパーソナル 月2回 11,000円・月4回 19,800円・通い放題 37,500円／パーソナル 月2回 22,000円・月4回 39,600円・月8回 70,400円（税込）</td><td className="px-4 py-3">最大3名のセミパーソナルとパーソナル（マシン）・女性専用</td><td className="px-4 py-3">平塚駅 徒歩3分（紅谷町12-9）／9:00〜21:15</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Studio U.</td><td className="px-4 py-3">7,500円（60分）</td><td className="px-4 py-3">月2回 14,000円／月3回 20,400円／月4回 26,000円／1回 7,500円（税込）。会員登録料 3,000円</td><td className="px-4 py-3">マシンのマンツーマン・女性専用（紹介の方に限り男性も可）</td><td className="px-4 py-3">平塚駅南口 徒歩5分（代官町11-10）</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスKASANE 平塚店</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">公式サイトを確認</td><td className="px-4 py-3">マシンのグループ・パーソナル</td><td className="px-4 py-3">平塚駅北口 徒歩1分（宝町2-1）</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ピラティスKASANE 平塚店は、当サイトで公式ページの料金を確認できなかったため、金額を載せていません。出典：<a href="https://rintosull.jp/shop/kanagawa/hiratsuka/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 平塚店</a>／<a href="https://m-pilates.com/shop/kanagawa/hiratsuka/" target="_blank" rel="noopener noreferrer" className="underline">Pilates Mee平塚店</a>／<a href="https://pilates-studiou.com/price/" target="_blank" rel="noopener noreferrer" className="underline">Studio U. 料金</a>（いずれも2026年12月31日確認）</p></div></section>
 
         <TableOfContents areaName="平塚" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 

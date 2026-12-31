@@ -5465,7 +5465,7 @@
     },
     {
       "name": "Rintosull 平塚店",
-      "price": "4・フルタイム ¥8,800/月〜",
+      "price": "月4回 8,800円／通い放題 13,800円〜（税込）",
       "trial": "体験会0円（30〜45分）",
       "rating": 4.5,
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
@@ -5928,8 +5928,8 @@
     },
     {
       "name": "Rintosull（リントスル）イオンタウン千種店",
-      "price": "月4回 8,800円〜",
-      "trial": "体験レッスンあり",
+      "price": "月4回 8,800円／通い放題 13,800円〜（税込）",
+      "trial": "体験会0円",
       "rating": 4.5,
       "officialUrl": "https://af.moshimo.com/af/c/click?a_id=5718892&p_id=5919&pc_id=16494&pl_id=75683",
       "address": "愛知県名古屋市千種区千種2-16-13 イオンタウン千種 2F",
@@ -7395,8 +7395,8 @@
     },
     {
       "name": "luluto（ルルト）名古屋大曽根店",
-      "price": "月3回 29,700円〜",
-      "trial": "体験レッスンあり",
+      "price": "月3回 29,700円／月4回 38,400円",
+      "trial": "3,000円（平日限定・45分）",
       "rating": 4.8,
       "officialUrl": "https://t.felmat.net/fmcl?ak=L12015F.1.E165311J.U1357808",
       "address": "愛知県名古屋市東区東大曽根町41-1 EASTビル2階",
