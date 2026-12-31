@@ -8,7 +8,7 @@ tags:
   - "ピラティスとジム"
   - "筋トレ"
 publishedAt: "2026-12-07"
-updatedAt: "2026-12-26"
+updatedAt: "2027-01-01"
 author: "編集部"
 keywords:
   - "ピラティス ジム 併用"

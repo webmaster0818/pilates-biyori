@@ -8,7 +8,7 @@ tags:
   - "初心者"
   - "運動強度"
 publishedAt: "2026-12-07"
-updatedAt: "2026-12-07"
+updatedAt: "2027-01-01"
 author: "編集部"
 keywords:
   - "ピラティス きつい"

@@ -8,7 +8,7 @@ tags:
   - "ヒップアップ"
   - "お尻"
 publishedAt: "2026-12-07"
-updatedAt: "2026-12-07"
+updatedAt: "2027-01-01"
 author: "編集部"
 keywords:
   - "ピラティス ヒップアップ"

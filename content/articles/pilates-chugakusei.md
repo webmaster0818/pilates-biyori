@@ -8,7 +8,7 @@ tags:
   - "ピラティススタジオ"
   - "スタジオ選び"
 publishedAt: "2026-12-07"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 author: "編集部"
 keywords:
   - "ピラティス 中学生"

@@ -8,7 +8,7 @@ tags:
   - "二の腕"
   - "部分やせ"
 publishedAt: "2026-12-07"
-updatedAt: "2026-12-07"
+updatedAt: "2027-01-01"
 author: "編集部"
 keywords:
   - "ピラティス 二の腕"

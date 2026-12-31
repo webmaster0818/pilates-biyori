@@ -8,7 +8,7 @@ tags:
   - "マシン解説"
   - "自宅"
 publishedAt: "2026-08-22"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 author: "編集部"
 keywords:
   - "ピラティス マジックサークル"
