@@ -2209,3 +2209,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - zen place 浜田山（グレード02）の体験は1月のキャンペーン額（マット500円・マシン1,000円・プライベート5,000円、1/31 まで）。🔁 2/1 以降に通常額（2,200円・5,000円・8,250円）か2月分へ。
 - 「個別指導で確実に効果です。」を denenchofu・suita・takatsuki・toyonaka の4頁で「マンツーマンで受けるレッスンです。」に。
 - pilates-kokansetsu：リードに人工股関節の手術後の答え（Levine 2009 の要旨の範囲）。
+
+## 2027-01-01 12:30 成長①追加：オンラインピラティスの料金照合（online-pilates-ryokin・pilates-online）
+- 1/1 に公式で確認：LEAN BODY（lp.lean-body.jp は curl で料金が読める）・UCHIYOGA+・24/7 Online Fitness・SOELU・zen place（/online）・yoggy air（air.studio-yoggy.com）・torcia の後継 TIPNESS ONLINE LESSON（online.tipness.co.jp/about/index.html）。未確認＝INVANA（/pricing-plans/list は JS 描画で値なし）・momefit（momefit.jp 403）・ふたつき・PILATES BODY STUDIO（公式URL不明）＝11/12 の値のまま。
+- 🚨torcia は 2027/3/31 終了。pilates-online の torcia 行は後継に差し替え（掲載数11は不変）。online-vs-studio-pilates の単発の行（torcia 1本220円〜）は未変更。
+- ryokin の「ビデオ型1,000〜2,000円台／ライブ型3,000〜7,000円台／1回3,000〜8,000円」「約1/5〜1/10」は公式値と合わないので、サービス別の表と公式値の幅に差し替え。
+- 🔁 1/9：UCHIYOGA+ 1,080円（1/8 まで）を外す。🔁 2/1：yoggy air 14日間100円（1/31 まで）。
