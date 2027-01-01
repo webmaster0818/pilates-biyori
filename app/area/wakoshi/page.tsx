@@ -12,8 +12,8 @@ import ConsultantSection from '@/components/ConsultantSection'
 
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/wakoshi/' },
-  title: '和光市のピラティススタジオおすすめ4選｜無料体験・料金で比較',
-  description: '和光市のピラティススタジオ4社の料金・無料体験・マシン対応を比較しています。初心者向けの選び方、駅近スタジオ、体験レッスン当日の流れまでわかります。',
+  title: '和光市のピラティススタジオおすすめ3選｜無料体験・料金で比較',
+  description: '和光市のピラティススタジオ3社の料金・無料体験・マシン対応を比較しています。初心者向けの選び方、駅近スタジオ、体験レッスン当日の流れまでわかります。',
   keywords: 'ピラティス,和光市,埼玉県和光市,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
@@ -96,32 +96,6 @@ const studios = [
       facilities: ['リフォーマー', '更衣室', 'ロッカー'],
     },
   },
-  {
-    name: 'パーソナルマシンピラティスSAKURA 和光市',
-    image: '/images/studios/sakura-pilates-gotanda.webp',
-    price: 'パーソナルレッスン（公式サイトで確認）',
-    trial: '体験レッスンあり',
-    features: ['女性専用', '完全個別レッスン', 'パーソナル専門', '初心者〜経験者'],
-    description: '女性専用の完全個別パーソナルピラティスです。一人ひとりの体に合わせたサポートで初心者〜経験者まで対応しています。',
-    access: '東武東上線・東京メトロ「和光市駅」から徒歩圏内',
-    address: '埼玉県和光市（詳細は公式サイトでご確認ください）',
-    popularPlan: {
-      name: '女性専用プラン',
-      description: '女性専用の完全個別パーソナルピラティスです。一人ひとりの体に合わせたサポートで初心者〜経験者まで対応しています。',
-      price: 'パーソナルレッスン（公式サイトで確認）',
-    },
-    options: ['女性専用', '完全個別レッスン', 'パーソナル専門', '初心者〜経験者', '体験レッスンあり'],
-    userProfile: {
-      ageRange: '20代〜50代が中心',
-      genderRatio: '女性100%（女性専用）',
-      purpose: ['姿勢改善', 'ボディメイク', '体幹強化', '健康維持'],
-    },
-    basicInfo: {
-      hours: '公式サイトでご確認ください',
-      closed: '不定休',
-      facilities: ['リフォーマー', '更衣室', 'ロッカー'],
-    },
-  },
 ]
 
 const faqs = [
@@ -133,7 +107,7 @@ const faqs = [
   { question: '体験レッスンは何を持っていけばいいですか？', answer: '動きやすい服装と飲み物があれば問題ありません。pilates K 和光市店は体験レッスン 0円、Rintosull 和光市店の体験会も0円です。' },
   { question: '男性でも通えるスタジオはありますか？', answer: 'ザバススポーツクラブ和光は男性も利用可能です。' },
   { question: '和光市駅からのアクセスは？', answer: '和光市駅は東武東上線・東京メトロ有楽町線/副都心線が利用でき、池袋まで東武東上線で約15分、有楽町線で都心直結しています。各スタジオとも駅から徒歩圏内でアクセス良好です。' },
-  { question: 'パーソナルレッスンを受けたいのですが？', answer: 'パーソナルマシンピラティスSAKURA 和光市がパーソナルレッスンに対応しています。' },
+  { question: 'パーソナルレッスンを受けたいのですが？', answer: 'pilates K 和光市店と Rintosull 和光市店は、どちらもグループレッスンのスタジオです。女性専用のパーソナル専門スタジオ SAKURA は、公式の店舗一覧に和光市の店舗がなく、同じ東武東上線の沿線では志木店があります（2027年1月1日確認）。' },
   { question: 'ピラティスはどのくらいで効果が出ますか？', answer: '個人差はありますが、2ヶ月を過ぎた頃から変化を実感される方が多くなっています。週1〜2回で最低2〜3ヶ月の継続がおすすめです。' },
 ]
 
@@ -148,27 +122,27 @@ export default function WakoshiPage() {
         { name: '和光市', url: 'https://biyori-pilates.com/area/wakoshi/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス和光市おすすめ4選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス和光市おすすめ3選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">和光市</span></nav></div></section>
         <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">和光市のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2026年12月28日に各公式ページで確認）</p><p>公式で料金を確認できた店のうち、和光市で月額が一番低いのは、和光市駅南口から徒歩1分の <strong>Rintosull 和光市店で、マシンのグループが月4回 8,800円</strong>（税込）です。1店舗の通い放題は 13,800円（税込）です。</p><p>南口から徒歩2分の pilates K 和光市店は月4回 13,420円・月8回 16,170円（税込）です。体験はどちらも0円です。</p></div>
           <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 和光市店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／1店舗通い放題 13,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">和光市駅 南口 徒歩1分／月〜金 8:30〜22:00・土祝 7:30〜19:20・日曜と第4水曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">pilates K 和光市店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 13,420円／月8回 16,170円／毎日2レッスン 18,920円（税込）。別に施設維持費 月825円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">和光市駅 南口 徒歩2分／火・金 10:00〜15:00／17:30〜22:00、水 10:00〜14:00／17:30〜22:00、木 17:30〜22:00、土・祝 10:00〜18:30、日 10:00〜17:30・月曜休</td></tr>
           </tbody></table></div>
-          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ザバススポーツクラブ和光と SAKURA 和光市は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://rintosull.jp/shop/saitama/wakoshi/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 和光市店</a>／<a href="https://pilates-k.jp/studio/saitama/wako" target="_blank" rel="noopener noreferrer" className="underline">pilates K 和光市店</a></p>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ザバススポーツクラブ和光は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://rintosull.jp/shop/saitama/wakoshi/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 和光市店</a>／<a href="https://pilates-k.jp/studio/saitama/wako" target="_blank" rel="noopener noreferrer" className="underline">pilates K 和光市店</a></p>
         </div></section>
 
         <TableOfContents areaName="和光市" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-warm-600 leading-relaxed mb-8">和光市は東武東上線・東京メトロ有楽町線/副都心線が利用でき、池袋まで東武東上線で約15分、有楽町線で都心直結の好アクセスエリアです。東武東上線と東京メトロ有楽町線・副都心線が乗り入れ、都心へのアクセス抜群です。理化学研究所や国立保健医療科学院がある学術都市です。そんな和光市エリアには、多彩なピラティススタジオが揃っています。</p>
-            <p className="text-warm-600 leading-relaxed mb-8">本ページでは、和光市エリアでおすすめの実在するピラティススタジオ4選をまとめました。</p>
+            <p className="text-warm-600 leading-relaxed mb-8">本ページでは、和光市エリアでおすすめのピラティススタジオ3選をまとめました。</p>
             <div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8"><h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2><ul className="space-y-2 text-warm-700"><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>和光市でピラティススタジオを探している</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金を抑えられるスタジオを知りたい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>東武東上線・東京メトロ有楽町線/副都心線沿線で通いやすいスタジオがいい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li></ul></div>
             <p className="text-warm-600 leading-relaxed">以下では、各スタジオの料金・体験レッスン・特徴をご紹介します。</p>
           </div>
         </section>
         <PriceComparisonTable studios={studios} areaName="和光市" />
-        <section className="py-16 bg-warm-50" id="studios"><div className="max-w-6xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">和光市のおすすめピラティススタジオ4選</h2><div className="space-y-8">{[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (<StudioCard key={index} studio={studio} index={index} />))}</div></div></section>
+        <section className="py-16 bg-warm-50" id="studios"><div className="max-w-6xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">和光市のおすすめピラティススタジオ3選</h2><div className="space-y-8">{[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (<StudioCard key={index} studio={studio} index={index} />))}</div></div></section>
 
         <section className="py-16 bg-white" id="price-market">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
@@ -189,8 +163,8 @@ export default function WakoshiPage() {
 
         <section className="py-16 bg-white" id="kodawari"><div className="max-w-6xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">目的別おすすめスタジオ</h2><div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3><p className="text-warm-600 text-sm mb-4">リーズナブルに始めたい方におすすめです。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• pilates K 和光市店（月4回 13,420円）</li><li className="text-warm-700">• Rintosull 和光市店（月4回 8,800円〜）</li></ul></div>
-          <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">パーソナル重視</h3><p className="text-warm-600 text-sm mb-4">マンツーマンで丁寧な指導です。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• パーソナルマシンピラティスSAKURA 和光市</li></ul></div>
-          <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">女性専用・安心</h3><p className="text-warm-600 text-sm mb-4">女性だけの空間で安心して通えます。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• pilates K 和光市店</li><li className="text-warm-700">• Rintosull 和光市店</li><li className="text-warm-700">• パーソナルマシンピラティスSAKURA 和光市</li></ul></div>
+          <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">パーソナル重視</h3><p className="text-warm-600 text-sm mb-4">マンツーマンで丁寧な指導です。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• 和光市の掲載店では該当なし（<Link href="/area/shiki/" className="underline">志木エリア</Link>に女性専用のパーソナル専門 SAKURA 志木店があります）</li></ul></div>
+          <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition"><h3 className="text-xl font-bold text-warm-900 mb-4">女性専用・安心</h3><p className="text-warm-600 text-sm mb-4">女性だけの空間で安心して通えます。</p><ul className="space-y-2 text-sm"><li className="text-warm-700">• pilates K 和光市店</li><li className="text-warm-700">• Rintosull 和光市店</li></ul></div>
         </div></div></section>
 
         <section className="py-16 bg-warm-50" id="frequency"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">おすすめの期間・頻度</h2><div className="bg-white rounded-lg p-8 border border-warm-200"><h3 className="text-xl font-bold text-warm-900 mb-4">ピラティス初心者の方</h3><p className="text-warm-600 leading-relaxed mb-6">週1〜2回から始めることをおすすめします。最低2〜3ヶ月継続で効果を実感できます。</p><h3 className="text-xl font-bold text-warm-900 mb-4">ボディメイクが目的の方</h3><p className="text-warm-600 leading-relaxed mb-6">週2〜3回が目安です。3〜6ヶ月で目に見える変化を実感できます。</p><h3 className="text-xl font-bold text-warm-900 mb-4">体型維持・健康管理</h3><p className="text-warm-600 leading-relaxed">週1回ペースで無理なく継続することをおすすめします。長く続けることが大切です。</p></div></div></section>
@@ -210,7 +184,7 @@ export default function WakoshiPage() {
 
         <section className="py-16 bg-white" id="faq"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">よくある質問</h2><div className="space-y-6">{faqs.map((faq, index) => (<div key={index} className="border border-warm-200 rounded-lg overflow-hidden"><details className="group"><summary className="flex items-center justify-between p-6 cursor-pointer hover:bg-warm-50 transition"><h3 className="font-bold text-warm-900 pr-4">【質問{index + 1}】{faq.question}</h3><svg className="w-5 h-5 text-warm-400 group-open:rotate-180 transition-transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" /></svg></summary><div className="px-6 pb-6 text-warm-600 leading-relaxed">{faq.answer}</div></details></div>))}</div></div></section>
 
-        <section className="py-16 bg-warm-50" id="summary"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2><p className="text-warm-600 leading-relaxed mb-6">今回は和光市エリアのおすすめピラティススタジオ4選をご紹介しました。</p><p className="text-warm-600 leading-relaxed mb-6">和光市は東武東上線・東京メトロ有楽町線/副都心線で池袋まで東武東上線で約15分、有楽町線で都心直結の好アクセスエリアです。pilates K 和光市店、Rintosull 和光市店、ザバススポーツクラブ和光など個性豊かなスタジオが揃っています。</p><p className="text-warm-600 leading-relaxed mb-6">まずは体験レッスンから始めてみることをおすすめします。</p><p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p></div></section>
+        <section className="py-16 bg-warm-50" id="summary"><div className="max-w-4xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2><p className="text-warm-600 leading-relaxed mb-6">今回は和光市エリアのおすすめピラティススタジオ3選をご紹介しました。</p><p className="text-warm-600 leading-relaxed mb-6">和光市は東武東上線・東京メトロ有楽町線/副都心線で池袋まで東武東上線で約15分、有楽町線で都心直結の好アクセスエリアです。pilates K 和光市店、Rintosull 和光市店、ザバススポーツクラブ和光など個性豊かなスタジオが揃っています。</p><p className="text-warm-600 leading-relaxed mb-6">まずは体験レッスンから始めてみることをおすすめします。</p><p className="text-warm-700 font-medium text-center">本ページが、ピラティススタジオ選びの参考になれば幸いです。</p></div></section>
 
         <section className="py-16 bg-warm-800 text-white" id="contact"><div className="max-w-4xl mx-auto px-6 lg:px-8 text-center"><h2 className="text-2xl md:text-3xl font-bold mb-4">体験レッスンのご予約</h2><p className="text-warm-200 mb-8 leading-relaxed">まずは体験レッスンへの参加をおすすめします。</p><Link href="/#studios" className="inline-block bg-white text-warm-800 px-10 py-4 text-sm font-bold uppercase tracking-wider hover:bg-warm-100 transition-all rounded">おすすめスタジオ一覧に戻る</Link></div></section>
       </main>

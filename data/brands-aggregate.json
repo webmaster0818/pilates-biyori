@@ -720,16 +720,6 @@
       "areaName": "大橋"
     },
     {
-      "name": "URBAN CLASSIC PILATES 三軒茶屋（近隣）",
-      "price": "月4回 8,580円〜",
-      "trial": "体験料は通う店舗のページでご確認ください",
-      "officialUrl": "https://t.felmat.net/fmcl?ak=Z11337L.1.X156352B.U1357808",
-      "address": "東京都世田谷区経堂1-26-12 MSビル経堂 3F（経堂店）",
-      "access": "公式の店舗一覧に三軒茶屋の店舗はありません（世田谷区は経堂店・明大前店）",
-      "areaSlug": "sangenjaya",
-      "areaName": "三軒茶屋"
-    },
-    {
       "name": "URBAN CLASSIC PILATES 仙川",
       "price": "月4回 8,580円〜",
       "trial": "体験レッスンあり",
@@ -4998,16 +4988,6 @@
       "areaName": "桜新町"
     },
     {
-      "name": "ピラティスK 三軒茶屋（近隣）",
-      "price": "月4回 11,220円〜13,420円（店舗により異なる）",
-      "trial": "体験料は通う店舗のページでご確認ください",
-      "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "東京都世田谷区（三軒茶屋近隣）",
-      "access": "公式の店舗一覧に三軒茶屋の店舗はありません",
-      "areaSlug": "sangenjaya",
-      "areaName": "三軒茶屋"
-    },
-    {
       "name": "ピラティスK 札幌駅前店",
       "price": "月4回 13,420円〜",
       "trial": "無料体験レッスン",
@@ -5147,17 +5127,6 @@
       "access": "地鉄バス「ファボーレ前」停留所 徒歩5分",
       "areaSlug": "toyama",
       "areaName": "富山"
-    },
-    {
-      "name": "ピラティスK 豊橋店",
-      "price": "公式の店舗一覧に豊橋店の掲載なし（2026年12月28日確認）",
-      "trial": "公式の店舗一覧に豊橋店の掲載なし",
-      "rating": 4.6,
-      "officialUrl": "https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623",
-      "address": "公式の店舗一覧に豊橋店の掲載がありません",
-      "access": "公式の店舗一覧に豊橋店の掲載がありません（2026年12月28日確認）",
-      "areaSlug": "toyohashi",
-      "areaName": "豊橋"
     },
     {
       "name": "pilates K 綱島店",

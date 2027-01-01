@@ -54,17 +54,6 @@ const studios = [
     userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
     basicInfo: { hours: '9:00〜21:00（公式の店舗ページ・店舗により異なる場合あり）', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
   },
-  {
-    name: 'ピラティスK 豊橋店', image: '/images/studios/pilates-k.webp', rating: 4.6, reviewCount: 65,
-    officialUrl: 'https://t.afi-b.com/visit.php?a=O11543l-G384824n&p=E9887623',
-    price: '公式の店舗一覧に豊橋店の掲載なし（2026年12月28日確認）', trial: '公式の店舗一覧に豊橋店の掲載なし', features: ['女性専用','マシン専門','部位別プログラム'],
-    description: '女性専用マシンピラティス専門スタジオです。音楽に合わせた楽しいレッスンと部位別ボディメイクプログラムが充実',
-    access: '公式の店舗一覧に豊橋店の掲載がありません（2026年12月28日確認）', address: '公式の店舗一覧に豊橋店の掲載がありません',
-    popularPlan: { name: '人気プラン', description: '女性専用マシンピラティス専門スタジオです。音楽に合わせた楽しいレッスンと部', price: '公式の店舗一覧に豊橋店の掲載なし' },
-    options: ['公式の店舗一覧にある愛知県の店舗に、豊橋市内の店舗はありません（2026年12月28日確認）'],
-    userProfile: { ageRange: '20代〜50代が中心', purpose: ['姿勢改善', 'ボディメイク', 'ダイエット', '健康維持'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '不定休', facilities: ['リフォーマー', 'マット', '更衣室', 'ロッカー'] },
-  },
 ]
 
 const faqs = [
@@ -91,7 +80,7 @@ export default function ToyohashiPage() {
         { name: '豊橋', url: 'https://biyori-pilates.com/area/toyohashi/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス豊橋おすすめ4選<br className="hidden md:block" />料金・体験レッスン・マシン対応を比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス豊橋おすすめ3選<br className="hidden md:block" />料金・体験レッスン・マシン対応を比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">豊橋</span></nav></div></section>
         <AreaConclusion studios={studios} areaName="豊橋" />
 
@@ -100,14 +89,14 @@ export default function ToyohashiPage() {
             <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull 豊橋店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／1店舗通い放題 13,800円／系列全店通い放題 16,800円（税込）。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">藤沢町141 ホリデイ・スクエア シネマ棟2F・無料駐車場あり／月〜金 9:00〜22:00・土祝 8:00〜19:10・日曜と第4水曜休</td></tr>
             <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">luluto 豊橋店</td><td className="px-4 py-3">新規受付停止中</td><td className="px-4 py-3">月3回 29,700円／月4回 38,400円／月6回 55,800円／月8回 72,000円（税込）</td><td className="px-4 py-3">マシンのマンツーマン</td><td className="px-4 py-3">豊橋駅 車で8分・駐車場あり／9:00〜21:00</td></tr>
           </tbody></table></div>
-          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ピラティスK は公式の店舗一覧に豊橋店の掲載がありません（2026年12月28日確認）。Share of Pilates は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://rintosull.jp/shop/aichi/toyohashi/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 豊橋店</a>／<a href="https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_toyohashi/" target="_blank" rel="noopener noreferrer" className="underline">luluto 豊橋店</a>／<a href="https://pilates-k.jp/studio" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 店舗一覧</a></p>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">ピラティスK は、公式の店舗一覧に豊橋市内の店舗がないため掲載していません（2027年1月1日確認）。Share of Pilates は、今回公式ページで料金を確認できなかったため、表に入れていません。出典：<a href="https://rintosull.jp/shop/aichi/toyohashi/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull 豊橋店</a>／<a href="https://luluto.kabushikigaisya-rigakubody.co.jp/tenpo/pilates_toyohashi/" target="_blank" rel="noopener noreferrer" className="underline">luluto 豊橋店</a>／<a href="https://pilates-k.jp/studio" target="_blank" rel="noopener noreferrer" className="underline">ピラティスK 店舗一覧</a></p>
         </div></section>
 
         <TableOfContents areaName="豊橋" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
-        <section className="py-12 bg-white"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-600 leading-relaxed mb-8">本ページでは、豊橋エリアでおすすめのピラティススタジオ4選をまとめました。</p><div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8"><h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2><ul className="space-y-2 text-warm-700"><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>豊橋でピラティススタジオを探している</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>無料体験や格安体験のスタジオを知りたい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>JR「豊橋駅」/ 名鉄「豊橋駅」から通いやすいスタジオがいい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li></ul></div><p className="text-warm-600 leading-relaxed">以下では、各スタジオの料金・体験レッスン・特徴をご紹介します。</p></div></section>
+        <section className="py-12 bg-white"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-600 leading-relaxed mb-8">本ページでは、豊橋エリアでおすすめのピラティススタジオ3選をまとめました。</p><div className="bg-warm-50 border-l-4 border-warm-400 p-6 mb-8"><h2 className="text-lg font-bold text-warm-900 mb-4">このような方におすすめです</h2><ul className="space-y-2 text-warm-700"><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>豊橋でピラティススタジオを探している</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>無料体験や格安体験のスタジオを知りたい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>JR「豊橋駅」/ 名鉄「豊橋駅」から通いやすいスタジオがいい</span></li><li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li></ul></div><p className="text-warm-600 leading-relaxed">以下では、各スタジオの料金・体験レッスン・特徴をご紹介します。</p></div></section>
         <PriceComparisonTable studios={studios} areaName="豊橋" />
         <AreaMarketComparison studios={studios} areaName="豊橋" />
-        <section className="py-16 bg-warm-50" id="studios"><div className="max-w-6xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">豊橋のおすすめピラティススタジオ4選</h2><div className="space-y-8">{[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (<StudioCard key={index} studio={studio} index={index} />))}</div></div></section>
+        <section className="py-16 bg-warm-50" id="studios"><div className="max-w-6xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">豊橋のおすすめピラティススタジオ3選</h2><div className="space-y-8">{[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((studio, index) => (<StudioCard key={index} studio={studio} index={index} />))}</div></div></section>
         <section className="py-16 bg-white" id="kodawari"><div className="max-w-6xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-8 text-center">目的別おすすめスタジオ</h2><div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="border border-warm-200 rounded-lg p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-warm-900 mb-4">料金重視</h3>
