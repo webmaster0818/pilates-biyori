@@ -13,26 +13,26 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/eifukucho/' },
   title: 'ピラティス永福町おすすめスタジオ｜料金プランの比較',
-  description: '永福町（杉並区）のピラティススタジオ5店を比較しています。ピラティスミラー・COCOLANCE・ととのう・B-Wave・YUZUの料金、体験レッスン、駅からの距離、定休日を2026年12月13日に各公式サイトで確認して掲載しています。',
+  description: '永福町（杉並区）のピラティススタジオ5店を比較しています。ピラティスミラー・COCOLANCE・ととのう・B-Wave・YUZUの料金、体験レッスン、駅からの距離、定休日を2027年1月1日に各公式サイトで確認して掲載しています。',
   keywords: 'ピラティス,永福町,東京,杉並区,スタジオ,おすすめ,マシンピラティス,パーソナル,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '永福町でピラティス、いくらから始められる？',
-    answer: '本ページに掲載している5店の料金（税込）は、ピラティスミラー 永福町が月6回まで 12,100円（入会金 11,000円）、ととのうが定着月3コース 24,000円・育成月4コース 30,800円、パーソナルマシンピラティスYUZU 永福町店が月4プラン 31,200円、COCOLANCE 永福町店が月4回 35,200円です。B-Wave Dance&Pilatesは1回ごとの料金で、グループリフォーマークラスが会員 4,400円・マシンピラティスのパーソナルが会員 8,800円です（入会金 5,500円）（2026年12月13日 各店舗の公式ページで確認）。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
+    answer: '本ページに掲載している5店の料金（税込）は、ピラティスミラー 永福町が月6回まで 12,100円（入会金 11,000円）、ととのうが定着月3コース 24,000円・育成月4コース 30,800円、パーソナルマシンピラティスYUZU 永福町店が月4プラン 31,200円、COCOLANCE 永福町店が月4回 35,200円です。B-Wave Dance&Pilatesは1回ごとの料金で、グループリフォーマークラスが会員 4,400円・マシンピラティスのパーソナルが会員 8,800円です（入会金 5,500円）（2027年1月1日 各店舗の公式ページで確認）。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
   },
   {
     question: '永福町駅から近いスタジオは？',
-    answer: 'ピラティスミラー 永福町が永福町駅北口から徒歩1分、パーソナルマシンピラティスYUZU 永福町店が徒歩2分、ととのうが北口より徒歩3分、COCOLANCE 永福町店が徒歩4分、B-Wave Dance&Pilatesが永福町駅・西永福町駅から徒歩5分です（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: 'ピラティスミラー 永福町が永福町駅北口から徒歩1分、パーソナルマシンピラティスYUZU 永福町店が徒歩2分、ととのうが北口より徒歩3分、COCOLANCE 永福町店が徒歩4分、B-Wave Dance&Pilatesが永福町駅・西永福町駅から徒歩5分です（2027年1月1日 各店舗の公式ページで確認）。',
   },
   {
     question: '永福町で女性専用のピラティススタジオは？',
-    answer: 'ピラティスミラー 永福町（18歳以上の女性が対象・最大7名の少人数制）と、COCOLANCE 永福町店（女性専門・完全個室のパーソナル）があります。B-Wave Dance&Pilatesは、男性の受講を紹介またはパートナー様とご一緒の場合に限ると案内しています（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: 'ピラティスミラー 永福町（18歳以上の女性が対象・最大7名の少人数制）と、COCOLANCE 永福町店（女性専門・完全個室のパーソナル）があります。B-Wave Dance&Pilatesは、男性の受講を紹介またはパートナー様とご一緒の場合に限ると案内しています（2027年1月1日 各店舗の公式ページで確認）。',
   },
   {
     question: '永福町に体験レッスン無料のスタジオはある？',
-    answer: 'はい。ピラティスミラー 永福町（お一人様1回まで）とCOCOLANCE 永福町店（初回限定）は体験が0円です。パーソナルマシンピラティスYUZU 永福町店は体験レッスン 500円、ととのうは初回体験（50分）9,000円で、公式LINE登録で受けられるキャンペーンがあります。B-Wave Dance&Pilatesの初回体験の料金は公式サイトに記載がありません（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: 'はい。ピラティスミラー 永福町（お一人様1回まで）、COCOLANCE 永福町店（初回限定）、パーソナルマシンピラティスYUZU 永福町店（期間限定のキャンペーン・終了日の記載なし）は体験が0円です。ととのうは初回体験（50分）9,000円で、公式LINE登録で受けられるキャンペーンがあります。B-Wave Dance&Pilatesの初回体験の料金は公式サイトに記載がありません（2027年1月1日 各店舗の公式ページで確認）。',
   },
   {
     question: '永福町近隣のエリアは？',
@@ -65,7 +65,7 @@ export default function Page() {
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              京王井の頭線の永福町駅（杉並区）から徒歩1〜5分の範囲にある、マシンピラティスを受けられるスタジオ5店をまとめました。料金・体験・営業時間は2026年12月13日に各店舗の公式サイトで確認した内容です。
+              京王井の頭線の永福町駅（杉並区）から徒歩1〜5分の範囲にある、マシンピラティスを受けられるスタジオ5店をまとめました。料金・体験・営業時間は2027年1月1日に各店舗の公式サイトで確認した内容です。
             </p>
           </div>
         </section>
@@ -82,6 +82,16 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">永福町のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2027年1月1日に各公式ページで確認）</p><p>月額で通う場合、<strong>掲載5店でいちばん安いのはピラティスミラー 永福町の12,100円（月6回まで・30分）</strong>です。</p><p>マンツーマンの月4回は、ととのうが30,800円、YUZU 永福町店が31,200円、COCOLANCE 永福町店が35,200円です。1回ごとに払うなら、B-Wave の最大3名のマシンクラスが会員 4,400円です。体験は、ピラティスミラー・COCOLANCE・YUZU の3店が0円です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金（税込）</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ピラティスミラー 永福町</td><td className="px-4 py-3">0円（1人1回まで）</td><td className="px-4 py-3">月6回まで 12,100円／1回 2,750円<br />入会金 11,000円</td><td className="px-4 py-3">最大7名のマシンのグループ（30分）・18歳以上の女性</td><td className="px-4 py-3">永福町駅北口 徒歩1分（和泉3-6-2）／火曜休館</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">YUZU 永福町店</td><td className="px-4 py-3">0円（期間限定・終了日の記載なし）</td><td className="px-4 py-3">月4回 31,200円／月6回 43,200円。月2回 16,800円は月4回か月6回を3か月続けた後<br />入会金 22,000円（体験当日・クーポン利用で0円）</td><td className="px-4 py-3">マシンのマンツーマン・完全個室</td><td className="px-4 py-3">永福町駅 徒歩2分（永福4-4-3）／8:15〜21:45</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ととのう</td><td className="px-4 py-3">50分 9,000円（公式LINEの登録で割引あり）</td><td className="px-4 py-3">月4回 30,800円／月3回 24,000円／1回 8,500円・11,000円（有効期限1か月・2か月）<br />入会金 22,000円（体験当日に次回を予約すると0円）</td><td className="px-4 py-3">マシンのマンツーマン（50分）</td><td className="px-4 py-3">永福町駅北口 徒歩3分（永福4-4-3）／営業は月により異なる</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">COCOLANCE 永福町店</td><td className="px-4 py-3">0円（初回限定・通常7,700円）</td><td className="px-4 py-3">月4回 35,200円／月8回 68,640円／月12回 100,320円（1回55分）<br />入会金 33,000円（体験当日の入会で16,500円）</td><td className="px-4 py-3">マシンのマンツーマン・完全個室・女性専門</td><td className="px-4 py-3">永福町駅 徒歩4分（和泉3-14-17）／9:00〜21:45</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">B-Wave Dance&amp;Pilates</td><td className="px-4 py-3">あり（料金ページに体験の金額の記載なし）</td><td className="px-4 py-3">マシンのグループ 会員 4,400円・ビジター 5,500円／マンツーマン 会員 8,800円・ビジター 9,900円／マットのグループ 会員 2,750円・ビジター 3,300円（1回）<br />入会金 5,500円</td><td className="px-4 py-3">最大3名のマシンのグループ・マンツーマン・マット。男性は紹介かパートナー同伴の場合のみ</td><td className="px-4 py-3">永福町駅・西永福町駅 徒歩5分（永福3-49-13）</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">YUZU の体験0円は永福町店だけの期間限定で、近隣の店舗とは体験料金が異なります。出典：<a href="https://www.konami.com/sportsclub/pilatesmirror/eifukucho/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスミラー 永福町</a>／<a href="https://yuzu-pilates.com/studios/eifukucho/" target="_blank" rel="noopener noreferrer" className="underline">YUZU 永福町店</a>／<a href="https://totonoustudio.com/" target="_blank" rel="noopener noreferrer" className="underline">ととのう</a>／<a href="https://cocolance.jp/location/eifukucho/" target="_blank" rel="noopener noreferrer" className="underline">COCOLANCE 永福町店</a>／<a href="https://b-wavedancepilates.com/menu" target="_blank" rel="noopener noreferrer" className="underline">B-Wave メニュー</a>（いずれも2027年1月1日確認）。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p></div></section>
 
         <TableOfContents areaName="永福町" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 

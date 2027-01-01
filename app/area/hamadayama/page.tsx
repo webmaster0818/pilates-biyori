@@ -13,26 +13,26 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/hamadayama/' },
   title: 'ピラティス浜田山おすすめスタジオ｜料金プランの比較',
-  description: '浜田山（杉並区）のピラティススタジオ5店を比較しています。zen place・ピラティスミラー・COCOLANCE・LAVA・YUZUの料金、体験レッスン、駅からの距離、定休日を2026年12月13日に各公式店舗ページで確認して掲載しています。',
+  description: '浜田山（杉並区）のピラティススタジオ5店を比較しています。zen place・ピラティスミラー・COCOLANCE・LAVA・YUZUの料金、体験レッスン、駅からの距離、定休日を2027年1月1日に各公式店舗ページで確認して掲載しています。',
   keywords: 'ピラティス,浜田山,東京,杉並区,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '浜田山でピラティス、いくらから始められる？',
-    answer: '本ページに掲載している5店の料金（税込）は、LAVA 浜田山店が月4回 8,800円（別途 運営管理費 月680円）、ピラティスミラー 浜田山が月6回まで 12,100円（入会金 11,000円）、COCOLANCE 浜田山店が月4回 35,200円、パーソナルマシンピラティスYUZU 浜田山店が月4プラン 31,200円です。zen place pilates 浜田山は公式店舗ページの価格帯表示が 9,625円〜33,880円です（2026年12月13日 各店舗の公式ページで確認）。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
+    answer: '本ページに掲載している5店の料金（税込）は、LAVA 浜田山店が月4回 8,800円（別途 運営管理費 月680円）、ピラティスミラー 浜田山が月6回まで 12,100円（入会金 11,000円）、COCOLANCE 浜田山店が月4回 35,200円、パーソナルマシンピラティスYUZU 浜田山店が月4プラン 31,200円です。zen place pilates 浜田山はマットグループ 月4回 9,625円、マシングループ 月4回 15,400円、プライベート 月4回 33,880円です（別途 設備運営管理費 月550円）（2027年1月1日 各店舗の公式ページで確認）。料金は変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
   },
   {
     question: '浜田山駅から近いスタジオは？',
-    answer: 'ピラティスミラー 浜田山とパーソナルマシンピラティスYUZU 浜田山店が浜田山駅から徒歩1分、COCOLANCE 浜田山店が徒歩2分、zen place pilates 浜田山とLAVA 浜田山店が徒歩3分です（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: 'ピラティスミラー 浜田山とパーソナルマシンピラティスYUZU 浜田山店が浜田山駅から徒歩1分、COCOLANCE 浜田山店が徒歩2分、zen place pilates 浜田山とLAVA 浜田山店が徒歩3分です（2027年1月1日 各店舗の公式ページで確認）。',
   },
   {
     question: '浜田山で女性専用のピラティススタジオは？',
-    answer: 'ピラティスミラー 浜田山（18歳以上の女性が対象・最大6名の少人数制）と、COCOLANCE 浜田山店（女性専門・完全個室のパーソナル）があります。zen place pilates 浜田山は男性も利用でき、LAVA 浜田山店は男女共用です（2026年12月13日 各店舗の公式ページで確認）。',
+    answer: 'ピラティスミラー 浜田山（18歳以上の女性が対象・最大6名の少人数制）と、COCOLANCE 浜田山店（女性専門・完全個室のパーソナル）があります。zen place pilates 浜田山は男性も利用でき、LAVA 浜田山店は男女共用です（2027年1月1日 各店舗の公式ページで確認）。',
   },
   {
     question: '浜田山に体験レッスン無料のスタジオはある？',
-    answer: 'はい。ピラティスミラー 浜田山（お一人様1回まで）、COCOLANCE 浜田山店（初回限定）、LAVA 浜田山店は体験が0円です。zen place pilates 浜田山は初回体験キャンペーンでマットグループ 500円・マシングループ 1,000円（2027年1月のキャンペーン価格）、パーソナルマシンピラティスYUZU 浜田山店は体験レッスン 500円（税込）です（2026年12月13日 各店舗の公式ページで確認）。キャンペーンは変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
+    answer: 'はい。ピラティスミラー 浜田山（お一人様1回まで）、COCOLANCE 浜田山店（初回限定）、LAVA 浜田山店は体験が0円です。zen place pilates 浜田山は初回体験キャンペーンでマットグループ 500円・マシングループ 1,000円（2027年1月のキャンペーン価格）、パーソナルマシンピラティスYUZU 浜田山店は体験レッスン 500円（税込）です（2027年1月1日 各店舗の公式ページで確認）。キャンペーンは変更されることがあるため、お申し込み前に公式サイトでご確認ください。',
   },
   {
     question: '浜田山近隣のエリアは？',
@@ -65,7 +65,7 @@ export default function Page() {
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              京王井の頭線の浜田山駅（杉並区）から徒歩1〜3分の範囲にある、マシンピラティスを受けられるスタジオ5店をまとめました。料金・体験・営業時間は2026年12月13日に各店舗の公式ページで確認した内容です。
+              京王井の頭線の浜田山駅（杉並区）から徒歩1〜3分の範囲にある、マシンピラティスを受けられるスタジオ5店をまとめました。料金・体験・営業時間は2027年1月1日に各店舗の公式ページで確認した内容です。
             </p>
           </div>
         </section>
@@ -82,6 +82,16 @@ export default function Page() {
             </nav>
           </div>
         </section>
+
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">浜田山のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2027年1月1日に各公式ページで確認）</p><p>月4回で通う場合、<strong>掲載5店でいちばん安いのはLAVA 浜田山店の8,800円</strong>（ホットヨガとマシンピラティスの併設・別に運営管理費 月680円）です。マシンピラティス専門では、ピラティスミラー 浜田山が月6回まで12,100円です。</p><p>zen place 浜田山はマットのグループが月4回 9,625円、マシンのグループが月4回 15,400円です。マンツーマンの月4回は、YUZU 浜田山店が31,200円、zen place が33,880円、COCOLANCE 浜田山店が35,200円です。</p></div>
+        <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額・回数の料金（税込）</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">LAVA 浜田山店</td><td className="px-4 py-3">0円</td><td className="px-4 py-3">月4回 8,800円／ライト・デイタイム（平日17時まで）11,800円／ライト・フルタイム 13,800円／プレミアムフリー 16,800円<br />別に運営管理費 月680円</td><td className="px-4 py-3">ホットヨガとマシンのグループ・男女共用</td><td className="px-4 py-3">浜田山駅 徒歩3分（浜田山3-35-38 2F）／月〜金 8:30〜22:55・土日祝 7:30〜18:55／金曜定休の表記</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">ピラティスミラー 浜田山</td><td className="px-4 py-3">0円（1人1回まで）</td><td className="px-4 py-3">月6回まで 12,100円／1回 2,750円<br />入会金 11,000円</td><td className="px-4 py-3">最大6名のマシンのグループ（30分）・18歳以上の女性</td><td className="px-4 py-3">浜田山駅 徒歩1分（浜田山3-33-18）／金曜休館</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">zen place pilates 浜田山</td><td className="px-4 py-3">マット 500円・マシン 1,000円・プライベート 5,000円（2027年1月のキャンペーン。通常 2,200円・5,000円・8,250円）</td><td className="px-4 py-3">マット 月4回 9,625円・月6回 13,200円・通い放題 14,960円／マシン 月4回 15,400円・月8回 25,300円／プライベート 月4回 33,880円<br />別に設備運営管理費 月550円</td><td className="px-4 py-3">マットとマシンのグループ・マンツーマン・男性も可</td><td className="px-4 py-3">浜田山駅 徒歩3分（浜田山2-20-16 2階）／平日 8:10〜21:05・土日祝 7:00〜20:35</td></tr>
+          <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">YUZU 浜田山店</td><td className="px-4 py-3">500円</td><td className="px-4 py-3">月4回 31,200円／月6回 43,200円。月2回 16,800円は月4回か月6回を3か月続けた後<br />入会金 22,000円（体験当日・クーポン利用で0円）</td><td className="px-4 py-3">マシンのマンツーマン・完全個室</td><td className="px-4 py-3">浜田山駅 徒歩1分（浜田山3-33-18 205）／9:15〜21:45</td></tr>
+          <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">COCOLANCE 浜田山店</td><td className="px-4 py-3">0円（初回限定・通常7,700円）</td><td className="px-4 py-3">月4回 35,200円／月8回 68,640円／月12回 100,320円（1回55分）<br />入会金 33,000円（体験当日の入会で16,500円）</td><td className="px-4 py-3">マシンのマンツーマン・完全個室・女性専門</td><td className="px-4 py-3">浜田山駅 徒歩2分（浜田山3-23-6 302号室）／9:00〜21:45</td></tr>
+        </tbody></table></div>
+        <p className="text-xs text-warm-500 mt-3 leading-relaxed">zen place 浜田山は「グレード02」の料金です。体験料金は公式のキャンペーンページの額で、店舗ページにはマット1,000円・マシン3,000円の表示もあります。予約のときに金額をご確認ください。出典：<a href="https://yoga-lava.com/shop/tokyo/hamadayama/" target="_blank" rel="noopener noreferrer" className="underline">LAVA 浜田山店</a>／<a href="https://www.konami.com/sportsclub/pilatesmirror/hamadayama/" target="_blank" rel="noopener noreferrer" className="underline">ピラティスミラー 浜田山</a>／<a href="https://www.zenplace.co.jp/price" target="_blank" rel="noopener noreferrer" className="underline">zen place 料金</a>／<a href="https://www.zenplace.co.jp/campaign" target="_blank" rel="noopener noreferrer" className="underline">zen place 体験キャンペーン</a>／<a href="https://www.zenplace.co.jp/studios/pilates-hamadayama" target="_blank" rel="noopener noreferrer" className="underline">zen place 浜田山</a>／<a href="https://yuzu-pilates.com/studios/hamadayama/" target="_blank" rel="noopener noreferrer" className="underline">YUZU 浜田山店</a>／<a href="https://cocolance.jp/location/hamadayama/" target="_blank" rel="noopener noreferrer" className="underline">COCOLANCE 浜田山店</a>（いずれも2027年1月1日確認）。料金やキャンペーンは変わることがあるため、申し込む前に公式サイトでご確認ください。</p></div></section>
 
         <TableOfContents areaName="浜田山" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
@@ -130,7 +140,7 @@ export default function Page() {
             <div className="space-y-6">
               <div className="bg-warm-50 rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">1. 女性専用か、男性も利用できるか</h3>
-                <p className="text-warm-600 leading-relaxed">ピラティスミラー 浜田山は18歳以上の女性が対象で、COCOLANCE 浜田山店は女性専門のスタジオです。zen place pilates 浜田山は男性も利用でき、LAVA 浜田山店は男女共用です（2026年12月13日 各店舗の公式ページで確認）。</p>
+                <p className="text-warm-600 leading-relaxed">ピラティスミラー 浜田山は18歳以上の女性が対象で、COCOLANCE 浜田山店は女性専門のスタジオです。zen place pilates 浜田山は男性も利用でき、LAVA 浜田山店は男女共用です（2027年1月1日 各店舗の公式ページで確認）。</p>
               </div>
               <div className="bg-warm-50 rounded-lg p-6 border border-warm-200">
                 <h3 className="text-lg font-bold text-warm-900 mb-3">2. グループ・少人数制・完全個室のどれで受けるか</h3>

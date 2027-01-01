@@ -377,7 +377,7 @@ export default function ToyonakaPage() {
               <div className="border-2 border-warm-300 rounded-lg p-6 text-center">
                 <h3 className="text-lg font-bold text-warm-900 mb-2">予算 7,500円〜/回</h3>
                 <p className="text-3xl font-bold text-warm-800 mb-4">パーソナル</p>
-                <p className="text-sm text-warm-600 mb-4">個別指導で確実に効果です。</p>
+                <p className="text-sm text-warm-600 mb-4">マンツーマンで受けるレッスンです。</p>
                 <ul className="text-sm text-warm-700 space-y-1">
                   <li>• Doux pilates（7,500円〜/回）</li>
                   <li>• studio Pilates remove（8,500円〜/回）</li>
