@@ -2215,3 +2215,8 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - 🚨torcia は 2027/3/31 終了。pilates-online の torcia 行は後継に差し替え（掲載数11は不変）。online-vs-studio-pilates の単発の行（torcia 1本220円〜）は未変更。
 - ryokin の「ビデオ型1,000〜2,000円台／ライブ型3,000〜7,000円台／1回3,000〜8,000円」「約1/5〜1/10」は公式値と合わないので、サービス別の表と公式値の幅に差し替え。
 - 🔁 1/9：UCHIYOGA+ 1,080円（1/8 まで）を外す。🔁 2/1：yoggy air 14日間100円（1/31 まで）。
+
+## 2027-01-02 0:00 受け皿強化①：ブランド7頁（the SILK・CLUB PILATES・Repilates・pilates K ほか）
+- CLUB PILATES の公式一覧は浦和店が2つの URL（/urawa/ と /浦和/）で載っている＝89件あっても実数は88店舗。赤羽店の月会費欄は 1/1 に消えていたが 1/2 に同じ値で再表示（変更不要）。
+- エリア頁の studios の `options` は画面に出ない。見せたい値は早見表（`#quick-table`）に書く。
+- 🔁 2/1：pilates K の「ピラ友新春キャンペーン」（〜1/31）を外す・代官山店プライベート 11,000円へ。🔁 3/1：CLUB PILATES 横浜店の値上げ（`data/club-pilates-official-stores.ts` の行・/area/yokohama/ の全箇所）。
