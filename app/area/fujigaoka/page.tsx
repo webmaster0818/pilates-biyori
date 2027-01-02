@@ -109,7 +109,7 @@ export default function FujigaokaPage() {
         { name: '藤が丘', url: 'https://biyori-pilates.com/area/fujigaoka/' },
       ]} />
       <main className="pt-20 bg-white">
-        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス藤が丘（名古屋）おすすめ5選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
+        <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-warm-400 text-xs mb-2">更新日 @2027年01月02日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">ピラティス藤が丘（名古屋）おすすめ5選<br className="hidden md:block" />人気スタジオの料金プランの比較</h1></div></section>
         <section className="bg-white py-3 border-b border-warm-100"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-warm-400"><Link href="/" className="hover:text-warm-800 transition">ホーム</Link>{' > '}<Link href="/area/" className="hover:text-warm-800 transition">地域別</Link>{' > '}<span className="text-warm-600">藤が丘</span></nav></div></section>
         {/* 早見表（2026-11-14 公式照合） */}
         <section className="py-8 bg-white" id="by-station">
@@ -119,7 +119,7 @@ export default function FujigaokaPage() {
             <p className="text-warm-700 text-sm leading-relaxed mb-4"><strong>マシンピラティスに月4回通うと毎月いくら？</strong> グループは Pilates Nag 星が丘テラス店 11,880円、Excel 13,640円（月会費13,200円＋施設運営費440円）、zen place 15,950円（15,400円＋設備運営管理費550円）です。最大3名の少人数では、スタジオアクセのマシングループ 19,200円（1回4,800円・税表記なし）と Pilates Mee のセミパーソナル 19,800円があります。Pilates Nag は入会後6ヵ月間は退会・休会ができないと公式の料金ページに書かれています。</p>
             <p className="text-warm-700 text-sm leading-relaxed mb-4"><strong>年末年始</strong>：Pilates Nag 星が丘テラス店は12月30日〜1月2日がレッスン休業で、1月3日から土日の営業が19:00までに変わります（11月5日・12月7日の公式のお知らせ）。zen place の初回体験キャンペーンは、2027年1月1日〜31日に体験を予約した方が対象です。</p>
             <div className="overflow-x-auto">
-              <table className="w-full text-sm border-collapse">
+              <table className="w-full min-w-[720px] text-sm border-collapse">
                 <thead><tr className="bg-warm-800 text-white"><th className="px-3 py-3 text-left">スタジオ</th><th className="px-3 py-3 text-left">駅からの徒歩分</th><th className="px-3 py-3 text-left">月額の下限</th><th className="px-3 py-3 text-left">体験料金</th><th className="px-3 py-3 text-left">入会時・別途の費用</th></tr></thead>
                 <tbody>
                 <tr className="border-b border-warm-200"><td className="px-3 py-3 font-medium">Excel（エクセル）藤が丘店（女性専用）</td><td className="px-3 py-3">藤が丘駅 北改札口 徒歩1分</td><td className="px-3 py-3">マンスリー4（月4回）13,200円（税込）</td><td className="px-3 py-3">0円（約2時間）</td><td className="px-3 py-3">入会金 2,200円・登録料 3,300円・施設使用料 2,750円、施設運営費 月440円（税込）</td></tr>
