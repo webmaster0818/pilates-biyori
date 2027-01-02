@@ -3,7 +3,7 @@
 import type { OfficialStoreList } from './official-store-list-type'
 
 export const LA_PILATES_OFFICIAL: OfficialStoreList = {
-  asOf: '2026年12月25日', // 2026-12-25 公式スタジオ一覧と全店舗ページを再照合（136→140店。豊田・四条・神戸三宮・山形東原町を追加、福島は2月末・佐賀は1月27日に、三鷹の住所と高崎・熊谷・二子玉川・豊橋・枚方・江坂・広島の住所表記を公式に合わせた）
+  asOf: '2027年1月3日', // 2027-01-03 公式一覧の店舗URLと住所を再照合（140→141店。豊田が一覧から消えページも404＝外した、金山・本八幡を追加、湘南台の開店日・和歌山の住所を訂正。最寄り駅は新しい2店以外 12/25 のまま）／2026-12-25 公式スタジオ一覧と全店舗ページを再照合（136→140店。豊田・四条・神戸三宮・山形東原町を追加、福島は2月末・佐賀は1月27日に、三鷹の住所と高崎・熊谷・二子玉川・豊橋・枚方・江坂・広島の住所表記を公式に合わせた）
   sourceLabel: 'La pilates公式 スタジオ一覧',
   sourceUrl: 'https://la-pilates.jp/studio/',
   extraLabel: undefined,
@@ -35,6 +35,7 @@ export const LA_PILATES_OFFICIAL: OfficialStoreList = {
     { pref: "埼玉県", name: "La pilates 熊谷店", access: "熊谷駅", address: "埼玉県熊谷市筑波1丁目171-1 金井ビル 2F", url: "https://la-pilates.jp/studio/kumagaya/" },
     { pref: "埼玉県", name: "La pilates 春日部店（2027年1月25日オープン予定）", access: "春日部駅", address: "埼玉県春日部市中央1丁目1-5小島ビル4階", url: "https://la-pilates.jp/studio/kasukabe/" },
     { pref: "千葉県", name: "La pilates 船橋店", access: "船橋駅", address: "千葉県船橋市本町4-42-17 杉山ビル3階", url: "https://la-pilates.jp/studio/funabashi/" },
+    { pref: "千葉県", name: "La pilates 本八幡店（2027年2月1日オープン予定）", access: "本八幡駅", address: "千葉県市川市八幡3丁目1-18 ADビル 2F", url: "https://la-pilates.jp/studio/motoyawata/" },
     { pref: "千葉県", name: "La pilates 松戸店", access: "松戸駅", address: "千葉県松戸市根本2-12 ミヤザワビル3階", url: "https://la-pilates.jp/studio/matsudo/" },
     { pref: "千葉県", name: "La pilates 柏店", access: "柏駅", address: "千葉県柏市旭町1丁目7-3 飯塚ビル2階", url: "https://la-pilates.jp/studio/kashiwa/" },
     { pref: "千葉県", name: "La pilates 千葉店", access: "千葉中央駅", address: "千葉県千葉市中央区富士見2-15-1ワラビビル4F-C", url: "https://la-pilates.jp/studio/chiba/" },
@@ -84,7 +85,7 @@ export const LA_PILATES_OFFICIAL: OfficialStoreList = {
     { pref: "神奈川県", name: "La pilates 川崎店", access: "川崎駅", address: "神奈川県川崎市川崎区駅前本町5-3KOWA川崎駅前ビル5階", url: "https://la-pilates.jp/studio/kawasaki/" },
     { pref: "神奈川県", name: "La pilates 橋本店", access: "橋本駅", address: "神奈川県相模原市緑区橋本3丁目15-17 ＨＫビル 203号", url: "https://la-pilates.jp/studio/hashimoto/" },
     { pref: "神奈川県", name: "La pilates 上大岡店（12月15日オープン）", access: "上大岡駅", address: "神奈川県横浜市港南区上大岡西1-10-15 ESCALIER上大岡 2階201", url: "https://la-pilates.jp/studio/kamiooka/" },
-    { pref: "神奈川県", name: "La pilates 湘南台店（2027年1月4日オープン予定）", access: "湘南台駅", address: "神奈川県藤沢市湘南台5丁目4番地8 湘南台リリエンハイム201", url: "https://la-pilates.jp/studio/shonandai/" },
+    { pref: "神奈川県", name: "La pilates 湘南台店（2027年1月7日オープン予定）", access: "湘南台駅", address: "神奈川県藤沢市湘南台5丁目4番地8 湘南台リリエンハイム201", url: "https://la-pilates.jp/studio/shonandai/" },
     { pref: "新潟県", name: "La pilates 新潟店", access: "新潟駅", address: "新潟県新潟市中央区紫竹山2丁目5-3 紫鳥線ビル2-2", url: "https://la-pilates.jp/studio/niigata/" },
     { pref: "石川県", name: "La pilates 金沢店", access: "金沢", address: "石川県金沢市出雲町イ-447", url: "https://la-pilates.jp/studio/kanazawa/" },
     { pref: "山梨県", name: "La pilates 甲府店", access: "甲府駅", address: "山梨県甲府市徳行2丁目5-3 テラスショップA", url: "https://la-pilates.jp/studio/kofu/" },
@@ -98,7 +99,7 @@ export const LA_PILATES_OFFICIAL: OfficialStoreList = {
     { pref: "愛知県", name: "La pilates 名古屋栄店", access: "栄駅", address: "愛知県名古屋市中区栄3-4-15 鏡栄ビル別館3階", url: "https://la-pilates.jp/studio/nagoya/" },
     { pref: "愛知県", name: "La pilates 岡崎店（11月23日オープン）", access: "岡崎駅", address: "愛知県岡崎市羽根町若宮4-1 タカラビル1階", url: "https://la-pilates.jp/studio/okazaki/" },
     { pref: "愛知県", name: "La pilates 豊橋店（11月25日オープン）", access: "豊橋駅", address: "愛知県豊橋市佐藤1丁目15-4 ジョイステージ佐藤A室", url: "https://la-pilates.jp/studio/toyohashi/" },
-    { pref: "愛知県", name: "La pilates 豊田店", access: "豊田市駅", address: "愛知県豊田市元城町４丁目19−１ 名古庄ビル 201", url: "https://la-pilates.jp/studio/toyota/" },
+    { pref: "愛知県", name: "La pilates 金山店（2027年2月15日オープン予定）", access: "金山駅", address: "愛知県名古屋市中区金山3丁目15-8", url: "https://la-pilates.jp/studio/kanayama/" },
     { pref: "三重県", name: "La pilates 四日市店", access: "近鉄四日市駅", address: "三重県四日市市諏訪町5-16 MJ ROOT2F", url: "https://la-pilates.jp/studio/yokkaichi/" },
     { pref: "滋賀県", name: "La pilates 滋賀草津店", access: "草津駅", address: "滋賀県草津市野村2丁目1-2 2-B", url: "https://la-pilates.jp/studio/shigakusatsu/" },
     { pref: "京都府", name: "La pilates 西院店", access: "西院", address: "京都府京都市西院東今田町33-1 サンフットビル7階", url: "https://la-pilates.jp/studio/saiin/" },
@@ -123,7 +124,7 @@ export const LA_PILATES_OFFICIAL: OfficialStoreList = {
     { pref: "兵庫県", name: "La pilates 姫路店", access: "山陽姫路駅", address: "兵庫県姫路市白銀町40番地 福光ビル402", url: "https://la-pilates.jp/studio/himeji/" },
     { pref: "兵庫県", name: "La pilates 神戸三宮店（2027年2月1日オープン予定）", access: "神戸三宮駅", address: "兵庫県神戸市中央区加納町6丁目6-2 ハニービル6F", url: "https://la-pilates.jp/studio/kobesannomiya/" },
     { pref: "奈良県", name: "La pilates 大和西大寺店", access: "大和西大寺駅", address: "奈良県奈良市西大寺本町2-20 プラムキャッスルS-1 302号室", url: "https://la-pilates.jp/studio/yamatosaidaiji/" },
-    { pref: "和歌山県", name: "La pilates 和歌山店", access: "和歌山駅", address: "和歌山県和歌山市黒田95-5 辻本内科2F", url: "https://la-pilates.jp/studio/wakayama/" },
+    { pref: "和歌山県", name: "La pilates 和歌山店", access: "和歌山駅", address: "和歌山県和歌山市黒田1丁目8-25", url: "https://la-pilates.jp/studio/wakayama/" },
     { pref: "鳥取県", name: "La pilates 鳥取店", access: "湖山駅", address: "鳥取県鳥取市湖山町東4-62 湖山東事務所102", url: "https://la-pilates.jp/studio/tottori/" },
     { pref: "鳥取県", name: "La pilates 米子店", access: "三本松口駅", address: "鳥取県米子市両三柳325-1 アーク三柳A-5", url: "https://la-pilates.jp/studio/yonago/" },
     { pref: "島根県", name: "La pilates 出雲店", access: "店舗ページに最寄り駅の記載なし", address: "島根県出雲市小山町346-3 イズモテラスA-1", url: "https://la-pilates.jp/studio/izumo/" },
