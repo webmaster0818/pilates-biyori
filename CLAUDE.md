@@ -2220,3 +2220,9 @@ URL検査API 33/33 「送信して登録されました」 最終クロールも
 - CLUB PILATES の公式一覧は浦和店が2つの URL（/urawa/ と /浦和/）で載っている＝89件あっても実数は88店舗。赤羽店の月会費欄は 1/1 に消えていたが 1/2 に同じ値で再表示（変更不要）。
 - エリア頁の studios の `options` は画面に出ない。見せたい値は早見表（`#quick-table`）に書く。
 - 🔁 2/1：pilates K の「ピラ友新春キャンペーン」（〜1/31）を外す・代官山店プライベート 11,000円へ。🔁 3/1：CLUB PILATES 横浜店の値上げ（`data/club-pilates-official-stores.ts` の行・/area/yokohama/ の全箇所）。
+
+## 2027-01-02 ①朝ルーチン：各務原エリア頁 3店を公式と照合・Pilates Mee「全国129店相互利用」を公式の表記に
+- /area/kakamigahara/（公式で未照合だった頁）：`#quick-table` を新設し、FAQ 5→6問・カード・アクセスを公式値に。Rintosull（rintosull.jp/shop/gifu/aeon_kakamigahara/。旧URL /kakamigahara/ は404）は料金一致・定休と時間を追加。LIFEMAKE 鵜沼店は料金表（30分／50分）・体験 1,000円は「1月末まで先着10名」。ロイブは「料金は要問い合わせ」→月4回 8,910円ほか。「名鉄新那加駅周辺にスタジオが集中」は誤り（最寄りは新加納・各務ヶ原）のため削除。
+- 「業界一般の目安」の表（体験 無料〜3,300円）は約95頁の A/B の返事待ちのため未変更。
+- Pilates Mee（`data/area-studios.ts` の kariya・kurume）：公式は「3人制コースの会員は全国の Pilates Mee 各店を利用可、5人制（Life）は対象店舗が異なる」。6ヶ月継続率 96.3%→公式「80%以上」（2026年1〜3月入会・全店舗合計 81.3%）。kurume の項目は画面に出ず JS にだけ入る（/area/kurume/ は自前のデータ）。
+- 🔁 2/1：LIFEMAKE 鵜沼店の体験 1,000円（1月末まで）を見直す。/area/gifu/ の LIFEMAKE 岐阜駅前店と /area/ogaki/ の大垣店も同じ料金ページ（personalkoba2019.com/kakamigahara/price/）で照合できる。

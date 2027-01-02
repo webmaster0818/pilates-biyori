@@ -13,30 +13,34 @@ import ConsultantSection from '@/components/ConsultantSection'
 export const metadata = {
   alternates: { canonical: 'https://biyori-pilates.com/area/kakamigahara/' },
   title: 'ピラティス各務原おすすめスタジオ｜料金プランの比較',
-  description: '各務原（岐阜県）のおすすめピラティススタジオを比較しています。名鉄新那加駅周辺の料金相場、マシン・パーソナル・女性専用の特徴、体験レッスン情報をまとめて掲載しています。',
+  description: '各務原（岐阜県）のピラティススタジオ3店を比較しています。Rintosull イオンモール各務原店は月4回8,800円、LIFEMAKE 各務原鵜沼店は月2回11,000円〜、ロイブ各務原店は月4回8,910円です。体験料金・場所・営業時間も掲載しています。',
   keywords: 'ピラティス,各務原,岐阜県,スタジオ,おすすめ,マシンピラティス,体験レッスン,料金,比較',
 }
 
 const faqs = [
   {
     question: '各務原でピラティス、いくらから始められる？',
-    answer: '各務原エリアの一般的な料金相場は、グループレッスンが月4回8,000円〜15,000円程度、パーソナルが1回8,000円〜12,000円程度です。多くのスタジオで体験レッスンが無料〜3,300円程度で受けられるので、まずは体験から始めるのがおすすめです。正確な料金は各スタジオ公式サイトで必ずご確認ください。',
+    answer: '月額で一番低いのは、Rintosull イオンモール各務原店の月4回8,800円です（別途 運営管理費 月680円）。ホットヨガロイブ各務原店は月4回8,910円（別途 施設維持費 月825円）です。マンツーマンのLIFEMAKE 各務原鵜沼店は、30分が月2回11,000円・月4回22,000円、50分が月2回17,600円・月4回33,000円です（いずれも税込・2027年1月2日に各公式サイトで確認）。',
   },
   {
-    question: '各務原の駅近でおすすめのスタジオは？',
-    answer: '各務原エリアでは名鉄新那加駅周辺にスタジオが集まっています。本ページに掲載のスタジオはいずれも駅から徒歩圏内のものを中心に紹介しています。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。',
+    question: '各務原の駅から歩いて通えるスタジオは？',
+    answer: 'Rintosull イオンモール各務原店は名鉄各務原線の新加納駅から徒歩12分、ホットヨガロイブ各務原店はJR・名鉄の各務ヶ原駅から徒歩約12分です。LIFEMAKE 各務原鵜沼店は鵜沼羽場町にあり、店舗ページに最寄り駅からの徒歩分数の記載はありません。',
   },
   {
     question: '各務原でマシンピラティスができるスタジオは？',
-    answer: 'はい、各務原にもマシンピラティス（リフォーマー）対応のスタジオがあります。本ページの料金比較表で「マシン」マーク付きのスタジオが該当します。マシンピラティスは初心者でも正しいフォームで効率よくトレーニングできるのが魅力です。',
+    answer: 'Rintosull イオンモール各務原店（女性専用・グループ）と、LIFEMAKE 各務原鵜沼店（マンツーマン）です。ホットヨガロイブ各務原店はホットヨガのスタジオで、プログラムの一つにピラティスがあります。',
   },
   {
     question: '各務原に体験レッスン無料スタジオはある？',
-    answer: 'スタジオによって体験料金は異なります。無料体験を実施しているスタジオもあれば、1,000〜3,300円程度の有料体験のスタジオもあります。最新のキャンペーン情報は各スタジオ公式サイトで必ずご確認ください。',
+    answer: 'Rintosull イオンモール各務原店の体験会と、ホットヨガロイブ各務原店の手ぶら体験が0円です。LIFEMAKE 各務原鵜沼店の体験（90分）は通常11,000円で、1月末まで先着10名は1,000円です（2027年1月2日に各公式サイトで確認）。',
+  },
+  {
+    question: '各務原で車で通えるスタジオは？',
+    answer: '3店とも無料の駐車場があります。Rintosullはイオンモール各務原、ホットヨガロイブはアピタ各務原店の駐車場を利用でき、LIFEMAKE 各務原鵜沼店は店舗前に2台分あります。',
   },
   {
     question: '各務原近隣のエリアは？',
-    answer: '各務原周辺の都道府県内には他にもピラティススタジオがあります。本ページ下部の「関連エリア」セクションから近隣エリアの情報もご覧いただけます。複数エリアを比較して、ご自身に合うスタジオをお探しください。',
+    answer: '岐阜県内では、岐阜・大垣・多治見のページでもスタジオを紹介しています。複数のエリアを比較して、ご自身に合うスタジオをお探しください。',
   },
 ]
 
@@ -59,13 +63,13 @@ export default function Page() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-warm-50 to-warm-100 py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月01日</p>
+            <p className="text-warm-400 text-xs mb-2">更新日 @2027年01月02日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-warm-900 mb-4">
               ピラティス各務原おすすめスタジオ<br className="hidden md:block" />
               人気スタジオの料金プランの比較
             </h1>
             <p className="text-warm-700 text-sm md:text-base leading-relaxed mt-4">
-              岐阜県南部、岐阜市と犬山市の間の航空産業の街です。主要駅は名鉄新那加駅です。本ページでは各務原エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
+              岐阜県南部、岐阜市と犬山市の間の航空産業の街です。掲載している3店は、イオンモール各務原、鵜沼羽場町、アピタ各務原店にあります。本ページでは各務原エリアで公式情報をもとに比較できるピラティススタジオをまとめました。
             </p>
           </div>
         </section>
@@ -83,6 +87,16 @@ export default function Page() {
           </div>
         </section>
 
+        {/* 早見表（2027-01-02 に各公式ページで確認） */}
+        <section className="py-8 bg-white" id="quick-table"><div className="max-w-5xl mx-auto px-6 lg:px-8"><h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-4 text-center">各務原のピラティス早見表（料金・体験・場所）</h2><div className="bg-warm-50 border-l-4 border-warm-700 p-4 mb-5 text-sm text-warm-800 leading-relaxed space-y-2"><p className="font-bold">料金の答え（2027年1月2日に各公式ページで確認）</p><p>月額が一番低いのは、<strong>Rintosull イオンモール各務原店のマシンのグループで、月4回 8,800円</strong>です（税込・女性専用）。マンツーマンで受けるなら、<strong>LIFEMAKE 各務原鵜沼店が30分 月2回 11,000円から</strong>です。</p><p>体験は Rintosull とホットヨガロイブが0円、LIFEMAKE は1月末まで先着10名が1,000円（通常11,000円）です。</p></div>
+          <div className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm border-collapse"><thead><tr className="bg-warm-800 text-white"><th className="px-4 py-3 text-left whitespace-nowrap">スタジオ</th><th className="px-4 py-3 text-left whitespace-nowrap">体験</th><th className="px-4 py-3 text-left whitespace-nowrap">月額の料金（税込）</th><th className="px-4 py-3 text-left whitespace-nowrap">形式</th><th className="px-4 py-3 text-left whitespace-nowrap">場所・営業時間</th></tr></thead><tbody>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">Rintosull イオンモール各務原店</td><td className="px-4 py-3">0円（体験会）</td><td className="px-4 py-3">月4回 8,800円／通い放題（1店舗追加可） 13,800円／系列全店通い放題 16,800円。別に運営管理費 月680円</td><td className="px-4 py-3">マシンのグループ・女性専用</td><td className="px-4 py-3">新加納駅 徒歩12分・無料駐車場／月〜金 9:00〜21:20・土祝 9:00〜21:00・日曜と第4水曜休</td></tr>
+            <tr className="border-b border-warm-200 bg-warm-50"><td className="px-4 py-3 font-medium">LIFEMAKE 各務原鵜沼店</td><td className="px-4 py-3">90分 1,000円（通常11,000円・1月末まで先着10名）</td><td className="px-4 py-3">30分 月2回 11,000円／月4回 22,000円、50分 月2回 17,600円／月4回 33,000円。入会金 22,000円（体験当日の入会で無料）</td><td className="px-4 py-3">マシンのマンツーマン・半個室</td><td className="px-4 py-3">鵜沼羽場町・無料駐車場2台／9:00〜20:00・不定休</td></tr>
+            <tr className="border-b border-warm-200"><td className="px-4 py-3 font-medium">ホットヨガロイブ各務原店</td><td className="px-4 py-3">0円（手ぶら体験）</td><td className="px-4 py-3">月4回 8,910円／デイタイム 10,450円／フルタイム 12,320円。別に施設維持費 月825円</td><td className="px-4 py-3">ホットヨガのスタジオ・女性専用（ピラティスのプログラムあり）</td><td className="px-4 py-3">各務ヶ原駅 徒歩約12分・無料駐車場／火水金 10:00〜16:30／17:00〜21:50、木 17:00〜21:50、土祝 10:00〜20:00、日 10:00〜16:45・月曜休</td></tr>
+          </tbody></table></div>
+          <p className="text-xs text-warm-500 mt-3 leading-relaxed">出典：<a href="https://rintosull.jp/shop/gifu/aeon_kakamigahara/" target="_blank" rel="noopener noreferrer" className="underline">Rintosull イオンモール各務原店</a>／<a href="https://personalkoba2019.com/kakamigahara/kakamigaharaunumaten/" target="_blank" rel="noopener noreferrer" className="underline">LIFEMAKE 各務原鵜沼店</a>／<a href="https://personalkoba2019.com/kakamigahara/price/" target="_blank" rel="noopener noreferrer" className="underline">同・料金</a>／<a href="https://www.hotyoga-loive.com/studio/kakamigahara/" target="_blank" rel="noopener noreferrer" className="underline">ホットヨガロイブ各務原店</a></p>
+        </div></section>
+
         <TableOfContents areaName="各務原" studioNames={[...studios].sort((a,b)=>(((b as any).officialUrl||'').includes('felmat')?1:0)-(((a as any).officialUrl||'').includes('felmat')?1:0)).map((s) => s.name)} />
 
         {/* Introduction */}
@@ -97,7 +111,7 @@ export default function Page() {
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>各務原でピラティススタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>マシンピラティスを体験してみたい</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>体験レッスンが受けられるスタジオを知りたい</span></li>
-                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>名鉄新那加駅付近で通いやすいスタジオを探している</span></li>
+                <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>車や名鉄・JRで通いやすいスタジオを探している</span></li>
                 <li className="flex items-start"><span className="text-warm-400 mr-2">✓</span><span>料金プランを比較したい</span></li>
               </ul>
             </div>
@@ -181,14 +195,14 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">1</span>
                   <h3 className="text-lg font-bold text-warm-900">目的を明確にする</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。各務原エリアにもマシン専門・女性専用・パーソナル特化など特徴の異なるスタジオがあるので、目的を整理してから選ぶのがおすすめです。</p>
+                <p className="text-warm-600 leading-relaxed">ダイエット・姿勢改善・体幹強化・肩こり腰痛改善など、目的に応じて最適なスタジオは変わります。各務原エリアには、女性専用のマシン専門店、マンツーマンのスタジオ、ホットヨガのスタジオがあるので、目的を整理してから選ぶのがおすすめです。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">2</span>
                   <h3 className="text-lg font-bold text-warm-900">通いやすさを最優先に</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">各務原では名鉄新那加駅周辺にスタジオが集中しています。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
+                <p className="text-warm-600 leading-relaxed">掲載店の最寄り駅は、Rintosullが新加納駅（徒歩12分）、ホットヨガロイブが各務ヶ原駅（徒歩約12分）です。「駅から徒歩何分か」「自宅・職場からのアクセス」「営業時間が自分のライフスタイルに合うか」を必ずご確認ください。継続のしやすさが効果を大きく左右します。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -202,7 +216,7 @@ export default function Page() {
                   <span className="bg-warm-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-3">4</span>
                   <h3 className="text-lg font-bold text-warm-900">料金プランの内訳を確認</h3>
                 </div>
-                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。各務原でも入会金無料キャンペーンを実施するスタジオがあるので、タイミングを見計らうのも有効です。</p>
+                <p className="text-warm-600 leading-relaxed">月会費だけでなく、入会金・施設利用料・ウェアレンタル代などの追加費用も含めて比較することをおすすめします。LIFEMAKE 各務原鵜沼店の入会金22,000円は、体験当日に入会すると無料です。Rintosullは運営管理費（月680円）、ホットヨガロイブは施設維持費（月825円）が別にかかります。</p>
               </div>
               <div className="bg-white rounded-lg p-6 border border-warm-200">
                 <div className="flex items-center mb-3">
@@ -225,8 +239,8 @@ export default function Page() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">主要駅</h3>
-                  <p className="text-warm-700">名鉄新那加駅</p>
-                  <p className="text-warm-500 text-xs mt-2">本ページのスタジオはこの駅周辺を中心に掲載しています。</p>
+                  <p className="text-warm-700">名鉄 新加納駅／JR・名鉄 各務ヶ原駅</p>
+                  <p className="text-warm-500 text-xs mt-2">新加納駅はRintosull、各務ヶ原駅はホットヨガロイブの最寄り駅です。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">エリアの特徴</h3>
@@ -234,11 +248,11 @@ export default function Page() {
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">徒歩・電車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">名鉄新那加駅周辺は徒歩圏内にスタジオが集まっています。仕事帰りや買い物のついでに通いやすいのが魅力です。詳しいアクセス情報は各スタジオの公式サイトでご確認ください。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">Rintosullは新加納駅から、ホットヨガロイブは各務ヶ原駅から、それぞれ徒歩約12分です。どちらも商業施設の中にあり、買い物のついでに通えます。</p>
                 </div>
                 <div className="bg-white rounded-lg p-5 border border-warm-200">
                   <h3 className="font-bold text-warm-900 mb-3">車でのアクセス</h3>
-                  <p className="text-warm-700 text-sm leading-relaxed">スタジオによっては駐車場が併設されていない場合もあります。車での来店を予定している方は、事前に駐車場の有無をスタジオに確認しておくと安心です。</p>
+                  <p className="text-warm-700 text-sm leading-relaxed">3店とも無料の駐車場があります。Rintosullは岐阜各務原ICから車で5分です。LIFEMAKE 各務原鵜沼店の駐車場は2台分です。</p>
                 </div>
               </div>
             </div>
@@ -276,7 +290,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-warm-900 mb-6 text-center">まとめ</h2>
             <p className="text-warm-600 leading-relaxed mb-6">
-              今回は各務原（岐阜県）のおすすめピラティススタジオをご紹介しました。各務原エリアにはマシンピラティス専門・パーソナル・女性専用など、特徴の異なる選択肢があります。
+              今回は各務原（岐阜県）のおすすめピラティススタジオをご紹介しました。各務原エリアには女性専用のマシン専門店（Rintosull）、マンツーマンのマシンピラティス（LIFEMAKE）、ピラティスのプログラムもあるホットヨガスタジオ（ロイブ）があります。
             </p>
             <p className="text-warm-600 leading-relaxed mb-6">
               料金や設備はスタジオによって異なります。気になるスタジオがあれば、まずは公式サイトで最新情報を確認し、体験レッスンへの参加をご検討ください。
