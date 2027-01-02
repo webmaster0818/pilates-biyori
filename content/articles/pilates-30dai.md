@@ -8,7 +8,7 @@ tags:
   - "30代"
   - "運動習慣"
 publishedAt: "2026-12-07"
-updatedAt: "2027-01-01"
+updatedAt: "2027-01-02"
 author: "編集部"
 keywords:
   - "ピラティス 30代"
@@ -50,7 +50,7 @@ faq:
 
 調査結果の概要は「男女ともにその割合は30歳代で最も低い」としています。30代の回答者は男性63人・女性93人で、ほかの年代より少ないため、1回の調査の数字は振れ幅がある点にご注意ください。
 
-出典：[厚生労働省「令和7年 国民健康・栄養調査結果の概要」第2部 第3章 身体活動・運動に関する状況（図11）](https://www.mhlw.go.jp/content/10900000/001774559.pdf)（2026年12月7日確認）
+出典：[厚生労働省「令和7年 国民健康・栄養調査結果の概要」第2部 第3章 身体活動・運動に関する状況（図11）](https://www.mhlw.go.jp/content/10900000/001774559.pdf)（2027年1月2日確認）
 
 ## 厚生労働省が勧める週の運動量
 
@@ -76,9 +76,9 @@ faq:
 
 ガイドの「週4メッツ・時」に届くのは、50分のレッスンを週2回受けた場合です。週1回の場合は、通勤で歩く時間を増やすなど、ほかの身体活動と合わせて考えるとよいでしょう。
 
-この表は研究の平均値を使った目安です。実際の強さは種目・休憩の長さ・マシンかマットかで変わり、レッスン時間もスタジオによって異なります。
+この表は研究の平均値を使った目安です。元のメタ解析は、対象が6本と少なく、根拠の確かさを「とても低い〜低い」と評価しています。著者が最も信頼できるとしているのは低いほうの3.0メッツです。実際の強さは種目・休憩の長さ・マシンかマットかで変わり、レッスン時間もスタジオによって異なります。
 
-出典：[Vitor GBB ほか「Metabolic intensity and energy cost of Pilates exercises: an exploratory systematic review and meta-analysis of limited and heterogeneous evidence」Syst Rev. 2026;15(1):42（PubMed）](https://pubmed.ncbi.nlm.nih.gov/41495794/)（2026年12月7日確認）
+出典：[Vitor GBB ほか「Metabolic intensity and energy cost of Pilates exercises: an exploratory systematic review and meta-analysis of limited and heterogeneous evidence」Syst Rev. 2026;15(1):42（PubMed）](https://pubmed.ncbi.nlm.nih.gov/41495794/)（2027年1月2日確認）
 
 ## スタジオに通う費用（当サイト調べ）
 

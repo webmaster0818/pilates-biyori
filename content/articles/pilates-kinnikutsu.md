@@ -8,7 +8,7 @@ tags:
   - "筋肉痛"
   - "初心者"
 publishedAt: "2026-12-07"
-updatedAt: "2027-01-01"
+updatedAt: "2027-01-02"
 author: "編集部"
 keywords:
   - "ピラティス 筋肉痛"
@@ -44,7 +44,7 @@ faq:
 - 運動の強さと時間も関係する
 - 仕組みについては乳酸・筋けいれん・結合組織の損傷・筋損傷・炎症・酵素流出の6つの説があり、**2つ以上の説の組み合わせ**で説明される可能性が高い
 
-出典：[Cheung K, Hume P, Maxwell L「Delayed onset muscle soreness: treatment strategies and performance factors」Sports Med. 2003;33(2):145-64（PubMed）](https://pubmed.ncbi.nlm.nih.gov/12617692/)（2026年12月7日確認）
+出典：[Cheung K, Hume P, Maxwell L「Delayed onset muscle soreness: treatment strategies and performance factors」Sports Med. 2003;33(2):145-64（PubMed）](https://pubmed.ncbi.nlm.nih.gov/12617692/)（2027年1月2日確認）
 
 ## ピラティスで伸張性収縮が起きる動き
 
@@ -57,13 +57,13 @@ faq:
 | ティーザーで上体と脚を床へ下ろす | お腹・脚の付け根 | [やり方](/articles/pilates-teaser-method/) |
 | プッシュアップで肘を曲げて体を下ろす | 腕の裏側・胸 | [やり方](/articles/pilates-push-up-method/) |
 
-ピラティスでは「戻すときもコントロールする」ことが基本とされるため、反動で戻す運動に慣れている方ほど、初回のあとにお腹や脚の筋肉痛を感じることがあります。
+上の表は、伸張性収縮の考え方をピラティスの動きに当てはめて当サイトが整理したものです。どの動きで筋肉痛が起きやすいかを、ピラティスで直接比べた研究は確認していません。
 
 ## 2回目以降に軽くなる理由
 
 一度伸張性の運動をすると、次に同じ運動をしたときの筋損傷が小さくなる現象は「繰り返し効果（repeated bout effect）」と呼ばれます。米国の研究者によるレビュー（McHugh、2003年）は、神経・筋の機械的性質・細胞の3つの面で適応が起きる可能性を示しつつ、**仕組みを一つで説明する理論はまだない**としています。
 
-出典：[McHugh MP「Recent advances in the understanding of the repeated bout effect」Scand J Med Sci Sports. 2003;13(2):88-97（PubMed）](https://pubmed.ncbi.nlm.nih.gov/12641640/)（2026年12月7日確認）
+出典：[McHugh MP「Recent advances in the understanding of the repeated bout effect」Scand J Med Sci Sports. 2003;13(2):88-97（PubMed）](https://pubmed.ncbi.nlm.nih.gov/12641640/)（2027年1月2日確認）
 
 このため、通い始めに筋肉痛があり、数回で出にくくなることは自然な変化と考えられます。**筋肉痛が出なくなったことを、効果がなくなった証拠と判断する根拠は確認できませんでした**。
 
